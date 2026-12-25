@@ -2,9 +2,9 @@
 
 A 3D map of Philadelphia as it stands today, in your browser: **https://philly-in-3d.pages.dev/**
 
-Fly around, search for an address, or click a building to see when it was built and how tall it is. It is drawn from public
-records, mostly the City's building outlines, property records, and laser survey, along with OpenStreetMap. It's best
-viewed on a computer.
+Fly around, search for an address, or click a building to see how tall it is and when it was built, or the City's best
+estimate. It is drawn from public records, mostly the City's building outlines, property records, and laser survey,
+along with OpenStreetMap. It's best viewed on a computer.
 
 ## See something wrong?
 
@@ -25,7 +25,7 @@ Issues are public, so please leave out personal information.
 
 Building outlines, heights, streets, and trees come from surveys and records. Some detail, such as windows, parked cars,
 and moving traffic, is typical rather than recorded. The
-[methodology page](https://philly-in-3d.pages.dev/methodology.html) says which is which and lists every source.
+[methodology page](https://philly-in-3d.pages.dev/methodology.html) says which is which and lists the sources of what you see.
 
 ## Where's the code?
 
