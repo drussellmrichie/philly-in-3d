@@ -8,14 +8,18 @@ along with OpenStreetMap. It's best viewed on a computer.
 
 ## See something wrong?
 
+**Know your block? Help make it right.** Click a building and tell me what's wrong: when it was really built, what it's
+made of, or that it's gone. A link or a photo you took helps. Later, I'll open the code so you can model a building
+yourself.
+
 Press **Feedback** by the city's name on the map. It opens an email or an issue here, with a link to what
 you're looking at. Or [open an issue](https://github.com/drussellmrichie/philly-in-3d/issues/new) yourself, or write to
-phillyin3d@gmail.com, and say where it is.
+phillyin3d@gmail.com, and say where it is. The map's Feedback box can't attach a photo, so add it to the email or the issue.
 
 Helpful things to report:
 
-- a building that's missing, gone, or the wrong height
-- a wrong date or name, with a link to a source if you have one
+- a building that's missing or the wrong height
+- a wrong name
 - somewhere the map is slow or breaks, with your computer and browser
 - an idea
 
