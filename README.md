@@ -35,4 +35,7 @@ and moving traffic, is typical rather than recorded. The
 
 It isn't here yet. I plan to open it after the launch.
 
+I built this with Claude, an AI coding tool, which wrote the code. The building outlines, heights, and dates come from
+public records, not from the AI.
+
 Made by Russell Richie. Map data includes © [OpenStreetMap](https://www.openstreetmap.org/copyright) contributors.
