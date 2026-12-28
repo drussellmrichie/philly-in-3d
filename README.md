@@ -14,7 +14,7 @@ yourself.
 
 Press **Feedback** by the name at the top left of the map. It opens an email or an issue here, with a link to what
 you're looking at. Or [open an issue](https://github.com/openphilly/openphilly/issues/new) yourself, or write to
-phillyin3d@gmail.com, and say where it is. The map's Feedback box can't attach a photo, so add it to the email or the issue.
+hello@openphilly.org, and say where it is. The map's Feedback box can't attach a photo, so add it to the email or the issue.
 
 Helpful things to report:
 
