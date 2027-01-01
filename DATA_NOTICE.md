@@ -28,10 +28,10 @@ Many also hold records from the sources below.
 ## City of Philadelphia
 
 Building outlines and heights, property records, streets, curbs, parks, trees, the 2025 laser survey, and the historic streams come
-from City open data. The City publishes it "as is", without any warranty, and reserves all rights in it. Its
-[terms](https://metadata.phila.gov/#help/help-faqs/what-are-the-terms-of-use/) make whoever uses the data responsible for that use.
-They do not say whether data worked out from it may be passed on, so read them before you reuse these files. The City did not make or
-endorse this map.
+from City open data. The City keeps its copyright in its records and provides them "as is", without any warranty. Our licenses cover only
+what we added, not the City's records. The City's [terms](https://metadata.phila.gov/#help/help-faqs/what-are-the-terms-of-use/) make
+whoever uses the data responsible for that use, and do not say whether data worked out from it may be passed on, so read them before
+you reuse these files. The City did not make or endorse this map.
 
 The historic streams (`streams`) were mapped by the Philadelphia Water Department from Charles Ellet's 1842 survey and an earlier
 study of its own ([dataset](https://opendataphilly.org/datasets/historic-streams/)).
