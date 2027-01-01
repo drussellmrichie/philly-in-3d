@@ -55,7 +55,7 @@ import { bearingDelta, ease, Wayfinding, type LocatorData } from './hud/wayfindi
 import { AddressBox, cameraDistance, chooseView, prepareAddresses, snapToBuilding, type AddressIndexFile } from './hud/address';
 import { BuildingCard } from './hud/building_card';
 import { drawnPlace } from './scene/drawn_place';
-import { TRAFFIC_CLOCK_S } from './edition';
+import { MOVING_TRAFFIC, TRAFFIC_CLOCK_S } from './edition';
 import { FIRST_YEAR, yearAt, type Piece } from './time';
 import { BESIDE_M, groundAhead, looksUp, LookUpController, tilt, tiltLimit } from './look_up';
 import { CameraFloor, eyeDistance, farOf, groundRadius, HOME_VIEW, LINK_PITCH, MAX_PITCH, MAX_ZOOM, meanGround, skylineView, type ViewState } from './view';
@@ -1019,7 +1019,7 @@ async function main() {
   // the map by its keys (hud/keys.ts); a key pressed during an eased move takes over from it, as a drag does
   const mapKeys = RENDER_MODE ? null : new MapKeys(document.getElementById('map')!, () => wholeNow || early, () => { easing = null; });
   const stepKeys = (now: number) => {
-    const v = mapKeys?.step(now, { ...state.view, maxPitch: tiltLimit(state.view.zoom) });
+    const v = mapKeys?.step(now, { ...state.view, maxPitch: tiltLimit(state.view.zoom), height: deck.height || innerHeight });
     if (!v) return;
     v.pitch = Math.min(v.pitch, tiltLimit(v.zoom));   // zooming out brings a camera that looks up back down
     state.view = { ...state.view, ...v };
@@ -1399,7 +1399,7 @@ async function main() {
   hud.bind({
     onScrub: t => { if (!wholeNow) return; state.playing = false; hud.setPlaying(false); apply(t); },
     // play at the slider's end starts again from the first year
-    onPlay: p => { if (!wholeNow) { hud.setPlaying(state.playing); return; } if (p && state.t >= endT) apply(0); if (p && !state.illustrative) showIllus(); state.playing = p; last = performance.now(); },
+    onPlay: p => { if (!wholeNow || !MOVING_TRAFFIC) { hud.setPlaying(state.playing); return; } if (p && state.t >= endT) apply(0); if (p && !state.illustrative) showIllus(); state.playing = p; last = performance.now(); },
     onSpeed: x => { state.speed = x; },
     onLabels: s => { state.labels = s; apply(state.t); },
     onIllustrative: s => { light = false; illusBefore = null; state.illustrative = s; if (!s) stopTraffic(); retile(); apply(state.t); },

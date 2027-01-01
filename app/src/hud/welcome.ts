@@ -22,7 +22,7 @@ export function welcomeHtml(): string {
   const move = `
         <li><span class="tc-mouse"><b>Drag</b> to move, <b>right-drag</b> (or Shift-drag) to turn and tilt, and <b>scroll</b> to zoom.</span><span
           class="tc-touch"><b>Drag</b> to move, and <b>pinch</b> to zoom. With two fingers, <b>twist</b> to turn, and <b>drag up or down</b> to tilt.</span></li>
-        <li class="tc-mouse"><b>By keyboard</b>, <b>W A S D</b> move, the <b>arrow keys</b> turn and tilt, and <b>+</b> and <b>-</b> zoom. With <b>Shift</b>, <b>W A S D</b> move faster and the up and down arrows zoom.</li>`;
+        <li class="tc-mouse"><b>By keyboard</b>, <b>W A S D</b> move, <b>Q</b> and <b>E</b> lower and raise the camera, the <b>arrow keys</b> turn and tilt, and <b>+</b> and <b>-</b> zoom. With <b>Shift</b>, <b>W A S D</b> move faster and the up and down arrows zoom.</li>`;
   const search = `
         <li><b>Search</b> an address at the top<span class="wl-desk"> right</span> to go there.</li>`;
   const rule = `Some detail (facades, trees, traffic) is drawn by rule rather than from records: the methodology link <span
@@ -35,7 +35,6 @@ export function welcomeHtml(): string {
       <ul>${move}${search}
         <li><b>Click or tap a building</b> to see when it was built and how big it is.</li>
         <li><b>Tour</b>, at the bottom<span class="wl-desk"> left</span>, goes around a dozen places with a short story at each.</li>
-        <li><b>Move traffic</b>, beside it, starts and stops the cars, trains, and ships.</li>
         <li>The <b>house</b> by the compass goes back to the skyline.</li>
         <li><b>Share</b> gives you a link to the view you are looking at.</li>
       </ul>

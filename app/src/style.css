@@ -258,6 +258,7 @@ body.phone .wf-col.no-room, body.phone .map-over .hud-tr > :not(.as-box) { visib
    links keep to the right */
 #hud.today #slider, #hud.today .hud-more label:has(#speed) { display: none; }
 #hud.today #btn-play { min-width: 104px; }
+#hud.today.still #btn-play, body.phone #hud.today.still #btn-play { display: none; }
 #btn-share { margin-right: auto; min-width: 62px; }
 /* the page opens under a pale sky: a soft shade behind the words in the top corners (across the top on a phone), so the
    small print reads against it */

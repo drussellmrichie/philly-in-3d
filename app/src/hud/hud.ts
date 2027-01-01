@@ -1,4 +1,5 @@
 /** DOM overlay: year, the line under the city's name, the credits card, controls (DESIGN.md section 11). */
+import { MOVING_TRAFFIC } from '../edition';
 import { Phone } from './phone';
 import { Welcome } from './welcome';
 
@@ -53,9 +54,9 @@ export class Hud {
     this.slider = root.querySelector('#slider') as HTMLInputElement;
     this.playBtn = root.querySelector('#btn-play') as HTMLButtonElement;
     if (renderMode) this.el['hud-controls'].style.display = 'none';
-    root.classList.add('today');
-      this.playBtn.title = 'move or stop the cars, trains, and ships';
-      this.setPlaying(false);
+    root.classList.add('today'); root.classList.toggle('still', !MOVING_TRAFFIC);   // a still page hides the button (style.css)
+    this.playBtn.title = 'move or stop the trains and ships';
+    this.setPlaying(false);
     // the interactive page's welcome card (hud/welcome.ts)
     const help = root.querySelector('#hud-help') as HTMLElement;
     // OpenStreetMap's credit, in view without a click, as its guidelines ask of a map on a page (a render's is on the credits card)

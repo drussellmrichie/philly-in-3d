@@ -6,6 +6,7 @@
  * record of a vessel, a train, or a car, and their numbers are not counts.
  */
 import { COORDINATE_SYSTEM, type Layer } from '@deck.gl/core';
+import { ROAD_VEHICLES } from '../edition';
 import { TRAFFIC } from './palette';
 import { sameLayer } from './same_layers';
 import { TrafficBoxLayer, TrafficBuffers, type Box } from './trafficBoxes';
@@ -434,12 +435,15 @@ const TRAFFIC_MATERIAL = { ambient: 0.45, diffuse: 0.6, shininess: 20, specularC
 /** Arrays reused from frame to frame, one pair per class (trafficBoxes.ts). */
 const BUFFERS: Record<TrafficClass, TrafficBuffers> = { ship: new TrafficBuffers(), train: new TrafficBuffers(), road: new TrafficBuffers() };
 
+/** The classes the page draws (edition.ts). */
+export const CLASSES: readonly TrafficClass[] = ROAD_VEHICLES ? ['ship', 'train', 'road'] : ['ship', 'train'];
+
 /** The traffic layers for a frame. */
 export function trafficLayers(t: PreparedTraffic, year: number, seconds: number, view: TrafficView, origin: [number, number],
   extensions: Layer['props']['extensions'] = [], warm = false): Layer[] {
   // classes under two pixels are not placed at all (DESIGN.md 10.1)
-  const alpha = Object.fromEntries((['ship', 'train', 'road'] as TrafficClass[]).map(c => [c, lod(classSize(t, c), view.metresPerPixel)])) as Record<TrafficClass, number>;
-  const shown = new Set((['ship', 'train', 'road'] as TrafficClass[]).filter(c => alpha[c] > 0));
+  const alpha = Object.fromEntries(CLASSES.map(c => [c, lod(classSize(t, c), view.metresPerPixel)])) as Record<TrafficClass, number>;
+  const shown = new Set(CLASSES.filter(c => alpha[c] > 0));
   const placed = shown.size ? placeTraffic(t, year, seconds, view, shown) : null;
   const layers: Layer[] = [];
   const box = (id: string, data: ReturnType<TrafficBuffers['fill']>, opacity: number, visible = true) => sameLayer(TrafficBoxLayer, {
