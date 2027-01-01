@@ -28,7 +28,7 @@ Issues are public, so please leave out personal information.
 ## What is real and what is typical
 
 Building outlines, heights, streets, and trees come from surveys and records. Some detail, such as windows, parked cars,
-and moving traffic, is typical rather than recorded. The
+trains, and ships, is typical rather than recorded. The
 [methodology page](https://openphilly.org/methodology.html) says which is which and lists the sources of what you see.
 
 ## Run it on your own computer
