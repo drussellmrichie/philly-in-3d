@@ -1,0 +1,1708 @@
+{
+ "type": "FeatureCollection",
+ "_note": "Written by tools/make_bridge_landmarks.py parts (do not edit by hand); figures and sources in data/manual/landmarks/bridges.yaml; positions from the City's 2025 LiDAR",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "deck over the arches",
+    "form": "bridge_deck",
+    "start_year": 1897.449,
+    "end_year": 9999.0,
+    "level": 0,
+    "height_m": 21.74,
+    "height_source": "the drawn street's deck; its depth is a heuristic (config.BRIDGE_HEURISTICS deck_depth_m)",
+    "footprint_method": "four arches of 208 ft centres (sourced) centred on the river piers the LiDAR sees; the sourced deck width",
+    "position_error_m": 2.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "'The Fairmount Park Arch Bridge, Philadelphia', Engineering News 40, no. 5 (4 Aug. 1898): 67-68",
+      "url": "https://archive.org/details/sim_enr_engineering-news-record-_1898-08-04_40_5",
+      "note": "arch_cc: 208 ft; p. 67; 'It consists of four 208 ft. stiff braced arches'"
+     },
+     {
+      "title": "HAER PA-92, Strawberry Mansion Bridge, data pages (Library of Congress)",
+      "url": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa3600/pa3696/data/pa3696data.pdf",
+      "note": "deck_width: 80 ft; p. 6; 'three modes of transportation on its 80'-0\"-wide deck'"
+     },
+     {
+      "title": "City of Philadelphia LiDAR, April 2025 (classified LAS, PASDA), measured by tools/make_bridge_landmarks.py measure",
+      "url": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7158",
+      "note": "three river piers between -68 and 61 m along the deck"
+     }
+    ],
+    "width_m": 24.38,
+    "depth_m": 1.2,
+    "bridge_material": "steel",
+    "material_note": "HAER: medium steel; plate-girder floor beams",
+    "suppress": true,
+    "suppress_m": 16.19,
+    "bridge_axis": [
+     [
+      -75.1958665,
+      39.9961441
+     ],
+     [
+      -75.1918123,
+      39.994394
+     ]
+    ],
+    "deck_layer": 0,
+    "deck_near_m": 20.0
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -75.1952042,
+      39.9958582
+     ],
+     [
+      -75.1926147,
+      39.9947404
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "west approach",
+    "form": "bridge_deck",
+    "start_year": 1897.449,
+    "end_year": 9999.0,
+    "level": 0,
+    "height_m": 19.53,
+    "height_source": "the drawn street's deck; the approach trusses' sourced depth (6 ft)",
+    "footprint_method": "the sourced approach spans (two 70 ft and one 40 ft on the west, two 70 ft and one 85 ft on the east) from the end piers",
+    "position_error_m": 2.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "HAER PA-92, Strawberry Mansion Bridge, data pages (Library of Congress)",
+      "url": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa3600/pa3696/data/pa3696data.pdf",
+      "note": "approach_west: [70, 70, 40] ft; p. 6; 'two 70'-0\" and one 40'-0\" long on the west'"
+     }
+    ],
+    "width_m": 24.38,
+    "depth_m": 1.83,
+    "bridge_material": "steel",
+    "material_note": "HAER: deck trusses about 6 ft deep on the approaches",
+    "bridge_axis": [
+     [
+      -75.1958665,
+      39.9961441
+     ],
+     [
+      -75.1918123,
+      39.994394
+     ]
+    ],
+    "deck_layer": 0,
+    "deck_near_m": 20.0
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -75.1957644,
+      39.9961001
+     ],
+     [
+      -75.1952042,
+      39.9958582
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "east approach",
+    "form": "bridge_deck",
+    "start_year": 1897.449,
+    "end_year": 9999.0,
+    "level": 0,
+    "height_m": 24.13,
+    "height_source": "the drawn street's deck; the approach trusses' sourced depth (6 ft)",
+    "footprint_method": "the sourced approach spans (two 70 ft and one 40 ft on the west, two 70 ft and one 85 ft on the east) from the end piers",
+    "position_error_m": 2.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "HAER PA-92, Strawberry Mansion Bridge, data pages (Library of Congress)",
+      "url": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa3600/pa3696/data/pa3696data.pdf",
+      "note": "approach_west: [70, 70, 40] ft; p. 6; 'two 70'-0\" and one 40'-0\" long on the west'"
+     }
+    ],
+    "width_m": 24.38,
+    "depth_m": 1.83,
+    "bridge_material": "steel",
+    "material_note": "HAER: deck trusses about 6 ft deep on the approaches",
+    "bridge_axis": [
+     [
+      -75.1958665,
+      39.9961441
+     ],
+     [
+      -75.1918123,
+      39.994394
+     ]
+    ],
+    "deck_layer": 0,
+    "deck_near_m": 20.0
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -75.1926147,
+      39.9947404
+     ],
+     [
+      -75.1919144,
+      39.994438
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "arch 1 rib 1",
+    "form": "bridge_arch",
+    "start_year": 1897.449,
+    "end_year": 9999.0,
+    "level": 0,
+    "height_m": 20.61,
+    "height_source": "sourced rise and crown depth, hung from the drawn deck under the sourced floor beams",
+    "footprint_method": "the sourced 200 ft between hinges, three ribs on 28 ft centres, on the placed pier centres",
+    "position_error_m": 2.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "HAER PA-92, Strawberry Mansion Bridge, data pages (Library of Congress)",
+      "url": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa3600/pa3696/data/pa3696data.pdf",
+      "note": "arch_hinge_span: 200 ft; p. 6; 'Each of the four arches is 200'-0\" long, measured from center to center'"
+     },
+     {
+      "title": "'The Fairmount Park Arch Bridge, Philadelphia', Engineering News 40, no. 5 (4 Aug. 1898): 67-68",
+      "url": "https://archive.org/details/sim_enr_engineering-news-record-_1898-08-04_40_5",
+      "note": "arch_cc: 208 ft; p. 67; 'It consists of four 208 ft. stiff braced arches'"
+     }
+    ],
+    "spring": [
+     {
+      "ref": "frac",
+      "lo": {
+       "ref": "navd88",
+       "h": 3.27
+      },
+      "hi": {
+       "ref": "deck",
+       "h": 0.0
+      },
+      "f": 0.2475,
+      "h": 0.0
+     },
+     {
+      "ref": "frac",
+      "lo": {
+       "ref": "navd88",
+       "h": 3.27
+      },
+      "hi": {
+       "ref": "deck",
+       "h": 0.0
+      },
+      "f": 0.2735,
+      "h": 0.0
+     }
+    ],
+    "crown": {
+     "ref": "deck",
+     "h": -3.03
+    },
+    "rib_w_m": 0.9,
+    "rib_d_m": 1.83,
+    "links": "columns",
+    "link_stations": [
+     5.08,
+     10.16,
+     15.24,
+     20.32,
+     25.4,
+     30.48,
+     35.56,
+     40.64,
+     45.72,
+     50.8,
+     55.88
+    ],
+    "link_w_m": 0.45,
+    "link_level": 2,
+    "link_top": {
+     "ref": "deck",
+     "h": -2.11
+    },
+    "bridge_material": "steel",
+    "material_note": "HAER: medium steel; the spandrel bracing's diagonals are not drawn, its posts at the sourced panel points are"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -75.1952406,
+      39.9957858
+     ],
+     [
+      -75.1946181,
+      39.9955171
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "arch 1 rib 2",
+    "form": "bridge_arch",
+    "start_year": 1897.449,
+    "end_year": 9999.0,
+    "level": 0,
+    "height_m": 20.61,
+    "height_source": "sourced rise and crown depth, hung from the drawn deck under the sourced floor beams",
+    "footprint_method": "the sourced 200 ft between hinges, three ribs on 28 ft centres, on the placed pier centres",
+    "position_error_m": 2.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "HAER PA-92, Strawberry Mansion Bridge, data pages (Library of Congress)",
+      "url": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa3600/pa3696/data/pa3696data.pdf",
+      "note": "arch_hinge_span: 200 ft; p. 6; 'Each of the four arches is 200'-0\" long, measured from center to center'"
+     },
+     {
+      "title": "'The Fairmount Park Arch Bridge, Philadelphia', Engineering News 40, no. 5 (4 Aug. 1898): 67-68",
+      "url": "https://archive.org/details/sim_enr_engineering-news-record-_1898-08-04_40_5",
+      "note": "arch_cc: 208 ft; p. 67; 'It consists of four 208 ft. stiff braced arches'"
+     }
+    ],
+    "spring": [
+     {
+      "ref": "frac",
+      "lo": {
+       "ref": "navd88",
+       "h": 3.27
+      },
+      "hi": {
+       "ref": "deck",
+       "h": 0.0
+      },
+      "f": 0.2475,
+      "h": 0.0
+     },
+     {
+      "ref": "frac",
+      "lo": {
+       "ref": "navd88",
+       "h": 3.27
+      },
+      "hi": {
+       "ref": "deck",
+       "h": 0.0
+      },
+      "f": 0.2735,
+      "h": 0.0
+     }
+    ],
+    "crown": {
+     "ref": "deck",
+     "h": -3.03
+    },
+    "rib_w_m": 0.9,
+    "rib_d_m": 1.83,
+    "links": "columns",
+    "link_stations": [
+     5.08,
+     10.16,
+     15.24,
+     20.32,
+     25.4,
+     30.48,
+     35.56,
+     40.64,
+     45.72,
+     50.8,
+     55.88
+    ],
+    "link_w_m": 0.45,
+    "link_level": 2,
+    "link_top": {
+     "ref": "deck",
+     "h": -2.11
+    },
+    "bridge_material": "steel",
+    "material_note": "HAER: medium steel; the spandrel bracing's diagonals are not drawn, its posts at the sourced panel points are"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -75.1951917,
+      39.9958528
+     ],
+     [
+      -75.1945692,
+      39.9955841
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "arch 1 rib 3",
+    "form": "bridge_arch",
+    "start_year": 1897.449,
+    "end_year": 9999.0,
+    "level": 0,
+    "height_m": 20.61,
+    "height_source": "sourced rise and crown depth, hung from the drawn deck under the sourced floor beams",
+    "footprint_method": "the sourced 200 ft between hinges, three ribs on 28 ft centres, on the placed pier centres",
+    "position_error_m": 2.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "HAER PA-92, Strawberry Mansion Bridge, data pages (Library of Congress)",
+      "url": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa3600/pa3696/data/pa3696data.pdf",
+      "note": "arch_hinge_span: 200 ft; p. 6; 'Each of the four arches is 200'-0\" long, measured from center to center'"
+     },
+     {
+      "title": "'The Fairmount Park Arch Bridge, Philadelphia', Engineering News 40, no. 5 (4 Aug. 1898): 67-68",
+      "url": "https://archive.org/details/sim_enr_engineering-news-record-_1898-08-04_40_5",
+      "note": "arch_cc: 208 ft; p. 67; 'It consists of four 208 ft. stiff braced arches'"
+     }
+    ],
+    "spring": [
+     {
+      "ref": "frac",
+      "lo": {
+       "ref": "navd88",
+       "h": 3.27
+      },
+      "hi": {
+       "ref": "deck",
+       "h": 0.0
+      },
+      "f": 0.2475,
+      "h": 0.0
+     },
+     {
+      "ref": "frac",
+      "lo": {
+       "ref": "navd88",
+       "h": 3.27
+      },
+      "hi": {
+       "ref": "deck",
+       "h": 0.0
+      },
+      "f": 0.2735,
+      "h": 0.0
+     }
+    ],
+    "crown": {
+     "ref": "deck",
+     "h": -3.03
+    },
+    "rib_w_m": 0.9,
+    "rib_d_m": 1.83,
+    "links": "columns",
+    "link_stations": [
+     5.08,
+     10.16,
+     15.24,
+     20.32,
+     25.4,
+     30.48,
+     35.56,
+     40.64,
+     45.72,
+     50.8,
+     55.88
+    ],
+    "link_w_m": 0.45,
+    "link_level": 2,
+    "link_top": {
+     "ref": "deck",
+     "h": -2.11
+    },
+    "bridge_material": "steel",
+    "material_note": "HAER: medium steel; the spandrel bracing's diagonals are not drawn, its posts at the sourced panel points are"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -75.1951428,
+      39.9959199
+     ],
+     [
+      -75.1945203,
+      39.9956512
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "arch 2 rib 1",
+    "form": "bridge_arch",
+    "start_year": 1897.449,
+    "end_year": 9999.0,
+    "level": 0,
+    "height_m": 21.33,
+    "height_source": "sourced rise and crown depth, hung from the drawn deck under the sourced floor beams",
+    "footprint_method": "the sourced 200 ft between hinges, three ribs on 28 ft centres, on the placed pier centres",
+    "position_error_m": 2.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "HAER PA-92, Strawberry Mansion Bridge, data pages (Library of Congress)",
+      "url": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa3600/pa3696/data/pa3696data.pdf",
+      "note": "arch_hinge_span: 200 ft; p. 6; 'Each of the four arches is 200'-0\" long, measured from center to center'"
+     },
+     {
+      "title": "'The Fairmount Park Arch Bridge, Philadelphia', Engineering News 40, no. 5 (4 Aug. 1898): 67-68",
+      "url": "https://archive.org/details/sim_enr_engineering-news-record-_1898-08-04_40_5",
+      "note": "arch_cc: 208 ft; p. 67; 'It consists of four 208 ft. stiff braced arches'"
+     }
+    ],
+    "spring": [
+     {
+      "ref": "frac",
+      "lo": {
+       "ref": "navd88",
+       "h": 3.27
+      },
+      "hi": {
+       "ref": "deck",
+       "h": 0.0
+      },
+      "f": 0.2382,
+      "h": 0.0
+     },
+     {
+      "ref": "frac",
+      "lo": {
+       "ref": "navd88",
+       "h": 3.27
+      },
+      "hi": {
+       "ref": "deck",
+       "h": 0.0
+      },
+      "f": 0.2643,
+      "h": 0.0
+     }
+    ],
+    "crown": {
+     "ref": "deck",
+     "h": -3.03
+    },
+    "rib_w_m": 0.9,
+    "rib_d_m": 1.83,
+    "links": "columns",
+    "link_stations": [
+     5.08,
+     10.16,
+     15.24,
+     20.32,
+     25.4,
+     30.48,
+     35.56,
+     40.64,
+     45.72,
+     50.8,
+     55.88
+    ],
+    "link_w_m": 0.45,
+    "link_level": 2,
+    "link_top": {
+     "ref": "deck",
+     "h": -2.11
+    },
+    "bridge_material": "steel",
+    "material_note": "HAER: medium steel; the spandrel bracing's diagonals are not drawn, its posts at the sourced panel points are"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -75.1945932,
+      39.9955064
+     ],
+     [
+      -75.1939708,
+      39.9952376
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "arch 2 rib 2",
+    "form": "bridge_arch",
+    "start_year": 1897.449,
+    "end_year": 9999.0,
+    "level": 0,
+    "height_m": 21.33,
+    "height_source": "sourced rise and crown depth, hung from the drawn deck under the sourced floor beams",
+    "footprint_method": "the sourced 200 ft between hinges, three ribs on 28 ft centres, on the placed pier centres",
+    "position_error_m": 2.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "HAER PA-92, Strawberry Mansion Bridge, data pages (Library of Congress)",
+      "url": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa3600/pa3696/data/pa3696data.pdf",
+      "note": "arch_hinge_span: 200 ft; p. 6; 'Each of the four arches is 200'-0\" long, measured from center to center'"
+     },
+     {
+      "title": "'The Fairmount Park Arch Bridge, Philadelphia', Engineering News 40, no. 5 (4 Aug. 1898): 67-68",
+      "url": "https://archive.org/details/sim_enr_engineering-news-record-_1898-08-04_40_5",
+      "note": "arch_cc: 208 ft; p. 67; 'It consists of four 208 ft. stiff braced arches'"
+     }
+    ],
+    "spring": [
+     {
+      "ref": "frac",
+      "lo": {
+       "ref": "navd88",
+       "h": 3.27
+      },
+      "hi": {
+       "ref": "deck",
+       "h": 0.0
+      },
+      "f": 0.2382,
+      "h": 0.0
+     },
+     {
+      "ref": "frac",
+      "lo": {
+       "ref": "navd88",
+       "h": 3.27
+      },
+      "hi": {
+       "ref": "deck",
+       "h": 0.0
+      },
+      "f": 0.2643,
+      "h": 0.0
+     }
+    ],
+    "crown": {
+     "ref": "deck",
+     "h": -3.03
+    },
+    "rib_w_m": 0.9,
+    "rib_d_m": 1.83,
+    "links": "columns",
+    "link_stations": [
+     5.08,
+     10.16,
+     15.24,
+     20.32,
+     25.4,
+     30.48,
+     35.56,
+     40.64,
+     45.72,
+     50.8,
+     55.88
+    ],
+    "link_w_m": 0.45,
+    "link_level": 2,
+    "link_top": {
+     "ref": "deck",
+     "h": -2.11
+    },
+    "bridge_material": "steel",
+    "material_note": "HAER: medium steel; the spandrel bracing's diagonals are not drawn, its posts at the sourced panel points are"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -75.1945443,
+      39.9955734
+     ],
+     [
+      -75.1939218,
+      39.9953047
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "arch 2 rib 3",
+    "form": "bridge_arch",
+    "start_year": 1897.449,
+    "end_year": 9999.0,
+    "level": 0,
+    "height_m": 21.33,
+    "height_source": "sourced rise and crown depth, hung from the drawn deck under the sourced floor beams",
+    "footprint_method": "the sourced 200 ft between hinges, three ribs on 28 ft centres, on the placed pier centres",
+    "position_error_m": 2.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "HAER PA-92, Strawberry Mansion Bridge, data pages (Library of Congress)",
+      "url": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa3600/pa3696/data/pa3696data.pdf",
+      "note": "arch_hinge_span: 200 ft; p. 6; 'Each of the four arches is 200'-0\" long, measured from center to center'"
+     },
+     {
+      "title": "'The Fairmount Park Arch Bridge, Philadelphia', Engineering News 40, no. 5 (4 Aug. 1898): 67-68",
+      "url": "https://archive.org/details/sim_enr_engineering-news-record-_1898-08-04_40_5",
+      "note": "arch_cc: 208 ft; p. 67; 'It consists of four 208 ft. stiff braced arches'"
+     }
+    ],
+    "spring": [
+     {
+      "ref": "frac",
+      "lo": {
+       "ref": "navd88",
+       "h": 3.27
+      },
+      "hi": {
+       "ref": "deck",
+       "h": 0.0
+      },
+      "f": 0.2382,
+      "h": 0.0
+     },
+     {
+      "ref": "frac",
+      "lo": {
+       "ref": "navd88",
+       "h": 3.27
+      },
+      "hi": {
+       "ref": "deck",
+       "h": 0.0
+      },
+      "f": 0.2643,
+      "h": 0.0
+     }
+    ],
+    "crown": {
+     "ref": "deck",
+     "h": -3.03
+    },
+    "rib_w_m": 0.9,
+    "rib_d_m": 1.83,
+    "links": "columns",
+    "link_stations": [
+     5.08,
+     10.16,
+     15.24,
+     20.32,
+     25.4,
+     30.48,
+     35.56,
+     40.64,
+     45.72,
+     50.8,
+     55.88
+    ],
+    "link_w_m": 0.45,
+    "link_level": 2,
+    "link_top": {
+     "ref": "deck",
+     "h": -2.11
+    },
+    "bridge_material": "steel",
+    "material_note": "HAER: medium steel; the spandrel bracing's diagonals are not drawn, its posts at the sourced panel points are"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -75.1944954,
+      39.9956404
+     ],
+     [
+      -75.1938729,
+      39.9953717
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "arch 3 rib 1",
+    "form": "bridge_arch",
+    "start_year": 1897.449,
+    "end_year": 9999.0,
+    "level": 0,
+    "height_m": 22.09,
+    "height_source": "sourced rise and crown depth, hung from the drawn deck under the sourced floor beams",
+    "footprint_method": "the sourced 200 ft between hinges, three ribs on 28 ft centres, on the placed pier centres",
+    "position_error_m": 2.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "HAER PA-92, Strawberry Mansion Bridge, data pages (Library of Congress)",
+      "url": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa3600/pa3696/data/pa3696data.pdf",
+      "note": "arch_hinge_span: 200 ft; p. 6; 'Each of the four arches is 200'-0\" long, measured from center to center'"
+     },
+     {
+      "title": "'The Fairmount Park Arch Bridge, Philadelphia', Engineering News 40, no. 5 (4 Aug. 1898): 67-68",
+      "url": "https://archive.org/details/sim_enr_engineering-news-record-_1898-08-04_40_5",
+      "note": "arch_cc: 208 ft; p. 67; 'It consists of four 208 ft. stiff braced arches'"
+     }
+    ],
+    "spring": [
+     {
+      "ref": "frac",
+      "lo": {
+       "ref": "navd88",
+       "h": 3.27
+      },
+      "hi": {
+       "ref": "deck",
+       "h": 0.0
+      },
+      "f": 0.2302,
+      "h": 0.0
+     },
+     {
+      "ref": "frac",
+      "lo": {
+       "ref": "navd88",
+       "h": 3.27
+      },
+      "hi": {
+       "ref": "deck",
+       "h": 0.0
+      },
+      "f": 0.255,
+      "h": 0.0
+     }
+    ],
+    "crown": {
+     "ref": "deck",
+     "h": -3.03
+    },
+    "rib_w_m": 0.9,
+    "rib_d_m": 1.83,
+    "links": "columns",
+    "link_stations": [
+     5.08,
+     10.16,
+     15.24,
+     20.32,
+     25.4,
+     30.48,
+     35.56,
+     40.64,
+     45.72,
+     50.8,
+     55.88
+    ],
+    "link_w_m": 0.45,
+    "link_level": 2,
+    "link_top": {
+     "ref": "deck",
+     "h": -2.11
+    },
+    "bridge_material": "steel",
+    "material_note": "HAER: medium steel; the spandrel bracing's diagonals are not drawn, its posts at the sourced panel points are"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -75.1939459,
+      39.9952269
+     ],
+     [
+      -75.1933234,
+      39.9949582
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "arch 3 rib 2",
+    "form": "bridge_arch",
+    "start_year": 1897.449,
+    "end_year": 9999.0,
+    "level": 0,
+    "height_m": 22.09,
+    "height_source": "sourced rise and crown depth, hung from the drawn deck under the sourced floor beams",
+    "footprint_method": "the sourced 200 ft between hinges, three ribs on 28 ft centres, on the placed pier centres",
+    "position_error_m": 2.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "HAER PA-92, Strawberry Mansion Bridge, data pages (Library of Congress)",
+      "url": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa3600/pa3696/data/pa3696data.pdf",
+      "note": "arch_hinge_span: 200 ft; p. 6; 'Each of the four arches is 200'-0\" long, measured from center to center'"
+     },
+     {
+      "title": "'The Fairmount Park Arch Bridge, Philadelphia', Engineering News 40, no. 5 (4 Aug. 1898): 67-68",
+      "url": "https://archive.org/details/sim_enr_engineering-news-record-_1898-08-04_40_5",
+      "note": "arch_cc: 208 ft; p. 67; 'It consists of four 208 ft. stiff braced arches'"
+     }
+    ],
+    "spring": [
+     {
+      "ref": "frac",
+      "lo": {
+       "ref": "navd88",
+       "h": 3.27
+      },
+      "hi": {
+       "ref": "deck",
+       "h": 0.0
+      },
+      "f": 0.2302,
+      "h": 0.0
+     },
+     {
+      "ref": "frac",
+      "lo": {
+       "ref": "navd88",
+       "h": 3.27
+      },
+      "hi": {
+       "ref": "deck",
+       "h": 0.0
+      },
+      "f": 0.255,
+      "h": 0.0
+     }
+    ],
+    "crown": {
+     "ref": "deck",
+     "h": -3.03
+    },
+    "rib_w_m": 0.9,
+    "rib_d_m": 1.83,
+    "links": "columns",
+    "link_stations": [
+     5.08,
+     10.16,
+     15.24,
+     20.32,
+     25.4,
+     30.48,
+     35.56,
+     40.64,
+     45.72,
+     50.8,
+     55.88
+    ],
+    "link_w_m": 0.45,
+    "link_level": 2,
+    "link_top": {
+     "ref": "deck",
+     "h": -2.11
+    },
+    "bridge_material": "steel",
+    "material_note": "HAER: medium steel; the spandrel bracing's diagonals are not drawn, its posts at the sourced panel points are"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -75.1938969,
+      39.9952939
+     ],
+     [
+      -75.1932745,
+      39.9950252
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "arch 3 rib 3",
+    "form": "bridge_arch",
+    "start_year": 1897.449,
+    "end_year": 9999.0,
+    "level": 0,
+    "height_m": 22.09,
+    "height_source": "sourced rise and crown depth, hung from the drawn deck under the sourced floor beams",
+    "footprint_method": "the sourced 200 ft between hinges, three ribs on 28 ft centres, on the placed pier centres",
+    "position_error_m": 2.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "HAER PA-92, Strawberry Mansion Bridge, data pages (Library of Congress)",
+      "url": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa3600/pa3696/data/pa3696data.pdf",
+      "note": "arch_hinge_span: 200 ft; p. 6; 'Each of the four arches is 200'-0\" long, measured from center to center'"
+     },
+     {
+      "title": "'The Fairmount Park Arch Bridge, Philadelphia', Engineering News 40, no. 5 (4 Aug. 1898): 67-68",
+      "url": "https://archive.org/details/sim_enr_engineering-news-record-_1898-08-04_40_5",
+      "note": "arch_cc: 208 ft; p. 67; 'It consists of four 208 ft. stiff braced arches'"
+     }
+    ],
+    "spring": [
+     {
+      "ref": "frac",
+      "lo": {
+       "ref": "navd88",
+       "h": 3.27
+      },
+      "hi": {
+       "ref": "deck",
+       "h": 0.0
+      },
+      "f": 0.2302,
+      "h": 0.0
+     },
+     {
+      "ref": "frac",
+      "lo": {
+       "ref": "navd88",
+       "h": 3.27
+      },
+      "hi": {
+       "ref": "deck",
+       "h": 0.0
+      },
+      "f": 0.255,
+      "h": 0.0
+     }
+    ],
+    "crown": {
+     "ref": "deck",
+     "h": -3.03
+    },
+    "rib_w_m": 0.9,
+    "rib_d_m": 1.83,
+    "links": "columns",
+    "link_stations": [
+     5.08,
+     10.16,
+     15.24,
+     20.32,
+     25.4,
+     30.48,
+     35.56,
+     40.64,
+     45.72,
+     50.8,
+     55.88
+    ],
+    "link_w_m": 0.45,
+    "link_level": 2,
+    "link_top": {
+     "ref": "deck",
+     "h": -2.11
+    },
+    "bridge_material": "steel",
+    "material_note": "HAER: medium steel; the spandrel bracing's diagonals are not drawn, its posts at the sourced panel points are"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -75.193848,
+      39.995361
+     ],
+     [
+      -75.1932256,
+      39.9950922
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "arch 4 rib 1",
+    "form": "bridge_arch",
+    "start_year": 1897.449,
+    "end_year": 9999.0,
+    "level": 0,
+    "height_m": 22.91,
+    "height_source": "sourced rise and crown depth, hung from the drawn deck under the sourced floor beams",
+    "footprint_method": "the sourced 200 ft between hinges, three ribs on 28 ft centres, on the placed pier centres",
+    "position_error_m": 2.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "HAER PA-92, Strawberry Mansion Bridge, data pages (Library of Congress)",
+      "url": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa3600/pa3696/data/pa3696data.pdf",
+      "note": "arch_hinge_span: 200 ft; p. 6; 'Each of the four arches is 200'-0\" long, measured from center to center'"
+     },
+     {
+      "title": "'The Fairmount Park Arch Bridge, Philadelphia', Engineering News 40, no. 5 (4 Aug. 1898): 67-68",
+      "url": "https://archive.org/details/sim_enr_engineering-news-record-_1898-08-04_40_5",
+      "note": "arch_cc: 208 ft; p. 67; 'It consists of four 208 ft. stiff braced arches'"
+     }
+    ],
+    "spring": [
+     {
+      "ref": "frac",
+      "lo": {
+       "ref": "navd88",
+       "h": 3.27
+      },
+      "hi": {
+       "ref": "deck",
+       "h": 0.0
+      },
+      "f": 0.2221,
+      "h": 0.0
+     },
+     {
+      "ref": "frac",
+      "lo": {
+       "ref": "navd88",
+       "h": 3.27
+      },
+      "hi": {
+       "ref": "deck",
+       "h": 0.0
+      },
+      "f": 0.2475,
+      "h": 0.0
+     }
+    ],
+    "crown": {
+     "ref": "deck",
+     "h": -3.03
+    },
+    "rib_w_m": 0.9,
+    "rib_d_m": 1.83,
+    "links": "columns",
+    "link_stations": [
+     5.08,
+     10.16,
+     15.24,
+     20.32,
+     25.4,
+     30.48,
+     35.56,
+     40.64,
+     45.72,
+     50.8,
+     55.88
+    ],
+    "link_w_m": 0.45,
+    "link_level": 2,
+    "link_top": {
+     "ref": "deck",
+     "h": -2.11
+    },
+    "bridge_material": "steel",
+    "material_note": "HAER: medium steel; the spandrel bracing's diagonals are not drawn, its posts at the sourced panel points are"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -75.1932985,
+      39.9949474
+     ],
+     [
+      -75.192676,
+      39.9946787
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "arch 4 rib 2",
+    "form": "bridge_arch",
+    "start_year": 1897.449,
+    "end_year": 9999.0,
+    "level": 0,
+    "height_m": 22.91,
+    "height_source": "sourced rise and crown depth, hung from the drawn deck under the sourced floor beams",
+    "footprint_method": "the sourced 200 ft between hinges, three ribs on 28 ft centres, on the placed pier centres",
+    "position_error_m": 2.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "HAER PA-92, Strawberry Mansion Bridge, data pages (Library of Congress)",
+      "url": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa3600/pa3696/data/pa3696data.pdf",
+      "note": "arch_hinge_span: 200 ft; p. 6; 'Each of the four arches is 200'-0\" long, measured from center to center'"
+     },
+     {
+      "title": "'The Fairmount Park Arch Bridge, Philadelphia', Engineering News 40, no. 5 (4 Aug. 1898): 67-68",
+      "url": "https://archive.org/details/sim_enr_engineering-news-record-_1898-08-04_40_5",
+      "note": "arch_cc: 208 ft; p. 67; 'It consists of four 208 ft. stiff braced arches'"
+     }
+    ],
+    "spring": [
+     {
+      "ref": "frac",
+      "lo": {
+       "ref": "navd88",
+       "h": 3.27
+      },
+      "hi": {
+       "ref": "deck",
+       "h": 0.0
+      },
+      "f": 0.2221,
+      "h": 0.0
+     },
+     {
+      "ref": "frac",
+      "lo": {
+       "ref": "navd88",
+       "h": 3.27
+      },
+      "hi": {
+       "ref": "deck",
+       "h": 0.0
+      },
+      "f": 0.2475,
+      "h": 0.0
+     }
+    ],
+    "crown": {
+     "ref": "deck",
+     "h": -3.03
+    },
+    "rib_w_m": 0.9,
+    "rib_d_m": 1.83,
+    "links": "columns",
+    "link_stations": [
+     5.08,
+     10.16,
+     15.24,
+     20.32,
+     25.4,
+     30.48,
+     35.56,
+     40.64,
+     45.72,
+     50.8,
+     55.88
+    ],
+    "link_w_m": 0.45,
+    "link_level": 2,
+    "link_top": {
+     "ref": "deck",
+     "h": -2.11
+    },
+    "bridge_material": "steel",
+    "material_note": "HAER: medium steel; the spandrel bracing's diagonals are not drawn, its posts at the sourced panel points are"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -75.1932496,
+      39.9950145
+     ],
+     [
+      -75.1926271,
+      39.9947457
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "arch 4 rib 3",
+    "form": "bridge_arch",
+    "start_year": 1897.449,
+    "end_year": 9999.0,
+    "level": 0,
+    "height_m": 22.91,
+    "height_source": "sourced rise and crown depth, hung from the drawn deck under the sourced floor beams",
+    "footprint_method": "the sourced 200 ft between hinges, three ribs on 28 ft centres, on the placed pier centres",
+    "position_error_m": 2.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "HAER PA-92, Strawberry Mansion Bridge, data pages (Library of Congress)",
+      "url": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa3600/pa3696/data/pa3696data.pdf",
+      "note": "arch_hinge_span: 200 ft; p. 6; 'Each of the four arches is 200'-0\" long, measured from center to center'"
+     },
+     {
+      "title": "'The Fairmount Park Arch Bridge, Philadelphia', Engineering News 40, no. 5 (4 Aug. 1898): 67-68",
+      "url": "https://archive.org/details/sim_enr_engineering-news-record-_1898-08-04_40_5",
+      "note": "arch_cc: 208 ft; p. 67; 'It consists of four 208 ft. stiff braced arches'"
+     }
+    ],
+    "spring": [
+     {
+      "ref": "frac",
+      "lo": {
+       "ref": "navd88",
+       "h": 3.27
+      },
+      "hi": {
+       "ref": "deck",
+       "h": 0.0
+      },
+      "f": 0.2221,
+      "h": 0.0
+     },
+     {
+      "ref": "frac",
+      "lo": {
+       "ref": "navd88",
+       "h": 3.27
+      },
+      "hi": {
+       "ref": "deck",
+       "h": 0.0
+      },
+      "f": 0.2475,
+      "h": 0.0
+     }
+    ],
+    "crown": {
+     "ref": "deck",
+     "h": -3.03
+    },
+    "rib_w_m": 0.9,
+    "rib_d_m": 1.83,
+    "links": "columns",
+    "link_stations": [
+     5.08,
+     10.16,
+     15.24,
+     20.32,
+     25.4,
+     30.48,
+     35.56,
+     40.64,
+     45.72,
+     50.8,
+     55.88
+    ],
+    "link_w_m": 0.45,
+    "link_level": 2,
+    "link_top": {
+     "ref": "deck",
+     "h": -2.11
+    },
+    "bridge_material": "steel",
+    "material_note": "HAER: medium steel; the spandrel bracing's diagonals are not drawn, its posts at the sourced panel points are"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -75.1932007,
+      39.9950815
+     ],
+     [
+      -75.1925782,
+      39.9948128
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "abutment pier 1",
+    "form": "bridge_block",
+    "start_year": 1897.449,
+    "end_year": 9999.0,
+    "level": 0,
+    "height_m": 4.06,
+    "height_source": "from the ground (the river bed under the water) to the arches' springing line, hung from the drawn deck",
+    "footprint_method": "along: the 8 ft between two arches' hinges (208 ft centres less 200 ft spans, sourced); across: the outer ribs and 1.5 m beyond (heuristic)",
+    "position_error_m": 2.0,
+    "confidence": 1,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "'The Fairmount Park Arch Bridge, Philadelphia', Engineering News 40, no. 5 (4 Aug. 1898): 67-68",
+      "url": "https://archive.org/details/sim_enr_engineering-news-record-_1898-08-04_40_5",
+      "note": "arch_cc: 208 ft; p. 67; 'It consists of four 208 ft. stiff braced arches'"
+     },
+     {
+      "title": "HAER PA-92, Strawberry Mansion Bridge, data pages (Library of Congress)",
+      "url": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa3600/pa3696/data/pa3696data.pdf",
+      "note": "arch_hinge_span: 200 ft; p. 6; 'Each of the four arches is 200'-0\" long, measured from center to center'"
+     }
+    ],
+    "bottom": {
+     "ref": "ground",
+     "h": 0.0
+    },
+    "top": {
+     "ref": "frac",
+     "lo": {
+      "ref": "navd88",
+      "h": 3.27
+     },
+     "hi": {
+      "ref": "deck",
+      "h": 0.0
+     },
+     "f": 0.2011,
+     "h": 0.0
+    },
+    "bridge_material": "stone",
+    "material_note": "HAER: granite blocks from a Germantown quarry"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.1952741,
+       39.9957848
+      ],
+      [
+       -75.1952492,
+       39.995774
+      ],
+      [
+       -75.1951342,
+       39.9959317
+      ],
+      [
+       -75.1951591,
+       39.9959424
+      ],
+      [
+       -75.1952741,
+       39.9957848
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "river pier 2",
+    "form": "bridge_block",
+    "start_year": 1897.449,
+    "end_year": 9999.0,
+    "level": 0,
+    "height_m": 4.83,
+    "height_source": "from the ground (the river bed under the water) to the arches' springing line, hung from the drawn deck",
+    "footprint_method": "along: the 8 ft between two arches' hinges (208 ft centres less 200 ft spans, sourced); across: the outer ribs and 1.5 m beyond (heuristic)",
+    "position_error_m": 2.0,
+    "confidence": 1,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "'The Fairmount Park Arch Bridge, Philadelphia', Engineering News 40, no. 5 (4 Aug. 1898): 67-68",
+      "url": "https://archive.org/details/sim_enr_engineering-news-record-_1898-08-04_40_5",
+      "note": "arch_cc: 208 ft; p. 67; 'It consists of four 208 ft. stiff braced arches'"
+     },
+     {
+      "title": "HAER PA-92, Strawberry Mansion Bridge, data pages (Library of Congress)",
+      "url": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa3600/pa3696/data/pa3696data.pdf",
+      "note": "arch_hinge_span: 200 ft; p. 6; 'Each of the four arches is 200'-0\" long, measured from center to center'"
+     }
+    ],
+    "bottom": {
+     "ref": "ground",
+     "h": 0.0
+    },
+    "top": {
+     "ref": "frac",
+     "lo": {
+      "ref": "navd88",
+      "h": 3.27
+     },
+     "hi": {
+      "ref": "deck",
+      "h": 0.0
+     },
+     "f": 0.2304,
+     "h": 0.0
+    },
+    "bridge_material": "stone",
+    "material_note": "HAER: granite blocks from a Germantown quarry"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.1946267,
+       39.9955053
+      ],
+      [
+       -75.1946018,
+       39.9954946
+      ],
+      [
+       -75.1944868,
+       39.9956522
+      ],
+      [
+       -75.1945117,
+       39.9956629
+      ],
+      [
+       -75.1946267,
+       39.9955053
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "river pier 3",
+    "form": "bridge_block",
+    "start_year": 1897.449,
+    "end_year": 9999.0,
+    "level": 0,
+    "height_m": 4.84,
+    "height_source": "from the ground (the river bed under the water) to the arches' springing line, hung from the drawn deck",
+    "footprint_method": "along: the 8 ft between two arches' hinges (208 ft centres less 200 ft spans, sourced); across: the outer ribs and 1.5 m beyond (heuristic)",
+    "position_error_m": 2.0,
+    "confidence": 1,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "'The Fairmount Park Arch Bridge, Philadelphia', Engineering News 40, no. 5 (4 Aug. 1898): 67-68",
+      "url": "https://archive.org/details/sim_enr_engineering-news-record-_1898-08-04_40_5",
+      "note": "arch_cc: 208 ft; p. 67; 'It consists of four 208 ft. stiff braced arches'"
+     },
+     {
+      "title": "HAER PA-92, Strawberry Mansion Bridge, data pages (Library of Congress)",
+      "url": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa3600/pa3696/data/pa3696data.pdf",
+      "note": "arch_hinge_span: 200 ft; p. 6; 'Each of the four arches is 200'-0\" long, measured from center to center'"
+     }
+    ],
+    "bottom": {
+     "ref": "ground",
+     "h": 0.0
+    },
+    "top": {
+     "ref": "frac",
+     "lo": {
+      "ref": "navd88",
+      "h": 3.27
+     },
+     "hi": {
+      "ref": "deck",
+      "h": 0.0
+     },
+     "f": 0.2227,
+     "h": 0.0
+    },
+    "bridge_material": "stone",
+    "material_note": "HAER: granite blocks from a Germantown quarry"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.1939794,
+       39.9952259
+      ],
+      [
+       -75.1939545,
+       39.9952151
+      ],
+      [
+       -75.1938394,
+       39.9953727
+      ],
+      [
+       -75.1938643,
+       39.9953835
+      ],
+      [
+       -75.1939794,
+       39.9952259
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "river pier 4",
+    "form": "bridge_block",
+    "start_year": 1897.449,
+    "end_year": 9999.0,
+    "level": 0,
+    "height_m": 4.83,
+    "height_source": "from the ground (the river bed under the water) to the arches' springing line, hung from the drawn deck",
+    "footprint_method": "along: the 8 ft between two arches' hinges (208 ft centres less 200 ft spans, sourced); across: the outer ribs and 1.5 m beyond (heuristic)",
+    "position_error_m": 2.0,
+    "confidence": 1,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "'The Fairmount Park Arch Bridge, Philadelphia', Engineering News 40, no. 5 (4 Aug. 1898): 67-68",
+      "url": "https://archive.org/details/sim_enr_engineering-news-record-_1898-08-04_40_5",
+      "note": "arch_cc: 208 ft; p. 67; 'It consists of four 208 ft. stiff braced arches'"
+     },
+     {
+      "title": "HAER PA-92, Strawberry Mansion Bridge, data pages (Library of Congress)",
+      "url": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa3600/pa3696/data/pa3696data.pdf",
+      "note": "arch_hinge_span: 200 ft; p. 6; 'Each of the four arches is 200'-0\" long, measured from center to center'"
+     }
+    ],
+    "bottom": {
+     "ref": "ground",
+     "h": 0.0
+    },
+    "top": {
+     "ref": "frac",
+     "lo": {
+      "ref": "navd88",
+      "h": 3.27
+     },
+     "hi": {
+      "ref": "deck",
+      "h": 0.0
+     },
+     "f": 0.2148,
+     "h": 0.0
+    },
+    "bridge_material": "stone",
+    "material_note": "HAER: granite blocks from a Germantown quarry"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.193332,
+       39.9949464
+      ],
+      [
+       -75.1933071,
+       39.9949356
+      ],
+      [
+       -75.1931921,
+       39.9950933
+      ],
+      [
+       -75.193217,
+       39.995104
+      ],
+      [
+       -75.193332,
+       39.9949464
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "abutment pier 5",
+    "form": "bridge_block",
+    "start_year": 1897.449,
+    "end_year": 9999.0,
+    "level": 0,
+    "height_m": 4.86,
+    "height_source": "from the ground (the river bed under the water) to the arches' springing line, hung from the drawn deck",
+    "footprint_method": "along: the 8 ft between two arches' hinges (208 ft centres less 200 ft spans, sourced); across: the outer ribs and 1.5 m beyond (heuristic)",
+    "position_error_m": 2.0,
+    "confidence": 1,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "'The Fairmount Park Arch Bridge, Philadelphia', Engineering News 40, no. 5 (4 Aug. 1898): 67-68",
+      "url": "https://archive.org/details/sim_enr_engineering-news-record-_1898-08-04_40_5",
+      "note": "arch_cc: 208 ft; p. 67; 'It consists of four 208 ft. stiff braced arches'"
+     },
+     {
+      "title": "HAER PA-92, Strawberry Mansion Bridge, data pages (Library of Congress)",
+      "url": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa3600/pa3696/data/pa3696data.pdf",
+      "note": "arch_hinge_span: 200 ft; p. 6; 'Each of the four arches is 200'-0\" long, measured from center to center'"
+     }
+    ],
+    "bottom": {
+     "ref": "ground",
+     "h": 0.0
+    },
+    "top": {
+     "ref": "frac",
+     "lo": {
+      "ref": "navd88",
+      "h": 3.27
+     },
+     "hi": {
+      "ref": "deck",
+      "h": 0.0
+     },
+     "f": 0.2089,
+     "h": 0.0
+    },
+    "bridge_material": "stone",
+    "material_note": "HAER: granite blocks from a Germantown quarry"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.1926846,
+       39.9946669
+      ],
+      [
+       -75.1926597,
+       39.9946562
+      ],
+      [
+       -75.1925447,
+       39.9948138
+      ],
+      [
+       -75.1925696,
+       39.9948245
+      ],
+      [
+       -75.1926846,
+       39.9946669
+      ]
+     ]
+    ]
+   }
+  }
+ ]
+}

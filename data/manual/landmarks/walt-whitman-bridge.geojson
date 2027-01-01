@@ -1,0 +1,676 @@
+{
+ "type": "FeatureCollection",
+ "_note": "Written by tools/make_bridge_landmarks.py parts (do not edit by hand); figures and sources in data/manual/landmarks/bridges.yaml; positions from the City's 2025 LiDAR",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "New Jersey tower leg 1",
+    "form": "bridge_block",
+    "start_year": 1957.374,
+    "end_year": 9999.0,
+    "level": 0,
+    "height_m": 115.55,
+    "height_source": "City LiDAR 2025: the leg's top, or the cables' saddle where the survey misses it, over the water",
+    "footprint_method": "LiDAR points of the leg (2nd to 98th percentile)",
+    "position_error_m": 2.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "Philadelphia Inquirer, 'Bridge overhaul on deck', 26 July 2007",
+      "url": "https://www.inquirer.com/philly/news/homepage/20070726_Bridge_overhaul_on_deck.html",
+      "note": "tower_height: 378 ft; 'The 378-foot towers'"
+     },
+     {
+      "title": "PennDOT open data, Pennsylvania bridges (National Bridge Inventory fields), queried 2026-12-09",
+      "url": "https://gis.penndot.pa.gov/gis/rest/services/opendata/pennsylvaniabridges/MapServer/0",
+      "note": "main_span: 2000 ft; 'BRKEY 39190 MAXSPAN: 1999.99988'"
+     },
+     {
+      "title": "CBS Philadelphia, 'The Walt's Facelift', 18 November 2016 (read 2026-12-27)",
+      "url": "https://www.cbsnews.com/philadelphia/news/the-walts-facelift",
+      "note": "paint: green; 'a federal standard color, it's a green'"
+     },
+     {
+      "title": "City of Philadelphia LiDAR, April 2025 (classified LAS, PASDA), measured by tools/make_bridge_landmarks.py measure",
+      "url": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7158",
+      "note": "New Jersey tower at -526.9 m along the deck; legs measured; top 115.2 m NAVD88"
+     }
+    ],
+    "bottom": {
+     "ref": "water",
+     "h": 0.0
+    },
+    "top": {
+     "ref": "water",
+     "h": 115.55
+    },
+    "bridge_material": "paint_green",
+    "material_note": "steel towers (Inquirer 2007: 'more than 10,000 tons of structural steel'); painted green (CBS 2016)",
+    "suppress": true,
+    "suppress_m": 15.0,
+    "bridge_axis": [
+     [
+      -75.1224491,
+      39.9040142
+     ],
+     [
+      -75.1361373,
+      39.9063615
+     ]
+    ],
+    "deck_layer": 2,
+    "deck_near_m": 40.0
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.1257346,
+       39.9047408
+      ],
+      [
+       -75.125803,
+       39.9047526
+      ],
+      [
+       -75.1258144,
+       39.9047132
+      ],
+      [
+       -75.125746,
+       39.9047014
+      ],
+      [
+       -75.1257346,
+       39.9047408
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "New Jersey tower leg 2",
+    "form": "bridge_block",
+    "start_year": 1957.374,
+    "end_year": 9999.0,
+    "level": 0,
+    "height_m": 115.55,
+    "height_source": "City LiDAR 2025: the leg's top, or the cables' saddle where the survey misses it, over the water",
+    "footprint_method": "LiDAR points of the leg (2nd to 98th percentile)",
+    "position_error_m": 2.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "Philadelphia Inquirer, 'Bridge overhaul on deck', 26 July 2007",
+      "url": "https://www.inquirer.com/philly/news/homepage/20070726_Bridge_overhaul_on_deck.html",
+      "note": "tower_height: 378 ft; 'The 378-foot towers'"
+     },
+     {
+      "title": "PennDOT open data, Pennsylvania bridges (National Bridge Inventory fields), queried 2026-12-09",
+      "url": "https://gis.penndot.pa.gov/gis/rest/services/opendata/pennsylvaniabridges/MapServer/0",
+      "note": "main_span: 2000 ft; 'BRKEY 39190 MAXSPAN: 1999.99988'"
+     },
+     {
+      "title": "CBS Philadelphia, 'The Walt's Facelift', 18 November 2016 (read 2026-12-27)",
+      "url": "https://www.cbsnews.com/philadelphia/news/the-walts-facelift",
+      "note": "paint: green; 'a federal standard color, it's a green'"
+     },
+     {
+      "title": "City of Philadelphia LiDAR, April 2025 (classified LAS, PASDA), measured by tools/make_bridge_landmarks.py measure",
+      "url": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7158",
+      "note": "New Jersey tower at -526.9 m along the deck; legs measured; top 115.2 m NAVD88"
+     }
+    ],
+    "bottom": {
+     "ref": "water",
+     "h": 0.0
+    },
+    "top": {
+     "ref": "water",
+     "h": 115.55
+    },
+    "bridge_material": "paint_green",
+    "material_note": "steel towers (Inquirer 2007: 'more than 10,000 tons of structural steel'); painted green (CBS 2016)",
+    "suppress": true,
+    "suppress_m": 15.0
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.1258107,
+       39.9044702
+      ],
+      [
+       -75.1258797,
+       39.9044821
+      ],
+      [
+       -75.1258911,
+       39.9044425
+      ],
+      [
+       -75.1258222,
+       39.9044307
+      ],
+      [
+       -75.1258107,
+       39.9044702
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "New Jersey tower strut",
+    "form": "bridge_block",
+    "start_year": 1957.374,
+    "end_year": 9999.0,
+    "level": 0,
+    "height_m": 115.55,
+    "height_source": "City LiDAR 2025: the strut's points between the legs",
+    "footprint_method": "LiDAR points between the legs of the other tower",
+    "position_error_m": 2.0,
+    "confidence": 1,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "Philadelphia Inquirer, 'Bridge overhaul on deck', 26 July 2007",
+      "url": "https://www.inquirer.com/philly/news/homepage/20070726_Bridge_overhaul_on_deck.html",
+      "note": "tower_height: 378 ft; 'The 378-foot towers'"
+     },
+     {
+      "title": "PennDOT open data, Pennsylvania bridges (National Bridge Inventory fields), queried 2026-12-09",
+      "url": "https://gis.penndot.pa.gov/gis/rest/services/opendata/pennsylvaniabridges/MapServer/0",
+      "note": "main_span: 2000 ft; 'BRKEY 39190 MAXSPAN: 1999.99988'"
+     },
+     {
+      "title": "CBS Philadelphia, 'The Walt's Facelift', 18 November 2016 (read 2026-12-27)",
+      "url": "https://www.cbsnews.com/philadelphia/news/the-walts-facelift",
+      "note": "paint: green; 'a federal standard color, it's a green'"
+     },
+     {
+      "title": "City of Philadelphia LiDAR, April 2025 (classified LAS, PASDA), measured by tools/make_bridge_landmarks.py measure",
+      "url": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7158",
+      "note": "strut 112.5 to 115.2 m NAVD88"
+     }
+    ],
+    "bottom": {
+     "ref": "water",
+     "h": 112.85
+    },
+    "top": {
+     "ref": "water",
+     "h": 115.55
+    },
+    "bridge_material": "paint_green",
+    "material_note": "steel towers (Inquirer 2007: 'more than 10,000 tons of structural steel'); painted green (CBS 2016)"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.1257552,
+       39.9047019
+      ],
+      [
+       -75.1258036,
+       39.9047102
+      ],
+      [
+       -75.1258701,
+       39.9044804
+      ],
+      [
+       -75.1258217,
+       39.9044721
+      ],
+      [
+       -75.1257552,
+       39.9047019
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "Philadelphia tower leg 1",
+    "form": "bridge_block",
+    "start_year": 1957.374,
+    "end_year": 9999.0,
+    "level": 0,
+    "height_m": 115.55,
+    "height_source": "City LiDAR 2025: the leg's top, or the cables' saddle where the survey misses it, over the water",
+    "footprint_method": "the other tower's legs (the survey sees this tower's strut, not its legs) at this tower's station",
+    "position_error_m": 2.0,
+    "confidence": 1,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "Philadelphia Inquirer, 'Bridge overhaul on deck', 26 July 2007",
+      "url": "https://www.inquirer.com/philly/news/homepage/20070726_Bridge_overhaul_on_deck.html",
+      "note": "tower_height: 378 ft; 'The 378-foot towers'"
+     },
+     {
+      "title": "PennDOT open data, Pennsylvania bridges (National Bridge Inventory fields), queried 2026-12-09",
+      "url": "https://gis.penndot.pa.gov/gis/rest/services/opendata/pennsylvaniabridges/MapServer/0",
+      "note": "main_span: 2000 ft; 'BRKEY 39190 MAXSPAN: 1999.99988'"
+     },
+     {
+      "title": "CBS Philadelphia, 'The Walt's Facelift', 18 November 2016 (read 2026-12-27)",
+      "url": "https://www.cbsnews.com/philadelphia/news/the-walts-facelift",
+      "note": "paint: green; 'a federal standard color, it's a green'"
+     },
+     {
+      "title": "City of Philadelphia LiDAR, April 2025 (classified LAS, PASDA), measured by tools/make_bridge_landmarks.py measure",
+      "url": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7158",
+      "note": "Philadelphia tower at 82.9 m along the deck; legs not seen: the other tower's plan; top 115.2 m NAVD88"
+     }
+    ],
+    "bottom": {
+     "ref": "water",
+     "h": 0.0
+    },
+    "top": {
+     "ref": "water",
+     "h": 115.55
+    },
+    "bridge_material": "paint_green",
+    "material_note": "steel towers (Inquirer 2007: 'more than 10,000 tons of structural steel'); painted green (CBS 2016)",
+    "suppress": true,
+    "suppress_m": 15.0
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.1326952,
+       39.9059345
+      ],
+      [
+       -75.1327636,
+       39.9059462
+      ],
+      [
+       -75.132775,
+       39.9059068
+      ],
+      [
+       -75.1327066,
+       39.9058951
+      ],
+      [
+       -75.1326952,
+       39.9059345
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "Philadelphia tower leg 2",
+    "form": "bridge_block",
+    "start_year": 1957.374,
+    "end_year": 9999.0,
+    "level": 0,
+    "height_m": 115.55,
+    "height_source": "City LiDAR 2025: the leg's top, or the cables' saddle where the survey misses it, over the water",
+    "footprint_method": "the other tower's legs (the survey sees this tower's strut, not its legs) at this tower's station",
+    "position_error_m": 2.0,
+    "confidence": 1,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "Philadelphia Inquirer, 'Bridge overhaul on deck', 26 July 2007",
+      "url": "https://www.inquirer.com/philly/news/homepage/20070726_Bridge_overhaul_on_deck.html",
+      "note": "tower_height: 378 ft; 'The 378-foot towers'"
+     },
+     {
+      "title": "PennDOT open data, Pennsylvania bridges (National Bridge Inventory fields), queried 2026-12-09",
+      "url": "https://gis.penndot.pa.gov/gis/rest/services/opendata/pennsylvaniabridges/MapServer/0",
+      "note": "main_span: 2000 ft; 'BRKEY 39190 MAXSPAN: 1999.99988'"
+     },
+     {
+      "title": "CBS Philadelphia, 'The Walt's Facelift', 18 November 2016 (read 2026-12-27)",
+      "url": "https://www.cbsnews.com/philadelphia/news/the-walts-facelift",
+      "note": "paint: green; 'a federal standard color, it's a green'"
+     },
+     {
+      "title": "City of Philadelphia LiDAR, April 2025 (classified LAS, PASDA), measured by tools/make_bridge_landmarks.py measure",
+      "url": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7158",
+      "note": "Philadelphia tower at 82.9 m along the deck; legs not seen: the other tower's plan; top 115.2 m NAVD88"
+     }
+    ],
+    "bottom": {
+     "ref": "water",
+     "h": 0.0
+    },
+    "top": {
+     "ref": "water",
+     "h": 115.55
+    },
+    "bridge_material": "paint_green",
+    "material_note": "steel towers (Inquirer 2007: 'more than 10,000 tons of structural steel'); painted green (CBS 2016)",
+    "suppress": true,
+    "suppress_m": 15.0
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.1327713,
+       39.9056639
+      ],
+      [
+       -75.1328402,
+       39.9056757
+      ],
+      [
+       -75.1328517,
+       39.9056361
+      ],
+      [
+       -75.1327827,
+       39.9056243
+      ],
+      [
+       -75.1327713,
+       39.9056639
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "Philadelphia tower strut",
+    "form": "bridge_block",
+    "start_year": 1957.374,
+    "end_year": 9999.0,
+    "level": 0,
+    "height_m": 115.55,
+    "height_source": "City LiDAR 2025: the strut's points between the legs",
+    "footprint_method": "LiDAR points between the legs",
+    "position_error_m": 2.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "Philadelphia Inquirer, 'Bridge overhaul on deck', 26 July 2007",
+      "url": "https://www.inquirer.com/philly/news/homepage/20070726_Bridge_overhaul_on_deck.html",
+      "note": "tower_height: 378 ft; 'The 378-foot towers'"
+     },
+     {
+      "title": "PennDOT open data, Pennsylvania bridges (National Bridge Inventory fields), queried 2026-12-09",
+      "url": "https://gis.penndot.pa.gov/gis/rest/services/opendata/pennsylvaniabridges/MapServer/0",
+      "note": "main_span: 2000 ft; 'BRKEY 39190 MAXSPAN: 1999.99988'"
+     },
+     {
+      "title": "CBS Philadelphia, 'The Walt's Facelift', 18 November 2016 (read 2026-12-27)",
+      "url": "https://www.cbsnews.com/philadelphia/news/the-walts-facelift",
+      "note": "paint: green; 'a federal standard color, it's a green'"
+     },
+     {
+      "title": "City of Philadelphia LiDAR, April 2025 (classified LAS, PASDA), measured by tools/make_bridge_landmarks.py measure",
+      "url": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7158",
+      "note": "strut 112.5 to 115.2 m NAVD88"
+     }
+    ],
+    "bottom": {
+     "ref": "water",
+     "h": 112.85
+    },
+    "top": {
+     "ref": "water",
+     "h": 115.55
+    },
+    "bridge_material": "paint_green",
+    "material_note": "steel towers (Inquirer 2007: 'more than 10,000 tons of structural steel'); painted green (CBS 2016)"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.1327158,
+       39.9058956
+      ],
+      [
+       -75.1327642,
+       39.9059039
+      ],
+      [
+       -75.1328306,
+       39.9056741
+      ],
+      [
+       -75.1327822,
+       39.9056658
+      ],
+      [
+       -75.1327158,
+       39.9058956
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "cable right",
+    "form": "bridge_cable",
+    "start_year": 1957.374,
+    "end_year": 9999.0,
+    "level": 0,
+    "height_m": 115.26,
+    "height_source": "City LiDAR 2025: parabolas fitted to the cable's points (main span 5996, side spans 2477 and 2745)",
+    "footprint_method": "the cable's plane from its LiDAR points; anchorages at the sourced side spans",
+    "position_error_m": 2.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "Philadelphia Inquirer, 'Bridge overhaul on deck', 26 July 2007",
+      "url": "https://www.inquirer.com/philly/news/homepage/20070726_Bridge_overhaul_on_deck.html",
+      "note": "main_span: 2000 ft; 'support the bridge's 2,000-foot-long main span over the water'"
+     },
+     {
+      "title": "PennDOT open data, Pennsylvania bridges (National Bridge Inventory fields), queried 2026-12-09",
+      "url": "https://gis.penndot.pa.gov/gis/rest/services/opendata/pennsylvaniabridges/MapServer/0",
+      "note": "main_span: 2000 ft; 'BRKEY 39190 MAXSPAN: 1999.99988'"
+     },
+     {
+      "title": "CBS Philadelphia, 'The Walt's Facelift', 18 November 2016 (read 2026-12-27)",
+      "url": "https://www.cbsnews.com/philadelphia/news/the-walts-facelift",
+      "note": "paint: green; 'a federal standard color, it's a green'"
+     },
+     {
+      "title": "City of Philadelphia LiDAR, April 2025 (classified LAS, PASDA), measured by tools/make_bridge_landmarks.py measure",
+      "url": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7158",
+      "note": "cable 114.9 m NAVD88 at the towers, main span sag 59.9 m, side span sags 9.2 and 9.1 m"
+     }
+    ],
+    "anchors": [
+     {
+      "at": 0,
+      "ref": "water",
+      "h": 43.3
+     },
+     {
+      "at": 1,
+      "ref": "water",
+      "h": 115.26
+     },
+     {
+      "at": 2,
+      "ref": "water",
+      "h": 115.26
+     },
+     {
+      "at": 3,
+      "ref": "water",
+      "h": 43.15
+     }
+    ],
+    "sags": [
+     9.24,
+     59.87,
+     9.13
+    ],
+    "diameter_m": 0.58,
+    "hanger_m": 15.0,
+    "hanger_w_m": 0.4,
+    "hang": [
+     0,
+     1,
+     2
+    ],
+    "hanger_bottom": {
+     "ref": "deck",
+     "h": 0.0
+    },
+    "bridge_material": "paint_green",
+    "material_note": "wire cables (Inquirer 2007: 'Each cable is a bundle of 18,666 wires'); drawn in the bridge's green"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -75.123099,
+      39.9042525
+     ],
+     [
+      -75.1257779,
+      39.904712
+     ],
+     [
+      -75.1327385,
+      39.9059057
+     ],
+     [
+      -75.1354175,
+      39.906365
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "cable left",
+    "form": "bridge_cable",
+    "start_year": 1957.374,
+    "end_year": 9999.0,
+    "level": 0,
+    "height_m": 115.25,
+    "height_source": "City LiDAR 2025: parabolas fitted to the cable's points (main span 6144, side spans 830 and 2546)",
+    "footprint_method": "the cable's plane from its LiDAR points; anchorages at the sourced side spans",
+    "position_error_m": 2.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "Philadelphia Inquirer, 'Bridge overhaul on deck', 26 July 2007",
+      "url": "https://www.inquirer.com/philly/news/homepage/20070726_Bridge_overhaul_on_deck.html",
+      "note": "main_span: 2000 ft; 'support the bridge's 2,000-foot-long main span over the water'"
+     },
+     {
+      "title": "PennDOT open data, Pennsylvania bridges (National Bridge Inventory fields), queried 2026-12-09",
+      "url": "https://gis.penndot.pa.gov/gis/rest/services/opendata/pennsylvaniabridges/MapServer/0",
+      "note": "main_span: 2000 ft; 'BRKEY 39190 MAXSPAN: 1999.99988'"
+     },
+     {
+      "title": "CBS Philadelphia, 'The Walt's Facelift', 18 November 2016 (read 2026-12-27)",
+      "url": "https://www.cbsnews.com/philadelphia/news/the-walts-facelift",
+      "note": "paint: green; 'a federal standard color, it's a green'"
+     },
+     {
+      "title": "City of Philadelphia LiDAR, April 2025 (classified LAS, PASDA), measured by tools/make_bridge_landmarks.py measure",
+      "url": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7158",
+      "note": "cable 114.9 m NAVD88 at the towers, main span sag 59.8 m, side span sags 9.4 and 9.1 m"
+     }
+    ],
+    "anchors": [
+     {
+      "at": 0,
+      "ref": "water",
+      "h": 43.38
+     },
+     {
+      "at": 1,
+      "ref": "water",
+      "h": 115.25
+     },
+     {
+      "at": 2,
+      "ref": "water",
+      "h": 115.25
+     },
+     {
+      "at": 3,
+      "ref": "water",
+      "h": 43.17
+     }
+    ],
+    "sags": [
+     9.43,
+     59.84,
+     9.15
+    ],
+    "diameter_m": 0.58,
+    "hanger_m": 15.0,
+    "hanger_w_m": 0.4,
+    "hang": [
+     0,
+     1,
+     2
+    ],
+    "hanger_bottom": {
+     "ref": "deck",
+     "h": 0.0
+    },
+    "bridge_material": "paint_green",
+    "material_note": "wire cables (Inquirer 2007: 'Each cable is a bundle of 18,666 wires'); drawn in the bridge's green"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -75.1231683,
+      39.9040131
+     ],
+     [
+      -75.1258472,
+      39.9044726
+     ],
+     [
+      -75.1328077,
+      39.9056662
+     ],
+     [
+      -75.1354867,
+      39.9061255
+     ]
+    ]
+   }
+  }
+ ]
+}

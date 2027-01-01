@@ -1,0 +1,765 @@
+# Roads set by hand from measured heights (pipeline/hand_roads.py; docs/terrain.md section 5), where the citywide rules
+# go wrong: beside 30th Street Station, where up to three roads lie over each other and the rules, which match a line to
+# a bridge or a tunnel in plan, put them on each other's levels; and at single ramps elsewhere (Ramp K at the Broad
+# Street interchange, Ramp I at the Betsy Ross Bridge, Ramp E, I-95, and Delaware Avenue under it at Girard Avenue,
+# a ramp at the airport, and I-95 with its ramps west of the Girard Point Bridge), each said in its `name` and `basis`.
+#   seg_id: the City's centerline segment
+#   redrawn: true: the points are the drawn line, whole (`basis`: what it follows), one smooth curve through the points
+#     traced on the photo, sampled every 12 m, or the City's own line where the photo shows it on the pavement and only
+#     the centre shift moved it off; no shift applies to a redrawn line; false: the City's line stays, and
+#     the points only give heights along it
+#   width_m: the drawn roadway's width, where it was measured; deck_width_m: the whole street deck's, sidewalks included
+#   carrier: rules: the road keeps the carrier the rules gave its line (the ground or a bridge's line between its
+#     abutments), so the part of its height a structure adds stays true when the ground is drawn exaggerated, as on the
+#     decks it meets; without it the whole height scales with the ground (the roads beside 30th Street, at grade or under
+#     the street deck); where such a road lies on another's pavement at its height, the two are carried alike
+#     (pipeline/hand_roads.py, `beside_carrier`)
+#   portal: cover: the road goes under the street deck by an open mouth, drawn as a portal (at Arch Street). Anywhere
+#     else these roads meet rising ground, they pass beneath a street that is drawn over them.
+#   points: [lon, lat, height, source]; height in metres over NAVD88. A null height leaves the road its own there
+#     (pipeline/terrain.py profiles).
+sources:
+  lidar: "measured: median of the returns within 1.5 m on the surface itself, City of Philadelphia LiDAR, April 2025
+    (tiles 26875E235752N and 26875E233112N; docs/sources.md)"
+  usgs: "measured: the same from the USGS 3DEP point cloud PA_17County_D24, 2024 (tiles 18SVK484422 and 18SVK484423;
+    docs/sources.md); where both surveys see a road they agree to 0.02 m"
+  ground: "measured: the USGS 3DEP bare earth on the road's own pavement"
+  parapet: "estimate: the top of the parapet at the deck's river edge, which the LiDAR sees, less 0.8 m, the height of
+    the same parapet over the measured pavement south of Walnut Street"
+  between: "estimate: straight between the nearest measured heights or parapet estimates; the pavement is under the
+    street deck, where no survey on disk reaches"
+  lidar_betsy: "measured: median of the City's April 2025 LiDAR returns within 1.5 m of the line, on the bridge deck
+    (class 17) and on the approach fill (classes 1 and 2) (tile 27165E248952N in data/raw/lidar_city2025_bridges;
+    docs/sources.md); where the fill is open the bare earth agrees with it to 0.03 m"
+  lidar_airport: "measured: median of the City's April 2025 LiDAR returns within 1.5 m of the line on the bridge deck
+    (class 17) (tile 26716E209352N in data/raw/lidar_city2025_decks; docs/sources.md); the thinned tile holds deck
+    returns no further south than the joint"
+  shared_deck: "estimate: the height the rules give the ramp whose widened deck it shares for 50 m from the joint (seg
+    100232), which meets the measured deck at the joint within 0.01 m; the photo shows one deck there, and no survey on
+    disk sees it"
+  between_deck: "estimate: straight between the last shared height and the bare earth where the approach fill reaches
+    the roadway, 110 m from the joint; the photo shows the deck over the ground between them (its shadow, and a service
+    road passing beneath), and no survey on disk sees the deck there"
+  lidar_girard: "measured: median of the City's April 2025 LiDAR returns on the deck (class 17) within 1.5 m of the line
+    (tile 27033E241032N in data/raw/lidar_city2025_ramps; docs/sources.md); the rules give the same heights wherever
+    the tile reaches"
+  between_viaduct: "estimate: straight between the nearest measured heights, where the thinned LiDAR tiles on disk
+    hold no returns on the deck; the photo shows the roadway raised over the ground between them (the deck's shadow,
+    or the ramp's walls)"
+  joint: "estimate: the height the rules give the piece before, where the two meet, so the joint stays level"
+  ground_viaduct: "estimate: the USGS 3DEP bare earth under the I-95 viaduct, which the survey sees only beside it,
+    so there it is filled in between the ground on either side; it is within 1 m of the street's own heights at both
+    ends, and the photo shows Delaware Avenue at grade beside the viaduct"
+  rules: "estimate: the rules' own deck height where they take over again; no survey on disk sees this carriageway's
+    deck"
+  lidar_girard_point: "measured: median of the City's April 2025 LiDAR returns on the deck (class 17) within 1.5 m of the line
+    (tiles 26769E209352N, 26796E209352N, 26796E211992N, 26822E209352N, and 26822E211992N in data/raw/lidar_city2025_ramps,
+    and 26743E211992N, 26769E211992N, and 26848E211992N in data/raw/lidar_city2025_decks; docs/sources.md)"
+  under_deck: "estimate: the measured upper deck less 8.2 m, the distance between the two decks' surfaces where the survey
+    sees both; the upper deck hides the lower one from the survey"
+roads:
+  - seg_id: 423376
+    name: Schuylkill Expressway westbound (river side), Market Street to Walnut Street
+    redrawn: true
+    basis: the roadway under the street deck, its river edge the line of parapet the LiDAR sees past the deck's edge; nothing above ground shows the rest
+    points:
+      - [-75.181090, 39.954587, 5.31, between]
+      - [-75.181137, 39.954488, 5.34, between]
+      - [-75.181184, 39.954390, 5.36, between]
+      - [-75.181231, 39.954292, 5.39, between]
+      - [-75.181278, 39.954193, 5.42, between]
+      - [-75.181324, 39.954095, 5.44, between]
+      - [-75.181371, 39.953997, 5.47, between]
+      - [-75.181417, 39.953898, 5.49, between]
+      - [-75.181464, 39.953800, 5.52, between]
+      - [-75.181510, 39.953701, 5.55, between]
+      - [-75.181557, 39.953603, 5.57, between]
+      - [-75.181604, 39.953505, 5.6, between]
+      - [-75.181650, 39.953406, 5.62, between]
+      - [-75.181698, 39.953308, 5.65, between]
+      - [-75.181745, 39.953210, 5.68, between]
+      - [-75.181793, 39.953112, 5.7, between]
+      - [-75.181841, 39.953014, 5.73, between]
+      - [-75.181889, 39.952916, 5.76, between]
+      - [-75.181937, 39.952818, 5.78, between]
+      - [-75.181986, 39.952720, 5.81, between]
+      - [-75.182035, 39.952622, 5.83, parapet]
+      - [-75.182084, 39.952525, 5.86, parapet]
+      - [-75.182133, 39.952427, 5.89, parapet]
+      - [-75.182182, 39.952329, 5.96, parapet]
+      - [-75.182230, 39.952231, 6.09, parapet]
+      - [-75.182279, 39.952134, 6.28, parapet]
+      - [-75.182328, 39.952036, 6.39, parapet]
+      - [-75.182377, 39.951938, 6.51, parapet]
+      - [-75.182426, 39.951840, 6.59, parapet]
+      - [-75.182474, 39.951742, 6.67, between]
+      - [-75.182525, 39.951645, 6.74, between]
+      - [-75.182577, 39.951548, 6.8, lidar]
+  - seg_id: 423374
+    name: Schuylkill Expressway eastbound (inland side), Market Street to South Street
+    redrawn: true
+    basis: beside the westbound roadway under the deck (assumed level with it); south of Walnut Street on its pavement
+    points:
+      - [-75.181164, 39.954596, 5.31, between]
+      - [-75.181216, 39.954497, 5.34, between]
+      - [-75.181269, 39.954397, 5.37, between]
+      - [-75.181321, 39.954298, 5.39, between]
+      - [-75.181373, 39.954198, 5.42, between]
+      - [-75.181424, 39.954098, 5.45, between]
+      - [-75.181475, 39.953998, 5.47, between]
+      - [-75.181526, 39.953898, 5.5, between]
+      - [-75.181577, 39.953798, 5.53, between]
+      - [-75.181627, 39.953698, 5.55, between]
+      - [-75.181678, 39.953597, 5.58, between]
+      - [-75.181728, 39.953497, 5.61, between]
+      - [-75.181778, 39.953397, 5.63, between]
+      - [-75.181828, 39.953297, 5.66, between]
+      - [-75.181879, 39.953196, 5.69, between]
+      - [-75.181929, 39.953096, 5.72, between]
+      - [-75.181980, 39.952996, 5.74, between]
+      - [-75.182030, 39.952896, 5.77, between]
+      - [-75.182081, 39.952795, 5.8, between]
+      - [-75.182132, 39.952695, 5.82, between]
+      - [-75.182183, 39.952595, 5.85, between]
+      - [-75.182233, 39.952495, 5.88, between]
+      - [-75.182284, 39.952394, 5.93, between]
+      - [-75.182335, 39.952294, 6.07, between]
+      - [-75.182386, 39.952194, 6.21, between]
+      - [-75.182437, 39.952093, 6.35, between]
+      - [-75.182487, 39.951993, 6.49, between]
+      - [-75.182538, 39.951893, 6.58, between]
+      - [-75.182589, 39.951793, 6.66, between]
+      - [-75.182641, 39.951693, 6.7, between]
+      - [-75.182693, 39.951593, 6.7, lidar]
+      - [-75.182745, 39.951493, 6.7, lidar]
+      - [-75.182798, 39.951393, 6.66, lidar]
+      - [-75.182852, 39.951294, 6.54, lidar]
+      - [-75.182908, 39.951195, 6.46, lidar]
+      - [-75.182965, 39.951096, 6.4, lidar]
+      - [-75.183023, 39.950999, 6.32, lidar]
+      - [-75.183084, 39.950902, 6.26, lidar]
+      - [-75.183148, 39.950806, 6.22, ground]
+      - [-75.183214, 39.950711, null, null]
+      - [-75.183282, 39.950617, null, null]
+      - [-75.183353, 39.950524, null, null]
+      - [-75.183425, 39.950432, null, null]
+      - [-75.183500, 39.950341, null, null]
+      - [-75.183578, 39.950252, null, null]
+      - [-75.183661, 39.950165, null, null]
+      - [-75.183747, 39.950081, null, null]
+      - [-75.183838, 39.949999, null, null]
+      - [-75.183932, 39.949919, null, null]
+      - [-75.184028, 39.949841, null, null]
+      - [-75.184126, 39.949763, null, null]
+      - [-75.184226, 39.949688, null, null]
+      - [-75.184327, 39.949613, null, null]
+      - [-75.184429, 39.949538, null, null]
+  - seg_id: 423292
+    name: Schuylkill Expressway westbound, Walnut Street to South Street
+    redrawn: true
+    width_m: 12.0
+    basis: its pavement beside the river, south of the Walnut Street bridge
+    points:
+      - [-75.182577, 39.951548, 6.8, lidar]
+      - [-75.182630, 39.951450, 6.8, lidar]
+      - [-75.182684, 39.951351, 6.8, lidar]
+      - [-75.182738, 39.951252, 6.8, lidar]
+      - [-75.182793, 39.951154, 6.76, lidar]
+      - [-75.182848, 39.951056, 6.7, lidar]
+      - [-75.182905, 39.950959, 6.64, lidar]
+      - [-75.182963, 39.950862, 6.57, lidar]
+      - [-75.183023, 39.950765, 6.45, ground]
+      - [-75.183085, 39.950670, 6.37, ground]
+      - [-75.183149, 39.950575, 6.31, ground]
+      - [-75.183217, 39.950482, 6.26, ground]
+      - [-75.183287, 39.950390, 6.2, ground]
+      - [-75.183361, 39.950300, 6.14, ground]
+      - [-75.183439, 39.950211, 6.07, ground]
+      - [-75.183520, 39.950125, 6.0, ground]
+      - [-75.183605, 39.950041, 5.93, ground]
+      - [-75.183694, 39.949960, 5.9, ground]
+      - [-75.183786, 39.949881, null, null]
+      - [-75.183882, 39.949804, null, null]
+      - [-75.183980, 39.949728, null, null]
+      - [-75.184080, 39.949654, null, null]
+      - [-75.184182, 39.949581, null, null]
+      - [-75.184284, 39.949508, null, null]
+  - seg_id: 422277
+    name: Schuylkill Expressway Ramp A, up from the westbound roadway at Walnut Street to Chestnut Street
+    redrawn: true
+    width_m: 7.5
+    basis: the ramp's deck, outside the street deck and over the bank; the City's line starts in the river
+    points:
+      - [-75.182577, 39.951548, 6.8, lidar]
+      - [-75.182486, 39.951628, 6.75, between]
+      - [-75.182407, 39.951715, 6.7, between]
+      - [-75.182341, 39.951808, 6.77, lidar]
+      - [-75.182285, 39.951905, 7.1, lidar]
+      - [-75.182234, 39.952004, 7.66, lidar]
+      - [-75.182182, 39.952102, 8.25, lidar]
+      - [-75.182132, 39.952201, 8.84, lidar]
+      - [-75.182081, 39.952300, 9.43, lidar]
+      - [-75.182032, 39.952399, 10.02, lidar]
+      - [-75.181983, 39.952498, 10.61, lidar]
+      - [-75.181935, 39.952597, 11.2, lidar]
+      - [-75.181886, 39.952697, 11.76, lidar]
+      - [-75.181836, 39.952796, 12.11, lidar]
+      - [-75.181784, 39.952894, 12.41, lidar]
+      - [-75.181733, 39.952993, 12.61, lidar]
+      - [-75.181681, 39.953091, 12.8, lidar]
+  - seg_id: 422233
+    name: Schuylkill Avenue West, Chestnut Street to Walnut Street
+    redrawn: true
+    deck_width_m: 24.0
+    basis: the middle of the street's deck, east kerb at the edge Ramp A leaves; the deck measures 22 m wide at Chestnut Street widening to 30 m near Walnut Street in the LiDAR, drawn at one width, 24 m, about its median
+    points:
+      - [-75.181936, 39.953124, 12.5, lidar]
+      - [-75.181979, 39.953028, 12.44, lidar]
+      - [-75.182009, 39.952929, 12.38, lidar]
+      - [-75.182037, 39.952829, 12.3, lidar]
+      - [-75.182074, 39.952732, 12.34, lidar]
+      - [-75.182120, 39.952636, 12.44, lidar]
+      - [-75.182169, 39.952542, 12.58, lidar]
+      - [-75.182220, 39.952448, 12.74, lidar]
+      - [-75.182274, 39.952355, 12.91, lidar]
+      - [-75.182328, 39.952262, 13.02, lidar]
+      - [-75.182382, 39.952169, 13.14, lidar]
+      - [-75.182436, 39.952076, 13.25, lidar]
+      - [-75.182489, 39.951983, 13.39, lidar]
+      - [-75.182545, 39.951891, 13.56, lidar]
+      - [-75.182612, 39.951804, 13.71, lidar]
+      - [-75.182698, 39.951728, 13.91, lidar]
+      - [-75.182794, 39.951658, 14.1, lidar]
+  - seg_id: 423318
+    name: Vine Street Expressway Ramp D (PennDOT Ramp J), I-76 westbound to I-676 eastbound
+    redrawn: true
+    portal: cover
+    basis: on its pavement along the river wall south of Arch Street, then under the deck to the fork; the City's line runs over the water
+    points:
+      - [-75.180547, 39.959386, null, null]
+      - [-75.180484, 39.959293, null, null]
+      - [-75.180419, 39.959200, null, null]
+      - [-75.180352, 39.959108, 9.9, usgs]
+      - [-75.180288, 39.959014, 9.66, usgs]
+      - [-75.180235, 39.958917, 9.25, usgs]
+      - [-75.180191, 39.958818, 8.79, usgs]
+      - [-75.180151, 39.958717, 8.41, usgs]
+      - [-75.180118, 39.958614, 7.95, usgs]
+      - [-75.180091, 39.958511, 7.53, usgs]
+      - [-75.180067, 39.958407, 7.18, usgs]
+      - [-75.180046, 39.958303, 6.83, usgs]
+      - [-75.180034, 39.958198, 6.48, usgs]
+      - [-75.180028, 39.958093, 6.15, usgs]
+      - [-75.180024, 39.957988, 5.91, usgs]
+      - [-75.180020, 39.957882, 5.68, usgs]
+      - [-75.180018, 39.957777, 5.52, usgs]
+      - [-75.180021, 39.957672, 5.5, usgs]
+      - [-75.180026, 39.957566, 5.39, usgs]
+      - [-75.180035, 39.957461, 5.28, usgs]
+      - [-75.180047, 39.957356, 5.22, usgs]
+      - [-75.180064, 39.957251, 5.16, usgs]
+      - [-75.180087, 39.957147, 5.1, usgs]
+      - [-75.180114, 39.957044, 5.04, usgs]
+      - [-75.180146, 39.956942, 4.97, lidar]
+      - [-75.180183, 39.956840, 4.95, lidar]
+      - [-75.180223, 39.956739, 4.95, usgs]
+      - [-75.180266, 39.956639, 4.98, between]
+      - [-75.180311, 39.956539, 5.01, between]
+      - [-75.180357, 39.956440, 5.03, between]
+      - [-75.180405, 39.956341, 5.06, between]
+      - [-75.180452, 39.956242, 5.08, between]
+      - [-75.180497, 39.956143, 5.1, between]
+      - [-75.180542, 39.956043, 5.12, between]
+      - [-75.180585, 39.955943, 5.14, between]
+      - [-75.180627, 39.955843, 5.17, between]
+      - [-75.180668, 39.955742, 5.19, between]
+      - [-75.180709, 39.955641, 5.2, between]
+      - [-75.180749, 39.955541, 5.19, between]
+      - [-75.180789, 39.955440, 5.19, between]
+      - [-75.180829, 39.955339, 5.18, between]
+      - [-75.180869, 39.955238, 5.18, between]
+      - [-75.180908, 39.955137, 5.17, between]
+  - seg_id: 423314
+    name: Schuylkill Expressway westbound, north of Market Street
+    redrawn: false
+    portal: cover
+    points:
+      - [-75.180908, 39.955137, 5.17, between]
+      - [-75.180348, 39.956836, 4.73, between]
+      - [-75.180316, 39.956969, 4.7, lidar]
+      - [-75.180255, 39.957235, 4.9, usgs]
+      - [-75.180215, 39.957496, 5.1, usgs]
+      - [-75.180193, 39.957771, 5.3, usgs]
+  - seg_id: 423377
+    name: Schuylkill Expressway westbound, at Market Street
+    redrawn: false
+    points:
+      - [-75.180908, 39.955137, 5.17, between]
+      - [-75.181095, 39.954588, 5.31, between]
+  - seg_id: 423375
+    name: Schuylkill Expressway eastbound, north of Market Street
+    redrawn: false
+    portal: cover
+    points:
+      - [-75.180308, 39.957804, 5.1, usgs]
+      - [-75.180315, 39.957535, 4.9, usgs]
+      - [-75.180337, 39.957270, 4.7, usgs]
+      - [-75.180385, 39.957001, 4.6, lidar]
+      - [-75.181164, 39.954596, 5.31, between]
+  - seg_id: 422276
+    name: Schuylkill Expressway Ramp B, down from Walnut Street
+    redrawn: false
+    points:
+      - [-75.182794, 39.951658, 14.1, lidar]
+      - [-75.182832, 39.951572, 13.9, lidar]
+      - [-75.182869, 39.951487, 13.8, lidar]
+      - [-75.182907, 39.951402, 13.7, lidar]
+      - [-75.182945, 39.951317, 13.5, lidar]
+      - [-75.182994, 39.951236, 13.1, lidar]
+      - [-75.183043, 39.951154, 12.8, lidar]
+      - [-75.183093, 39.951073, 12.3, lidar]
+      - [-75.183142, 39.950991, 11.8, lidar]
+  - seg_id: 422933
+    name: Schuylkill Expressway Ramp H, up to Arch Street
+    redrawn: false
+    points:
+      - [-75.180292, 39.958823, 8.5, usgs]
+      - [-75.180267, 39.958736, 8.1, usgs]
+      - [-75.180241, 39.958648, 7.7, usgs]
+      - [-75.180215, 39.958560, 7.5, usgs]
+      - [-75.180189, 39.958473, 7.3, usgs]
+      - [-75.180163, 39.958385, 7.3, usgs]
+      - [-75.180137, 39.958298, 7.3, usgs]
+      - [-75.180125, 39.958208, 7.4, usgs]
+      - [-75.180116, 39.958119, 7.5, usgs]
+      - [-75.180108, 39.958029, 7.8, usgs]
+      - [-75.180098, 39.957940, 8.2, usgs]
+      - [-75.180088, 39.957850, 8.6, usgs]
+      - [-75.180090, 39.957760, 8.9, usgs]
+      - [-75.180095, 39.957671, 9.3, usgs]
+      - [-75.180099, 39.957581, 9.8, usgs]
+      - [-75.180103, 39.957491, 10.2, usgs]
+      - [-75.180119, 39.957402, 10.6, usgs]
+      - [-75.180134, 39.957313, 11.0, usgs]
+      - [-75.180150, 39.957224, 11.2, usgs]
+      - [-75.180168, 39.957135, 11.4, usgs]
+      - [-75.180188, 39.957047, 11.5, usgs]
+      - [-75.180211, 39.956959, 11.6, usgs]
+      - [-75.180242, 39.956872, 11.6, lidar]
+      - [-75.180273, 39.956785, 11.5, lidar]
+      - [-75.180304, 39.956699, 11.4, lidar]
+      - [-75.180348, 39.956616, 11.2, lidar]
+      - [-75.180372, 39.956573, 11.1, lidar]
+  - seg_id: 422931
+    name: Schuylkill Avenue West, JFK Boulevard to Arch Street
+    redrawn: false
+    points:
+      - [-75.180678, 39.955740, 11.3, lidar]
+      - [-75.180646, 39.955826, 11.2, lidar]
+      - [-75.180614, 39.955913, 11.1, lidar]
+      - [-75.180583, 39.955999, 11.0, lidar]
+      - [-75.180551, 39.956086, 10.9, lidar]
+      - [-75.180405, 39.956484, 11.0, lidar]
+      - [-75.180372, 39.956573, 11.2, lidar]
+  - seg_id: 423039
+    name: Schuylkill Avenue West at JFK Boulevard
+    redrawn: false
+    points:
+      - [-75.180815, 39.955426, 11.4, lidar]
+      - [-75.180678, 39.955740, 11.3, lidar]
+  - seg_id: 423479
+    name: Schuylkill Avenue West, river-side leg up to Chestnut Street and Ramp A
+    redrawn: false
+    points:
+      - [-75.181498, 39.953941, 11.7, lidar]
+      - [-75.181558, 39.953586, 11.8, lidar]
+      - [-75.181604, 39.953410, 12.0, lidar]
+      - [-75.181625, 39.953322, 12.2, lidar]
+      - [-75.181647, 39.953234, 12.4, lidar]
+      - [-75.181668, 39.953145, 12.7, lidar]
+      - [-75.181681, 39.953091, 12.8, lidar]
+  - seg_id: 240826
+    name: Schuylkill Expressway Ramp K, the loop from Packer Avenue up to I-76 eastbound at the Broad Street interchange
+    redrawn: true
+    basis: the City's own line, on the ramp's pavement in the City's 2025 photo the whole way to the painted gore where
+      it joins I-76 eastbound; the centre shift moved its end 16 m south, off the pavement onto the yard beside it. At
+      grade throughout, so its heights are its own (the bare earth)
+    points:
+      - [-75.154494, 39.908300, null, null]
+      - [-75.156373, 39.908392, null, null]
+      - [-75.156661, 39.908433, null, null]
+      - [-75.156944, 39.908478, null, null]
+      - [-75.157109, 39.908522, null, null]
+      - [-75.157230, 39.908572, null, null]
+      - [-75.157305, 39.908612, null, null]
+      - [-75.157390, 39.908675, null, null]
+      - [-75.157436, 39.908718, null, null]
+      - [-75.157468, 39.908758, null, null]
+      - [-75.157504, 39.908795, null, null]
+      - [-75.157534, 39.908848, null, null]
+      - [-75.157557, 39.908914, null, null]
+      - [-75.157576, 39.908987, null, null]
+      - [-75.157583, 39.909069, null, null]
+      - [-75.157575, 39.909138, null, null]
+      - [-75.157551, 39.909226, null, null]
+      - [-75.157511, 39.909311, null, null]
+      - [-75.157469, 39.909379, null, null]
+      - [-75.157425, 39.909426, null, null]
+      - [-75.157370, 39.909468, null, null]
+      - [-75.157305, 39.909509, null, null]
+      - [-75.157251, 39.909542, null, null]
+      - [-75.157157, 39.909583, null, null]
+      - [-75.157041, 39.909606, null, null]
+      - [-75.156811, 39.909637, null, null]
+      - [-75.156707, 39.909641, null, null]
+      - [-75.156580, 39.909632, null, null]
+      - [-75.156092, 39.909534, null, null]
+  - seg_id: 240482
+    name: Schuylkill Expressway ramp beside Ramp K, from the same gore west to the Broad Street ramps
+    redrawn: true
+    basis: the City's own line, on its pavement in the City's 2025 photo, beside Ramp K's; the centre shift moved its end
+      10 m south, onto Ramp K's pavement and the yard. At grade, its heights its own
+    points:
+      - [-75.156975, 39.909747, null, null]
+      - [-75.156745, 39.909716, null, null]
+      - [-75.156092, 39.909534, null, null]
+  - seg_id: 661249
+    name: Delaware Expressway Ramp I, between I-95 and the Betsy Ross Bridge, from the fill south-east of Richmond Street onto the bridge deck
+    carrier: rules
+    redrawn: false
+    basis: on the approach fill beside the bridge's lanes, at the painted gore, then on the bridge deck; the ramp rule ran
+      it straight from its raised line's height, up to 6 m over the fill and the lanes beside it, where the photo shows
+      it at grade
+    points:
+      - [-75.076240, 39.990664, 21.19, lidar_betsy]
+      - [-75.076324, 39.990726, 20.9, lidar_betsy]
+      - [-75.076409, 39.990788, 20.62, lidar_betsy]
+      - [-75.076494, 39.990850, 20.35, lidar_betsy]
+      - [-75.076579, 39.990912, 20.08, lidar_betsy]
+      - [-75.076664, 39.990974, 19.79, lidar_betsy]
+      - [-75.076747, 39.991037, 19.51, lidar_betsy]
+      - [-75.076817, 39.991109, 19.24, lidar_betsy]
+      - [-75.076887, 39.991181, 18.91, lidar_betsy]
+      - [-75.076958, 39.991253, 18.61, lidar_betsy]
+      - [-75.077028, 39.991325, 18.28, lidar_betsy]
+      - [-75.077098, 39.991397, 17.97, lidar_betsy]
+      - [-75.077168, 39.991469, 17.7, lidar_betsy]
+      - [-75.077239, 39.991540, 17.43, lidar_betsy]
+      - [-75.077379, 39.991684, 16.77, ground]
+      - [-75.077520, 39.991828, 16.19, ground]
+      - [-75.077651, 39.991977, 15.62, ground]
+      - [-75.077782, 39.992126, 14.98, ground]
+      - [-75.077914, 39.992275, 14.42, ground]
+      - [-75.078045, 39.992424, 13.87, ground]
+      - [-75.078176, 39.992572, 13.36, ground]
+      - [-75.078307, 39.992721, 12.98, ground]
+  - seg_id: 1080640
+    name: Delaware Expressway ramp at the airport, off the bridge east of Ramp G down onto its fill
+    carrier: rules
+    redrawn: false
+    basis: the City's line, on the deck from the joint with the bridge's piece (seg 100236) south to where the approach
+      fill meets it; the rules put it on the ground under the deck, 9 m below the bridge's end
+    points:
+      - [-75.242056, 39.886024, 10.54, lidar_airport]
+      - [-75.242044, 39.885935, 9.95, shared_deck]
+      - [-75.242031, 39.885846, 9.36, shared_deck]
+      - [-75.242018, 39.885757, 8.76, shared_deck]
+      - [-75.242005, 39.885667, 8.16, shared_deck]
+      - [-75.241985, 39.885579, 7.57, shared_deck]
+      - [-75.241960, 39.885491, 7.23, between_deck]
+      - [-75.241934, 39.885403, 6.89, between_deck]
+      - [-75.241909, 39.885316, 6.55, between_deck]
+      - [-75.241884, 39.885228, 6.22, between_deck]
+      - [-75.241856, 39.885141, 5.88, between_deck]
+      - [-75.241818, 39.885056, 5.54, ground]
+  - seg_id: 441616
+    name: Delaware Expressway Ramp E, off I-95 northbound at Girard Avenue, along the viaduct and down to Richmond Street
+    carrier: rules
+    redrawn: false
+    basis: the City's line; on the fill west of the viaduct, then on the deck beside I-95 northbound, then down its own ramp to the street; the rules dropped it twice to 6 m and 9 m between the measured stretches, under the deck it shares
+    points:
+      - [-75.129587, 39.968126, 12.21, ground]
+      - [-75.129190, 39.968243, 12.01, between_viaduct]
+      - [-75.128807, 39.968393, 11.8, between_viaduct]
+      - [-75.128424, 39.968542, 11.6, between_viaduct]
+      - [-75.128041, 39.968692, 11.4, between_viaduct]
+      - [-75.127658, 39.968841, 11.19, between_viaduct]
+      - [-75.127275, 39.968991, 10.99, lidar_girard]
+      - [-75.127066, 39.969073, 11.18, lidar_girard]
+      - [-75.126860, 39.969157, 11.34, lidar_girard]
+      - [-75.126671, 39.969264, 11.44, lidar_girard]
+      - [-75.126478, 39.969366, 11.55, lidar_girard]
+      - [-75.126272, 39.969451, 11.8, lidar_girard]
+      - [-75.126081, 39.969556, 11.94, lidar_girard]
+      - [-75.125891, 39.969660, 12.12, lidar_girard]
+      - [-75.125700, 39.969765, 12.19, lidar_girard]
+      - [-75.125510, 39.969870, 12.29, lidar_girard]
+      - [-75.125161, 39.970062, 12.14, between_viaduct]
+      - [-75.124812, 39.970254, 11.98, between_viaduct]
+      - [-75.124475, 39.970459, 11.83, between_viaduct]
+      - [-75.124147, 39.970671, 11.68, between_viaduct]
+      - [-75.123819, 39.970884, 11.52, between_viaduct]
+      - [-75.123491, 39.971097, 11.37, lidar_girard]
+      - [-75.123312, 39.971213, 10.69, lidar_girard]
+      - [-75.123125, 39.971321, 9.86, lidar_girard]
+      - [-75.122922, 39.971411, 8.79, lidar_girard]
+      - [-75.122708, 39.971479, 7.62, lidar_girard]
+      - [-75.122329, 39.971551, 6.09, between_viaduct]
+      - [-75.121942, 39.971584, 4.55, between_viaduct]
+      - [-75.121559, 39.971544, 3.02, ground]
+  - seg_id: 441550
+    name: North Delaware Avenue under the I-95 viaduct at Girard Avenue, beside Ramp E
+    redrawn: false
+    basis: the City's line, which runs under the viaduct's south edge; the rules matched it to the deck in plan and
+      raised it to 10.6 m, a metre under Ramp E, dropping 6 m to the street at its north end
+    points:
+      - [-75.127307, 39.968835, 5.12, joint]
+      - [-75.127115, 39.968938, 4.07, ground_viaduct]
+      - [-75.126923, 39.969041, 4.27, ground_viaduct]
+      - [-75.126730, 39.969144, 4.54, ground_viaduct]
+      - [-75.126538, 39.969246, 5.26, ground_viaduct]
+      - [-75.126346, 39.969349, 5.0, ground_viaduct]
+      - [-75.126153, 39.969452, 5.08, ground_viaduct]
+      - [-75.126041, 39.969512, 4.57, ground]
+  - seg_id: 442145
+    name: I-95 northbound at Girard Avenue, from the fill onto the viaduct
+    carrier: rules
+    redrawn: false
+    basis: the City's line, on the fill and then the viaduct; the rules put it 4 m under the fill and then let it sag to 6 m between the fill and the measured deck
+    points:
+      - [-75.130658, 39.967859, 11.95, joint]
+      - [-75.130444, 39.967932, 12.68, ground]
+      - [-75.130230, 39.968005, 12.63, ground]
+      - [-75.130013, 39.968073, 12.47, ground]
+      - [-75.129796, 39.968141, 12.3, ground]
+      - [-75.129398, 39.968265, 12.03, between_viaduct]
+      - [-75.129000, 39.968390, 11.77, between_viaduct]
+      - [-75.128602, 39.968515, 11.5, between_viaduct]
+      - [-75.128212, 39.968653, 11.23, between_viaduct]
+      - [-75.127830, 39.968804, 10.97, between_viaduct]
+      - [-75.127460, 39.968972, 10.7, lidar_girard]
+      - [-75.127260, 39.969065, 10.78, lidar_girard]
+      - [-75.127066, 39.969166, 11.63, lidar_girard]
+      - [-75.126680, 39.969370, 11.8, lidar_girard]
+      - [-75.126499, 39.969484, 11.93, lidar_girard]
+      - [-75.126317, 39.969598, 12.04, lidar_girard]
+  - seg_id: 442144
+    name: I-95 southbound at Girard Avenue, from the fill onto the viaduct
+    carrier: rules
+    redrawn: false
+    basis: the City's line, on the fill and then the viaduct; the rules let it sag to 6 m between the fill and the deck height they give further on
+    points:
+      - [-75.129746, 39.968333, 12.2, ground]
+      - [-75.129334, 39.968458, 12.19, between_viaduct]
+      - [-75.128924, 39.968587, 12.18, between_viaduct]
+      - [-75.128515, 39.968717, 12.18, between_viaduct]
+      - [-75.128112, 39.968856, 12.17, between_viaduct]
+      - [-75.127724, 39.969019, 12.16, between_viaduct]
+      - [-75.127347, 39.969198, 12.15, between_viaduct]
+      - [-75.126977, 39.969384, 12.15, between_viaduct]
+      - [-75.126632, 39.969597, 12.14, between_viaduct]
+      - [-75.126290, 39.969812, 12.13, rules]
+  - seg_id: 120078
+    name: I-95 southbound, on the viaduct west of the Girard Point Bridge
+    carrier: rules
+    redrawn: false
+    basis: the City's line; the deck stands lower than the rules' height for an expressway bridge
+    points:
+      - [-75.226630, 39.893019, 12.33, between_viaduct]
+      - [-75.224216, 39.892335, 15.91, lidar_girard_point]
+      - [-75.223796, 39.892174, 16.07, lidar_girard_point]
+      - [-75.218678, 39.889321, 12.05, between_viaduct]
+  - seg_id: 120117
+    name: I-95 southbound, on the viaduct up to the Broad Street ramps
+    carrier: rules
+    redrawn: false
+    basis: as above
+    points:
+      - [-75.218678, 39.889321, 12.05, between_viaduct]
+      - [-75.215466, 39.887366, 9.45, lidar_girard_point]
+      - [-75.215066, 39.887152, 9.7, lidar_girard_point]
+      - [-75.214666, 39.886938, 10.05, lidar_girard_point]
+      - [-75.214243, 39.886752, 10.31, lidar_girard_point]
+      - [-75.213805, 39.886587, 10.56, lidar_girard_point]
+      - [-75.213359, 39.886437, 10.84, lidar_girard_point]
+      - [-75.212901, 39.886307, 11.13, lidar_girard_point]
+      - [-75.212432, 39.886205, 11.34, lidar_girard_point]
+      - [-75.211958, 39.886117, 11.62, lidar_girard_point]
+      - [-75.211478, 39.886050, 11.9, lidar_girard_point]
+      - [-75.210996, 39.885997, 12.35, lidar_girard_point]
+      - [-75.210508, 39.885989, 12.98, lidar_girard_point]
+  - seg_id: 120060
+    name: I-95 northbound, on the viaduct west of the Girard Point Bridge
+    carrier: rules
+    redrawn: false
+    basis: as above
+    points:
+      - [-75.226442, 39.892699, 11.98, between_viaduct]
+      - [-75.224567, 39.892188, 15.27, lidar_girard_point]
+      - [-75.224142, 39.892036, 15.45, lidar_girard_point]
+      - [-75.217146, 39.887980, 10.34, between_viaduct]
+  - seg_id: 120116
+    name: I-95 northbound, on the viaduct up to the ramps
+    carrier: rules
+    redrawn: false
+    basis: as above
+    points:
+      - [-75.217146, 39.887980, 10.34, between_viaduct]
+      - [-75.215933, 39.887273, 9.45, lidar_girard_point]
+      - [-75.215568, 39.887052, 9.67, lidar_girard_point]
+      - [-75.215202, 39.886831, 9.9, lidar_girard_point]
+      - [-75.214812, 39.886637, 10.08, lidar_girard_point]
+      - [-75.214420, 39.886445, 10.3, lidar_girard_point]
+      - [-75.214012, 39.886273, 10.51, lidar_girard_point]
+      - [-75.213591, 39.886122, 10.72, lidar_girard_point]
+      - [-75.213161, 39.885985, 10.94, lidar_girard_point]
+      - [-75.212725, 39.885862, 11.2, lidar_girard_point]
+      - [-75.212279, 39.885761, 11.43, lidar_girard_point]
+      - [-75.211824, 39.885685, 11.62, lidar_girard_point]
+      - [-75.211365, 39.885625, 11.86, lidar_girard_point]
+      - [-75.210903, 39.885589, 12.06, lidar_girard_point]
+      - [-75.210438, 39.885569, 12.33, lidar_girard_point]
+      - [-75.209973, 39.885566, 12.55, lidar_girard_point]
+      - [-75.209507, 39.885563, 12.88, lidar_girard_point]
+  - seg_id: 120061
+    name: Delaware Expressway Ramp C, where it leaves I-95
+    carrier: rules
+    redrawn: false
+    basis: its first point at the height of the carriageway it leaves
+    points:
+      - [-75.217146, 39.887980, 10.34, joint]
+      - [-75.220677, 39.889865, 7.22, between_viaduct]
+      - [-75.222833, 39.892426, 4.11, rules]
+  - seg_id: 120059
+    name: Delaware Expressway Ramp D, where it leaves I-95
+    carrier: rules
+    redrawn: false
+    basis: its first point at the height of the carriageway it leaves, then down to its approach fill, and on the fill's own ground
+    points:
+      - [-75.218678, 39.889321, 12.05, joint]
+      - [-75.219989, 39.890297, 10.96, between_viaduct]
+      - [-75.221335, 39.891246, 9.81, ground]
+      - [-75.221577, 39.891441, 9.00, ground]
+      - [-75.221784, 39.891659, 7.73, ground]
+      - [-75.221969, 39.891888, 6.35, ground]
+      - [-75.222153, 39.892117, 5.06, ground]
+      - [-75.222361, 39.892333, 4.64, ground]
+      - [-75.222576, 39.892511, 4.46, rules]
+  - seg_id: 120030
+    name: Delaware Expressway Ramp B, down from I-95 southbound
+    carrier: rules
+    redrawn: false
+    basis: the City's line on the ramp's deck
+    points:
+      - [-75.210497, 39.886026, 12.82, lidar_girard_point]
+      - [-75.210930, 39.886081, 12.05, lidar_girard_point]
+      - [-75.211364, 39.886138, 11.5, lidar_girard_point]
+      - [-75.211771, 39.886263, 10.83, lidar_girard_point]
+      - [-75.212163, 39.886416, 9.93, lidar_girard_point]
+      - [-75.212535, 39.886595, 8.68, lidar_girard_point]
+      - [-75.212911, 39.886769, 7.54, lidar_girard_point]
+      - [-75.213325, 39.886876, 6.27, lidar_girard_point]
+      - [-75.213763, 39.886877, 4.98, lidar_girard_point]
+      - [-75.214934, 39.886836, 2.8, ground]
+  - seg_id: 120038
+    name: Delaware Expressway Ramp A, down from I-95 northbound
+    carrier: rules
+    redrawn: false
+    basis: the City's line on the ramp's deck
+    points:
+      - [-75.209488, 39.885527, 13.05, lidar_girard_point]
+      - [-75.209966, 39.885480, 12.89, lidar_girard_point]
+      - [-75.210455, 39.885486, 12.64, lidar_girard_point]
+      - [-75.210943, 39.885494, 12.45, lidar_girard_point]
+      - [-75.211428, 39.885535, 12.22, lidar_girard_point]
+      - [-75.211911, 39.885592, 12.03, lidar_girard_point]
+      - [-75.212388, 39.885673, 11.77, lidar_girard_point]
+      - [-75.212860, 39.885771, 11.54, lidar_girard_point]
+      - [-75.213331, 39.885869, 11.19, lidar_girard_point]
+      - [-75.213803, 39.885966, 10.14, lidar_girard_point]
+      - [-75.214274, 39.886064, 8.71, lidar_girard_point]
+      - [-75.214745, 39.886162, 7.25, lidar_girard_point]
+      - [-75.216345, 39.886504, 2.9, ground]
+      - [-75.217255, 39.886532, 3.3, ground]
+  - seg_id: 120044
+    name: I-95 southbound, climbing to the bridge's upper deck
+    carrier: rules
+    redrawn: false
+    basis: the City's line; southbound traffic has the upper deck
+    points:
+      - [-75.210508, 39.885989, 12.98, lidar_girard_point]
+      - [-75.210044, 39.885986, 13.8, lidar_girard_point]
+      - [-75.209579, 39.885988, 14.9, lidar_girard_point]
+      - [-75.209116, 39.886013, 16.1, lidar_girard_point]
+      - [-75.208654, 39.886042, 17.35, lidar_girard_point]
+      - [-75.208199, 39.886112, 18.47, lidar_girard_point]
+      - [-75.207744, 39.886183, 19.73, lidar_girard_point]
+      - [-75.207301, 39.886289, 20.88, lidar_girard_point]
+      - [-75.206858, 39.886395, 22.1, lidar_girard_point]
+      - [-75.206431, 39.886534, 23.26, lidar_girard_point]
+      - [-75.206010, 39.886685, 24.41, lidar_girard_point]
+      - [-75.205603, 39.886855, 25.59, lidar_girard_point]
+      - [-75.205206, 39.887040, 26.74, lidar_girard_point]
+      - [-75.204816, 39.887233, 27.91, lidar_girard_point]
+      - [-75.204426, 39.887426, 29.19, lidar_girard_point]
+  - seg_id: 220378
+    name: I-95 southbound, on the bridge's upper deck over the west bank
+    carrier: rules
+    redrawn: false
+    basis: measured until it reaches the one height at which the main spans' two decks are drawn side by side
+    points:
+      - [-75.204454, 39.887451, 29.05, lidar_girard_point]
+      - [-75.204101, 39.887689, 30.18, lidar_girard_point]
+      - [-75.203761, 39.887937, 31.34, lidar_girard_point]
+      - [-75.203424, 39.888188, 32.52, lidar_girard_point]
+      - [-75.203087, 39.888439, 33.73, lidar_girard_point]
+      - [-75.202748, 39.888688, 34.93, lidar_girard_point]
+      - [-75.202409, 39.888936, 36.14, lidar_girard_point]
+      - [-75.202069, 39.889185, 37.33, lidar_girard_point]
+      - [-75.201730, 39.889433, 38.54, lidar_girard_point]
+      - [-75.201390, 39.889682, 39.74, lidar_girard_point]
+      - [-75.201050, 39.889931, 40.95, lidar_girard_point]
+      - [-75.200711, 39.890179, 42.14, lidar_girard_point]
+      - [-75.200371, 39.890428, 43.35, lidar_girard_point]
+      - [-75.200244, 39.890521, 44.2, rules]
+      - [-75.198673, 39.891671, 44.2, rules]
+  - seg_id: 120045
+    name: I-95 northbound, climbing to the bridge's lower deck
+    carrier: rules
+    redrawn: false
+    basis: the City's line; northbound traffic has the lower deck, which the survey sees beside and under the upper
+    points:
+      - [-75.209507, 39.885563, 12.88, lidar_girard_point]
+      - [-75.209034, 39.885622, 13.06, lidar_girard_point]
+      - [-75.208562, 39.885682, 13.31, lidar_girard_point]
+      - [-75.208098, 39.885773, 13.51, lidar_girard_point]
+      - [-75.207638, 39.885874, 13.75, lidar_girard_point]
+      - [-75.207191, 39.886008, 14.05, lidar_girard_point]
+      - [-75.206755, 39.886160, 14.55, lidar_girard_point]
+      - [-75.206324, 39.886319, 15.3, lidar_girard_point]
+      - [-75.205912, 39.886507, 16.27, lidar_girard_point]
+      - [-75.205512, 39.886708, 17.44, lidar_girard_point]
+      - [-75.205127, 39.886927, 18.67, lidar_girard_point]
+      - [-75.204758, 39.887160, 19.81, lidar_girard_point]
+      - [-75.204397, 39.887402, 21.0, lidar_girard_point]
+  - seg_id: 221126
+    name: I-95 northbound, on the bridge's lower deck over the west bank
+    carrier: rules
+    redrawn: false
+    basis: under the upper deck, a constant depth below it, then up to the one height at which the main spans' two decks are
+      drawn side by side
+    points:
+      - [-75.204426, 39.887426, 21.0, lidar_girard_point]
+      - [-75.204038, 39.887628, 22.26, under_deck]
+      - [-75.203681, 39.887859, 23.3, under_deck]
+      - [-75.203331, 39.888099, 24.33, under_deck]
+      - [-75.202982, 39.888339, 25.51, under_deck]
+      - [-75.202641, 39.888585, 26.7, under_deck]
+      - [-75.202302, 39.888834, 27.91, under_deck]
+      - [-75.201963, 39.889082, 29.09, under_deck]
+      - [-75.201624, 39.889330, 30.29, under_deck]
+      - [-75.201285, 39.889578, 31.48, under_deck]
+      - [-75.200946, 39.889826, 32.71, under_deck]
+      - [-75.200606, 39.890075, 33.89, under_deck]
+      - [-75.200267, 39.890323, 35.09, under_deck]
+      - [-75.198555, 39.891576, 44.2, rules]

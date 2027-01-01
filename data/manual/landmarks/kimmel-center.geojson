@@ -1,0 +1,1687 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "building, block 1",
+    "height_m": 18.1,
+    "start_year": 2001.0,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "Rafael Vinoly Architects, Kimmel Center",
+      "url": "https://www.vinoly.com/?p=1437"
+     }
+    ],
+    "footprint_method": "City of Philadelphia building footprint, cut where the 2025 LiDAR's roofs step (tools/make_landmark_details.py)",
+    "material": "brick",
+    "material_source": "https://www.vinoly.com/?p=1437",
+    "material_note": "enclosed by a brick, steel, and concrete perimeter building",
+    "roof_material": "membrane_grey",
+    "roof_material_source": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer",
+    "roof_material_note": "2025 aerial photo: the perimeter building's roofs are grey",
+    "height_source": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+    "notes": "The height is the median of the survey's roof over this block."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.1664109988915,
+       39.94711548660572
+      ],
+      [
+       -75.16634723806041,
+       39.94710775870143
+      ],
+      [
+       -75.16637359257484,
+       39.94697893780953
+      ],
+      [
+       -75.16643735486281,
+       39.9469866654375
+      ],
+      [
+       -75.1664109988915,
+       39.94711548660572
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "building, block 2",
+    "height_m": 24.8,
+    "start_year": 2001.0,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "Rafael Vinoly Architects, Kimmel Center",
+      "url": "https://www.vinoly.com/?p=1437"
+     }
+    ],
+    "footprint_method": "City of Philadelphia building footprint, cut where the 2025 LiDAR's roofs step (tools/make_landmark_details.py)",
+    "material": "brick",
+    "material_source": "https://www.vinoly.com/?p=1437",
+    "material_note": "enclosed by a brick, steel, and concrete perimeter building",
+    "roof_material": "membrane_grey",
+    "roof_material_source": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer",
+    "roof_material_note": "2025 aerial photo: the perimeter building's roofs are grey",
+    "height_source": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+    "notes": "The height is the median of the survey's roof over this block."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.166510015007,
+       39.9466715022169
+      ],
+      [
+       -75.1665345369426,
+       39.9466744737459
+      ],
+      [
+       -75.1665291104184,
+       39.946701000869396
+      ],
+      [
+       -75.1664782939356,
+       39.94694939175299
+      ],
+      [
+       -75.1664751570009,
+       39.946949012051206
+      ],
+      [
+       -75.1664547682159,
+       39.946946540863
+      ],
+      [
+       -75.1664457863005,
+       39.9469454519611
+      ],
+      [
+       -75.166445307373,
+       39.946947795528295
+      ],
+      [
+       -75.16643735486281,
+       39.9469866654375
+      ],
+      [
+       -75.16637359257484,
+       39.94697893780953
+      ],
+      [
+       -75.16644821654906,
+       39.94661417306829
+      ],
+      [
+       -75.16651996458441,
+       39.946622868519874
+      ],
+      [
+       -75.166510015007,
+       39.9466715022169
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "building, block 3",
+    "height_m": 18.4,
+    "start_year": 2001.0,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "Rafael Vinoly Architects, Kimmel Center",
+      "url": "https://www.vinoly.com/?p=1437"
+     }
+    ],
+    "footprint_method": "City of Philadelphia building footprint, cut where the 2025 LiDAR's roofs step (tools/make_landmark_details.py)",
+    "material": "brick",
+    "material_source": "https://www.vinoly.com/?p=1437",
+    "material_note": "enclosed by a brick, steel, and concrete perimeter building",
+    "roof_material": "membrane_grey",
+    "roof_material_source": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer",
+    "roof_material_note": "2025 aerial photo: the perimeter building's roofs are grey",
+    "height_source": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+    "notes": "The height is the median of the survey's roof over this block."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.1665439667918,
+       39.94650554474869
+      ],
+      [
+       -75.1665428567662,
+       39.94651097089331
+      ],
+      [
+       -75.16651996458441,
+       39.946622868519874
+      ],
+      [
+       -75.16644821654906,
+       39.94661417306829
+      ],
+      [
+       -75.16647221867534,
+       39.946496848945785
+      ],
+      [
+       -75.1665439667918,
+       39.94650554474869
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "building, block 4",
+    "height_m": 17.5,
+    "start_year": 2001.0,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "Rafael Vinoly Architects, Kimmel Center",
+      "url": "https://www.vinoly.com/?p=1437"
+     }
+    ],
+    "footprint_method": "City of Philadelphia building footprint, cut where the 2025 LiDAR's roofs step (tools/make_landmark_details.py)",
+    "material": "brick",
+    "material_source": "https://www.vinoly.com/?p=1437",
+    "material_note": "enclosed by a brick, steel, and concrete perimeter building",
+    "roof_material": "membrane_grey",
+    "roof_material_source": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer",
+    "roof_material_note": "2025 aerial photo: the perimeter building's roofs are grey",
+    "height_source": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+    "notes": "The height is the median of the survey's roof over this block."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.1649974907847,
+       39.9469399519591
+      ],
+      [
+       -75.1650205418681,
+       39.9468272938878
+      ],
+      [
+       -75.1650209458789,
+       39.9468253207569
+      ],
+      [
+       -75.1649575354648,
+       39.94681763507801
+      ],
+      [
+       -75.164978582328,
+       39.94671476553749
+      ],
+      [
+       -75.1650355819238,
+       39.94643617732289
+      ],
+      [
+       -75.1650700748554,
+       39.9464403577819
+      ],
+      [
+       -75.1650700740716,
+       39.946436808661396
+      ],
+      [
+       -75.1651039029179,
+       39.9464409056675
+      ],
+      [
+       -75.1651041325136,
+       39.946440932465805
+      ],
+      [
+       -75.1651264400661,
+       39.9463319013338
+      ],
+      [
+       -75.165126854176,
+       39.94632987797329
+      ],
+      [
+       -75.16516684178394,
+       39.94633472497113
+      ],
+      [
+       -75.16504191054291,
+       39.946945336104655
+      ],
+      [
+       -75.1649974907847,
+       39.9469399519591
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "building, block 5",
+    "height_m": 18.5,
+    "start_year": 2001.0,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "Rafael Vinoly Architects, Kimmel Center",
+      "url": "https://www.vinoly.com/?p=1437"
+     }
+    ],
+    "footprint_method": "City of Philadelphia building footprint, cut where the 2025 LiDAR's roofs step (tools/make_landmark_details.py)",
+    "material": "brick",
+    "material_source": "https://www.vinoly.com/?p=1437",
+    "material_note": "enclosed by a brick, steel, and concrete perimeter building",
+    "roof_material": "membrane_grey",
+    "roof_material_source": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer",
+    "roof_material_note": "2025 aerial photo: the perimeter building's roofs are grey",
+    "height_source": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+    "notes": "The height is the median of the survey's roof over this block."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.16617756201872,
+       39.94712651354599
+      ],
+      [
+       -75.16620175555487,
+       39.94700825704809
+      ],
+      [
+       -75.16636358198079,
+       39.94702786966116
+      ],
+      [
+       -75.16634723806041,
+       39.94710775870143
+      ],
+      [
+       -75.1662971456172,
+       39.94710168739929
+      ],
+      [
+       -75.166289296213,
+       39.947140055150705
+      ],
+      [
+       -75.1662852900018,
+       39.94713956936622
+      ],
+      [
+       -75.16617756201872,
+       39.94712651354599
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "building, block 6",
+    "height_m": 7.5,
+    "start_year": 2001.0,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "Rafael Vinoly Architects, Kimmel Center",
+      "url": "https://www.vinoly.com/?p=1437"
+     }
+    ],
+    "footprint_method": "City of Philadelphia building footprint, cut where the 2025 LiDAR's roofs step (tools/make_landmark_details.py)",
+    "material": "brick",
+    "material_source": "https://www.vinoly.com/?p=1437",
+    "material_note": "enclosed by a brick, steel, and concrete perimeter building",
+    "roof_material": "membrane_grey",
+    "roof_material_source": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer",
+    "roof_material_note": "2025 aerial photo: the perimeter building's roofs are grey",
+    "height_source": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+    "notes": "The height is the median of the survey's roof over this block."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.166150120272,
+       39.947123187795995
+      ],
+      [
+       -75.1661582517536,
+       39.94708343794098
+      ],
+      [
+       -75.1661208499187,
+       39.94707890486781
+      ],
+      [
+       -75.1661126582336,
+       39.9471189443925
+      ],
+      [
+       -75.1660385001221,
+       39.947109955818206
+      ],
+      [
+       -75.1659760297039,
+       39.94710238469058
+      ],
+      [
+       -75.1659760569595,
+       39.94710225285519
+      ],
+      [
+       -75.1659843898451,
+       39.94706151913299
+      ],
+      [
+       -75.16597780071247,
+       39.94706072059849
+      ],
+      [
+       -75.16597822179672,
+       39.94705866239677
+      ],
+      [
+       -75.16618628443285,
+       39.94708387897698
+      ],
+      [
+       -75.16617756201872,
+       39.94712651354599
+      ],
+      [
+       -75.166150120272,
+       39.947123187795995
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "building, block 7",
+    "height_m": 22.5,
+    "start_year": 2001.0,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "Rafael Vinoly Architects, Kimmel Center",
+      "url": "https://www.vinoly.com/?p=1437"
+     }
+    ],
+    "footprint_method": "City of Philadelphia building footprint, cut where the 2025 LiDAR's roofs step (tools/make_landmark_details.py)",
+    "material": "brick",
+    "material_source": "https://www.vinoly.com/?p=1437",
+    "material_note": "enclosed by a brick, steel, and concrete perimeter building",
+    "roof_material": "membrane_grey",
+    "roof_material_source": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer",
+    "roof_material_note": "2025 aerial photo: the perimeter building's roofs are grey",
+    "height_source": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+    "notes": "The height is the median of the survey's roof over this block."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.16599369314449,
+       39.94698304049585
+      ],
+      [
+       -75.16620175555487,
+       39.94700825704809
+      ],
+      [
+       -75.16618628443285,
+       39.94708387897698
+      ],
+      [
+       -75.16597822179672,
+       39.94705866239677
+      ],
+      [
+       -75.16599369314449,
+       39.94698304049585
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "building, block 8",
+    "height_m": 7.2,
+    "start_year": 2001.0,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "Rafael Vinoly Architects, Kimmel Center",
+      "url": "https://www.vinoly.com/?p=1437"
+     }
+    ],
+    "footprint_method": "City of Philadelphia building footprint, cut where the 2025 LiDAR's roofs step (tools/make_landmark_details.py)",
+    "material": "brick",
+    "material_source": "https://www.vinoly.com/?p=1437",
+    "material_note": "enclosed by a brick, steel, and concrete perimeter building",
+    "roof_material": "membrane_grey",
+    "roof_material_source": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer",
+    "roof_material_note": "2025 aerial photo: the perimeter building's roofs are grey",
+    "height_source": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+    "notes": "The height is the median of the survey's roof over this block."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.1659455500691,
+       39.9470568121495
+      ],
+      [
+       -75.1659373537817,
+       39.947096877689916
+      ],
+      [
+       -75.1657972982565,
+       39.94707990268971
+      ],
+      [
+       -75.1658055792793,
+       39.94703942730219
+      ],
+      [
+       -75.1657692973075,
+       39.94703503016741
+      ],
+      [
+       -75.1657611931682,
+       39.94707464005742
+      ],
+      [
+       -75.1656244354623,
+       39.9470580644084
+      ],
+      [
+       -75.1656327540491,
+       39.9470174042681
+      ],
+      [
+       -75.16559665182844,
+       39.94701302831483
+      ],
+      [
+       -75.16559677403144,
+       39.94701243101972
+      ],
+      [
+       -75.16597822179672,
+       39.94705866239677
+      ],
+      [
+       -75.16597780071247,
+       39.94706072059849
+      ],
+      [
+       -75.1659455500691,
+       39.9470568121495
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "building, block 9",
+    "height_m": 20.9,
+    "start_year": 2001.0,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "Rafael Vinoly Architects, Kimmel Center",
+      "url": "https://www.vinoly.com/?p=1437"
+     }
+    ],
+    "footprint_method": "City of Philadelphia building footprint, cut where the 2025 LiDAR's roofs step (tools/make_landmark_details.py)",
+    "material": "brick",
+    "material_source": "https://www.vinoly.com/?p=1437",
+    "material_note": "enclosed by a brick, steel, and concrete perimeter building",
+    "roof_material": "membrane_grey",
+    "roof_material_source": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer",
+    "roof_material_note": "2025 aerial photo: the perimeter building's roofs are grey",
+    "height_source": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+    "notes": "The height is the median of the survey's roof over this block."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.16561224579306,
+       39.94693680917019
+      ],
+      [
+       -75.16599369314449,
+       39.94698304049585
+      ],
+      [
+       -75.16597822179672,
+       39.94705866239677
+      ],
+      [
+       -75.16559677403144,
+       39.94701243101972
+      ],
+      [
+       -75.16561224579306,
+       39.94693680917019
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "building, block 10",
+    "height_m": 11.9,
+    "start_year": 2001.0,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "Rafael Vinoly Architects, Kimmel Center",
+      "url": "https://www.vinoly.com/?p=1437"
+     }
+    ],
+    "footprint_method": "City of Philadelphia building footprint, cut where the 2025 LiDAR's roofs step (tools/make_landmark_details.py)",
+    "material": "brick",
+    "material_source": "https://www.vinoly.com/?p=1437",
+    "material_note": "enclosed by a brick, steel, and concrete perimeter building",
+    "roof_material": "membrane_grey",
+    "roof_material_source": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer",
+    "roof_material_note": "2025 aerial photo: the perimeter building's roofs are grey",
+    "height_source": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+    "notes": "The height is the median of the survey's roof over this block."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.1655948523922,
+       39.9470128102047
+      ],
+      [
+       -75.1655863874307,
+       39.947054178847495
+      ],
+      [
+       -75.1655863327811,
+       39.94705444611889
+      ],
+      [
+       -75.1654477503121,
+       39.9470376498418
+      ],
+      [
+       -75.1654478652841,
+       39.9470370892974
+      ],
+      [
+       -75.165456343765,
+       39.9469956443812
+      ],
+      [
+       -75.1654524808521,
+       39.9469951771134
+      ],
+      [
+       -75.165413967452,
+       39.94699050883779
+      ],
+      [
+       -75.1654111360827,
+       39.94700434771869
+      ],
+      [
+       -75.16538583365438,
+       39.94700128091022
+      ],
+      [
+       -75.16538871183273,
+       39.94698721337048
+      ],
+      [
+       -75.16559677403144,
+       39.94701243101972
+      ],
+      [
+       -75.16559665182844,
+       39.94701302831483
+      ],
+      [
+       -75.1655948523922,
+       39.9470128102047
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "building, block 11",
+    "height_m": 18.7,
+    "start_year": 2001.0,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "Rafael Vinoly Architects, Kimmel Center",
+      "url": "https://www.vinoly.com/?p=1437"
+     }
+    ],
+    "footprint_method": "City of Philadelphia building footprint, cut where the 2025 LiDAR's roofs step (tools/make_landmark_details.py)",
+    "material": "brick",
+    "material_source": "https://www.vinoly.com/?p=1437",
+    "material_note": "enclosed by a brick, steel, and concrete perimeter building",
+    "roof_material": "membrane_grey",
+    "roof_material_source": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer",
+    "roof_material_note": "2025 aerial photo: the perimeter building's roofs are grey",
+    "height_source": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+    "notes": "The height is the median of the survey's roof over this block."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.16540418382009,
+       39.94691159154896
+      ],
+      [
+       -75.16561224579306,
+       39.94693680917019
+      ],
+      [
+       -75.16559677403144,
+       39.94701243101972
+      ],
+      [
+       -75.16538871183273,
+       39.94698721337048
+      ],
+      [
+       -75.16540418382009,
+       39.94691159154896
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "building, block 12",
+    "height_m": 6.7,
+    "start_year": 2001.0,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "Rafael Vinoly Architects, Kimmel Center",
+      "url": "https://www.vinoly.com/?p=1437"
+     }
+    ],
+    "footprint_method": "City of Philadelphia building footprint, cut where the 2025 LiDAR's roofs step (tools/make_landmark_details.py)",
+    "material": "brick",
+    "material_source": "https://www.vinoly.com/?p=1437",
+    "material_note": "enclosed by a brick, steel, and concrete perimeter building",
+    "roof_material": "membrane_grey",
+    "roof_material_source": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer",
+    "roof_material_note": "2025 aerial photo: the perimeter building's roofs are grey",
+    "height_source": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+    "notes": "The height is the median of the survey's roof over this block."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.1652798192512,
+       39.946988431255
+      ],
+      [
+       -75.1652826505438,
+       39.946974595078004
+      ],
+      [
+       -75.1652826663548,
+       39.9469745179469
+      ],
+      [
+       -75.1652152953516,
+       39.94696635200851
+      ],
+      [
+       -75.16521532678506,
+       39.94696619837453
+      ],
+      [
+       -75.16538871183273,
+       39.94698721337048
+      ],
+      [
+       -75.16538583365438,
+       39.94700128091022
+      ],
+      [
+       -75.1652798192512,
+       39.946988431255
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "building, block 13",
+    "height_m": 20.0,
+    "start_year": 2001.0,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "Rafael Vinoly Architects, Kimmel Center",
+      "url": "https://www.vinoly.com/?p=1437"
+     }
+    ],
+    "footprint_method": "City of Philadelphia building footprint, cut where the 2025 LiDAR's roofs step (tools/make_landmark_details.py)",
+    "material": "brick",
+    "material_source": "https://www.vinoly.com/?p=1437",
+    "material_note": "enclosed by a brick, steel, and concrete perimeter building",
+    "roof_material": "membrane_grey",
+    "roof_material_source": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer",
+    "roof_material_note": "2025 aerial photo: the perimeter building's roofs are grey",
+    "height_source": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+    "notes": "The height is the median of the survey's roof over this block."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.16523079896054,
+       39.94689057657636
+      ],
+      [
+       -75.16540418382009,
+       39.94691159154896
+      ],
+      [
+       -75.16538871183273,
+       39.94698721337048
+      ],
+      [
+       -75.16521532678506,
+       39.94696619837453
+      ],
+      [
+       -75.16523079896054,
+       39.94689057657636
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "building, block 14",
+    "height_m": 18.5,
+    "start_year": 2001.0,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "Rafael Vinoly Architects, Kimmel Center",
+      "url": "https://www.vinoly.com/?p=1437"
+     }
+    ],
+    "footprint_method": "City of Philadelphia building footprint, cut where the 2025 LiDAR's roofs step (tools/make_landmark_details.py)",
+    "material": "brick",
+    "material_source": "https://www.vinoly.com/?p=1437",
+    "material_note": "enclosed by a brick, steel, and concrete perimeter building",
+    "roof_material": "membrane_grey",
+    "roof_material_source": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer",
+    "roof_material_note": "2025 aerial photo: the perimeter building's roofs are grey",
+    "height_source": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+    "notes": "The height is the median of the survey's roof over this block."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.16504191054291,
+       39.946945336104655
+      ],
+      [
+       -75.16505741420819,
+       39.94686956134175
+      ],
+      [
+       -75.16523079896054,
+       39.94689057657636
+      ],
+      [
+       -75.1652152953516,
+       39.94696635200851
+      ],
+      [
+       -75.16504191054291,
+       39.946945336104655
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "building, block 15",
+    "height_m": 18.2,
+    "start_year": 2001.0,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "Rafael Vinoly Architects, Kimmel Center",
+      "url": "https://www.vinoly.com/?p=1437"
+     }
+    ],
+    "footprint_method": "City of Philadelphia building footprint, cut where the 2025 LiDAR's roofs step (tools/make_landmark_details.py)",
+    "material": "brick",
+    "material_source": "https://www.vinoly.com/?p=1437",
+    "material_note": "enclosed by a brick, steel, and concrete perimeter building",
+    "roof_material": "membrane_grey",
+    "roof_material_source": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer",
+    "roof_material_note": "2025 aerial photo: the perimeter building's roofs are grey",
+    "height_source": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+    "notes": "The height is the median of the survey's roof over this block."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.1664502587324,
+       39.94641828276039
+      ],
+      [
+       -75.1664351064996,
+       39.94649235096719
+      ],
+      [
+       -75.16647221867534,
+       39.946496848945785
+      ],
+      [
+       -75.16646095714754,
+       39.94655189615613
+      ],
+      [
+       -75.1662991318267,
+       39.94653228368019
+      ],
+      [
+       -75.1663255464665,
+       39.946403168258
+      ],
+      [
+       -75.1664502587324,
+       39.94641828276039
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "building, block 16",
+    "height_m": 25.3,
+    "start_year": 2001.0,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "Rafael Vinoly Architects, Kimmel Center",
+      "url": "https://www.vinoly.com/?p=1437"
+     }
+    ],
+    "footprint_method": "City of Philadelphia building footprint, cut where the 2025 LiDAR's roofs step (tools/make_landmark_details.py)",
+    "material": "brick",
+    "material_source": "https://www.vinoly.com/?p=1437",
+    "material_note": "enclosed by a brick, steel, and concrete perimeter building",
+    "roof_material": "membrane_grey",
+    "roof_material_source": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer",
+    "roof_material_note": "2025 aerial photo: the perimeter building's roofs are grey",
+    "height_source": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+    "notes": "The height is the median of the survey's roof over this block."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.1661140576076,
+       39.94641159554959
+      ],
+      [
+       -75.1661288610712,
+       39.94641640796751
+      ],
+      [
+       -75.1661339730436,
+       39.94639141451129
+      ],
+      [
+       -75.1661368299834,
+       39.946377452753
+      ],
+      [
+       -75.1662790550575,
+       39.946394689779495
+      ],
+      [
+       -75.1662717089199,
+       39.94643059918021
+      ],
+      [
+       -75.166290384619,
+       39.94643286242659
+      ],
+      [
+       -75.1663021794142,
+       39.94643429221459
+      ],
+      [
+       -75.1663067848672,
+       39.94641178135479
+      ],
+      [
+       -75.1663089576264,
+       39.946401157762885
+      ],
+      [
+       -75.1663255464665,
+       39.946403168258
+      ],
+      [
+       -75.1662991318267,
+       39.94653228368019
+      ],
+      [
+       -75.16609107083715,
+       39.946507067304296
+      ],
+      [
+       -75.16611081834387,
+       39.946410542487016
+      ],
+      [
+       -75.1661140576076,
+       39.94641159554959
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "building, block 17",
+    "height_m": 21.4,
+    "start_year": 2001.0,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "Rafael Vinoly Architects, Kimmel Center",
+      "url": "https://www.vinoly.com/?p=1437"
+     }
+    ],
+    "footprint_method": "City of Philadelphia building footprint, cut where the 2025 LiDAR's roofs step (tools/make_landmark_details.py)",
+    "material": "brick",
+    "material_source": "https://www.vinoly.com/?p=1437",
+    "material_note": "enclosed by a brick, steel, and concrete perimeter building",
+    "roof_material": "membrane_grey",
+    "roof_material_source": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer",
+    "roof_material_note": "2025 aerial photo: the perimeter building's roofs are grey",
+    "height_source": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+    "notes": "The height is the median of the survey's roof over this block."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.16572600768889,
+       39.9463807660912
+      ],
+      [
+       -75.16610745199725,
+       39.94642699703921
+      ],
+      [
+       -75.16609107083715,
+       39.946507067304296
+      ],
+      [
+       -75.1657096260906,
+       39.94646083630192
+      ],
+      [
+       -75.16572600768889,
+       39.9463807660912
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "building, block 18",
+    "height_m": 19.3,
+    "start_year": 2001.0,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "Rafael Vinoly Architects, Kimmel Center",
+      "url": "https://www.vinoly.com/?p=1437"
+     }
+    ],
+    "footprint_method": "City of Philadelphia building footprint, cut where the 2025 LiDAR's roofs step (tools/make_landmark_details.py)",
+    "material": "brick",
+    "material_source": "https://www.vinoly.com/?p=1437",
+    "material_note": "enclosed by a brick, steel, and concrete perimeter building",
+    "roof_material": "membrane_grey",
+    "roof_material_source": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer",
+    "roof_material_note": "2025 aerial photo: the perimeter building's roofs are grey",
+    "height_source": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+    "notes": "The height is the median of the survey's roof over this block."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.16534456389941,
+       39.946334533875046
+      ],
+      [
+       -75.16572600768889,
+       39.9463807660912
+      ],
+      [
+       -75.1657096260906,
+       39.94646083630192
+      ],
+      [
+       -75.16532818186293,
+       39.94641460403136
+      ],
+      [
+       -75.16534456389941,
+       39.946334533875046
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "building, block 19",
+    "height_m": 17.5,
+    "start_year": 2001.0,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "Rafael Vinoly Architects, Kimmel Center",
+      "url": "https://www.vinoly.com/?p=1437"
+     }
+    ],
+    "footprint_method": "City of Philadelphia building footprint, cut where the 2025 LiDAR's roofs step (tools/make_landmark_details.py)",
+    "material": "brick",
+    "material_source": "https://www.vinoly.com/?p=1437",
+    "material_note": "enclosed by a brick, steel, and concrete perimeter building",
+    "roof_material": "membrane_grey",
+    "roof_material_source": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer",
+    "roof_material_note": "2025 aerial photo: the perimeter building's roofs are grey",
+    "height_source": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+    "notes": "The height is the median of the survey's roof over this block."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.1654153172732,
+       39.9463252803231
+      ],
+      [
+       -75.1654154186543,
+       39.946325292518694
+      ],
+      [
+       -75.1654213776449,
+       39.94629616448972
+      ],
+      [
+       -75.1654270697305,
+       39.94629830651732
+      ],
+      [
+       -75.1654999469896,
+       39.9463257419836
+      ],
+      [
+       -75.1655338800478,
+       39.946338517095285
+      ],
+      [
+       -75.1656079102747,
+       39.9463474896198
+      ],
+      [
+       -75.1656205950208,
+       39.9463224100135
+      ],
+      [
+       -75.1657465140659,
+       39.94636458174821
+      ],
+      [
+       -75.16583365470811,
+       39.9463751433567
+      ],
+      [
+       -75.1658425420047,
+       39.9463599407089
+      ],
+      [
+       -75.1659249649124,
+       39.94638694312089
+      ],
+      [
+       -75.1660139024393,
+       39.94639772257159
+      ],
+      [
+       -75.166021581703,
+       39.946381532214104
+      ],
+      [
+       -75.16611081834387,
+       39.946410542487016
+      ],
+      [
+       -75.16610745199725,
+       39.94642699703921
+      ],
+      [
+       -75.16534456389941,
+       39.946334533875046
+      ],
+      [
+       -75.16534812342653,
+       39.94631713601936
+      ],
+      [
+       -75.1654153172732,
+       39.9463252803231
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "building, block 20",
+    "height_m": 19.2,
+    "start_year": 2001.0,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "Rafael Vinoly Architects, Kimmel Center",
+      "url": "https://www.vinoly.com/?p=1437"
+     }
+    ],
+    "footprint_method": "City of Philadelphia building footprint, cut where the 2025 LiDAR's roofs step (tools/make_landmark_details.py)",
+    "material": "brick",
+    "material_source": "https://www.vinoly.com/?p=1437",
+    "material_note": "enclosed by a brick, steel, and concrete perimeter building",
+    "roof_material": "membrane_grey",
+    "roof_material_source": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer",
+    "roof_material_note": "2025 aerial photo: the perimeter building's roofs are grey",
+    "height_source": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+    "notes": "The height is the median of the survey's roof over this block."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.1651951990128,
+       39.9463381622128
+      ],
+      [
+       -75.16519537008,
+       39.9463373272216
+      ],
+      [
+       -75.16519953745058,
+       39.94631695585297
+      ],
+      [
+       -75.16534456389941,
+       39.946334533875046
+      ],
+      [
+       -75.16532818186293,
+       39.94641460403136
+      ],
+      [
+       -75.16515479829462,
+       39.94639358894373
+      ],
+      [
+       -75.16516684178394,
+       39.94633472497113
+      ],
+      [
+       -75.1651951990128,
+       39.9463381622128
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "building, block 21",
+    "height_m": 12.5,
+    "start_year": 2001.0,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "Rafael Vinoly Architects, Kimmel Center",
+      "url": "https://www.vinoly.com/?p=1437"
+     }
+    ],
+    "footprint_method": "City of Philadelphia building footprint, cut where the 2025 LiDAR's roofs step (tools/make_landmark_details.py)",
+    "material": "brick",
+    "material_source": "https://www.vinoly.com/?p=1437",
+    "material_note": "enclosed by a brick, steel, and concrete perimeter building",
+    "roof_material": "membrane_grey",
+    "roof_material_source": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer",
+    "roof_material_note": "2025 aerial photo: the perimeter building's roofs are grey",
+    "height_source": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+    "notes": "The height is the median of the survey's roof over this block."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.16520309658011,
+       39.9462995577409
+      ],
+      [
+       -75.16534812342653,
+       39.94631713601936
+      ],
+      [
+       -75.16534456389941,
+       39.946334533875046
+      ],
+      [
+       -75.16519953745058,
+       39.94631695585297
+      ],
+      [
+       -75.16520309658011,
+       39.9462995577409
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "glass vault",
+    "height_m": 44.8,
+    "start_year": 2001.0,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "Rafael Vinoly Architects, Kimmel Center",
+      "url": "https://www.vinoly.com/?p=1437"
+     }
+    ],
+    "form": "vault",
+    "eave_m": 20.0,
+    "material": "glass",
+    "material_source": "https://www.vinoly.com/?p=1437",
+    "material_note": "A block-long barrel vault of glass and steel",
+    "roof_material": "glass_roof",
+    "roof_material_source": "https://www.vinoly.com/?p=1437",
+    "roof_material_note": "A block-long barrel vault of glass and steel",
+    "height_source": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+    "footprint_method": "rectangle or ring read from the 2025 LiDAR roof grid (tools/make_landmark_details.py)",
+    "notes": "Half an ellipse fitted to the survey's returns off the glass: 44.5 m up over the middle, 43 at 12 m to either side, 38 at 20 m, and 31 at 24 m. It is drawn as solid: the halls inside do not show through."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.16505741,
+       39.94686956
+      ],
+      [
+       -75.16636358,
+       39.94702787
+      ],
+      [
+       -75.16646096,
+       39.9465519
+      ],
+      [
+       -75.1651548,
+       39.94639359
+      ],
+      [
+       -75.16505741,
+       39.94686956
+      ]
+     ]
+    ]
+   }
+  }
+ ]
+}

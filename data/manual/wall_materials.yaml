@@ -1,0 +1,307 @@
+# Walls of extant buildings that a named source describes, by the City's building number (`bin`), where the rules of
+# pipeline/materials.py would draw another class. `wall` is a class of materials.WALL; `source` and `quote` say where it
+# comes from; `plain` (optional) draws the walls without windows, where the quote says so; for a photograph on the page, `seen` says what it shows (looked at, not copied), and `read` the day the page was read. The building keeps its windows, roof, and dates. Read by materials.assign (precedence 4, sourced). `tone`
+# (optional, red, green, blue) is drawn in place of the class's own tones, one of which a hash would pick; it is the
+# nearest of the scene's tones to the colour in the quote, not a measured colour (materials.sourced_tones). `top`
+# (optional) is a dome or crown of another material on a building drawn in bands of roof height: every part `from_m` or
+# more above the ground takes its `tone` on its roof, and from `walls_from_m` on its walls too (below it they are the
+# drum's), with its own `source` and `quote` (materials.sourced_tops).
+- bin: "1529755"
+  name: United States Mint
+  wall: precast   # the nearest class to a white, nearly windowless modern block; the page does not name the material
+  source: https://ushistory.org/tour/usmint.htm
+  quote: It is white, boxy, and nearly windowless.
+  plain: true
+- bin: "1546639"
+  name: Inquirer Building
+  wall: stone_light   # the nearest class to off-white glazed terra cotta
+  source: https://www.phila.gov/media/20190618135703/HC-06-400-N-Broad-St.pdf
+  quote: faced predominantly in glazed off-white (now painted) terra cotta
+- bin: "1364807"
+  name: United States Custom House
+  wall: brick_modern
+  source: https://en.wikipedia.org/wiki/United_States_Custom_House_(Philadelphia)
+  quote: built of red brick with limestone trim   # the tower; its three-storey base is limestone, which one class cannot show
+- bin: "1466481"
+  name: National Constitution Center
+  wall: stone_light
+  source: https://en.wikipedia.org/wiki/National_Constitution_Center
+  quote: 85,000 square feet (7,900 m2) of Indiana limestone
+- bin: "1081495"
+  name: Barnes Foundation
+  wall: stone_light
+  source: https://www.barnesfoundation.org/press/press-releases/barnes-unveils-design-by-tod-williams-billie-tsien-architects
+  quote: The building will feature a textured grey-and-gold Ramon limestone exterior
+- bin: "1454617"
+  name: 801 Market Street
+  wall: stone_light
+  source: https://en.wikipedia.org/wiki/Strawbridge%27s
+  quote: the limestone building
+- bin: "1538800"
+  name: Penn Museum
+  wall: brick_pressed
+  source: https://www.penn.museum/sites/expedition/architectural-archaeology/
+  quote: with its red brick and white marble walls topped by terracotta roof tiles
+  top:
+    from_m: 0.5                      # every roof of it
+    walls_from_m: 999                # and no wall
+    tone: [126, 100, 86]             # a brown between the photo's shaded and sunlit tiles
+    source: https://www.penn.museum/sites/expedition/architectural-archaeology/
+    quote: topped by terracotta roof tiles   # brown in the City's 2025 aerial photo, but for the newest wing's red
+- bin: "1385695"
+  name: College Hall, Penn
+  wall: stone_schist  
+  tone: [128, 140, 116]              # the scene's nearest tone to weathered green serpentine
+  source: https://en.wikipedia.org/wiki/College_Hall_(University_of_Pennsylvania)
+  quote: composition of green serpentine stone
+  top:
+    from_m: 0.5
+    walls_from_m: 999
+    tone: [150, 104, 92]
+    source: https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer
+    quote: no words; the City's 2025 aerial photo shows every roof a faded red; the covering is not known
+- bin: "1067355"
+  name: Congregation Rodeph Shalom
+  wall: stone_light
+  source: https://kierantimberlake.com/page/congregation-rodeph-shalom
+  quote: the synagogue features a limestone-clad exterior
+- bin: "1526773"
+  name: Academy of Natural Sciences
+  wall: brick_modern
+  source: https://en.wikipedia.org/wiki/Academy_of_Natural_Sciences_of_Drexel_University
+  quote: the brick structure and windows of the museum itself
+- bin: "1452451"
+  name: The Murano
+  wall: curtain_wall
+  tone: [96, 120, 146]    # the scene's blue glass (look/materials.ts WALL_TONES); its white concrete bands are not drawn
+  source: https://en.wikipedia.org/wiki/Murano_(skyscraper)
+  quote: The curved facade features floor-to-ceiling blue windows
+- bin: "1543174"
+  name: Reading Terminal headhouse
+  wall: brick_pressed
+  tone: [188, 153, 124]   # the pink brick and cream terra cotta mixed by eye, as the photographs show them from a distance
+  source: https://npgallery.nps.gov/GetAsset/4610585f-2c0a-40f2-8419-5971375b3c70
+  quote: facades are of pink brick ornamented with belt courses, window enframements, frieze and panels of richly molded cream-colored terra cotta
+- bin: "added:franklin-building:1"
+  name: Franklin Building
+  wall: brick_modern
+  source: https://facilities.upenn.edu/maps/locations/franklin-building
+  quote: red brick facades, interrupted by modern fenestration
+- bin: "1444453"
+  name: One Commerce Square
+  wall: stone_light
+  tone: [150, 148, 144]
+  source: https://en.wikipedia.org/wiki/Commerce_Square
+  quote: The pale-gray granite-clad skyscrapers
+- bin: "1545173"
+  name: Two Commerce Square
+  wall: stone_light
+  tone: [150, 148, 144]
+  source: https://en.wikipedia.org/wiki/Commerce_Square
+  quote: The pale-gray granite-clad skyscrapers
+- bin: "1505367"
+  name: Three Logan Square
+  wall: commercial_masonry
+  tone: [136, 100, 90]
+  source: https://en.wikipedia.org/wiki/Three_Logan_Square
+  quote: constructed of the same red granite as the building   # said of the plaza
+- bin: "1472622"
+  name: G. Fred DiBona Jr. Building
+  wall: curtain_wall
+  tone: [96, 120, 146]
+  source: https://en.wikipedia.org/wiki/G._Fred_DiBona_Jr._Building
+  quote: The exterior is all blue glass except for granite accents
+- bin: "1532966"
+  name: 1700 Market
+  wall: precast
+  source: https://en.wikipedia.org/wiki/1700_Market
+  quote: Precast curtain wall concrete panels contain punch-outs
+- bin: "1526914"
+  name: Centre Square
+  wall: precast
+  source: https://en.wikipedia.org/wiki/Centre_Square_(building)
+  quote: two concrete high-rise towers connected by an atrium
+- bin: "1502430"
+  name: The Residences at The Ritz-Carlton
+  wall: curtain_wall
+  tone: [96, 120, 146]
+  source: https://en.wikipedia.org/wiki/The_Residences_at_The_Ritz-Carlton_(Philadelphia)
+  quote: has a blue glass curtain wall
+- bin: "1380158"
+  name: 123 South Broad (Fidelity, now Wells Fargo Building)   # the City's name field says Witherspoon, which stands apart
+  wall: stone_light
+  source: https://en.wikipedia.org/wiki/Wells_Fargo_Building_(Philadelphia)
+  quote: limestone and granite skyscraper
+- bin: "1404749"
+  name: Wanamaker Building
+  wall: stone_light
+  source: https://en.wikipedia.org/wiki/Wanamaker_Building
+  quote: built in the Florentine style with granite walls
+- bin: "1440894"
+  name: Hopkinson House
+  wall: precast                      # the nearest class: an exposed concrete frame with brick panels, painted over
+  tone: [160, 147, 124]
+  source: https://whyy.org/articles/building-stories-hopkinson-house/
+  quote: Today Hopkinson House is painted a soft buff color   # written in 2016
+- bin: "added:3001-chestnut:1"
+  name: Spark Therapeutics Gene Therapy Innovation Center, 3001 Chestnut Street
+  wall: curtain_wall                 # the scene draws its glass in one of the class's own tones: no source read gives a colour
+  source: https://reflectionwindow.com/projects/spark-gtic/   # six storeys at 30th and Chestnut: https://www.hrcg.com/projects/spark-therapeutics-gene-therapy/
+  quote: 8000 Series Curtainwall
+- bin: "1408085"
+  name: Cathedral Basilica of Saints Peter and Paul
+  wall: brownstone
+  tone: [120, 88, 70]                 # the lightest of the class's own tones
+  source: https://en.wikipedia.org/wiki/Cathedral_Basilica_of_Saints_Peter_and_Paul_(Philadelphia)
+  quote: the largest brownstone structure
+  top:
+    walls_from_m: 46                 # the bands under it stand on the stone drum
+    from_m: 40                       # the dome's bands of roof height; the City's 2025 aerial photo shows the same parts green
+    tone: [126, 156, 142]            # the scene's green copper (palette.ts copper_green), greyed toward the aerial photo's
+    source: https://en.wikipedia.org/wiki/Cathedral_Basilica_of_Saints_Peter_and_Paul_(Philadelphia)
+    quote: aqua oxidized-copper dome
+- bin: "1543324"
+  name: Colket Translational Research Building (Children's Hospital of Philadelphia)
+  wall: precast   # the nearest class to terracotta panels between glass
+  tone: [208, 194, 170]
+  source: https://enclos.com/project/childrens-hospital-of-philadelphia-colket-translational-research-building
+  quote: wall types with integrated terracotta
+- bin: "1543323"
+  name: Buerger Center for Advanced Pediatric Care (Children's Hospital of Philadelphia)
+  wall: precast
+  tone: [206, 192, 172]
+  source: https://perkinswill.com/project/the-hub-for-clinical-collaboration/
+  seen: curved cream bands between bands of glass, a glass cylinder at the corner; left of the Hub in the photograph
+- bin: "2001531"
+  name: Hub for Clinical Collaboration (Children's Hospital of Philadelphia)
+  wall: curtain_wall
+  source: https://perkinswill.com/project/the-hub-for-clinical-collaboration/
+  seen: glass in a pale grid, with a dark top
+- bin: "1543325"
+  name: Abramson Pediatric Research Center (Children's Hospital of Philadelphia)
+  wall: precast   # cream in the page's photograph
+  tone: [206, 188, 162]
+  source: https://enclos.com/project/childrens-hospital-of-philadelphia-abramson-research-center/
+  quote: expansive usages of glass, precast concrete panels, and two types of granite cladding
+- bin: "1545549"
+  name: Hospital of the University of Pennsylvania
+  wall: brick_modern
+  source: https://facilities.upenn.edu/maps/locations/hospital-university-pennsylvania
+  seen: red-brown brick with small square windows
+- bin: "1544364"
+  name: Roberts Center for Pediatric Research
+  wall: curtain_wall
+  source: https://commons.wikimedia.org/wiki/File:Roberts_Center_for_Pediatric_Research,_Philadelphia.jpg
+  seen: blue glass from the ground to the top
+- bin: "1549201"
+  name: Health Sciences Building (Drexel University)
+  wall: precast
+  tone: [184, 152, 112]
+  source: https://drexel.edu/cnhp/about/about-the-college/health-sciences-building/
+  seen: tan panels staggered between tall windows, one glass wing
+- bin: "1418007"
+  name: Rittenhouse Savoy
+  wall: brick_buff
+  source: https://www.homes.com/building/rittenhouse-savoy-philadelphia-pa/b-fbqs1kl720ln6/
+  seen: pale buff bands between bands of windows
+- bin: "1542963"
+  name: The Alexander
+  wall: brick_buff
+  source: https://www.big-d.com/projects/the-alexander-high-rise-residential-tower
+  quote: hand-laid buff colored brick, with brick-inlaid precast panels
+- bin: "1550773"
+  name: The Chestnut
+  wall: curtain_wall
+  source: https://phillyyimby.com/2020/08/construction-finishes-at-the-chestnut-at-3720-chestnut-street-university-city.html
+  seen: blue glass with pale upright strips on one side (the architect's rendering)
+- bin: "1548507"
+  name: Riverwalk
+  wall: curtain_wall
+  source: https://www.thorntontomasetti.com/project/riverwalk
+  quote: Comprising two glazed mixed-use towers
+- bin: "1518771"
+  name: Society Hill Towers
+  wall: precast   # the nearest class; tan in the page's photograph
+  tone: [196, 186, 170]
+  source: https://en.wikipedia.org/wiki/Society_Hill_Towers
+  quote: constructed of cast-in-place concrete
+- bin: "1526617"
+  name: Society Hill Towers
+  wall: precast   # the nearest class; tan in the page's photograph
+  tone: [196, 186, 170]
+  source: https://en.wikipedia.org/wiki/Society_Hill_Towers
+  quote: constructed of cast-in-place concrete
+- bin: "1526618"
+  name: Society Hill Towers
+  wall: precast   # the nearest class; tan in the page's photograph
+  tone: [196, 186, 170]
+  source: https://en.wikipedia.org/wiki/Society_Hill_Towers
+  quote: constructed of cast-in-place concrete
+- bin: "1547110"
+  name: Waterfront Square, Peninsula
+  wall: precast
+  tone: [158, 150, 142]
+  source: https://bsr.co.il/en/project/waterfront-square-philadelphia/
+  seen: grey-tan walls with stacks of glass bays
+- bin: "1547109"
+  name: Waterfront Square, Reef
+  wall: precast
+  tone: [158, 150, 142]
+  source: https://bsr.co.il/en/project/waterfront-square-philadelphia/
+  seen: grey-tan walls with stacks of glass bays
+- bin: "1547111"
+  name: Waterfront Square, Regatta
+  wall: precast
+  tone: [158, 150, 142]
+  source: https://bsr.co.il/en/project/waterfront-square-philadelphia/
+  seen: grey-tan walls with stacks of glass bays
+- bin: "1150686"
+  name: 3850 The Oak Road
+  wall: stucco
+  source: https://www.phila.gov/media/20190401093347/3850-The-Oak-Rd-nomination.pdf
+  quote: highlighted by brick quoining against the white stucco of the walls
+- bin: "1150688"
+  name: The church at 3816 The Oak Road
+  wall: brick_modern
+  source: https://www.phila.gov/media/20210902132517/3816-The-Oak-Rd-nomination.pdf
+  quote: flush with the Flemish bond brick exterior
+- bin: "1093874"
+  name: 3819 The Oak Road
+  wall: stucco
+  tone: [158, 134, 124]              # the scene's stucco, turned to the photograph's pink
+  source: https://www.eastfallshistoricalsociety.org/?p=2463
+  seen: pink stucco walls
+  read: 2026-12-29
+- bin: "1135550"
+  name: 3830 The Oak Road
+  wall: stucco
+  source: https://www.eastfallshistoricalsociety.org/?p=2463
+  seen: cream stucco walls
+  read: 2026-12-29
+- bin: "1400888"
+  name: "Gloria Dei, the rectory"
+  wall: brick_early
+  source: https://commons.wikimedia.org/wiki/Category:Gloria_Dei_(Old_Swedes%27)_Church
+  seen: dark red brick with white shutters and trim, in the photograph from the south-east, 2014
+- bin: "1400884"
+  name: "Gloria Dei, the parish hall's rear wing"
+  wall: brick_early
+  source: https://commons.wikimedia.org/wiki/Category:Gloria_Dei_(Old_Swedes%27)_Church
+  seen: red brick, three storeys, in the photograph of the graveyard, 2014
+- bin: "1400895"
+  name: "Gloria Dei, the house on Swanson Street"
+  wall: brick_early
+  source: https://commons.wikimedia.org/wiki/Category:Gloria_Dei_(Old_Swedes%27)_Church
+  seen: red brick under grey roofs, in the photograph of the graveyard, 2014
+- bin: "1482947"
+  name: Sparks Shot Tower (one footprint with the recreation center's building, whose assessor's record says frame)
+  wall: brick_early
+  source: https://en.wikipedia.org/wiki/Sparks_Shot_Tower
+  read: 2026-12-30
+  quote: The 142-foot (43 m) tall brick tower
+- bin: "1491276"
+  name: Steam plant at 2600 Christian Street (Veolia Energy in the City's footprints, now Vicinity Energy)
+  wall: brick_pressed
+  source: https://whyy.org/articles/philadelphia-pgw-vicinity-customers-gas-steam-loop-climate-change
+  read: 2026-12-30
+  quote: A red brick building built in 1915 now houses modern boilers

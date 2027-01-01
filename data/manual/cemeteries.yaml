@@ -1,0 +1,59 @@
+# Burial grounds whose ground is laid out by hand, keyed by the OpenStreetMap area (pipeline/osm_features.py,
+# docs/osm_features.md 2). Lines and areas are longitude, latitude.
+#   row_deg    the direction the rows of graves run, degrees counter-clockwise from east
+#   keep       the share of the places along the rows that have a stone; at 1.0 the stones are all alike too
+#   no_graves  ground inside the area with no graves on it: lawn only
+#   walks      walks OpenStreetMap does not map, `width_m` wide
+#   walls      walls round the ground, as {kind, height_m, thick_m, line}; the page stands them on the ground (app/src/scene/headstones.ts)
+way/571848217:
+  name: Trinity Church, Oxford
+  row_deg: 57
+  row_basis: read by eye on the City's 2025 aerial photo, where the stones south of the church stand in rows along Oxford Avenue
+  keep: 0.32
+  keep_basis: about 450 interments, as the Waymarking page has it, on about 1,400 places by rule
+  no_graves: [[-75.0877004, 40.0546947], [-75.0875778, 40.0548197], [-75.0874753, 40.0547425], [-75.0873631, 40.0547056], [-75.0872899, 40.0547101], [-75.0871831, 40.054639], [-75.0870956, 40.0545933], [-75.0872144, 40.054462], [-75.0872595, 40.0544505]]
+  no_graves_basis: the rectory's lot, with two houses, a drive, and a hedge; no stones on it in the City's 2025 aerial photo
+  walks:
+    - {width_m: 1.5, line: [[-75.086653, 40.0543928], [-75.0866151, 40.0543514], [-75.086548, 40.0543245], [-75.0864878, 40.0543188]]}
+  walks_basis: the walk from the west door past the porch to the tower, in the City's 2025 aerial photo
+  walls:
+    # one line along Longshore Avenue, Oxford Avenue, and Disston Street, from the walk by the rectory to the walk from Disston Street
+    - {kind: fieldstone, coping: brick, height_m: 1.1, thick_m: 0.45, line: [[-75.0872274, 40.0544348], [-75.0863958, 40.0539729], [-75.0860086, 40.0544285], [-75.0869064, 40.0549384]]}
+  walls_basis: >
+    Fieldstone with a coping of brick on edge, in the photographs of 26 November 2010 taken over the wall from Longshore and Oxford
+    Avenues; its line is the shadow line in the City's 2025 aerial photo. The height is read by eye from the photographs  # heuristic.
+    West of the two walks the photo does not show whether the wall goes on, so none is drawn there.
+  sources:
+    - {title: "City of Philadelphia, 2025 aerial photography (PASDA)", url: "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer"}
+    - {title: "Waymarking.com, Trinity Church, Oxford Cemetery, photographs", url: "https://www.waymarking.com/waymarks/WMA75G_Trinity_Church_Oxford_Cemetery_Philadelphia_PA"}
+    - {title: "Historic American Buildings Survey, PA-17, title sheet with a plan of the ground (1936), on the parish's history page", url: "https://www.tcophilly.org/overview"}
+way/283268504:
+  name: Philadelphia National Cemetery
+  keep: 1.0
+  keep_basis: unbroken, even rows of small pale stones, all alike, in the City's 2025 aerial photo; at 1.0 the page draws every stone as one pale tablet
+  sources:
+    - {title: "City of Philadelphia, 2025 aerial photography (PASDA)", url: "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer"}
+way/352696198:
+  name: Gloria Dei (Old Swedes')
+  row_deg: 92
+  row_basis: read by eye on the City's 2025 aerial photo, where the flat slabs and table tombs south-west of the church lie along the church, as its graves do, so that the rows run across it
+  keep: 0.6
+  keep_basis: "by eye on the open lawn west of the church in the same photo: about 110 stones on about 170 places by rule  # heuristic"
+  walls:
+    - {kind: brick, coping: stone, height_m: 2.5, thick_m: 0.45, line: [[-75.1443419, 39.9350712], [-75.1443287, 39.9351103], [-75.1443025, 39.9351458], [-75.1442652, 39.9351652], [-75.144224, 39.935171]]}
+    - {kind: brick, coping: stone, height_m: 2.9, thick_m: 0.45, line: [[-75.1442278, 39.9351742], [-75.1441302, 39.9351556], [-75.1440167, 39.935124], [-75.1438939, 39.9351224]]}
+    - {kind: brick, coping: stone, height_m: 2.9, thick_m: 0.45, line: [[-75.1438478, 39.9350888], [-75.143698, 39.9350584], [-75.1435104, 39.9350065], [-75.1434133, 39.9349735], [-75.1433827, 39.9349485], [-75.1433765, 39.9349267]]}
+    - {kind: brick, coping: stone, height_m: 2.5, thick_m: 0.45, line: [[-75.1443419, 39.9350712], [-75.1444066, 39.9347573]]}
+    - {kind: brick, coping: stone, height_m: 2.5, thick_m: 0.45, line: [[-75.1444921, 39.9343594], [-75.1445068, 39.9342809], [-75.1445343, 39.9341745], [-75.144574, 39.9339783], [-75.14462, 39.9338104], [-75.1446327, 39.9336699]]}
+    - {kind: brick, coping: stone, height_m: 2.5, thick_m: 0.45, line: [[-75.1435171, 39.9340505], [-75.1435773, 39.9339762], [-75.1436212, 39.9339015], [-75.1436347, 39.933763]]}
+    - {kind: brick, coping: stone, height_m: 1.1, thick_m: 0.45, line: [[-75.1431524, 39.9349108], [-75.1431626, 39.9345894]]}
+  walls_basis: >
+    The brick wall round the ground (The Cultural Landscape Foundation), along the lines and shadows in the City's 2025 aerial photo. Its
+    height is the 2025 LiDAR's over it, 2.5 to 3 m on the west and north and at the south-east; under trees the survey does not settle
+    it, and the same height is carried on. The low wall east of the church is about 1.1 m high by eye in the photograph from the
+    north-east  # heuristic. Where the photo shows no wall, at the drive from Christian Street and along Columbus Boulevard, none is drawn.
+  sources:
+    - {title: "City of Philadelphia, 2025 aerial photography (PASDA)", url: "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer"}
+    - {title: "City of Philadelphia, 2025 LiDAR (PASDA)", url: "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"}
+    - {title: "The Cultural Landscape Foundation, Gloria Dei (Old Swedes') Church", url: "https://www.tclf.org/landscapes/gloria-dei-old-swedes-church"}
+    - {title: "Wikimedia Commons, photographs of Gloria Dei, 2014", url: "https://commons.wikimedia.org/wiki/Category:Gloria_Dei_(Old_Swedes%27)_Church"}

@@ -1,0 +1,241 @@
+# Tunnel dates: when the tunnel, or the cover over the line, at a portal was built (pipeline/portals.py; docs/terrain.md
+# section 5, "Portals"; reports/tunnel_portals.md).
+#
+# A portal whose approach cut is laid out by rule, or whose cover the bare earth leaves out, is dated by the entry whose
+# bbox holds it: the cut opens in the terrain, and the portal stands, from the later of the line's start and this
+# year. Most of the short "tunnels" OpenStreetMap tags are a line passing under a street bridge, so the present
+# bridge's year built dates the cover as drawn. An earlier bridge may have stood on the same street; the present one's
+# year then draws the cut late rather than early. A portal of either kind with no entry here
+# keeps its line's date, `status: needs_check` and confidence 0: the video leaves its structure out (the validator
+# lists it), and the interactive scene draws it in the unverified tone.
+#
+# Schema (one entry per tunnel or cover):
+#   id:         kebab-case, stable.
+#   name:       the tunnel or the cover over the line, in plain words.
+#   line:       the line through it (OSM `name`, or the scene's id where OSM names none).
+#   bbox:       [west, south, east, north] in lon/lat, around the tunnel's portals (reports/tunnel_portals.md, lon, lat).
+#   portals:    the report's portal numbers, for reading only (they change from build to build).
+#   year:       when the tunnel or its cover was built (or opened). Decimal where the day is known.
+#   what:       what the year is the date of.
+#   sources:    list of {cite: URL, or a full citation; says: what it says, in short}. Opened, not remembered.
+#   confidence: 2  a record of the structure itself (the bridge inventory, an engineering record);
+#               1  a secondary source.
+#   status:     verified | needs_check.
+#
+# Sources used by several entries:
+#   PennDOT NBI: PennDOT open data, Pennsylvania bridges (National Bridge Inventory fields), Philadelphia County,
+#     https://gis.penndot.pa.gov/gis/rest/services/opendata/pennsylvaniabridges/MapServer/0 , queried 2026-12-10
+#     (data/raw/penndot_bridges.json, cached by tools/make_street_bridges.py fetch). Cited by BRKEY; YEARBUILT is the
+#     year the present bridge was built.
+
+entries:
+
+  - id: i95-penns-landing-tunnels
+    name: I-95's tunnels at Penn's Landing, under the Dock Street, Walnut Street, and Chestnut Street crossings
+    line: Delaware Expressway (I-95)
+    bbox: [-75.1440, 39.9420, -75.1405, 39.9495]
+    portals: [14, 15, 22, 23]
+    year: 1979
+    what: I-95 through Center City opened with its tunnel near Penn's Landing
+    sources:
+      - {cite: "http://www.phillyroads.com/roads/delaware/", says: "the Center City section opened Labor Day weekend 1979, with a 1,700-foot, 12-lane tunnel"}
+    confidence: 1
+    status: verified
+
+  - id: schuylkill-expressway-30th-street
+    name: The ramps and decks over the Schuylkill Expressway at 30th Street
+    line: Schuylkill Expressway (I-76)
+    bbox: [-75.1820, 39.9560, -75.1790, 39.9580]
+    portals: [8]
+    year: 1958
+    what: the ramp from I-676 to I-76 westbound over the expressway (the cover at the portal) was built
+    sources:
+      - {cite: "PennDOT NBI, BRKEY 39366", says: "Ramp H to I-76 WB over Ramp J to I-676 EB, year built 1958"}
+    confidence: 2
+    status: verified
+
+  - id: main-line-broad-street
+    name: Broad Street's bridge over the Reading's line at North Broad
+    line: Main Line (SEPTA)
+    bbox: [-75.1560, 39.9925, -75.1535, 39.9950]
+    portals: [37, 38]
+    year: 1921
+    what: Broad Street's present bridge over the line was built
+    sources:
+      - {cite: "PennDOT NBI, BRKEY 38678", says: "Broad Street over SEPTA, year built 1921"}
+    confidence: 2
+    status: verified
+
+  - id: city-branch-broad-street
+    name: Broad Street's bridge over the Reading's City Branch
+    line: City Branch (abandoned)
+    bbox: [-75.1630, 39.9592, -75.1610, 39.9610]
+    portals: [12]
+    year: 1895
+    what: Broad Street's bridge over the City Branch's cut was built
+    sources:
+      - {cite: "PennDOT NBI, BRKEY 38677", says: "Broad Street over Reading Railroad; road, year built 1895"}
+    confidence: 2
+    status: verified
+
+  - id: city-branch-21st-street
+    name: 21st Street's bridge over the Reading's City Branch
+    line: City Branch (abandoned)
+    bbox: [-75.1747, 39.9612, -75.1730, 39.9630]
+    portals: [2]
+    year: 1899
+    what: 21st Street's bridge over the City Branch's cut was built
+    sources:
+      - {cite: "PennDOT NBI, BRKEY 39129", says: "21st Street over abandoned Conrail, year built 1899"}
+    confidence: 2
+    status: verified
+
+  - id: keystone-girard-avenue
+    name: Girard Avenue's bridge over the Pennsylvania's line west of the Schuylkill
+    line: Keystone Corridor (Amtrak)
+    bbox: [-75.2145, 39.9720, -75.2105, 39.9742]
+    portals: [30, 31]
+    year: 1908
+    what: Girard Avenue's present bridge over the line was built
+    sources:
+      - {cite: "PennDOT NBI, BRKEY 38409", says: "Girard Avenue over Amtrak, year built 1908"}
+    confidence: 2
+    status: verified
+
+  - id: port-richmond-g-street
+    name: G Street's bridge over the lines in Port Richmond
+    line: rail 1266 (Conrail)
+    bbox: [-75.1165, 40.0025, -75.1130, 40.0045]
+    portals: [44, 45]
+    year: 1914
+    what: G Street's bridge over the Northeast Corridor and Conrail was built
+    sources:
+      - {cite: "PennDOT NBI, BRKEY 39149", says: "\"G\" St over Amtrak (NEC) & Conrail, year built 1914"}
+    confidence: 2
+    status: verified
+
+  - id: philadelphia-subdivision-34th-street
+    name: 34th Street's bridge over the B&O's tunnels at Grays Ferry
+    line: Philadelphia Subdivision (CSX)
+    bbox: [-75.2000, 39.9380, -75.1965, 39.9410]
+    portals: [42]
+    year: 1896
+    what: 34th Street's bridge over the railroad's tunnels was built
+    sources:
+      - {cite: "PennDOT NBI, BRKEY 38904", says: "34th Street over CSX RR tunnels, year built 1896, reconstructed 1918"}
+    confidence: 2
+    status: verified
+
+  - id: belt-line-broad-street
+    name: Broad Street's bridge over the Belt Line in South Philadelphia
+    line: rail 1227, rail 1229 (CSX)
+    bbox: [-75.1775, 39.8975, -75.1730, 39.8995]
+    portals: [35, 36]
+    year: 1917
+    what: Broad Street's bridge over the Conrail, B&O, and Belt Line tracks was built
+    sources:
+      - {cite: "PennDOT NBI, BRKEY 39142", says: "Broad Street over Conrail, B&O RR, Belt Line, year built 1917"}
+    confidence: 2
+    status: verified
+
+  - id: sixtieth-street-track-fort-mifflin-road
+    name: Fort Mifflin Road's bridge over the 60th Street Industrial Track at the airport
+    line: 60th Street Industrial Track (Conrail)
+    bbox: [-75.2130, 39.8800, -75.2105, 39.8840]
+    portals: [24, 25]
+    year: 1997
+    what: Fort Mifflin Road's bridge over the track was built
+    sources:
+      - {cite: "PennDOT NBI, BRKEY 52832", says: "Ft. Mifflin Road over Philly Airport, year built 1997"}
+    confidence: 2
+    status: verified
+
+  - id: mfl-44th-street-portal
+    name: The Market-Frankford Line's portal at 44th Street, where the subway rises to the El
+    line: Market-Frankford Line (SEPTA)
+    bbox: [-75.2105, 39.9580, -75.2085, 39.9592]
+    portals: [49]
+    year: 1955.85
+    what: the subway west of the Schuylkill and its portal at 44th Street opened
+    sources:
+      - {cite: "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa3700/pa3702/data/pa3702data.pdf", says: "HAER PA-507: the line emerged from below ground level at 44th Street"}
+      - {cite: "https://collaborativehistory.gse.upenn.edu/stories/putting-market-street-elevated-underground-0", says: "the subway opened for service in West Philadelphia in 1955"}
+    confidence: 2
+    status: verified
+
+  - id: nec-30th-street-station
+    name: The Pennsylvania Railroad's tracks under 30th Street Station and the street decks beside it
+    line: Northeast Corridor (Amtrak)
+    bbox: [-75.1840, 39.9505, -75.1800, 39.9590]
+    portals: [0, 5, 6, 9]
+    year: 1934
+    what: 30th Street Station, whose concourse stands over the platforms and tracks, was completed (ground broken 1927, opened 1933)
+    sources:
+      - {cite: "https://www.phila.gov/media/20190514132443/1-N-30th-St-interior-nomination.pdf", says: "broke ground in 1927 and was completed in 1934; the concourse is directly above the platforms and tracks"}
+      - {cite: "PennDOT NBI, BRKEY 39023 (Arch St over Amtrak, 1927), 39139 (30th St lower, 1931), 38958 (Market St over the expressway and Amtrak, 1932), 38380 (Chestnut St over Amtrak, 1934)", says: "the street decks over the tracks beside the station, years built 1927 to 1934"}
+    confidence: 2
+    status: verified
+
+  - id: boone-tunnel-chester-pike
+    name: The Boone Tunnel, under Chester Pike
+    line: Philadelphia Subdivision (CSX; the Baltimore and Ohio's line)
+    bbox: [-75.2685, 39.9125, -75.2645, 39.9150]
+    portals: [19]
+    year: 1885
+    what: the Baltimore and Ohio built the tunnel between 1883 and 1885
+    sources:
+      - {cite: "https://mpa.maryland.gov/Documents/hst/7-BooneTunnelInterpretiveSign.pdf", says: "hidden beneath Chester Pike; constructed by the Baltimore & Ohio between 1883 and 1885"}
+      - {cite: "PennDOT open data, Pennsylvania bridges (Delaware County), BRKEY 54378", says: "Chester Pike over CSX R.R., year built 1885"}
+    confidence: 2
+    status: verified
+
+  - id: morrisville-line-blue-route
+    name: The Mid-County Expressway (I-476) over the Morrisville Line at its Norristown exit
+    line: Morrisville Line (Norfolk Southern)
+    bbox: [-75.2910, 40.1055, -75.2875, 40.1075]
+    portals: [29]
+    year: 1990
+    what: the expressway's bridges over the line were built
+    sources:
+      - {cite: "PennDOT open data, Pennsylvania bridges (Montgomery County), BRKEY 27491 and 43898", says: "Mid-County Expwy over Norfolk Southern, Norristown exit 25, year built 1990"}
+    confidence: 2
+    status: verified
+
+  - id: zoo-junction-36th-street-tunnel
+    name: The 36th Street Tunnel at Zoo Junction, under the other lines
+    line: rail 1035 (SEPTA)
+    bbox: [-75.1965, 39.9672, -75.1932, 39.9692]
+    portals: [26, 27]
+    year: 1910
+    what: Wikipedia says the Pennsylvania Railroad built two duck-under tunnels at Zoo Junction in 1910, with no citation
+    sources:
+      - {cite: "https://en.wikipedia.org/wiki/Zoo_Junction", says: "In 1910, the PRR built two duck-under tunnels (uncited)"}
+    confidence: 0
+    status: needs_check
+    note: Christopher T. Baer's PRR Chronology (prrths.org, the 1910 file) may confirm it; not yet read.
+
+  - id: zoo-junction-new-york-pittsburgh-subway
+    name: The New York-Pittsburgh Subway at Zoo Junction, under the other lines
+    line: Northeast Corridor (Amtrak)
+    bbox: [-75.1990, 39.9725, -75.1965, 39.9745]
+    portals: [46]
+    year: 1910
+    what: Wikipedia names it the western of the two 1910 duck-unders, with no citation for the year
+    sources:
+      - {cite: "https://en.wikipedia.org/wiki/Zoo_Junction", says: "the western tunnel, called the New York-Pittsburgh Subway (1910 uncited)"}
+    confidence: 0
+    status: needs_check
+    note: as above; Baer's PRR Chronology, 1910.
+
+  - id: cynwyd-line-52nd-street
+    name: The Cynwyd Line's tunnel under the Main Line and Overbrook Yard tracks west of 52nd Street
+    line: Cynwyd Line (SEPTA)
+    bbox: [-75.2310, 39.9775, -75.2280, 39.9810]
+    portals: [39, 40, 41]
+    year: 1902
+    what: no source dates the tunnel; HAER PA-546 dates the 52nd Street complex's first construction to 1902
+    sources:
+      - {cite: "https://www.loc.gov/pictures/item/pa3756/", says: "HAER PA-546: 1902 initial construction of the 52nd Street complex (the flyover, not this tunnel)"}
+    confidence: 0
+    status: needs_check
+    note: Baer's PRR Chronology, 1902, may date it.

@@ -1,0 +1,1433 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "building, block 1",
+    "height_m": 26.5,
+    "start_year": 1927.0,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "Baldwin Park, Parkway Central Library",
+      "url": "https://baldwinparkphilly.org/parkway-central-library"
+     }
+    ],
+    "footprint_method": "City of Philadelphia building footprint, cut where the 2025 LiDAR's roofs step (tools/make_landmark_details.py)",
+    "material": "stone_light",
+    "material_source": "https://baldwinparkphilly.org/parkway-central-library",
+    "material_note": "the granite base and Indiana limestone facade",
+    "roof_material": "membrane_grey",
+    "roof_material_source": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer",
+    "roof_material_note": "2025 aerial photo: dark and light flat roofs and planted terraces, drawn in one grey",
+    "windows": {
+     "bay_m": 5.0,
+     "rows": 3,
+     "width_m": 1.8,
+     "height_m": 3.2,
+     "basis": "a rule for the building's age and height, not its own windows (# heuristic)"
+    },
+    "height_source": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+    "notes": "The height is the median of the survey's roof over this block."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.17158354083672,
+       39.959361290122686
+      ],
+      [
+       -75.1715820586702,
+       39.95936859827388
+      ],
+      [
+       -75.1716243398962,
+       39.95937367605709
+      ],
+      [
+       -75.1716227498028,
+       39.95938151428249
+      ],
+      [
+       -75.1716272767878,
+       39.95938205751899
+      ],
+      [
+       -75.1716137024528,
+       39.9594489906173
+      ],
+      [
+       -75.1716085087644,
+       39.95944836752381
+      ],
+      [
+       -75.171584706074,
+       39.95956573476239
+      ],
+      [
+       -75.1715217541843,
+       39.95987613926832
+      ],
+      [
+       -75.1715244495388,
+       39.95987613857681
+      ],
+      [
+       -75.1715125385902,
+       39.959934871079895
+      ],
+      [
+       -75.1715105652959,
+       39.95994459912839
+      ],
+      [
+       -75.1715038144025,
+       39.95994378876161
+      ],
+      [
+       -75.1715023882605,
+       39.9599508233621
+      ],
+      [
+       -75.17143603887439,
+       39.95994285496683
+      ],
+      [
+       -75.17155687372212,
+       39.95935808734659
+      ],
+      [
+       -75.17158354083672,
+       39.959361290122686
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "building, block 2",
+    "height_m": 26.8,
+    "start_year": 1927.0,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "Baldwin Park, Parkway Central Library",
+      "url": "https://baldwinparkphilly.org/parkway-central-library"
+     }
+    ],
+    "footprint_method": "City of Philadelphia building footprint, cut where the 2025 LiDAR's roofs step (tools/make_landmark_details.py)",
+    "material": "stone_light",
+    "material_source": "https://baldwinparkphilly.org/parkway-central-library",
+    "material_note": "the granite base and Indiana limestone facade",
+    "roof_material": "membrane_grey",
+    "roof_material_source": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer",
+    "roof_material_note": "2025 aerial photo: dark and light flat roofs and planted terraces, drawn in one grey",
+    "windows": {
+     "bay_m": 5.0,
+     "rows": 3,
+     "width_m": 1.8,
+     "height_m": 3.2,
+     "basis": "a rule for the building's age and height, not its own windows (# heuristic)"
+    },
+    "height_source": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+    "notes": "The height is the median of the survey's roof over this block."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.17155687372212,
+       39.95935808734659
+      ],
+      [
+       -75.17143603887439,
+       39.95994285496683
+      ],
+      [
+       -75.17130305581692,
+       39.95992688391321
+      ],
+      [
+       -75.17142389189988,
+       39.95934211585522
+      ],
+      [
+       -75.17155687372212,
+       39.95935808734659
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "building, block 3",
+    "height_m": 33.4,
+    "start_year": 1927.0,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "Baldwin Park, Parkway Central Library",
+      "url": "https://baldwinparkphilly.org/parkway-central-library"
+     }
+    ],
+    "footprint_method": "City of Philadelphia building footprint, cut where the 2025 LiDAR's roofs step (tools/make_landmark_details.py)",
+    "material": "stone_light",
+    "material_source": "https://baldwinparkphilly.org/parkway-central-library",
+    "material_note": "the granite base and Indiana limestone facade",
+    "roof_material": "membrane_grey",
+    "roof_material_source": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer",
+    "roof_material_note": "2025 aerial photo: dark and light flat roofs and planted terraces, drawn in one grey",
+    "windows": {
+     "bay_m": 5.0,
+     "rows": 3,
+     "width_m": 1.8,
+     "height_m": 3.2,
+     "basis": "a rule for the building's age and height, not its own windows (# heuristic)"
+    },
+    "height_source": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+    "notes": "The height is the median of the survey's roof over this block."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.17099650672064,
+       39.95948917703405
+      ],
+      [
+       -75.17138371249744,
+       39.95953655916498
+      ],
+      [
+       -75.17133224938532,
+       39.95978560696207
+      ],
+      [
+       -75.17094504222541,
+       39.9597382246578
+      ],
+      [
+       -75.17099650672064,
+       39.95948917703405
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "building, block 4",
+    "height_m": 29.4,
+    "start_year": 1927.0,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "Baldwin Park, Parkway Central Library",
+      "url": "https://baldwinparkphilly.org/parkway-central-library"
+     }
+    ],
+    "footprint_method": "City of Philadelphia building footprint, cut where the 2025 LiDAR's roofs step (tools/make_landmark_details.py)",
+    "material": "stone_light",
+    "material_source": "https://baldwinparkphilly.org/parkway-central-library",
+    "material_note": "the granite base and Indiana limestone facade",
+    "roof_material": "membrane_grey",
+    "roof_material_source": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer",
+    "roof_material_note": "2025 aerial photo: dark and light flat roofs and planted terraces, drawn in one grey",
+    "windows": {
+     "bay_m": 5.0,
+     "rows": 3,
+     "width_m": 1.8,
+     "height_m": 3.2,
+     "basis": "a rule for the building's age and height, not its own windows (# heuristic)"
+    },
+    "height_source": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+    "notes": "The height is the median of the survey's roof over this block."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.171129976921,
+       39.95976085517506
+      ],
+      [
+       -75.17133224938532,
+       39.95978560696207
+      ],
+      [
+       -75.17131754556972,
+       39.95985676347103
+      ],
+      [
+       -75.17111527289896,
+       39.95983201165812
+      ],
+      [
+       -75.171129976921,
+       39.95976085517506
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "building, block 5",
+    "height_m": 23.0,
+    "start_year": 1927.0,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "Baldwin Park, Parkway Central Library",
+      "url": "https://baldwinparkphilly.org/parkway-central-library"
+     }
+    ],
+    "footprint_method": "City of Philadelphia building footprint, cut where the 2025 LiDAR's roofs step (tools/make_landmark_details.py)",
+    "material": "stone_light",
+    "material_source": "https://baldwinparkphilly.org/parkway-central-library",
+    "material_note": "the granite base and Indiana limestone facade",
+    "roof_material": "membrane_grey",
+    "roof_material_source": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer",
+    "roof_material_note": "2025 aerial photo: dark and light flat roofs and planted terraces, drawn in one grey",
+    "windows": {
+     "bay_m": 5.0,
+     "rows": 3,
+     "width_m": 1.8,
+     "height_m": 3.2,
+     "basis": "a rule for the building's age and height, not its own windows (# heuristic)"
+    },
+    "height_source": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+    "notes": "The height is the median of the survey's roof over this block."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.17094504222541,
+       39.9597382246578
+      ],
+      [
+       -75.171129976921,
+       39.95976085517506
+      ],
+      [
+       -75.17111527289896,
+       39.95983201165812
+      ],
+      [
+       -75.17093033801463,
+       39.95980938111721
+      ],
+      [
+       -75.17094504222541,
+       39.9597382246578
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "building, block 6",
+    "height_m": 22.6,
+    "start_year": 1927.0,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "Baldwin Park, Parkway Central Library",
+      "url": "https://baldwinparkphilly.org/parkway-central-library"
+     }
+    ],
+    "footprint_method": "City of Philadelphia building footprint, cut where the 2025 LiDAR's roofs step (tools/make_landmark_details.py)",
+    "material": "stone_light",
+    "material_source": "https://baldwinparkphilly.org/parkway-central-library",
+    "material_note": "the granite base and Indiana limestone facade",
+    "roof_material": "membrane_grey",
+    "roof_material_source": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer",
+    "roof_material_note": "2025 aerial photo: dark and light flat roofs and planted terraces, drawn in one grey",
+    "windows": {
+     "bay_m": 5.0,
+     "rows": 3,
+     "width_m": 1.8,
+     "height_m": 3.2,
+     "basis": "a rule for the building's age and height, not its own windows (# heuristic)"
+    },
+    "height_source": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+    "notes": "The height is the median of the survey's roof over this block."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.1712376003781,
+       39.95990298652809
+      ],
+      [
+       -75.17091890436927,
+       39.959864710587105
+      ],
+      [
+       -75.17093033801463,
+       39.95980938111721
+      ],
+      [
+       -75.17131754556972,
+       39.95985676347103
+      ],
+      [
+       -75.17130305581692,
+       39.95992688391321
+      ],
+      [
+       -75.1712344255764,
+       39.9599186414673
+      ],
+      [
+       -75.1712372129004,
+       39.9599048969787
+      ],
+      [
+       -75.1712376003781,
+       39.95990298652809
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "building, block 7",
+    "height_m": 29.4,
+    "start_year": 1927.0,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "Baldwin Park, Parkway Central Library",
+      "url": "https://baldwinparkphilly.org/parkway-central-library"
+     }
+    ],
+    "footprint_method": "City of Philadelphia building footprint, cut where the 2025 LiDAR's roofs step (tools/make_landmark_details.py)",
+    "material": "stone_light",
+    "material_source": "https://baldwinparkphilly.org/parkway-central-library",
+    "material_note": "the granite base and Indiana limestone facade",
+    "roof_material": "membrane_grey",
+    "roof_material_source": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer",
+    "roof_material_note": "2025 aerial photo: dark and light flat roofs and planted terraces, drawn in one grey",
+    "windows": {
+     "bay_m": 5.0,
+     "rows": 3,
+     "width_m": 1.8,
+     "height_m": 3.2,
+     "basis": "a rule for the building's age and height, not its own windows (# heuristic)"
+    },
+    "height_source": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+    "notes": "The height is the median of the survey's roof over this block."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.17118879270123,
+       39.95947622922274
+      ],
+      [
+       -75.1713910643398,
+       39.95950098090625
+      ],
+      [
+       -75.17138371249744,
+       39.95953655916498
+      ],
+      [
+       -75.17118144075563,
+       39.95951180746853
+      ],
+      [
+       -75.17118879270123,
+       39.95947622922274
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "building, block 8",
+    "height_m": 22.1,
+    "start_year": 1927.0,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "Baldwin Park, Parkway Central Library",
+      "url": "https://baldwinparkphilly.org/parkway-central-library"
+     }
+    ],
+    "footprint_method": "City of Philadelphia building footprint, cut where the 2025 LiDAR's roofs step (tools/make_landmark_details.py)",
+    "material": "stone_light",
+    "material_source": "https://baldwinparkphilly.org/parkway-central-library",
+    "material_note": "the granite base and Indiana limestone facade",
+    "roof_material": "membrane_grey",
+    "roof_material_source": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer",
+    "roof_material_note": "2025 aerial photo: dark and light flat roofs and planted terraces, drawn in one grey",
+    "windows": {
+     "bay_m": 5.0,
+     "rows": 3,
+     "width_m": 1.8,
+     "height_m": 3.2,
+     "basis": "a rule for the building's age and height, not its own windows (# heuristic)"
+    },
+    "height_source": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+    "notes": "The height is the median of the survey's roof over this block."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.1710038587606,
+       39.959453598800096
+      ],
+      [
+       -75.17118879270123,
+       39.95947622922274
+      ],
+      [
+       -75.17118144075563,
+       39.95951180746853
+      ],
+      [
+       -75.17099650672064,
+       39.95948917703405
+      ],
+      [
+       -75.1710038587606,
+       39.959453598800096
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "building, block 9",
+    "height_m": 29.9,
+    "start_year": 1927.0,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "Baldwin Park, Parkway Central Library",
+      "url": "https://baldwinparkphilly.org/parkway-central-library"
+     }
+    ],
+    "footprint_method": "City of Philadelphia building footprint, cut where the 2025 LiDAR's roofs step (tools/make_landmark_details.py)",
+    "material": "stone_light",
+    "material_source": "https://baldwinparkphilly.org/parkway-central-library",
+    "material_note": "the granite base and Indiana limestone facade",
+    "roof_material": "membrane_grey",
+    "roof_material_source": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer",
+    "roof_material_note": "2025 aerial photo: dark and light flat roofs and planted terraces, drawn in one grey",
+    "windows": {
+     "bay_m": 5.0,
+     "rows": 3,
+     "width_m": 1.8,
+     "height_m": 3.2,
+     "basis": "a rule for the building's age and height, not its own windows (# heuristic)"
+    },
+    "height_source": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+    "notes": "The height is the median of the survey's roof over this block."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.1707973564191,
+       39.9596604501408
+      ],
+      [
+       -75.1708161054145,
+       39.959558825470594
+      ],
+      [
+       -75.17079302464204,
+       39.95955630385161
+      ],
+      [
+       -75.17081157280882,
+       39.95946654630155
+      ],
+      [
+       -75.17099650672064,
+       39.95948917703405
+      ],
+      [
+       -75.17093769012388,
+       39.95977380288776
+      ],
+      [
+       -75.17075275545709,
+       39.95975117206062
+      ],
+      [
+       -75.17077207384978,
+       39.959657687802164
+      ],
+      [
+       -75.1707973564191,
+       39.9596604501408
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "building, block 10",
+    "height_m": 28.2,
+    "start_year": 1927.0,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "Baldwin Park, Parkway Central Library",
+      "url": "https://baldwinparkphilly.org/parkway-central-library"
+     }
+    ],
+    "footprint_method": "City of Philadelphia building footprint, cut where the 2025 LiDAR's roofs step (tools/make_landmark_details.py)",
+    "material": "stone_light",
+    "material_source": "https://baldwinparkphilly.org/parkway-central-library",
+    "material_note": "the granite base and Indiana limestone facade",
+    "roof_material": "membrane_grey",
+    "roof_material_source": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer",
+    "roof_material_note": "2025 aerial photo: dark and light flat roofs and planted terraces, drawn in one grey",
+    "windows": {
+     "bay_m": 5.0,
+     "rows": 3,
+     "width_m": 1.8,
+     "height_m": 3.2,
+     "basis": "a rule for the building's age and height, not its own windows (# heuristic)"
+    },
+    "height_source": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+    "notes": "The height is the median of the survey's roof over this block."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.1706993467179,
+       39.9596329534546
+      ],
+      [
+       -75.1707077036011,
+       39.9596338666504
+      ],
+      [
+       -75.1707046668686,
+       39.95965032298011
+      ],
+      [
+       -75.17077207384978,
+       39.959657687802164
+      ],
+      [
+       -75.17075275545709,
+       39.95975117206062
+      ],
+      [
+       -75.17066028816988,
+       39.959739856535286
+      ],
+      [
+       -75.1707191058991,
+       39.95945523082352
+      ],
+      [
+       -75.17081157280882,
+       39.95946654630155
+      ],
+      [
+       -75.17079302464204,
+       39.95955630385161
+      ],
+      [
+       -75.17071506026261,
+       39.959547786056895
+      ],
+      [
+       -75.1706993467179,
+       39.9596329534546
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "building, block 11",
+    "height_m": 22.0,
+    "start_year": 1927.0,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "Baldwin Park, Parkway Central Library",
+      "url": "https://baldwinparkphilly.org/parkway-central-library"
+     }
+    ],
+    "footprint_method": "City of Philadelphia building footprint, cut where the 2025 LiDAR's roofs step (tools/make_landmark_details.py)",
+    "material": "stone_light",
+    "material_source": "https://baldwinparkphilly.org/parkway-central-library",
+    "material_note": "the granite base and Indiana limestone facade",
+    "roof_material": "membrane_grey",
+    "roof_material_source": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer",
+    "roof_material_note": "2025 aerial photo: dark and light flat roofs and planted terraces, drawn in one grey",
+    "windows": {
+     "bay_m": 5.0,
+     "rows": 3,
+     "width_m": 1.8,
+     "height_m": 3.2,
+     "basis": "a rule for the building's age and height, not its own windows (# heuristic)"
+    },
+    "height_source": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+    "notes": "The height is the median of the survey's roof over this block."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.1708779721974,
+       39.9598597944953
+      ],
+      [
+       -75.1706869562165,
+       39.9598368519295
+      ],
+      [
+       -75.1706836390511,
+       39.95983645388861
+      ],
+      [
+       -75.1706824617705,
+       39.95983946023479
+      ],
+      [
+       -75.1706786005183,
+       39.95984932242509
+      ],
+      [
+       -75.17063865833725,
+       39.95984452515903
+      ],
+      [
+       -75.17066028816988,
+       39.959739856535286
+      ],
+      [
+       -75.17093769012388,
+       39.95977380288776
+      ],
+      [
+       -75.17091890436927,
+       39.959864710587105
+      ],
+      [
+       -75.1708779721974,
+       39.9598597944953
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "building, block 12",
+    "height_m": 25.0,
+    "start_year": 1927.0,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "Baldwin Park, Parkway Central Library",
+      "url": "https://baldwinparkphilly.org/parkway-central-library"
+     }
+    ],
+    "footprint_method": "City of Philadelphia building footprint, cut where the 2025 LiDAR's roofs step (tools/make_landmark_details.py)",
+    "material": "stone_light",
+    "material_source": "https://baldwinparkphilly.org/parkway-central-library",
+    "material_note": "the granite base and Indiana limestone facade",
+    "roof_material": "membrane_grey",
+    "roof_material_source": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer",
+    "roof_material_note": "2025 aerial photo: dark and light flat roofs and planted terraces, drawn in one grey",
+    "windows": {
+     "bay_m": 5.0,
+     "rows": 3,
+     "width_m": 1.8,
+     "height_m": 3.2,
+     "basis": "a rule for the building's age and height, not its own windows (# heuristic)"
+    },
+    "height_source": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+    "notes": "The height is the median of the survey's roof over this block."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.17072645808061,
+       39.95941965260732
+      ],
+      [
+       -75.1710038587606,
+       39.959453598800096
+      ],
+      [
+       -75.17099650672064,
+       39.95948917703405
+      ],
+      [
+       -75.1707191058991,
+       39.95945523082352
+      ],
+      [
+       -75.17072645808061,
+       39.95941965260732
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "building, block 13",
+    "height_m": 22.8,
+    "start_year": 1927.0,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "Baldwin Park, Parkway Central Library",
+      "url": "https://baldwinparkphilly.org/parkway-central-library"
+     }
+    ],
+    "footprint_method": "City of Philadelphia building footprint, cut where the 2025 LiDAR's roofs step (tools/make_landmark_details.py)",
+    "material": "stone_light",
+    "material_source": "https://baldwinparkphilly.org/parkway-central-library",
+    "material_note": "the granite base and Indiana limestone facade",
+    "roof_material": "membrane_grey",
+    "roof_material_source": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer",
+    "roof_material_note": "2025 aerial photo: dark and light flat roofs and planted terraces, drawn in one grey",
+    "windows": {
+     "bay_m": 5.0,
+     "rows": 3,
+     "width_m": 1.8,
+     "height_m": 3.2,
+     "basis": "a rule for the building's age and height, not its own windows (# heuristic)"
+    },
+    "height_source": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+    "notes": "The height is the median of the survey's roof over this block."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.17074851457895,
+       39.9593129179556
+      ],
+      [
+       -75.17141311982073,
+       39.95939424612703
+      ],
+      [
+       -75.1713910643398,
+       39.95950098090625
+      ],
+      [
+       -75.17072645808061,
+       39.95941965260732
+      ],
+      [
+       -75.17074851457895,
+       39.9593129179556
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "building, block 14",
+    "height_m": 24.9,
+    "start_year": 1927.0,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "Baldwin Park, Parkway Central Library",
+      "url": "https://baldwinparkphilly.org/parkway-central-library"
+     }
+    ],
+    "footprint_method": "City of Philadelphia building footprint, cut where the 2025 LiDAR's roofs step (tools/make_landmark_details.py)",
+    "material": "stone_light",
+    "material_source": "https://baldwinparkphilly.org/parkway-central-library",
+    "material_note": "the granite base and Indiana limestone facade",
+    "roof_material": "membrane_grey",
+    "roof_material_source": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer",
+    "roof_material_note": "2025 aerial photo: dark and light flat roofs and planted terraces, drawn in one grey",
+    "windows": {
+     "bay_m": 5.0,
+     "rows": 3,
+     "width_m": 1.8,
+     "height_m": 3.2,
+     "basis": "a rule for the building's age and height, not its own windows (# heuristic)"
+    },
+    "height_source": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+    "notes": "The height is the median of the survey's roof over this block."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.1707996719634,
+       39.95927129918861
+      ],
+      [
+       -75.1707975960462,
+       39.9592815384978
+      ],
+      [
+       -75.1713529318107,
+       39.959348235830895
+      ],
+      [
+       -75.17135450619591,
+       39.9593404729406
+      ],
+      [
+       -75.171395409708,
+       39.95934538559168
+      ],
+      [
+       -75.17139673478991,
+       39.95933885418999
+      ],
+      [
+       -75.17142389189988,
+       39.95934211585522
+      ],
+      [
+       -75.17141311982073,
+       39.95939424612703
+      ],
+      [
+       -75.17074851457895,
+       39.9593129179556
+      ],
+      [
+       -75.1707581455977,
+       39.959266311927465
+      ],
+      [
+       -75.1707996719634,
+       39.95927129918861
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "building, block 15",
+    "height_m": 26.8,
+    "start_year": 1927.0,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "Baldwin Park, Parkway Central Library",
+      "url": "https://baldwinparkphilly.org/parkway-central-library"
+     }
+    ],
+    "footprint_method": "City of Philadelphia building footprint, cut where the 2025 LiDAR's roofs step (tools/make_landmark_details.py)",
+    "material": "stone_light",
+    "material_source": "https://baldwinparkphilly.org/parkway-central-library",
+    "material_note": "the granite base and Indiana limestone facade",
+    "roof_material": "membrane_grey",
+    "roof_material_source": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer",
+    "roof_material_note": "2025 aerial photo: dark and light flat roofs and planted terraces, drawn in one grey",
+    "windows": {
+     "bay_m": 5.0,
+     "rows": 3,
+     "width_m": 1.8,
+     "height_m": 3.2,
+     "basis": "a rule for the building's age and height, not its own windows (# heuristic)"
+    },
+    "height_source": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+    "notes": "The height is the median of the survey's roof over this block."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.17050567566899,
+       39.959828553135914
+      ],
+      [
+       -75.17062637868739,
+       39.95924446218749
+      ],
+      [
+       -75.1707589693519,
+       39.959260387381796
+      ],
+      [
+       -75.1707577766493,
+       39.95926626761721
+      ],
+      [
+       -75.1707581455977,
+       39.959266311927465
+      ],
+      [
+       -75.17063865833725,
+       39.95984452515903
+      ],
+      [
+       -75.17050567566899,
+       39.959828553135914
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "building, block 16",
+    "height_m": 25.0,
+    "start_year": 1927.0,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "Baldwin Park, Parkway Central Library",
+      "url": "https://baldwinparkphilly.org/parkway-central-library"
+     }
+    ],
+    "footprint_method": "City of Philadelphia building footprint, cut where the 2025 LiDAR's roofs step (tools/make_landmark_details.py)",
+    "material": "stone_light",
+    "material_source": "https://baldwinparkphilly.org/parkway-central-library",
+    "material_note": "the granite base and Indiana limestone facade",
+    "roof_material": "membrane_grey",
+    "roof_material_source": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer",
+    "roof_material_note": "2025 aerial photo: dark and light flat roofs and planted terraces, drawn in one grey",
+    "windows": {
+     "bay_m": 5.0,
+     "rows": 3,
+     "width_m": 1.8,
+     "height_m": 3.2,
+     "basis": "a rule for the building's age and height, not its own windows (# heuristic)"
+    },
+    "height_source": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+    "notes": "The height is the median of the survey's roof over this block."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.1704513325659,
+       39.959822026153894
+      ],
+      [
+       -75.1704536057045,
+       39.959810819089284
+      ],
+      [
+       -75.1704242583887,
+       39.9598072940117
+      ],
+      [
+       -75.1704260848897,
+       39.9597982906975
+      ],
+      [
+       -75.1704207618091,
+       39.9597976520271
+      ],
+      [
+       -75.1704223147981,
+       39.95978999318372
+      ],
+      [
+       -75.1704957958811,
+       39.95942770402989
+      ],
+      [
+       -75.1705013549785,
+       39.9594002922201
+      ],
+      [
+       -75.1705314227194,
+       39.9592520468062
+      ],
+      [
+       -75.1705390779902,
+       39.95925296586509
+      ],
+      [
+       -75.1705403557291,
+       39.959246665868605
+      ],
+      [
+       -75.1705701853513,
+       39.959250248618496
+      ],
+      [
+       -75.170572667352,
+       39.95923801098281
+      ],
+      [
+       -75.17062637868739,
+       39.95924446218749
+      ],
+      [
+       -75.17050567566899,
+       39.959828553135914
+      ],
+      [
+       -75.1704513325659,
+       39.959822026153894
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "west wing roof",
+    "height_m": 28.5,
+    "start_year": 1927.0,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "Baldwin Park, Parkway Central Library",
+      "url": "https://baldwinparkphilly.org/parkway-central-library"
+     }
+    ],
+    "form": "gable",
+    "eave_m": 26.9,
+    "material": "stone_light",
+    "material_source": "https://baldwinparkphilly.org/parkway-central-library",
+    "material_note": "the granite base and Indiana limestone facade",
+    "roof_material": "copper_green",
+    "roof_material_source": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer",
+    "roof_material_note": "2025 aerial photo: two long roofs with standing seams in the green of weathered copper",
+    "height_source": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+    "footprint_method": "rectangle or ring read from the 2025 LiDAR roof grid (tools/make_landmark_details.py)",
+    "notes": ""
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.17130975,
+       39.95990597
+      ],
+      [
+       -75.17143805,
+       39.95992167
+      ],
+      [
+       -75.17155108,
+       39.95937465
+      ],
+      [
+       -75.17142278,
+       39.95935895
+      ],
+      [
+       -75.17130975,
+       39.95990597
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "east wing roof",
+    "height_m": 28.5,
+    "start_year": 1927.0,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "Baldwin Park, Parkway Central Library",
+      "url": "https://baldwinparkphilly.org/parkway-central-library"
+     }
+    ],
+    "form": "gable",
+    "eave_m": 26.9,
+    "material": "stone_light",
+    "material_source": "https://baldwinparkphilly.org/parkway-central-library",
+    "material_note": "the granite base and Indiana limestone facade",
+    "roof_material": "copper_green",
+    "roof_material_source": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer",
+    "roof_material_note": "2025 aerial photo: two long roofs with standing seams in the green of weathered copper",
+    "height_source": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+    "footprint_method": "rectangle or ring read from the 2025 LiDAR roof grid (tools/make_landmark_details.py)",
+    "notes": ""
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.17051222,
+       39.95980837
+      ],
+      [
+       -75.17064051,
+       39.95982407
+      ],
+      [
+       -75.17075356,
+       39.95927706
+      ],
+      [
+       -75.17062526,
+       39.95926136
+      ],
+      [
+       -75.17051222,
+       39.95980837
+      ]
+     ]
+    ]
+   }
+  }
+ ]
+}

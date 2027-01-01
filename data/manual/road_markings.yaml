@@ -1,0 +1,258 @@
+# Road markings with a sourced date (pipeline/markings.py; docs/road_markings.md section 4).
+# A corridor runs along `street` (the City centreline's `stname`, upper case) between the nodes where it meets the
+# `from` and `to` streets (any of N, S, E, W; a node within 20 m of the cross street). `kind`:
+#   bus_red: the bus lanes OSM records on the corridor (`bus:lanes`) are painted red from `start`;
+#   bike:    the corridor's bike lanes (City Bike Network) start in `start` rather than at their record's paving year.
+corridors:
+  - id: chestnut-red-bus
+    kind: bus_red
+    street: CHESTNUT ST
+    from: BROAD ST
+    to: 2ND ST
+    start: 2022
+    status: verified
+    sources:
+      - "City of Philadelphia, press release, 23 June 2022: 'the Chestnut Street bus-only lanes between Broad Street and 2nd Streets'. https://phila.gov/2022-06-24-red-bus-only-lane-on-chestnut-street-first-of-many-in-philadelphia"
+  - id: market-west-red-bus
+    kind: bus_red
+    street: MARKET ST
+    from: 20TH ST
+    to: 15TH ST
+    start: 2023
+    status: verified
+    sources:
+      - "City of Philadelphia, press release, 16 August 2023: 'the newly painted red bus-only lane on Market Street between 20th Streets and 15th Streets'. https://www.phila.gov/2023-08-16-market-bus-lane-ribbon-cutting/"
+  - id: market-east-red-bus
+    kind: bus_red
+    street: MARKET ST
+    from: JUNIPER ST
+    to: 6TH ST
+    start: 2023
+    status: verified
+    sources:
+      - "City of Philadelphia, press release, 16 August 2023: 'This year, PennDOT painted a red bus-only lane on East Market Street between Juniper Street and 6th Street.' https://www.phila.gov/2023-08-16-market-bus-lane-ribbon-cutting/"
+  - id: pine-bike
+    kind: bike
+    street: PINE ST
+    from: 22ND ST
+    to: FRONT ST
+    start: 2009
+    status: verified
+    sources:
+      - "WHYY/PlanPhilly, 'Nutter opens bike lanes', 23 September 2009: 'eastbound on Pine Street for two miles from 22nd Street to Front Street'. https://whyy.org/articles/nutter-open-bike-lanes/"
+  - id: spruce-bike
+    kind: bike
+    street: SPRUCE ST
+    from: 2ND ST
+    to: 22ND ST
+    start: 2009
+    status: verified
+    sources:
+      - "WHYY/PlanPhilly, 'Nutter opens bike lanes', 23 September 2009: 'westbound on Spruce Street for two miles from 2nd Street to 22nd Street'. https://whyy.org/articles/nutter-open-bike-lanes/"
+
+# Bike lanes on the wrong side in the City's Bike Network, or with no side: `side` is the side of the City's drawn
+# centreline (left, right, or both) that has the lane, for the segments in `segs` (streets.bike_corrections). `cars`:
+# the direction cars run (TF against the line, FT with it) where the centreline still has the street two-way.
+bike_sides:
+  - id: 6th-west
+    side: left
+    segs: [441160, 441403]
+    note: "The record says Left, the southbound cars' left; the lane is on the west side, as the record has it on the street's other blocks."
+    status: verified
+    sources:
+      - "City of Philadelphia 2025 aerial photography (PASDA, 0.5 m export; docs/sources.md): the lane is on this side. Looked at, not copied."
+      - "OpenStreetMap, `cycleway` tags of the ways along these segments (PA extract, 30 September 2026). https://www.openstreetmap.org/copyright"
+  - id: spring-garden-423228
+    side: right
+    segs: [423228]
+    note: "The record says Right, against the photo."
+    status: verified
+    sources:
+      - "City of Philadelphia 2025 aerial photography (PASDA, 0.5 m export; docs/sources.md): the lane is on this side. Looked at, not copied."
+      - "OpenStreetMap, `cycleway` tags of the ways along these segments (PA extract, 30 September 2026). https://www.openstreetmap.org/copyright"
+  - id: spring-garden-bridge-422375
+    side: both
+    segs: [422375]
+    note: "The record has one side; there is a lane on each."
+    status: verified
+    sources:
+      - "City of Philadelphia 2025 aerial photography (PASDA, 0.5 m export; docs/sources.md): there is a lane on each side. Looked at, not copied."
+      - "OpenStreetMap, `cycleway` tags of the ways along these segments (PA extract, 30 September 2026). https://www.openstreetmap.org/copyright"
+  - id: lansdowne
+    side: both
+    segs: [422181]
+    note: "The record has one side; there is a lane on each."
+    status: verified
+    sources:
+      - "City of Philadelphia 2025 aerial photography (PASDA, 0.5 m export; docs/sources.md): there is a lane on each side. Looked at, not copied."
+      - "OpenStreetMap, `cycleway` tags of the ways along these segments (PA extract, 30 September 2026). https://www.openstreetmap.org/copyright"
+  - id: delaware-west
+    side: left
+    segs: [440236, 441518]
+    note: "The line runs along the southbound carriageway of a divided street; the record's Right is the median side."
+    status: verified
+    sources:
+      - "City of Philadelphia 2025 aerial photography (PASDA, 0.5 m export; docs/sources.md): the lane is on this side. Looked at, not copied."
+      - "OpenStreetMap, `cycleway` tags of the ways along these segments (PA extract, 30 September 2026). https://www.openstreetmap.org/copyright"
+  - id: jfk-south
+    side: left
+    segs: [421347, 440370]
+    note: "The record says Both on a one-way street; the separated lane it continues is on the left. The photo is not clear here."
+    status: needs_check
+    sources:
+      - "OpenStreetMap, `cycleway` tags of the ways along these segments (PA extract, 30 September 2026). https://www.openstreetmap.org/copyright"
+  - id: 47th-west
+    side: right
+    segs: [320038, 320039, 320040, 320131, 320133, 320134, 320135, 320136, 320285, 320286, 320287, 420989, 420998, 422581, 422582, 422981]
+    cars: TF
+    note: "The record says Left, against the cars' direction; the line is drawn south."
+    status: verified
+    sources:
+      - "City of Philadelphia, press release, 8 August 2025: 'One-way northbound lane for people driving' and 'Parking-separated southbound bike lane on the west side of the street', Chestnut Street to Kingsessing Avenue. https://www.phila.gov/2025-08-08-implementation-47th-street/"
+      - "OpenStreetMap, `cycleway` tags of the ways along these segments (PA extract, 30 September 2026). https://www.openstreetmap.org/copyright"
+  - id: 48th-east
+    side: left
+    segs: [320034, 320035, 320036, 320164, 320165, 320166, 320206, 320207, 320208, 320209, 320230, 320231, 320232, 320234, 420984, 420995, 422562, 422564, 422980]
+    note: "The record says Right, the northbound cars' right; the line is drawn south."
+    status: verified
+    sources:
+      - "City of Philadelphia, press release, 8 August 2025: 47th Street's lane is 'the southbound companion to the northbound bike lane on 48th Street'. https://www.phila.gov/2025-08-08-implementation-47th-street/"
+      - "City of Philadelphia 2025 aerial photography (PASDA, 0.5 m export; docs/sources.md): the lane is on this side. Looked at, not copied."
+      - "OpenStreetMap, `cycleway` tags of the ways along these segments (PA extract, 30 September 2026). https://www.openstreetmap.org/copyright"
+  - id: 44th-right
+    side: right
+    segs: [320058, 320059, 320060, 420971, 421003, 421008, 422588, 422589, 422989, 422991, 423020, 423022]
+    note: 'The record gives no side (N/A). One source, and not visible in the photos.'
+    status: needs_check
+    sources:
+      - "OpenStreetMap, `cycleway` tags of the ways along these segments (PA extract, 30 September 2026). https://www.openstreetmap.org/copyright"
+  - id: midvale-uphill
+    side: left
+    segs: [621110, 621129, 621778, 621845, 621873]
+    status: verified
+    sources:
+      - "City of Philadelphia 2025 aerial photography (PASDA, 0.5 m export; docs/sources.md): the lane is on this side. Looked at, not copied."
+      - "OpenStreetMap, `cycleway` tags of the ways along these segments (PA extract, 30 September 2026). https://www.openstreetmap.org/copyright"
+  - id: ryan-track
+    side: left
+    segs: [761400, 860128, 861192, 861194, 861199, 861200]
+    status: verified
+    sources:
+      - "City of Philadelphia 2025 aerial photography (PASDA, 0.5 m export; docs/sources.md): the lane is on this side. Looked at, not copied."
+      - "OpenStreetMap, `cycleway` tags of the ways along these segments (PA extract, 30 September 2026). https://www.openstreetmap.org/copyright"
+  - id: 74th-track
+    side: left
+    segs: [200349]
+    status: verified
+    sources:
+      - "City of Philadelphia 2025 aerial photography (PASDA, 0.5 m export; docs/sources.md): the lane is on this side. Looked at, not copied."
+      - "OpenStreetMap, `cycleway` tags of the ways along these segments (PA extract, 30 September 2026). https://www.openstreetmap.org/copyright"
+  - id: passyunk-bridge-track
+    side: left
+    segs: [220263, 221156]
+    note: 'Buffers show on both sides of one of the two; the wide one is on this side.'
+    status: verified
+    sources:
+      - "City of Philadelphia 2025 aerial photography (PASDA, 0.5 m export; docs/sources.md): the lane is on this side. Looked at, not copied."
+  - id: belmont-track
+    side: left
+    segs: [500330]
+    status: verified
+    sources:
+      - "City of Philadelphia 2025 aerial photography (PASDA, 0.5 m export; docs/sources.md): the lane is on this side. Looked at, not copied."
+      - "OpenStreetMap, `cycleway` tags of the ways along these segments (PA extract, 30 September 2026). https://www.openstreetmap.org/copyright"
+  - id: lindbergh-track
+    side: left
+    segs: [323628, 323629]
+    note: 'The photos show buffers at both curbs, so this rests on one source.'
+    status: needs_check
+    sources:
+      - "OpenStreetMap, `cycleway` tags of the ways along these segments (PA extract, 30 September 2026). https://www.openstreetmap.org/copyright"
+  - id: front-east
+    side: left
+    segs: [340257, 340258, 342310]
+    status: verified
+    sources:
+      - "City of Philadelphia 2025 aerial photography (PASDA, 0.5 m export; docs/sources.md): the lane is on this side. Looked at, not copied."
+      - "OpenStreetMap, `cycleway` tags of the ways along these segments (PA extract, 30 September 2026). https://www.openstreetmap.org/copyright"
+  - id: roberts-curb
+    side: left
+    segs: [620801, 621448]
+    note: "The record's side is the median's. Not visible in the photos."
+    status: needs_check
+    sources:
+      - "OpenStreetMap, `cycleway` tags of the ways along these segments (PA extract, 30 September 2026). https://www.openstreetmap.org/copyright"
+  - id: 20th-both
+    side: both
+    segs: [220330, 220496, 221168, 221169]
+    note: 'The record has one side.'
+    status: verified
+    sources:
+      - "City of Philadelphia 2025 aerial photography (PASDA, 0.5 m export; docs/sources.md): the lane is on this side. Looked at, not copied."
+      - "OpenStreetMap, `cycleway` tags of the ways along these segments (PA extract, 30 September 2026). https://www.openstreetmap.org/copyright"
+  - id: 57th-both
+    side: both
+    segs: [400244, 401333]
+    note: 'The record has one side.'
+    status: verified
+    sources:
+      - "City of Philadelphia 2025 aerial photography (PASDA, 0.5 m export; docs/sources.md): the lane is on this side. Looked at, not copied."
+
+# Raised lanes and shared-use sidepaths of the Bike Network that no drawn path covers (`pipeline park-paths` draws the
+# rest from OpenStreetMap). `side` of the drawn centreline; `offset_m`, the path's middle from it, measured on the
+# source; never closer to the curb than config raised_buffer_m.
+bike_paths:
+  - id: woodland-raised
+    side: right
+    segs: [320098, 322725]
+    offset_m: 7.4
+    two_way: true
+    status: verified
+    sources:
+      - "City of Philadelphia 2025 aerial photography (PASDA, 0.5 m export; docs/sources.md): the lane is on this side. Looked at, not copied."
+  - id: hartranft-sidepath
+    side: left
+    segs: [220033, 220038, 220039, 220040, 220041, 220572]
+    offset_m: 10.0
+    two_way: true
+    status: verified
+    sources:
+      - "City of Philadelphia 2025 aerial photography (PASDA, 0.5 m export; docs/sources.md): the lane is on this side. Looked at, not copied."
+  - id: aramingo-sidepath-south-line
+    side: right
+    segs: [661221, 661236]
+    offset_m: 11.0
+    two_way: true
+    status: verified
+    sources:
+      - "OpenStreetMap, `cycleway` tags of the ways along these segments (PA extract, 30 September 2026). https://www.openstreetmap.org/copyright"
+  - id: aramingo-sidepath-north-line
+    side: left
+    segs: [661237]
+    offset_m: 12.9
+    two_way: true
+    status: verified
+    sources:
+      - "OpenStreetMap, `cycleway` tags of the ways along these segments (PA extract, 30 September 2026). https://www.openstreetmap.org/copyright"
+  - id: princeton-sidepath
+    side: right
+    segs: [761917]
+    offset_m: 7.7
+    two_way: true
+    status: verified
+    sources:
+      - "OpenStreetMap, `cycleway` tags of the ways along these segments (PA extract, 30 September 2026). https://www.openstreetmap.org/copyright"
+  - id: adams-sidepath
+    side: right
+    segs: [660833]
+    offset_m: 9.3
+    two_way: true
+    status: verified
+    sources:
+      - "OpenStreetMap, `cycleway` tags of the ways along these segments (PA extract, 30 September 2026). https://www.openstreetmap.org/copyright"
+
+# How far apart the yellow diagonals stand in the strip between a yellow line and the median, on blocks where they fill
+# it end to end, read by eye. Elsewhere they are drawn in groups (pipeline/markings.py `edge_strip`).
+striped_edges:
+  - {seg_id: 440329, street: SPRING GARDEN ST, every_m: 5.1, source: "City of Philadelphia 2025 aerial photo (docs/sources.md)"}
+  - {seg_id: 442243, street: SPRING GARDEN ST, every_m: 5.8, source: "City of Philadelphia 2025 aerial photo (docs/sources.md)"}

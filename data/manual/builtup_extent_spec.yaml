@@ -1,0 +1,494 @@
+# Historic built-up extent of Philadelphia, by epoch. Resolved to polygons by `uv run pipeline extent`.
+#
+# STATUS: every polygon here is a DRAFT, sketched from documented street lines and general histories
+# (Encyclopedia of Greater Philadelphia; Weigley, Philadelphia: A 300-Year History; period maps by name).
+# When a polygon has been checked against a map, set status: traced and name the map in source.
+#
+# Vertex syntax:
+#   "MARKET ST & 4TH ST"   an intersection in the city street centerline file (directional prefix ignored)
+#   [-75.1445, 39.9340]    a lon/lat pair, for river edges and places without a convenient intersection
+# Polygons are closed automatically. Later epochs are unioned with earlier ones by the pipeline, so each
+# epoch only needs to describe what was added (overlaps are harmless).
+
+epochs:
+
+  - year: 1700
+    status: draft
+    source: "Street-line descriptions: settlement hugged the Delaware between Vine and South, mostly east of 3rd/4th St; Swedish settlement at Wicaco (Gloria Dei, 1700)."
+    polygons:
+      - name: old-city-1700
+        vertices:
+          - "FRONT ST & VINE ST"
+          - "2ND ST & VINE ST"
+          - "3RD ST & ARCH ST"
+          - "4TH ST & MARKET ST"
+          - "4TH ST & WALNUT ST"
+          - "3RD ST & SPRUCE ST"
+          - "2ND ST & PINE ST"
+          - "FRONT ST & SOUTH ST"
+          - [-75.1415, 39.9415]
+          - [-75.1400, 39.9575]
+      - name: wicaco
+        vertices:
+          - [-75.1460, 39.9355]
+          - [-75.1430, 39.9355]
+          - [-75.1430, 39.9325]
+          - [-75.1460, 39.9325]
+
+  - year: 1750
+    status: draft
+    source: "Built edge near 7th St along High (Market) St, 4th to 5th elsewhere; Northern Liberties to about Callowhill; Southwark along the river to about Christian St."
+    polygons:
+      - name: core-1750
+        vertices:
+          - "FRONT ST & CALLOWHILL ST"
+          - "4TH ST & CALLOWHILL ST"
+          - "5TH ST & VINE ST"
+          - "7TH ST & RACE ST"
+          - "8TH ST & MARKET ST"
+          - "7TH ST & WALNUT ST"
+          - "5TH ST & SPRUCE ST"
+          - "4TH ST & LOMBARD ST"
+          - "4TH ST & SOUTH ST"
+          - "2ND ST & CHRISTIAN ST"
+          - [-75.1435, 39.9375]
+          - [-75.1395, 39.9600]
+
+  - year: 1776
+    status: draft
+    source: "Built edge near 8th to 10th St in the center, 6th to 7th at the edges; Northern Liberties toward Poplar St; Southwark to about Washington Ave; a nucleus at Kensington (Shackamaxon)."
+    polygons:
+      - name: core-1776
+        vertices:
+          - "FRONT ST & POPLAR ST"
+          - "3RD ST & POPLAR ST"
+          - "4TH ST & CALLOWHILL ST"
+          - "6TH ST & VINE ST"
+          - "9TH ST & RACE ST"
+          - "10TH ST & MARKET ST"
+          - "9TH ST & WALNUT ST"
+          - "8TH ST & SPRUCE ST"
+          - "6TH ST & LOMBARD ST"
+          - "5TH ST & SOUTH ST"
+          - "4TH ST & CHRISTIAN ST"
+          - "2ND ST & WASHINGTON AVE"
+          - [-75.1455, 39.9335]
+          - [-75.1380, 39.9660]
+      - name: kensington-nucleus
+        vertices:
+          - [-75.1335, 39.9670]
+          - [-75.1270, 39.9670]
+          - [-75.1270, 39.9710]
+          - [-75.1335, 39.9710]
+
+  - year: 1800
+    status: draft
+    source: "Built edge near 11th to 12th St along Market, 9th to 10th elsewhere; Northern Liberties and Southwark spreading west to about 5th/6th; villages at Germantown and Frankford."
+    polygons:
+      - name: core-1800
+        vertices:
+          - "FRONT ST & POPLAR ST"
+          - "5TH ST & POPLAR ST"
+          - "6TH ST & CALLOWHILL ST"
+          - "8TH ST & VINE ST"
+          - "11TH ST & RACE ST"
+          - "12TH ST & MARKET ST"
+          - "11TH ST & WALNUT ST"
+          - "10TH ST & SPRUCE ST"
+          - "8TH ST & LOMBARD ST"
+          - "7TH ST & SOUTH ST"
+          - "6TH ST & CHRISTIAN ST"
+          - "4TH ST & WASHINGTON AVE"
+          - [-75.1455, 39.9335]
+          - [-75.1380, 39.9660]
+      - name: kensington-1800
+        vertices:
+          - [-75.1360, 39.9660]
+          - [-75.1240, 39.9660]
+          - [-75.1240, 39.9750]
+          - [-75.1360, 39.9750]
+      - name: germantown-1800
+        vertices:
+          - [-75.1800, 40.0280]
+          - [-75.1700, 40.0280]
+          - [-75.1660, 40.0400]
+          - [-75.1760, 40.0400]
+      - name: frankford-1800
+        vertices:
+          - [-75.0860, 40.0160]
+          - [-75.0800, 40.0160]
+          - [-75.0800, 40.0220]
+          - [-75.0860, 40.0220]
+
+  - year: 1830
+    status: draft
+    source: "Center reaches Broad St along Market and the Spring Garden district; Northern Liberties to Girard Ave; Southwark and Moyamensing to about Wharton St; Hamiltonville across the Schuylkill; Manayunk mills."
+    polygons:
+      - name: core-1830
+        vertices:
+          - "FRONT ST & GIRARD AVE"
+          - "6TH ST & GIRARD AVE"
+          - "8TH ST & POPLAR ST"
+          - "10TH ST & SPRING GARDEN ST"
+          - "13TH ST & SPRING GARDEN ST"
+          - "BROAD ST & VINE ST"
+          - "15TH ST & MARKET ST"
+          - "BROAD ST & WALNUT ST"
+          - "13TH ST & SPRUCE ST"
+          - "12TH ST & LOMBARD ST"
+          - "11TH ST & SOUTH ST"
+          - "10TH ST & CHRISTIAN ST"
+          - "8TH ST & WASHINGTON AVE"
+          - "5TH ST & WHARTON ST"
+          - [-75.1480, 39.9290]
+          - [-75.1340, 39.9700]
+      - name: kensington-1830
+        vertices:
+          - [-75.1380, 39.9660]
+          - [-75.1180, 39.9660]
+          - [-75.1180, 39.9800]
+          - [-75.1380, 39.9800]
+      - name: hamiltonville-1830
+        vertices:
+          - [-75.1950, 39.9500]
+          - [-75.1850, 39.9500]
+          - [-75.1850, 39.9600]
+          - [-75.1950, 39.9600]
+      - name: manayunk-1830
+        vertices:
+          - [-75.2300, 40.0200]
+          - [-75.2200, 40.0200]
+          - [-75.2200, 40.0290]
+          - [-75.2300, 40.0290]
+      - name: germantown-1830
+        vertices:
+          - [-75.1820, 40.0260]
+          - [-75.1700, 40.0260]
+          - [-75.1620, 40.0450]
+          - [-75.1760, 40.0450]
+      - name: frankford-1830
+        vertices:
+          - [-75.0880, 40.0140]
+          - [-75.0780, 40.0140]
+          - [-75.0780, 40.0240]
+          - [-75.0880, 40.0240]
+
+  - year: 1850
+    status: draft
+    source: "On the eve of Consolidation the old city is built to about 18th to 20th St (Rittenhouse area filling in the 1850s); Spring Garden to the Schuylkill; Kensington and Richmond; Moyamensing to about Mifflin; West Philadelphia along Market and Chestnut to about 40th."
+    polygons:
+      - name: core-1850
+        vertices:
+          - "FRONT ST & CECIL B MOORE AVE"
+          - "BROAD ST & CECIL B MOORE AVE"
+          - "BROAD ST & POPLAR ST"
+          - "20TH ST & SPRING GARDEN ST"
+          - "21ST ST & RACE ST"
+          - "20TH ST & MARKET ST"
+          - "19TH ST & WALNUT ST"
+          - "18TH ST & SPRUCE ST"
+          - "17TH ST & SOUTH ST"
+          - "15TH ST & CHRISTIAN ST"
+          - "BROAD ST & WASHINGTON AVE"
+          - "10TH ST & WHARTON ST"
+          - "5TH ST & MIFFLIN ST"
+          - [-75.1500, 39.9240]
+          - [-75.1300, 39.9780]
+      - name: kensington-richmond-1850
+        vertices:
+          - [-75.1400, 39.9660]
+          - [-75.1100, 39.9660]
+          - [-75.1100, 39.9850]
+          - [-75.1400, 39.9850]
+      - name: west-philadelphia-1850
+        vertices:
+          - [-75.2050, 39.9480]
+          - [-75.1850, 39.9480]
+          - [-75.1850, 39.9620]
+          - [-75.2050, 39.9620]
+      - name: germantown-1850
+        vertices:
+          - [-75.1850, 40.0240]
+          - [-75.1700, 40.0240]
+          - [-75.1580, 40.0520]
+          - [-75.1740, 40.0520]
+      - name: frankford-1850
+        vertices:
+          - [-75.0900, 40.0120]
+          - [-75.0760, 40.0120]
+          - [-75.0760, 40.0260]
+          - [-75.0900, 40.0260]
+      - name: manayunk-1850
+        vertices:
+          - [-75.2320, 40.0190]
+          - [-75.2180, 40.0190]
+          - [-75.2180, 40.0300]
+          - [-75.2320, 40.0300]
+      - name: holmesburg-1850
+        vertices:
+          - [-75.0340, 40.0380]
+          - [-75.0280, 40.0380]
+          - [-75.0280, 40.0430]
+          - [-75.0340, 40.0430]
+
+  - year: 1875
+    status: draft
+    source: "Hopkins 1875 atlas (by description): river to river below Vine; North Philadelphia to about Susquehanna west of Broad and Lehigh near the river; South Philadelphia to about Mifflin; West Philadelphia to about 45th between Powelton and Woodland."
+    polygons:
+      - name: core-1875
+        vertices:
+          - "FRONT ST & LEHIGH AVE"
+          - "6TH ST & LEHIGH AVE"
+          - "BROAD ST & SUSQUEHANNA AVE"
+          - "17TH ST & MONTGOMERY AVE"
+          - "22ND ST & POPLAR ST"
+          - "25TH ST & POPLAR ST"
+          - "24TH ST & SPRING GARDEN ST"
+          - "23RD ST & MARKET ST"
+          - "23RD ST & SOUTH ST"
+          - "22ND ST & WASHINGTON AVE"
+          - "20TH ST & WHARTON ST"
+          - "BROAD ST & MIFFLIN ST"
+          - "4TH ST & MIFFLIN ST"
+          - [-75.1500, 39.9210]
+          - [-75.1200, 39.9940]
+      - name: west-philadelphia-1875
+        vertices:
+          - [-75.2130, 39.9430]
+          - [-75.1830, 39.9430]
+          - [-75.1830, 39.9680]
+          - [-75.2130, 39.9680]
+      - name: richmond-1875
+        vertices:
+          - [-75.1200, 39.9700]
+          - [-75.0950, 39.9700]
+          - [-75.0950, 39.9950]
+          - [-75.1200, 39.9950]
+      - name: germantown-1875
+        vertices:
+          - [-75.1900, 40.0200]
+          - [-75.1650, 40.0200]
+          - [-75.1540, 40.0600]
+          - [-75.1750, 40.0600]
+      - name: nicetown-1875
+        vertices:
+          - [-75.1650, 40.0080]
+          - [-75.1520, 40.0080]
+          - [-75.1520, 40.0180]
+          - [-75.1650, 40.0180]
+      - name: frankford-1875
+        vertices:
+          - [-75.0930, 40.0100]
+          - [-75.0720, 40.0100]
+          - [-75.0720, 40.0280]
+          - [-75.0930, 40.0280]
+      - name: manayunk-roxborough-1875
+        vertices:
+          - [-75.2350, 40.0170]
+          - [-75.2150, 40.0170]
+          - [-75.2150, 40.0330]
+          - [-75.2350, 40.0330]
+      - name: tacony-1875
+        vertices:
+          - [-75.0450, 40.0250]
+          - [-75.0350, 40.0250]
+          - [-75.0350, 40.0330]
+          - [-75.0450, 40.0330]
+      - name: bridesburg-1875
+        vertices:
+          - [-75.0800, 39.9850]
+          - [-75.0680, 39.9850]
+          - [-75.0680, 39.9950]
+          - [-75.0800, 39.9950]
+
+  - year: 1895
+    status: draft
+    source: "Bromley 1895 atlas (by description): North Philadelphia to Allegheny Ave, Brewerytown and Strawberry Mansion; South Philadelphia to about Snyder Ave; West Philadelphia to about 52nd; Germantown and Mount Airy corridor; Tioga and Nicetown; Port Richmond to Allegheny."
+    polygons:
+      - name: core-1895
+        vertices:
+          - "FRONT ST & ALLEGHENY AVE"
+          - "BROAD ST & ALLEGHENY AVE"
+          - "22ND ST & LEHIGH AVE"
+          - "29TH ST & CECIL B MOORE AVE"
+          - "33RD ST & GIRARD AVE"
+          - "29TH ST & POPLAR ST"
+          - "24TH ST & SPRING GARDEN ST"
+          - "23RD ST & MARKET ST"
+          - "25TH ST & SOUTH ST"
+          - "25TH ST & WASHINGTON AVE"
+          - "22ND ST & WHARTON ST"
+          - "20TH ST & SNYDER AVE"
+          - "4TH ST & SNYDER AVE"
+          - [-75.1480, 39.9180]
+          - [-75.1180, 40.0000]
+      - name: west-philadelphia-1895
+        vertices:
+          - [-75.2250, 39.9400]
+          - [-75.1830, 39.9400]
+          - [-75.1830, 39.9760]
+          - [-75.2250, 39.9760]
+      - name: richmond-1895
+        vertices:
+          - [-75.1200, 39.9700]
+          - [-75.0800, 39.9700]
+          - [-75.0800, 40.0000]
+          - [-75.1200, 40.0000]
+      - name: germantown-mt-airy-1895
+        vertices:
+          - [-75.1950, 40.0150]
+          - [-75.1600, 40.0150]
+          - [-75.1480, 40.0680]
+          - [-75.1800, 40.0680]
+      - name: tioga-nicetown-1895
+        vertices:
+          - [-75.1700, 40.0000]
+          - [-75.1450, 40.0000]
+          - [-75.1450, 40.0180]
+          - [-75.1700, 40.0180]
+      - name: frankford-1895
+        vertices:
+          - [-75.0950, 40.0080]
+          - [-75.0700, 40.0080]
+          - [-75.0700, 40.0300]
+          - [-75.0950, 40.0300]
+      - name: manayunk-roxborough-1895
+        vertices:
+          - [-75.2400, 40.0150]
+          - [-75.2100, 40.0150]
+          - [-75.2100, 40.0400]
+          - [-75.2400, 40.0400]
+      - name: tacony-holmesburg-1895
+        vertices:
+          - [-75.0450, 40.0200]
+          - [-75.0250, 40.0200]
+          - [-75.0250, 40.0450]
+          - [-75.0450, 40.0450]
+      - name: chestnut-hill-1895
+        vertices:
+          - [-75.2120, 40.0650]
+          - [-75.2000, 40.0650]
+          - [-75.2000, 40.0800]
+          - [-75.2120, 40.0800]
+
+  - year: 1910
+    status: draft
+    source: "Bromley 1910 atlas and the El (1907), by description: rowhouse districts to Hunting Park Ave, West Philadelphia to about 60th, Southwest Philadelphia along Woodland to about 58th, South Philadelphia to about Oregon Ave in places; Logan, Olney and Overbrook beginning."
+    polygons:
+      - name: core-1910
+        vertices:
+          - [-75.1200, 40.0050]
+          - [-75.1450, 40.0150]
+          - "BROAD ST & HUNTING PARK AVE"
+          - [-75.1780, 40.0120]
+          - [-75.1900, 39.9950]
+          - [-75.1950, 39.9800]
+          - [-75.2420, 39.9780]
+          - [-75.2420, 39.9400]
+          - [-75.2200, 39.9250]
+          - [-75.1900, 39.9300]
+          - [-75.1800, 39.9150]
+          - [-75.1480, 39.9150]
+          - [-75.1180, 40.0050]
+      - name: richmond-bridesburg-1910
+        vertices:
+          - [-75.1200, 39.9700]
+          - [-75.0650, 39.9800]
+          - [-75.0650, 40.0100]
+          - [-75.1200, 40.0050]
+      - name: germantown-mt-airy-1910
+        vertices:
+          - [-75.1980, 40.0100]
+          - [-75.1560, 40.0100]
+          - [-75.1400, 40.0750]
+          - [-75.1850, 40.0750]
+      - name: frankford-oxford-1910
+        vertices:
+          - [-75.1000, 40.0050]
+          - [-75.0650, 40.0050]
+          - [-75.0650, 40.0350]
+          - [-75.1000, 40.0350]
+      - name: logan-olney-1910
+        vertices:
+          - [-75.1600, 40.0180]
+          - [-75.1300, 40.0180]
+          - [-75.1300, 40.0450]
+          - [-75.1600, 40.0450]
+      - name: manayunk-roxborough-1910
+        vertices:
+          - [-75.2450, 40.0120]
+          - [-75.2080, 40.0120]
+          - [-75.2080, 40.0450]
+          - [-75.2450, 40.0450]
+      - name: tacony-holmesburg-1910
+        vertices:
+          - [-75.0500, 40.0150]
+          - [-75.0200, 40.0150]
+          - [-75.0200, 40.0500]
+          - [-75.0500, 40.0500]
+      - name: chestnut-hill-1910
+        vertices:
+          - [-75.2150, 40.0600]
+          - [-75.1950, 40.0600]
+          - [-75.1950, 40.0850]
+          - [-75.2150, 40.0850]
+
+  - year: 1930
+    status: draft
+    source: "WPA 1942 land use map and 1920s Bromley atlases, by description: the rowhouse city reaches Oak Lane, Olney, Logan, East Falls and Wynnefield; the Lower Northeast to about Cottman Ave; all of West and Southwest Philadelphia to Cobbs Creek except the far southwest; South Philadelphia to Packer Ave."
+    polygons:
+      - name: city-1930
+        vertices:
+          - [-75.1900, 39.9000]
+          - [-75.2350, 39.9150]
+          - [-75.2600, 39.9500]
+          - [-75.2600, 39.9900]
+          - [-75.2450, 40.0000]
+          - [-75.2200, 40.0100]
+          - [-75.2250, 40.0600]
+          - [-75.2000, 40.0900]
+          - [-75.1700, 40.0800]
+          - [-75.1400, 40.0850]
+          - [-75.1050, 40.0650]
+          - [-75.0500, 40.0600]
+          - [-75.0200, 40.0450]
+          - [-75.0500, 40.0100]
+          - [-75.0650, 39.9800]
+          - [-75.1100, 39.9550]
+          - [-75.1300, 39.9150]
+          - [-75.1500, 39.9020]
+
+  - year: 1950
+    status: draft
+    source: "USGS 1949 to 1957 quadrangles, by description: Mayfair, Oxford Circle, Castor Gardens and Rhawnhurst filling in; Roxborough and Andorra; Packer Park and Penrose; the Far Northeast still largely farms."
+    polygons:
+      - name: city-1950
+        vertices:
+          - [-75.1800, 39.8950]
+          - [-75.2400, 39.9050]
+          - [-75.2650, 39.9400]
+          - [-75.2650, 39.9950]
+          - [-75.2500, 40.0200]
+          - [-75.2400, 40.0700]
+          - [-75.2100, 40.0950]
+          - [-75.1600, 40.0900]
+          - [-75.1300, 40.0950]
+          - [-75.0800, 40.0800]
+          - [-75.0300, 40.0700]
+          - [-75.0050, 40.0500]
+          - [-75.0400, 40.0100]
+          - [-75.0600, 39.9800]
+          - [-75.1100, 39.9500]
+          - [-75.1300, 39.9050]
+          - [-75.1450, 39.8950]
+
+  - year: 1970
+    status: draft
+    source: "USGS 1967 quadrangles, by description: the Far Northeast (Bustleton, Somerton, Parkwood) and Eastwick largely built; effectively the whole county except parks, the airport and refineries."
+    polygons:
+      - name: county-1970
+        vertices:
+          - [-75.3000, 39.8500]
+          - [-74.9500, 39.8500]
+          - [-74.9500, 40.1500]
+          - [-75.3000, 40.1500]

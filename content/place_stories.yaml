@@ -1,0 +1,647 @@
+# Place stories for the title card (app/index.html, app/src/title_card.ts), shown one at a time while the scene loads.
+# Each is a place, a one-line caption, and a sentence or two. Hard rule 1: every `verified` story has a source whose URL
+# was opened (the `note` quotes what it says), or a full citation with its year. A story whose facts are not yet found
+# in a source stays `needs_check` and is not shown. Dry and specific; no marketing adjectives (`pipeline validate`
+# checks). After editing, run `uv run pipeline place-stories` to write app/public/place_stories.json.
+#
+# `tour` is the page's tour (app/src/hud/tour.ts): which stories, in what order, and the view of each place, as
+# [longitude, latitude, zoom, pitch, bearing]. The views are framed by eye on the scene (render/today_check.mjs takes
+# a picture of each).
+tour:
+  - {id: city-hall, view: [-75.1637, 39.9531, 16.8, 65, 9]}
+  - {id: elfreths-alley, view: [-75.14200, 39.95272, 19.0, 55, 100]}
+  - {id: ben-franklin-bridge, view: [-75.1379, 39.9531, 16.1, 62, 235]}
+  - {id: society-hill-towers, view: [-75.1450, 39.9455, 17.0, 58, 320]}
+  - {id: italian-market, view: [-75.15792, 39.93867, 18.2, 58, 350]}
+  - {id: navy-yard, view: [-75.1750, 39.8900, 15.6, 55, 340]}
+  - {id: rittenhouse-square, view: [-75.17189, 39.94948, 17.0, 62, 20]}
+  - {id: thirtieth-street, view: [-75.1820, 39.9558, 17.0, 64, 50]}
+  - {id: parkway, view: [-75.1745, 39.9612, 16.5, 68, 307]}
+  - {id: eastern-state, view: [-75.17257, 39.96829, 17.4, 52, 0]}
+  - {id: girard-college, view: [-75.17008, 39.97406, 17.4, 55, 0]}
+  - {id: manayunk-canal, view: [-75.2245, 40.0262, 17.0, 60, 40]}
+stories:
+  - id: city-hall
+    place: City Hall
+    caption: "Tallest in town, by agreement, until 1987."
+    text: >-
+      By gentlemen's agreement, no building in Philadelphia rose above City Hall's 548-foot tower until One Liberty
+      Place went up in 1987. The statue of William Penn on top is 37 feet tall.
+    sources:
+      - title: "Encyclopedia of Greater Philadelphia, 'City Hall'"
+        url: https://philadelphiaencyclopedia.org/essays/city-hall/
+        note: "'By gentlemen's agreement, no other building rose above City Hall in Philadelphia until 1987 ... with construction of One Liberty Place'; tower 548 feet; statue 37 feet tall."
+    status: verified
+
+  - id: elfreths-alley
+    place: Elfreth's Alley
+    caption: "Still somebody's address."
+    text: >-
+      The alley dates to about 1703 and is one of the oldest continuously inhabited residential streets in the country.
+      Its 32 houses went up between about 1720 and 1836.
+    sources:
+      - title: "Elfreth's Alley Museum, home page"
+        url: https://www.elfrethsalley.org/
+        note: "'Elfreth's Alley dates back to 1703'; 'one of the oldest continuously inhabited residential streets in the United States'; houses 'built between 1720 and 1836'."
+      - title: "Encyclopedia of Greater Philadelphia, 'Elfreth's Alley'"
+        url: https://philadelphiaencyclopedia.org/essays/elfreths-alley/
+        note: "'thirty-two Federal and Georgian residences'. It dates the cart path to 1706, against the museum's 1703; the text says 'about 1703'."
+    status: verified
+
+  - id: holme-plan
+    place: The grid, 1683
+    caption: "Five squares, river to river."
+    text: >-
+      Thomas Holme's 1683 plan ran the city two miles from river to river, with a ten-acre square at its center and an
+      eight-acre square in each quarter.
+    sources:
+      - title: "Thomas Holme, 'A Short Advertisement upon the Scituation and Extent of the City of Philadelphia' (1683), transcribed by K. Johnson, University of Hong Kong"
+        url: https://english.hku.hk/staff/kjohnson/tholmemap.htm
+        note: "'extends in length, from river to river, two miles'; 'In the center of the city is a square of ten acres'; 'in each quarter of the city a square of eight acres'."
+    status: verified
+
+  - id: rittenhouse-square
+    place: Rittenhouse Square
+    caption: "Southwest Square, renamed in 1825."
+    text: >-
+      One of the five squares in Penn and Holme's plan, it was Southwest Square until 1825, when the city renamed it
+      for David Rittenhouse.
+    sources:
+      - title: "Wikipedia, 'Rittenhouse Square'"
+        url: https://en.wikipedia.org/wiki/Rittenhouse_Square
+        note: "'one of the five original open-space parks planned by William Penn and his surveyor Thomas Holme'; 'Originally called Southwest Square, Rittenhouse Square was renamed in 1825 after David Rittenhouse'."
+      - title: "The Cultural Landscape Foundation, 'Rittenhouse Square'"
+        url: https://www.tclf.org/landscapes/rittenhouse-square
+        note: "'Named Southwest Square in 1682 as part of William Penn's original concept for the city'."
+    status: verified
+
+  - id: dock-street
+    place: Dock Street
+    caption: "The street that bends, because a creek did."
+    text: >-
+      Dock Creek was covered over in stages in the late 1700s, above Second Street by 1769 and to the Delaware by 1784.
+      Dock Street follows its lower course.
+    sources:
+      - title: "Wikipedia, 'Dock Creek'"
+        url: https://en.wikipedia.org/wiki/Dock_Creek
+        note: "'cover the creek above Second Street by 1769'; 'By 1784, it was covered all the way to its outlet at the Delaware.'; 'The present-day Dock Street follows the lower course of the stream.'"
+      - title: "National Park Service, Independence National Historical Park, 'Dock Creek'"
+        url: https://www.nps.gov/inde/planyourvisit/dock-creek.htm
+        note: "'Dock Creek was covered over in the 1790's.' The text keeps to 'in stages in the late 1700s'."
+    status: verified
+
+  - id: fairmount-water-works
+    place: Fairmount Water Works
+    caption: "A park, bought to keep the drinking water clean."
+    text: >-
+      The city began a steam waterworks at Fairmount in 1811 and dammed the Schuylkill for water wheels from 1819. An
+      1867 act set up the Fairmount Park Commission to buy land along the river for the preservation of Schuylkill water.
+    sources:
+      - title: "Encyclopedia of Greater Philadelphia, 'Fairmount Water Works'"
+        url: https://philadelphiaencyclopedia.org/essays/fairmount-water-works/
+        note: "'construction began on August 1, 1811'; the dam: 'construction began in 1819'; the 1867 act's purpose: 'for the preservation of Schuylkill water'."
+    status: verified
+
+  - id: boathouse-row
+    place: Boathouse Row
+    caption: "Rowing clubs, outlined in lights."
+    text: >-
+      The houses along the Schuylkill are home to the city's rowing clubs, whose membership body, the Schuylkill Navy, was
+      founded in 1858. Their outlines were first lit in the late 1970s, and the lights there now were switched on in March
+      2024.
+    sources:
+      - title: "Encyclopedia of Greater Philadelphia, 'Boathouse Row'"
+        url: https://philadelphiaencyclopedia.org/essays/boathouse-row/
+        note: "'The Schuylkill Navy, founded in 1858, served as a membership organization for the city's amateur rowing clubs'; lights hung for the Bicentennial in 1976."
+      - title: "City of Philadelphia, on replacing Boathouse Row's lights (16 March 2023)"
+        url: https://phila.gov/2023-03-16-iconic-boathouse-row-lights-getting-replaced
+        note: "'Introduced in 1979, the lighting along Boathouse Row ...'. The two sources differ (1976, 1979), so the text says 'the late 1970s'. The LEDs of 2005 were to be replaced by a new system of 6,400."
+      - title: "FOX 29 Philadelphia, on Boathouse Row's relighting (7 March 2024)"
+        url: https://www.fox29.com/news/boathouse-row-shows-off-brilliant-new-light-combinations-in-relighting-ceremony
+        note: "Relit on the night of Thursday, 7 March 2024, after nearly a year dark while the lights were replaced."
+    status: verified
+
+  - id: eastern-state
+    place: Eastern State Penitentiary
+    caption: "Solitude, by floor plan."
+    text: >-
+      Eastern State took its first prisoner in 1829. Its cellblocks ran from a central hub like spokes, built for the
+      solitary confinement of the Pennsylvania System. Al Capone was held there in 1929 and 1930.
+    sources:
+      - title: "Eastern State Penitentiary, 'History of Eastern State'"
+        url: https://www.easternstate.org/research/history-eastern-state
+        note: "'In 1829, as construction continued, Eastern State admitted its first prisoner.'; 'seven cellblocks connected by a central hub like the spokes of a wheel'; 'a strict system of solitary confinement with labor known as the Pennsylvania System.'"
+      - title: "Wikipedia, 'Al Capone'"
+        url: https://en.wikipedia.org/wiki/Al_Capone
+        note: "'On August 8, 1929, Capone was transferred to Philadelphia's Eastern State Penitentiary'; 'his release in March 1930'."
+    status: verified
+
+  - id: reading-terminal-market
+    place: Reading Terminal Market
+    caption: "Groceries under the train shed."
+    text: >-
+      The market opened on February 22, 1893, beneath the train shed and tracks of the Philadelphia and Reading
+      Railroad's new terminal.
+    sources:
+      - title: "Reading Terminal Market, 'History'"
+        url: https://readingterminalmarket.org/about/history/
+        note: "'The Reading Terminal Market opened for business on February 22, 1893.'; 'an agreement to erect a new market tucked beneath the train shed and tracks'."
+    status: verified
+
+  - id: market-street
+    place: Market Street
+    caption: "High Street, until 1858."
+    text: >-
+      In 1858 an act of City Council changed the name of High Street to Market Street.
+    sources:
+      - title: "Encyclopedia of Greater Philadelphia, 'Market Street'"
+        url: https://philadelphiaencyclopedia.org/essays/market-street/
+        note: "'In 1858, an act of City Council officially changed the name of High Street to Market Street'."
+    status: verified
+
+  - id: ben-franklin-bridge
+    place: Benjamin Franklin Bridge
+    caption: "For a while, the longest."
+    text: >-
+      It opened on July 1, 1926, as the Delaware River Bridge, then the longest suspension bridge in the world, with
+      1,750 feet between its towers.
+    sources:
+      - title: "Delaware River Port Authority, 'Ben Franklin Bridge'"
+        url: https://drpa.org/bridges/ben-franklin-bridge.asp
+        note: "'Opened to Traffic: July 1, 1926.'; 'originally named the \"The Delaware River Bridge.\"'; 'the bridge held the title of world's longest suspension bridge.'; 'The center span is 1,750' from tower to tower.'"
+    status: verified
+
+  - id: parkway
+    place: Benjamin Franklin Parkway
+    caption: "One diagonal through the grid."
+    text: >-
+      Paul Cret drew the plan in 1907 with the boulevards of Paris in mind, and Jacques Gréber revised it in 1917. The
+      Parkway cut from the northwest corner of City Hall across Logan Square to Fairmount, and opened in 1918.
+    sources:
+      - title: "Encyclopedia of Greater Philadelphia, 'Benjamin Franklin Parkway'"
+        url: https://philadelphiaencyclopedia.org/essays/benjamin-franklin-parkway/
+        note: "Cret's 1907 plan, revised by Gréber 1917-18; 'the Avenue des Champs-Elysées and other great Parisian boulevards'; 'cut straight from the northwest corner of City Hall across Logan Square'; 'declared fully open on October 25, 1918'."
+    status: verified
+
+  - id: thirtieth-street
+    place: 30th Street Station
+    caption: "Opened under a longer name."
+    text: >-
+      The Pennsylvania Railroad began it in 1927 and opened it in 1933 as Pennsylvania Station–30th Street. The shorter
+      name came later.
+    sources:
+      - title: "Pennsylvania state historical marker, 30th Street Station (ExplorePAHistory)"
+        url: https://explorepahistory.com/hmarker.php?markerId=1-A-1AF
+        note: "'Opened with this name by the Pennsylvania Railroad in 1933; later renamed 30th Street Station.'"
+      - title: "Wikipedia, '30th Street Station'"
+        url: https://en.wikipedia.org/wiki/30th_Street_Station
+        note: "'Construction on 30th Street Station began in 1927 and the station opened in 1933'."
+    status: verified
+
+  - id: navy-yard
+    place: The Navy Yard
+    caption: "One set of plans, 125 years."
+    text: >-
+      The Navy moved its Philadelphia yard to League Island from 1871; the old yard at Southwark closed in 1876. Plans
+      drafted in 1871 guided its building until the shipyard closed in 1996.
+    sources:
+      - title: "Encyclopedia of Greater Philadelphia, 'Philadelphia Navy Yard'"
+        url: https://philadelphiaencyclopedia.org/?p=28475
+        note: "'Blueprints for the new yard's development drafted in 1871 guided construction for the next 125 years.'; the Southwark yard 'closed ... in 1876'; 'closed on September 26, 1996'."
+      - title: "Wikipedia, 'Philadelphia Naval Shipyard'"
+        url: https://en.wikipedia.org/wiki/Philadelphia_Naval_Shipyard
+        note: "'In 1871, it was replaced by a new, much larger yard developed around facilities on League Island.'"
+    status: verified
+
+  - id: society-hill-towers
+    place: Society Hill Towers
+    caption: "Pei, among the rowhouses, 1964."
+    text: >-
+      I. M. Pei and Associates designed the towers, finished in 1964 as part of the redevelopment of Society Hill on
+      ground cleared from the Dock Street market area. They were rentals until 1979.
+    sources:
+      - title: "Wikipedia, 'Society Hill Towers'"
+        url: https://en.wikipedia.org/wiki/Society_Hill_Towers
+        note: "'The towers were designed by I. M. Pei and Associates.'; 'Completed in 1964, the apartments were originally rental units but were converted to condominiums in 1979.'"
+      - title: "Philadelphia Inquirer, obituary of I. M. Pei (16 May 2019)"
+        url: https://www.inquirer.com/obituaries/i-m-pei-architect-who-designed-louvre-pyramid-and-society-hill-towers-in-philadelphia-dies-20190516.html
+        note: "'The towers were completed in 1964, built on an artificial hill created to hide the parking garage.'"
+      - title: "Encyclopedia of Greater Philadelphia, 'Society Hill'"
+        url: https://philadelphiaencyclopedia.org/essays/society-hill/
+        note: "'Architect I.M. Pei designed the towers'; 'the renewal project for Society Hill that began in 1957'; Dock Street Market 'demolished in 1959' to make way for them."
+    status: verified
+
+  - id: comcast-technology-center
+    place: Comcast Technology Center
+    caption: "The current top."
+    text: >-
+      At just over 1,110 feet, the Comcast Technology Center, finished in 2018, is the tallest building in Philadelphia and
+      in Pennsylvania.
+    sources:
+      - title: "The Skyscraper Center, 'Comcast Technology Center'"
+        url: https://www.skyscrapercenter.com/building/comcast-technology-center/16192
+        note: "339.1 m (1,112 ft) to its architectural top, 341.4 m (1,120 ft) to its tip. The text gives the first, as the building's card does; the two sources below give 1,121 ft."
+      - title: "Wikipedia, 'Comcast Technology Center'"
+        url: https://en.wikipedia.org/wiki/Comcast_Technology_Center
+        note: "'with a height of 1,121 feet (342 m)'; 'the tallest building in both Philadelphia and the state of Pennsylvania'; completed 2018 (infobox)."
+      - title: "Philadelphia Inquirer, on the Comcast Technology Center's height (9 January 2019)"
+        url: https://www.inquirer.com/real-estate/commercial/comcast-technology-center-height-how-tall-graphic-20190109.html
+        note: "'currently the 10th-tallest in the country at 1,121 feet'."
+    status: verified
+
+  - id: gloria-dei
+    place: Gloria Dei (Old Swedes') Church
+    caption: "Brick, 1700 to 1703."
+    text: >-
+      The church at Wicaco, on the Delaware south of the old city, is among the oldest buildings in the scene. The
+      Historic American Buildings Survey dates its erection to 1700 to 1703.
+    sources:
+      - title: "Historic American Buildings Survey, HABS PA-120, Gloria Dei (Old Swedes') Church, data pages"
+        url: https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa0700/pa0760/data/pa0760data.pdf
+        note: "Erected 1700-1703 (as in content/landmarks.csv, gloria-dei). 'among the oldest buildings in the scene' rests on the scene's own years."
+    status: needs_check   # 'among the oldest buildings in the scene' needs a count from the scene's data, and 'south of the old city' a source
+
+  - id: center-square
+    place: Center Square
+    caption: "City Hall sits on Penn's middle square."
+    text: >-
+      The ten-acre square at the center of Holme's plan held the city's first waterworks, from 1799, and is now the site
+      of City Hall.
+    sources:
+      - title: "Encyclopedia of Greater Philadelphia, 'Fairmount Water Works'"
+        url: https://philadelphiaencyclopedia.org/essays/fairmount-water-works/
+        note: "'Philadelphia had constructed its first waterworks in 1799 at Centre Square'. That City Hall stands on the square is not yet sourced."
+    status: needs_check
+
+  # ---- beyond Center City ----
+  - id: italian-market
+    place: The Italian Market, South 9th Street
+    caption: "Groceries at the curb."
+    text: >-
+      Vendors sell from stands under awnings along South 9th Street, a curb market whose commercial character was
+      secured in 1915.
+    sources:
+      - title: "Encyclopedia of Greater Philadelphia, 'Italian Market'"
+        url: https://philadelphiaencyclopedia.org/essays/italian-market/
+        note: "'The commercial character of Ninth Street was secured in 1915'; 'Curb markets were characterized by vendors selling from pushcarts, wagons, trucks, or sidewalk stands'; 'The awnings, some of which are decorated with bold colorful patterns'."
+    status: verified
+
+  - id: fdr-park
+    place: FDR Park, South Philadelphia
+    caption: "League Island Park, by the Olmsted Brothers."
+    text: >-
+      The city hired the Olmsted Brothers in 1914 to plan what was then League Island Park. Their 1914 to 1916 plan was
+      built, and the park was finished in 1921.
+    sources:
+      - title: "The Cultural Landscape Foundation, 'Franklin Delano Roosevelt Park'"
+        url: https://tclf.org/landscapes/franklin-delano-roosevelt-park
+        note: "'Initially known as League Island Park'; 'Between 1914 and 1916, Olmsted Brothers created another plan which was implemented successfully'."
+      - title: "WHYY, on South Philadelphia's historic green space"
+        url: https://whyy.org/articles/look-south-phillys-historic-green-space/
+        note: "The city hired 'the preeminent landscape architecture firm, the Olmsted Brothers' in 1914 to 'plan what was originally called League Island Park'; finished 1921."
+    status: verified
+
+  - id: heinz-refuge
+    place: John Heinz Refuge at Tinicum
+    caption: "The first urban wildlife refuge."
+    text: >-
+      Established in 1972 to preserve the Tinicum Marsh, the refuge holds the largest freshwater tidal marsh left in
+      Pennsylvania.
+    sources:
+      - title: "U.S. Fish and Wildlife Service, 'John Heinz National Wildlife Refuge at Tinicum'"
+        url: https://www.fws.gov/refuge/john-heinz-tinicum
+        note: "'Established in 1972 to preserve the Tinicum Marsh'; 'America's first urban wildlife refuge!'; 'protects the largest remaining freshwater tidal marsh in Pennsylvania.'"
+    status: verified
+
+  - id: frankford-el
+    place: The Frankford El
+    caption: "Up on stilts to Bridge Street, 1922."
+    text: >-
+      The Frankford Elevated Railway opened on November 4, 1922, with its last stop at Bridge Street in Frankford.
+    sources:
+      - title: "WHYY, on the Frankford El's first hundred years"
+        url: https://whyy.org/articles/frankford-el-philadelphia-transit-septa-100-years/
+        note: "'When the Frankford Elevated Railway debuted on Nov. 4, 1922'; 'the El terminus at Bridge Street in Frankford.'"
+    status: verified
+
+  - id: chestnut-hill
+    place: Chestnut Hill
+    caption: "A suburb that came with its train."
+    text: >-
+      In 1884 the Pennsylvania Railroad's line reached Chestnut Hill, and Henry Houston launched Wissahickon Heights,
+      a development on the hill's west side.
+    sources:
+      - title: "Chestnut Hill Local, on development by the Houston and Woodward families"
+        url: https://chestnuthilllocal.com/stories/designing-with-nature-sustainable-development-by-the-houston-and-woodward-families,8035
+        note: "'In 1884, Houston launched a development on Chestnut Hill's West Side that he called Wissahickon Heights.'"
+      - title: "Workshop of the World, Chestnut Hill railroad station"
+        url: https://workshopoftheworld.com/chestnut_hill/railroad_station.html
+        note: "'The coming of the Pennsylvania Railroad's Philadelphia, Germantown and Chestnut Hill Line to Chestnut Hill in 1884'."
+    status: verified
+
+  - id: manayunk-canal
+    place: Manayunk Canal
+    caption: "Coal on the water, mills on the bank."
+    text: >-
+      The Manayunk section of the Schuylkill Navigation opened in 1818. It carried coal from northeastern
+      Pennsylvania to the city and fed water power to Manayunk's mills.
+    sources:
+      - title: "Encyclopedia of Greater Philadelphia, 'Canals'"
+        url: https://philadelphiaencyclopedia.org/archive/canals
+        note: "'The Manayunk section of the Schuylkill Canal opened in 1818.'; 'fed power to the Manayunk mills while transporting coal from Northeastern Pennsylvania to downtown Philadelphia.'"
+    status: verified
+
+  - id: germantown-protest
+    place: Germantown
+    caption: "A protest against slavery, 1688."
+    text: >-
+      On April 18, 1688, four Germantown Quakers wrote a protest against slavery, which the National Park Service calls
+      the first of its kind in the British North American colonies.
+    sources:
+      - title: "National Park Service, the Germantown Friends' protest against slavery, 1688"
+        url: https://www.nps.gov/articles/000/inde-germantown-friends-protest-slavery-1688.htm
+        note: "'April 18, 1688' ... 'the first protest of its kind in the British North American colonies.' Signers: Garret Hendericks, Francis Daniel Pastorius, Derick and Abraham op de Graeff."
+      - title: "Pennsylvania state historical marker, First Protest Against Slavery (ExplorePAHistory)"
+        url: https://explorepahistory.com/hmarker.php%3FmarkerId=1-A-F8.html
+        note: "'Here in 1688, at the home of Tunes Kunders, an eloquent protest was written by a group of German Quakers.'"
+    status: verified
+
+  - id: cliveden
+    place: Cliveden, Germantown
+    caption: "A stone house, held as a fort."
+    text: >-
+      Benjamin Chew built Cliveden from 1763 to 1767. In the Battle of Germantown on October 4, 1777, about 120 British
+      soldiers barricaded themselves inside, and the American attacks on the house failed.
+    sources:
+      - title: "American Battlefield Trust, Cliveden"
+        url: https://www.battlefields.org/visit/heritage-sites/cliveden
+        note: "'120 British soldiers barricaded themselves'; their stand slowed the American attack."
+      - title: "Independence Hall Association (ushistory.org), Cliveden"
+        url: https://ushistory.org/germantown/upper/cliveden.htm
+        note: "'Chew built the house from 1763 to 1767 with stones quarried from the property.'; the house withstood the American attack, and the attackers were driven off."
+    status: verified
+
+  - id: penn-treaty
+    place: Penn Treaty Park, Fishtown
+    caption: "The treaty tree, by tradition."
+    text: >-
+      By tradition, William Penn made a treaty with the Lenape under a great elm at Shackamaxon, in 1682 or 1683. The
+      elm fell in a storm in March 1810.
+    sources:
+      - title: "Haverford College, The Penn Treaty Elm"
+        url: https://ds-archive.haverford.edu/penn-treaty-elm/essays/elm
+        note: "'The Penn Treaty Elm fell during a storm on March 5th, 1810.' Haverford gives 1683 for the treaty."
+      - title: "Penn Treaty Museum, Penn Treaty Park"
+        url: https://penntreatymuseum.org/history-2/peace-treaty-park/
+        note: "The 1827 obelisk: 'Treaty ground of William Penn, and the Indian Nations, 1682.'"
+      - title: "Pennsylvania state historical marker, Penn Treaty Park (ExplorePAHistory)"
+        url: https://explorepahistory.com/hmarker.php%3FmarkerId=1-A-213.html
+        note: "'Traditional site of a treaty between William Penn and the Indians'."
+    status: verified
+
+  - id: bartrams-garden
+    place: Bartram's Garden, Kingsessing
+    caption: "A family farm, 1728, and its garden."
+    text: >-
+      John Bartram bought a 102-acre farm on the west bank of the Schuylkill in 1728. His garden there is considered
+      the oldest surviving botanic garden in North America.
+    sources:
+      - title: "Encyclopedia of Greater Philadelphia, 'Bartram's Garden'"
+        url: https://philadelphiaencyclopedia.org/?p=27299
+        note: "'began in 1728 when John Bartram purchased a 102-acre tract for his family farm'; 'considered the oldest surviving botanic garden in North America'."
+      - title: "Bartram's Garden, The botanic garden"
+        url: https://www.bartramsgarden.org/botanic-garden/
+        note: "'America's oldest surviving botanic garden'."
+    status: verified
+
+  - id: frankford-avenue-bridge
+    place: Frankford Avenue Bridge, Pennypack Creek
+    caption: "Built in 1697, still carrying traffic."
+    text: >-
+      The stone arch bridge carries Frankford Avenue over Pennypack Creek. The American Society of Civil Engineers
+      calls it the oldest stone arch bridge in the country still in service on a major route.
+    sources:
+      - title: "American Society of Civil Engineers, Historic Civil Engineering Landmark: Frankford Avenue Bridge"
+        url: https://www.asce.org/about-civil-engineering/history-and-heritage/historic-landmarks/frankford-avenue-bridge
+        note: "'the oldest stone arch bridge [in] America still in service on a major travel route'; 'most likely the oldest stone bridge anywhere in the country'."
+      - title: "WHYY, on the Pennypack Creek bridge's historical marker"
+        url: https://whyy.org/articles/pennypack-creek-bridge-gets-historical-recognition-at-last-video
+        note: "Built in 1697."
+    status: verified
+
+  - id: girard-college
+    place: Girard College
+    caption: "Behind a ten-foot wall."
+    text: >-
+      Stephen Girard, who died in 1831, left money in his will for a school for poor white orphan boys. It opened on
+      January 1, 1848, inside a wall ten feet high around its 43-acre campus.
+    sources:
+      - title: "Encyclopedia of Greater Philadelphia, 'Girard College'"
+        url: https://philadelphiaencyclopedia.org/?p=2961
+        note: "Girard died in 1831; 'a ten-foot high, fourteen inch thick wall surround the 43-acre campus'."
+      - title: "Girard College, History of Girard College"
+        url: https://www.girardcollege.edu/museum/resources/history-of-girard-college/
+        note: "'Girard College opened on January 1, 1848.'; for 'poor, orphan (interpreted as \"fatherless\") white boys.'"
+    status: verified
+
+  - id: philadelphia-zoo
+    place: Philadelphia Zoo
+    caption: "A quarter at the gate."
+    text: >-
+      Chartered in 1859 and delayed by the Civil War, the zoo opened on July 1, 1874. Admission was 25 cents for adults
+      and 10 cents for children.
+    sources:
+      - title: "Philadelphia Zoo, '150th Anniversary'"
+        url: https://www.philadelphiazoo.org/150anniversary/
+        note: >-
+          "Though it was chartered in 1859, the Zoo’s official opening to the public was delayed due to the Civil War."
+          "On July 1, 1874, the Zoo held its grand opening." "The gates officially opened on July 1 with admission
+          prices of $0.25 for adults and $0.10 for children."
+    status: verified
+
+  - id: laurel-hill-cemetery
+    place: Laurel Hill Cemetery
+    caption: "Admission by ticket."
+    text: >-
+      Founded in 1836, the cemetery drew so many visitors that its managers began issuing admission tickets. Among those
+      reburied here was the astronomer David Rittenhouse, moved from his family farm in Germantown.
+    sources:
+      - title: "Encyclopedia of Greater Philadelphia, 'Laurel Hill Cemetery'"
+        url: https://philadelphiaencyclopedia.org/essays/laurel-hill-cemetery/
+        note: >-
+          "Founded in 1836 as an alternative to the overcrowded churchyards of rapidly growing Philadelphia"; "The number
+          of visitors was so great that the managers began issuing admission tickets to prospective visitors."; "Among
+          those reburied at Laurel Hill were"; "David Rittenhouse (1732-96), astronomer and first Director of the Mint,
+          removed from his family farm in Germantown".
+    status: verified
+
+  - id: woodlands
+    place: The Woodlands, West Philadelphia
+    caption: "First the ginkgo, then the graves."
+    text: >-
+      William Hamilton's estate here is credited with the first ginkgo and the first Lombardy poplar planted on American
+      soil. In 1840, 96 acres of it became a rural cemetery.
+    sources:
+      - title: "The Cultural Landscape Foundation, 'The Woodlands'"
+        url: https://www.tclf.org/landscapes/woodlands-pa
+        note: >-
+          "William Hamilton, an expert botanist who cultivated over 10,000 plants, including the first ginkgo and
+          Lombardy poplar planted on American soil." "In 1840, 96 acres of the property were converted into a rural
+          cemetery".
+    status: verified
+
+  - id: fort-mifflin
+    place: Fort Mifflin
+    caption: "An island fort, minus the island."
+    text: >-
+      It was built on Mud Island in the middle of the Delaware, but the channel was filled in during the 1800s. Part of
+      the stone walls survived the British bombardment of 1777 and still stands.
+    sources:
+      - title: "City of Philadelphia, 'Philly250: Fort Mifflin (built 1771-1775)'"
+        url: https://www.phila.gov/2026-11-17-philly250-fort-mifflin-built-1771-1775/
+        note: >-
+          "The fort was built on Mud Island, then in the middle of the Delaware River"; "Mud Island is long gone, as the
+          channel separating the island and riverbank was infilled in the 1800s."; "By mid-November the British had
+          cleared the obstacles, surrounded Fort Mifflin, and unleashed an intense bombardment."; "Fort Mifflin was
+          almost completely destroyed in 1777 except for a portion of the stone walls, which remain there to this day."
+    status: verified
+
+  - id: memorial-hall
+    place: Memorial Hall, West Fairmount Park
+    caption: "The fair, and a model of the fair."
+    text: >-
+      It is one of two main structures left from the 1876 Centennial Exposition. Its basement has housed a 20-by-40-foot
+      scale model of the whole fair, as it looked on July 4, 1876, for more than a century.
+    sources:
+      - title: "Philadelphia Inquirer, on the surviving Centennial buildings (7 May 2019)"
+        url: https://www.inquirer.com/news/philadelphia/centennial-exposition-1876-buildings-fairmount-park-20190507.html
+        note: >-
+          "Only two main structures remain — Memorial Hall (the home of the Please Touch Museum) and Ohio House (most
+          recently the Centennial Cafe)."
+      - title: "Philadelphia Inquirer, on the Centennial model at the Please Touch Museum (November 2019)"
+        url: https://www.inquirer.com/arts/please-touch-museum-philadelphia-1876-centennial-scale-model-20191106.html
+        note: >-
+          "The city-owned, 20-by-40-foot exact scale model of the 1876 Centennial Exposition has been in the Memorial
+          Hall basement for more than a century"; "to capture not just the exposition in general, but how it looked —
+          exactly — on a particular day, July 4, 1876."
+    status: verified
+
+  - id: wagner-institute
+    place: Wagner Free Institute of Science, North Philadelphia
+    caption: "A museum of a museum."
+    text: >-
+      William Wagner founded it in 1855 for free education in science. Upstairs are more than 100,000 specimens, in what
+      an architectural historians' guide calls the nation's oldest intact natural history display.
+    sources:
+      - title: "Wagner Free Institute of Science, home page"
+        url: https://wagnerfreeinstitute.org/
+        note: >-
+          "Founded by William Wagner in 1855, it is dedicated to free education in science." "Our upstairs exhibit hall
+          houses over 100,000 natural specimens".
+      - title: "SAH Archipedia (Society of Architectural Historians), 'Wagner Free Institute of Science'"
+        url: https://sah-archipedia.org/buildings/PA-02-PH128
+        note: >-
+          "The Wagner is “a museum of a museum,” containing the nation's oldest intact natural history display."
+    status: verified
+
+  - id: divine-lorraine
+    place: Divine Lorraine, North Broad Street
+    caption: "Apartments first, divine later."
+    text: >-
+      Built in the 1890s as stylish apartments, it was bought in 1948 by the spiritual leader Father M. J. Divine, who
+      renamed it. It became the first racially integrated hotel in the city.
+    sources:
+      - title: "NHPR (Here & Now), 'After Years Of Decay, Philadelphia's First Racially Integrated Hotel Rebuilds' (29 July 2016)"
+        url: https://www.nhpr.org/2016-07-30/after-years-of-decay-philadelphias-first-racially-integrated-hotel-rebuilds
+        note: >-
+          "The late Victorian complex was built in 1894 as a stylish set of apartments." "When it changed hands 54 years
+          later, it became the first racially integrated hotel in the city"; "The Lorraine Apartments was renamed the
+          Divine Lorraine Hotel in 1948 when it was purchased by spiritual leader Father M. J. Divine."
+    status: verified
+
+  - id: walnut-lane-bridge
+    place: Walnut Lane Bridge, over the Wissahickon
+    caption: "World champion, until 1910."
+    text: >-
+      When it opened in 1908, its 233-foot main span made it the largest concrete arch bridge in the world, beating a
+      bridge in Munich by three feet of span.
+    sources:
+      - title: "walnutlanebridge.org, 'About'"
+        url: https://www.walnutlanebridge.org/about.php
+        note: >-
+          "At the time that it was opened, it was the largest concrete arch bridge in the world, both in terms of length
+          (the main span was 233 feet long, eclipsing the 230-foot long main span of the Grunwald bridge over the Isar at
+          Munich)".
+      - title: "WHYY, on the start of the Walnut Lane Bridge rehabilitation"
+        url: https://whyy.org/articles/rehab-begins-wednesday-on-wissahickon-s-walnut-lane-bridge
+        note: >-
+          "From its opening in 1908 until 1910, the Walnut Lane Bridge was the longest and highest concrete bridge in the
+          world."
+    status: verified
+
+  - id: bok-building
+    place: The Bok Building, South Philadelphia
+    caption: "Wallpapering was on the curriculum."
+    text: >-
+      Built in 1936 with Public Works Administration money, this vocational school was meant for 3,000 students, studying
+      everything from cosmetology to bricklaying. It closed in 2013 and now houses over 200 businesses and artists.
+    sources:
+      - title: "Bok, 'About'"
+        url: https://buildingbok.com/about
+        note: >-
+          "Funded through FDR’s Public Works Administration, the building was built in 1936 to accommodate 3,000 students
+          from across Philadelphia studying subjects from wallpapering to cosmetology to auto mechanics to bricklaying."
+          "In 2013, the School District of Philadelphia closed the school"; "Today the 340,000 square foot structure
+          houses over 200 businesses, artists, makers, entrepreneurs, and non-profits".
+    status: verified
+
+  - id: delaware-station
+    place: Delaware Station, Fishtown
+    caption: "Power station, now with leases."
+    text: >-
+      By 1923 all six turbines of the Philadelphia Electric Company's riverfront station were running. A rehabilitation
+      finished in December 2023 turned the plant into apartments, offices, and event space.
+    sources:
+      - title: "Pennsylvania State Historic Preservation Office, 'Historic Tax Credits @ Work: Delaware Station of the Philadelphia Electric Company'"
+        url: https://pahistoricpreservation.com/historic-tax-credits-work-delaware-station-the-philadelphia-electric-company/
+        note: >-
+          "Located at 1325 Beach Street in Philadelphia’s Fishtown neighborhood"; "sits along the Delaware River";
+          "by 1923, all six turbines were serving the company’s rapidly expanding customer base."; "The rehabilitation of
+          Delaware Station started in 2019 and was completed in December 2023"; "a 500,000 square foot multi-use campus
+          that includes 186 residential apartments, office space, recreational areas, event spaces".
+    status: verified
+
+  - id: disston-saw-works
+    place: Disston Saw Works, Tacony
+    caption: "Saws, and a church of grindstones."
+    text: >-
+      Henry Disston began moving his works, which became the world's largest saw manufacturer, to Tacony in 1872. In 1915
+      Tacony Baptist Church added a wing built with recycled grindstones from the factory.
+    sources:
+      - title: "Encyclopedia of Greater Philadelphia, 'Saws and Saw Making'"
+        url: https://philadelphiaencyclopedia.org/?p=31822
+        note: >-
+          "building his Keystone Saw Works into a massive enterprise that became the largest saw manufacturer in the
+          world"; "he purchased a large tract of land along the Delaware River in Tacony and began moving the company
+          there in 1872."
+      - title: "WHYY (PlanPhilly), 'Look Up! Henry Disston’s Company Town'"
+        url: https://whyy.org/articles/look-disston-company-town/
+        note: >-
+          "The Tacony Baptist Church added a wing in 1915 built with recycled grindstones donated by the Disston Saw
+          Works."
+    status: verified
+
+  - id: roosevelt-boulevard
+    place: Roosevelt Boulevard, Northeast Philadelphia
+    caption: "Twelve lanes, third name."
+    text: >-
+      It was first called Torresdale Boulevard, then Northeast Boulevard by its official opening in 1914. In 1918 it was
+      renamed for Theodore Roosevelt.
+    sources:
+      - title: "Encyclopedia of Greater Philadelphia, 'Roosevelt Boulevard'"
+        url: https://philadelphiaencyclopedia.org/essays/roosevelt-boulevard/
+        note: >-
+          "Designated the “Torresdale Boulevard” at its inception"; "was renamed the Northeast Boulevard"; "by the time
+          of its official opening in 1914."; "in 1918, when its principal supporters renamed it the Roosevelt Boulevard,
+          in honor of President Theodore Roosevelt"; "the twelve-lane boulevard".
+    status: verified

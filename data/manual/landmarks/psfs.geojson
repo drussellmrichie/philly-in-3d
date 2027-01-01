@@ -1,0 +1,5109 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "tower",
+    "height_m": 136.9,
+    "start_year": 1932.0,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "National Register nomination, Philadelphia Saving Fund Society Building",
+      "url": "https://npgallery.nps.gov/GetAsset/2861cab5-a55b-4327-80bc-63c926751620"
+     },
+     {
+      "title": "Wikipedia, PSFS Building",
+      "url": "https://en.wikipedia.org/wiki/PSFS_Building"
+     },
+     {
+      "title": "HABS PA-1533, Philadelphia Saving Fund Society, photographs 9, 12, 13, 37 and 39 (Library of Congress, on Wikimedia Commons)",
+      "url": "https://commons.wikimedia.org/wiki/File:PSFSBuilding1985.jpg"
+     }
+    ],
+    "roof_material": "membrane_grey",
+    "roof_material_source": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer",
+    "roof_material_note": "2025 aerial photo: a pale to mid grey roof; its covering is not known",
+    "material": "stone_golden",
+    "material_source": "https://en.wikipedia.org/wiki/PSFS_Building",
+    "material_note": "vertical piers of limestone and horizontal spandrels of matte buff brick; the scene's nearest tone to buff brick",
+    "windows": {
+     "bay_m": 6.414285714285714,
+     "rows": 37,
+     "width_m": 5.3,
+     "height_m": 1.8,
+     "basis": "counted on the HABS photographs: windows in groups of four between limestone piers on the long sides, in unbroken bands on Market Street, and in one or two groups a storey on the black brick block; the storey height is a rule (# heuristic)"
+    },
+    "footprint_method": "rectangle or ring read from the 2025 LiDAR roof grid (tools/make_landmark_roofs.py)",
+    "height_source": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+    "notes": "The height is read from the roof grid."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.16011602,
+       39.95145535
+      ],
+      [
+       -75.16003814,
+       39.95185527
+      ],
+      [
+       -75.1603159,
+       39.9518873
+      ],
+      [
+       -75.16039377,
+       39.95148738
+      ],
+      [
+       -75.16011602,
+       39.95145535
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "tower, Market Street face",
+    "height_m": 136.9,
+    "start_year": 1932.0,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "National Register nomination, Philadelphia Saving Fund Society Building",
+      "url": "https://npgallery.nps.gov/GetAsset/2861cab5-a55b-4327-80bc-63c926751620"
+     },
+     {
+      "title": "Wikipedia, PSFS Building",
+      "url": "https://en.wikipedia.org/wiki/PSFS_Building"
+     },
+     {
+      "title": "HABS PA-1533, Philadelphia Saving Fund Society, photographs 9, 12, 13, 37 and 39 (Library of Congress, on Wikimedia Commons)",
+      "url": "https://commons.wikimedia.org/wiki/File:PSFSBuilding1985.jpg"
+     }
+    ],
+    "roof_material": "membrane_grey",
+    "roof_material_source": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer",
+    "roof_material_note": "2025 aerial photo: a pale to mid grey roof; its covering is not known",
+    "material": "stone_golden",
+    "material_source": "https://en.wikipedia.org/wiki/PSFS_Building",
+    "material_note": "vertical piers of limestone and horizontal spandrels of matte buff brick; the scene's nearest tone to buff brick",
+    "windows": {
+     "bay_m": 23.7,
+     "rows": 37,
+     "width_m": 23.1,
+     "height_m": 1.8,
+     "basis": "counted on the HABS photographs: windows in groups of four between limestone piers on the long sides, in unbroken bands on Market Street, and in one or two groups a storey on the black brick block; the storey height is a rule (# heuristic)"
+    },
+    "footprint_method": "rectangle or ring read from the 2025 LiDAR roof grid (tools/make_landmark_roofs.py)",
+    "height_source": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+    "notes": "Held to the drawn street's edge, about 1 m short of the roof grid's."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.16003814,
+       39.95185527
+      ],
+      [
+       -75.16003745,
+       39.95185883
+      ],
+      [
+       -75.1603152,
+       39.95189087
+      ],
+      [
+       -75.1603159,
+       39.9518873
+      ],
+      [
+       -75.16003814,
+       39.95185527
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "tower, top storey wall",
+    "height_m": 138.6,
+    "start_year": 1932.0,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "National Register nomination, Philadelphia Saving Fund Society Building",
+      "url": "https://npgallery.nps.gov/GetAsset/2861cab5-a55b-4327-80bc-63c926751620"
+     },
+     {
+      "title": "Wikipedia, PSFS Building",
+      "url": "https://en.wikipedia.org/wiki/PSFS_Building"
+     },
+     {
+      "title": "HABS PA-1533, Philadelphia Saving Fund Society, photographs 9, 12, 13, 37 and 39 (Library of Congress, on Wikimedia Commons)",
+      "url": "https://commons.wikimedia.org/wiki/File:PSFSBuilding1985.jpg"
+     }
+    ],
+    "roof_material": "membrane_grey",
+    "roof_material_source": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer",
+    "roof_material_note": "2025 aerial photo: a pale to mid grey roof; its covering is not known",
+    "base_m": 136.9,
+    "base_source": "the lower roof, from the roof grid",
+    "material": "stone_golden",
+    "material_source": "https://en.wikipedia.org/wiki/PSFS_Building",
+    "material_note": "vertical piers of limestone and horizontal spandrels of matte buff brick; the scene's nearest tone to buff brick",
+    "footprint_method": "rectangle or ring read from the 2025 LiDAR roof grid (tools/make_landmark_roofs.py)",
+    "height_source": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+    "notes": "The height is read from the roof grid."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.16011602,
+       39.95145535
+      ],
+      [
+       -75.16007144,
+       39.95168426
+      ],
+      [
+       -75.1603492,
+       39.95171629
+      ],
+      [
+       -75.16039377,
+       39.95148738
+      ],
+      [
+       -75.16011602,
+       39.95145535
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "tower, top storey wall west",
+    "height_m": 138.6,
+    "start_year": 1932.0,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "National Register nomination, Philadelphia Saving Fund Society Building",
+      "url": "https://npgallery.nps.gov/GetAsset/2861cab5-a55b-4327-80bc-63c926751620"
+     },
+     {
+      "title": "Wikipedia, PSFS Building",
+      "url": "https://en.wikipedia.org/wiki/PSFS_Building"
+     },
+     {
+      "title": "HABS PA-1533, Philadelphia Saving Fund Society, photographs 9, 12, 13, 37 and 39 (Library of Congress, on Wikimedia Commons)",
+      "url": "https://commons.wikimedia.org/wiki/File:PSFSBuilding1985.jpg"
+     }
+    ],
+    "roof_material": "membrane_grey",
+    "roof_material_source": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer",
+    "roof_material_note": "2025 aerial photo: a pale to mid grey roof; its covering is not known",
+    "base_m": 136.9,
+    "base_source": "the lower roof, from the roof grid",
+    "material": "stone_golden",
+    "material_source": "https://en.wikipedia.org/wiki/PSFS_Building",
+    "material_note": "vertical piers of limestone and horizontal spandrels of matte buff brick; the scene's nearest tone to buff brick",
+    "footprint_method": "rectangle or ring read from the 2025 LiDAR roof grid (tools/make_landmark_roofs.py)",
+    "height_source": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+    "notes": "The height is read from the roof grid."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.16019875,
+       39.95169894
+      ],
+      [
+       -75.16016475,
+       39.95187351
+      ],
+      [
+       -75.1603152,
+       39.95189087
+      ],
+      [
+       -75.1603492,
+       39.95171629
+      ],
+      [
+       -75.16019875,
+       39.95169894
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "pier Twelfth Street 1",
+    "height_m": 138.6,
+    "start_year": 1932.0,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "National Register nomination, Philadelphia Saving Fund Society Building",
+      "url": "https://npgallery.nps.gov/GetAsset/2861cab5-a55b-4327-80bc-63c926751620"
+     },
+     {
+      "title": "Wikipedia, PSFS Building",
+      "url": "https://en.wikipedia.org/wiki/PSFS_Building"
+     },
+     {
+      "title": "HABS PA-1533, Philadelphia Saving Fund Society, photographs 9, 12, 13, 37 and 39 (Library of Congress, on Wikimedia Commons)",
+      "url": "https://commons.wikimedia.org/wiki/File:PSFSBuilding1985.jpg"
+     }
+    ],
+    "roof_material": "membrane_grey",
+    "roof_material_source": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer",
+    "roof_material_note": "2025 aerial photo: a pale to mid grey roof; its covering is not known",
+    "material": "stone_light",
+    "material_source": "https://npgallery.nps.gov/GetAsset/2861cab5-a55b-4327-80bc-63c926751620",
+    "material_note": "the tower is of light gray limestone",
+    "footprint_method": "rectangle or ring read from the 2025 LiDAR roof grid (tools/make_landmark_roofs.py)",
+    "height_source": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+    "notes": "Limestone piers run up the two long sides between the windows; their number is counted on the HABS photographs, their width and depth are read by eye (# heuristic)."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.16009931,
+       39.95150774
+      ],
+      [
+       -75.16009775,
+       39.95151575
+      ],
+      [
+       -75.16010411,
+       39.95151649
+      ],
+      [
+       -75.16010567,
+       39.95150847
+      ],
+      [
+       -75.16009931,
+       39.95150774
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "pier west 1",
+    "height_m": 138.6,
+    "start_year": 1932.0,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "National Register nomination, Philadelphia Saving Fund Society Building",
+      "url": "https://npgallery.nps.gov/GetAsset/2861cab5-a55b-4327-80bc-63c926751620"
+     },
+     {
+      "title": "Wikipedia, PSFS Building",
+      "url": "https://en.wikipedia.org/wiki/PSFS_Building"
+     },
+     {
+      "title": "HABS PA-1533, Philadelphia Saving Fund Society, photographs 9, 12, 13, 37 and 39 (Library of Congress, on Wikimedia Commons)",
+      "url": "https://commons.wikimedia.org/wiki/File:PSFSBuilding1985.jpg"
+     }
+    ],
+    "roof_material": "membrane_grey",
+    "roof_material_source": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer",
+    "roof_material_note": "2025 aerial photo: a pale to mid grey roof; its covering is not known",
+    "material": "stone_light",
+    "material_source": "https://npgallery.nps.gov/GetAsset/2861cab5-a55b-4327-80bc-63c926751620",
+    "material_note": "the tower is of light gray limestone",
+    "footprint_method": "rectangle or ring read from the 2025 LiDAR roof grid (tools/make_landmark_roofs.py)",
+    "height_source": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+    "notes": "Limestone piers run up the two long sides between the windows; their number is counted on the HABS photographs, their width and depth are read by eye (# heuristic)."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.16038343,
+       39.95154051
+      ],
+      [
+       -75.16038186,
+       39.95154852
+      ],
+      [
+       -75.16038823,
+       39.95154926
+      ],
+      [
+       -75.16038979,
+       39.95154124
+      ],
+      [
+       -75.16038343,
+       39.95154051
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "pier Twelfth Street 2",
+    "height_m": 138.6,
+    "start_year": 1932.0,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "National Register nomination, Philadelphia Saving Fund Society Building",
+      "url": "https://npgallery.nps.gov/GetAsset/2861cab5-a55b-4327-80bc-63c926751620"
+     },
+     {
+      "title": "Wikipedia, PSFS Building",
+      "url": "https://en.wikipedia.org/wiki/PSFS_Building"
+     },
+     {
+      "title": "HABS PA-1533, Philadelphia Saving Fund Society, photographs 9, 12, 13, 37 and 39 (Library of Congress, on Wikimedia Commons)",
+      "url": "https://commons.wikimedia.org/wiki/File:PSFSBuilding1985.jpg"
+     }
+    ],
+    "roof_material": "membrane_grey",
+    "roof_material_source": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer",
+    "roof_material_note": "2025 aerial photo: a pale to mid grey roof; its covering is not known",
+    "material": "stone_light",
+    "material_source": "https://npgallery.nps.gov/GetAsset/2861cab5-a55b-4327-80bc-63c926751620",
+    "material_note": "the tower is of light gray limestone",
+    "footprint_method": "rectangle or ring read from the 2025 LiDAR roof grid (tools/make_landmark_roofs.py)",
+    "height_source": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+    "notes": "Limestone piers run up the two long sides between the windows; their number is counted on the HABS photographs, their width and depth are read by eye (# heuristic)."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.16008818,
+       39.95156487
+      ],
+      [
+       -75.16008662,
+       39.95157289
+      ],
+      [
+       -75.16009299,
+       39.95157362
+      ],
+      [
+       -75.16009455,
+       39.9515656
+      ],
+      [
+       -75.16008818,
+       39.95156487
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "pier west 2",
+    "height_m": 138.6,
+    "start_year": 1932.0,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "National Register nomination, Philadelphia Saving Fund Society Building",
+      "url": "https://npgallery.nps.gov/GetAsset/2861cab5-a55b-4327-80bc-63c926751620"
+     },
+     {
+      "title": "Wikipedia, PSFS Building",
+      "url": "https://en.wikipedia.org/wiki/PSFS_Building"
+     },
+     {
+      "title": "HABS PA-1533, Philadelphia Saving Fund Society, photographs 9, 12, 13, 37 and 39 (Library of Congress, on Wikimedia Commons)",
+      "url": "https://commons.wikimedia.org/wiki/File:PSFSBuilding1985.jpg"
+     }
+    ],
+    "roof_material": "membrane_grey",
+    "roof_material_source": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer",
+    "roof_material_note": "2025 aerial photo: a pale to mid grey roof; its covering is not known",
+    "material": "stone_light",
+    "material_source": "https://npgallery.nps.gov/GetAsset/2861cab5-a55b-4327-80bc-63c926751620",
+    "material_note": "the tower is of light gray limestone",
+    "footprint_method": "rectangle or ring read from the 2025 LiDAR roof grid (tools/make_landmark_roofs.py)",
+    "height_source": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+    "notes": "Limestone piers run up the two long sides between the windows; their number is counted on the HABS photographs, their width and depth are read by eye (# heuristic)."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.1603723,
+       39.95159764
+      ],
+      [
+       -75.16037074,
+       39.95160566
+      ],
+      [
+       -75.16037711,
+       39.95160639
+      ],
+      [
+       -75.16037867,
+       39.95159837
+      ],
+      [
+       -75.1603723,
+       39.95159764
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "pier Twelfth Street 3",
+    "height_m": 138.6,
+    "start_year": 1932.0,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "National Register nomination, Philadelphia Saving Fund Society Building",
+      "url": "https://npgallery.nps.gov/GetAsset/2861cab5-a55b-4327-80bc-63c926751620"
+     },
+     {
+      "title": "Wikipedia, PSFS Building",
+      "url": "https://en.wikipedia.org/wiki/PSFS_Building"
+     },
+     {
+      "title": "HABS PA-1533, Philadelphia Saving Fund Society, photographs 9, 12, 13, 37 and 39 (Library of Congress, on Wikimedia Commons)",
+      "url": "https://commons.wikimedia.org/wiki/File:PSFSBuilding1985.jpg"
+     }
+    ],
+    "roof_material": "membrane_grey",
+    "roof_material_source": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer",
+    "roof_material_note": "2025 aerial photo: a pale to mid grey roof; its covering is not known",
+    "material": "stone_light",
+    "material_source": "https://npgallery.nps.gov/GetAsset/2861cab5-a55b-4327-80bc-63c926751620",
+    "material_note": "the tower is of light gray limestone",
+    "footprint_method": "rectangle or ring read from the 2025 LiDAR roof grid (tools/make_landmark_roofs.py)",
+    "height_source": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+    "notes": "Limestone piers run up the two long sides between the windows; their number is counted on the HABS photographs, their width and depth are read by eye (# heuristic)."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.16007706,
+       39.951622
+      ],
+      [
+       -75.1600755,
+       39.95163002
+      ],
+      [
+       -75.16008186,
+       39.95163075
+      ],
+      [
+       -75.16008342,
+       39.95162274
+      ],
+      [
+       -75.16007706,
+       39.951622
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "pier west 3",
+    "height_m": 138.6,
+    "start_year": 1932.0,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "National Register nomination, Philadelphia Saving Fund Society Building",
+      "url": "https://npgallery.nps.gov/GetAsset/2861cab5-a55b-4327-80bc-63c926751620"
+     },
+     {
+      "title": "Wikipedia, PSFS Building",
+      "url": "https://en.wikipedia.org/wiki/PSFS_Building"
+     },
+     {
+      "title": "HABS PA-1533, Philadelphia Saving Fund Society, photographs 9, 12, 13, 37 and 39 (Library of Congress, on Wikimedia Commons)",
+      "url": "https://commons.wikimedia.org/wiki/File:PSFSBuilding1985.jpg"
+     }
+    ],
+    "roof_material": "membrane_grey",
+    "roof_material_source": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer",
+    "roof_material_note": "2025 aerial photo: a pale to mid grey roof; its covering is not known",
+    "material": "stone_light",
+    "material_source": "https://npgallery.nps.gov/GetAsset/2861cab5-a55b-4327-80bc-63c926751620",
+    "material_note": "the tower is of light gray limestone",
+    "footprint_method": "rectangle or ring read from the 2025 LiDAR roof grid (tools/make_landmark_roofs.py)",
+    "height_source": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+    "notes": "Limestone piers run up the two long sides between the windows; their number is counted on the HABS photographs, their width and depth are read by eye (# heuristic)."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.16036118,
+       39.95165477
+      ],
+      [
+       -75.16035962,
+       39.95166279
+      ],
+      [
+       -75.16036598,
+       39.95166352
+      ],
+      [
+       -75.16036754,
+       39.9516555
+      ],
+      [
+       -75.16036118,
+       39.95165477
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "pier Twelfth Street 4",
+    "height_m": 138.6,
+    "start_year": 1932.0,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "National Register nomination, Philadelphia Saving Fund Society Building",
+      "url": "https://npgallery.nps.gov/GetAsset/2861cab5-a55b-4327-80bc-63c926751620"
+     },
+     {
+      "title": "Wikipedia, PSFS Building",
+      "url": "https://en.wikipedia.org/wiki/PSFS_Building"
+     },
+     {
+      "title": "HABS PA-1533, Philadelphia Saving Fund Society, photographs 9, 12, 13, 37 and 39 (Library of Congress, on Wikimedia Commons)",
+      "url": "https://commons.wikimedia.org/wiki/File:PSFSBuilding1985.jpg"
+     }
+    ],
+    "roof_material": "membrane_grey",
+    "roof_material_source": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer",
+    "roof_material_note": "2025 aerial photo: a pale to mid grey roof; its covering is not known",
+    "material": "stone_light",
+    "material_source": "https://npgallery.nps.gov/GetAsset/2861cab5-a55b-4327-80bc-63c926751620",
+    "material_note": "the tower is of light gray limestone",
+    "footprint_method": "rectangle or ring read from the 2025 LiDAR roof grid (tools/make_landmark_roofs.py)",
+    "height_source": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+    "notes": "Limestone piers run up the two long sides between the windows; their number is counted on the HABS photographs, their width and depth are read by eye (# heuristic)."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.16006593,
+       39.95167913
+      ],
+      [
+       -75.16006437,
+       39.95168715
+      ],
+      [
+       -75.16007074,
+       39.95168788
+      ],
+      [
+       -75.1600723,
+       39.95167987
+      ],
+      [
+       -75.16006593,
+       39.95167913
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "pier west 4",
+    "height_m": 138.6,
+    "start_year": 1932.0,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "National Register nomination, Philadelphia Saving Fund Society Building",
+      "url": "https://npgallery.nps.gov/GetAsset/2861cab5-a55b-4327-80bc-63c926751620"
+     },
+     {
+      "title": "Wikipedia, PSFS Building",
+      "url": "https://en.wikipedia.org/wiki/PSFS_Building"
+     },
+     {
+      "title": "HABS PA-1533, Philadelphia Saving Fund Society, photographs 9, 12, 13, 37 and 39 (Library of Congress, on Wikimedia Commons)",
+      "url": "https://commons.wikimedia.org/wiki/File:PSFSBuilding1985.jpg"
+     }
+    ],
+    "roof_material": "membrane_grey",
+    "roof_material_source": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer",
+    "roof_material_note": "2025 aerial photo: a pale to mid grey roof; its covering is not known",
+    "material": "stone_light",
+    "material_source": "https://npgallery.nps.gov/GetAsset/2861cab5-a55b-4327-80bc-63c926751620",
+    "material_note": "the tower is of light gray limestone",
+    "footprint_method": "rectangle or ring read from the 2025 LiDAR roof grid (tools/make_landmark_roofs.py)",
+    "height_source": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+    "notes": "Limestone piers run up the two long sides between the windows; their number is counted on the HABS photographs, their width and depth are read by eye (# heuristic)."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.16035005,
+       39.9517119
+      ],
+      [
+       -75.16034849,
+       39.95171992
+      ],
+      [
+       -75.16035486,
+       39.95172065
+      ],
+      [
+       -75.16035642,
+       39.95171264
+      ],
+      [
+       -75.16035005,
+       39.9517119
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "pier Twelfth Street 5",
+    "height_m": 136.9,
+    "start_year": 1932.0,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "National Register nomination, Philadelphia Saving Fund Society Building",
+      "url": "https://npgallery.nps.gov/GetAsset/2861cab5-a55b-4327-80bc-63c926751620"
+     },
+     {
+      "title": "Wikipedia, PSFS Building",
+      "url": "https://en.wikipedia.org/wiki/PSFS_Building"
+     },
+     {
+      "title": "HABS PA-1533, Philadelphia Saving Fund Society, photographs 9, 12, 13, 37 and 39 (Library of Congress, on Wikimedia Commons)",
+      "url": "https://commons.wikimedia.org/wiki/File:PSFSBuilding1985.jpg"
+     }
+    ],
+    "roof_material": "membrane_grey",
+    "roof_material_source": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer",
+    "roof_material_note": "2025 aerial photo: a pale to mid grey roof; its covering is not known",
+    "material": "stone_light",
+    "material_source": "https://npgallery.nps.gov/GetAsset/2861cab5-a55b-4327-80bc-63c926751620",
+    "material_note": "the tower is of light gray limestone",
+    "footprint_method": "rectangle or ring read from the 2025 LiDAR roof grid (tools/make_landmark_roofs.py)",
+    "height_source": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+    "notes": "Limestone piers run up the two long sides between the windows; their number is counted on the HABS photographs, their width and depth are read by eye (# heuristic)."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.16005481,
+       39.95173626
+      ],
+      [
+       -75.16005325,
+       39.95174428
+      ],
+      [
+       -75.16005961,
+       39.95174501
+      ],
+      [
+       -75.16006117,
+       39.951737
+      ],
+      [
+       -75.16005481,
+       39.95173626
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "pier west 5",
+    "height_m": 138.6,
+    "start_year": 1932.0,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "National Register nomination, Philadelphia Saving Fund Society Building",
+      "url": "https://npgallery.nps.gov/GetAsset/2861cab5-a55b-4327-80bc-63c926751620"
+     },
+     {
+      "title": "Wikipedia, PSFS Building",
+      "url": "https://en.wikipedia.org/wiki/PSFS_Building"
+     },
+     {
+      "title": "HABS PA-1533, Philadelphia Saving Fund Society, photographs 9, 12, 13, 37 and 39 (Library of Congress, on Wikimedia Commons)",
+      "url": "https://commons.wikimedia.org/wiki/File:PSFSBuilding1985.jpg"
+     }
+    ],
+    "roof_material": "membrane_grey",
+    "roof_material_source": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer",
+    "roof_material_note": "2025 aerial photo: a pale to mid grey roof; its covering is not known",
+    "material": "stone_light",
+    "material_source": "https://npgallery.nps.gov/GetAsset/2861cab5-a55b-4327-80bc-63c926751620",
+    "material_note": "the tower is of light gray limestone",
+    "footprint_method": "rectangle or ring read from the 2025 LiDAR roof grid (tools/make_landmark_roofs.py)",
+    "height_source": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+    "notes": "Limestone piers run up the two long sides between the windows; their number is counted on the HABS photographs, their width and depth are read by eye (# heuristic)."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.16033893,
+       39.95176903
+      ],
+      [
+       -75.16033737,
+       39.95177705
+      ],
+      [
+       -75.16034373,
+       39.95177778
+      ],
+      [
+       -75.16034529,
+       39.95176977
+      ],
+      [
+       -75.16033893,
+       39.95176903
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "pier Twelfth Street 6",
+    "height_m": 136.9,
+    "start_year": 1932.0,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "National Register nomination, Philadelphia Saving Fund Society Building",
+      "url": "https://npgallery.nps.gov/GetAsset/2861cab5-a55b-4327-80bc-63c926751620"
+     },
+     {
+      "title": "Wikipedia, PSFS Building",
+      "url": "https://en.wikipedia.org/wiki/PSFS_Building"
+     },
+     {
+      "title": "HABS PA-1533, Philadelphia Saving Fund Society, photographs 9, 12, 13, 37 and 39 (Library of Congress, on Wikimedia Commons)",
+      "url": "https://commons.wikimedia.org/wiki/File:PSFSBuilding1985.jpg"
+     }
+    ],
+    "roof_material": "membrane_grey",
+    "roof_material_source": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer",
+    "roof_material_note": "2025 aerial photo: a pale to mid grey roof; its covering is not known",
+    "material": "stone_light",
+    "material_source": "https://npgallery.nps.gov/GetAsset/2861cab5-a55b-4327-80bc-63c926751620",
+    "material_note": "the tower is of light gray limestone",
+    "footprint_method": "rectangle or ring read from the 2025 LiDAR roof grid (tools/make_landmark_roofs.py)",
+    "height_source": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+    "notes": "Limestone piers run up the two long sides between the windows; their number is counted on the HABS photographs, their width and depth are read by eye (# heuristic)."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.16004368,
+       39.95179339
+      ],
+      [
+       -75.16004212,
+       39.95180141
+      ],
+      [
+       -75.16004849,
+       39.95180214
+      ],
+      [
+       -75.16005005,
+       39.95179413
+      ],
+      [
+       -75.16004368,
+       39.95179339
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "pier west 6",
+    "height_m": 138.6,
+    "start_year": 1932.0,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "National Register nomination, Philadelphia Saving Fund Society Building",
+      "url": "https://npgallery.nps.gov/GetAsset/2861cab5-a55b-4327-80bc-63c926751620"
+     },
+     {
+      "title": "Wikipedia, PSFS Building",
+      "url": "https://en.wikipedia.org/wiki/PSFS_Building"
+     },
+     {
+      "title": "HABS PA-1533, Philadelphia Saving Fund Society, photographs 9, 12, 13, 37 and 39 (Library of Congress, on Wikimedia Commons)",
+      "url": "https://commons.wikimedia.org/wiki/File:PSFSBuilding1985.jpg"
+     }
+    ],
+    "roof_material": "membrane_grey",
+    "roof_material_source": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer",
+    "roof_material_note": "2025 aerial photo: a pale to mid grey roof; its covering is not known",
+    "material": "stone_light",
+    "material_source": "https://npgallery.nps.gov/GetAsset/2861cab5-a55b-4327-80bc-63c926751620",
+    "material_note": "the tower is of light gray limestone",
+    "footprint_method": "rectangle or ring read from the 2025 LiDAR roof grid (tools/make_landmark_roofs.py)",
+    "height_source": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+    "notes": "Limestone piers run up the two long sides between the windows; their number is counted on the HABS photographs, their width and depth are read by eye (# heuristic)."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.1603278,
+       39.95182616
+      ],
+      [
+       -75.16032624,
+       39.95183418
+      ],
+      [
+       -75.16033261,
+       39.95183491
+      ],
+      [
+       -75.16033417,
+       39.9518269
+      ],
+      [
+       -75.1603278,
+       39.95182616
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "pier Twelfth Street 7",
+    "height_m": 136.9,
+    "start_year": 1932.0,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "National Register nomination, Philadelphia Saving Fund Society Building",
+      "url": "https://npgallery.nps.gov/GetAsset/2861cab5-a55b-4327-80bc-63c926751620"
+     },
+     {
+      "title": "Wikipedia, PSFS Building",
+      "url": "https://en.wikipedia.org/wiki/PSFS_Building"
+     },
+     {
+      "title": "HABS PA-1533, Philadelphia Saving Fund Society, photographs 9, 12, 13, 37 and 39 (Library of Congress, on Wikimedia Commons)",
+      "url": "https://commons.wikimedia.org/wiki/File:PSFSBuilding1985.jpg"
+     }
+    ],
+    "roof_material": "membrane_grey",
+    "roof_material_source": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer",
+    "roof_material_note": "2025 aerial photo: a pale to mid grey roof; its covering is not known",
+    "material": "stone_light",
+    "material_source": "https://npgallery.nps.gov/GetAsset/2861cab5-a55b-4327-80bc-63c926751620",
+    "material_note": "the tower is of light gray limestone",
+    "footprint_method": "rectangle or ring read from the 2025 LiDAR roof grid (tools/make_landmark_roofs.py)",
+    "height_source": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+    "notes": "Limestone piers run up the two long sides between the windows; their number is counted on the HABS photographs, their width and depth are read by eye (# heuristic)."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.16003291,
+       39.95184874
+      ],
+      [
+       -75.16003135,
+       39.95185676
+      ],
+      [
+       -75.16003771,
+       39.95185749
+      ],
+      [
+       -75.16003927,
+       39.95184948
+      ],
+      [
+       -75.16003291,
+       39.95184874
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "pier west 7",
+    "height_m": 138.6,
+    "start_year": 1932.0,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "National Register nomination, Philadelphia Saving Fund Society Building",
+      "url": "https://npgallery.nps.gov/GetAsset/2861cab5-a55b-4327-80bc-63c926751620"
+     },
+     {
+      "title": "Wikipedia, PSFS Building",
+      "url": "https://en.wikipedia.org/wiki/PSFS_Building"
+     },
+     {
+      "title": "HABS PA-1533, Philadelphia Saving Fund Society, photographs 9, 12, 13, 37 and 39 (Library of Congress, on Wikimedia Commons)",
+      "url": "https://commons.wikimedia.org/wiki/File:PSFSBuilding1985.jpg"
+     }
+    ],
+    "roof_material": "membrane_grey",
+    "roof_material_source": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer",
+    "roof_material_note": "2025 aerial photo: a pale to mid grey roof; its covering is not known",
+    "material": "stone_light",
+    "material_source": "https://npgallery.nps.gov/GetAsset/2861cab5-a55b-4327-80bc-63c926751620",
+    "material_note": "the tower is of light gray limestone",
+    "footprint_method": "rectangle or ring read from the 2025 LiDAR roof grid (tools/make_landmark_roofs.py)",
+    "height_source": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+    "notes": "Limestone piers run up the two long sides between the windows; their number is counted on the HABS photographs, their width and depth are read by eye (# heuristic)."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.16031703,
+       39.95188151
+      ],
+      [
+       -75.16031546,
+       39.95188953
+      ],
+      [
+       -75.16032183,
+       39.95189026
+      ],
+      [
+       -75.16032339,
+       39.95188225
+      ],
+      [
+       -75.16031703,
+       39.95188151
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "service block east",
+    "height_m": 140.6,
+    "start_year": 1932.0,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "National Register nomination, Philadelphia Saving Fund Society Building",
+      "url": "https://npgallery.nps.gov/GetAsset/2861cab5-a55b-4327-80bc-63c926751620"
+     },
+     {
+      "title": "Wikipedia, PSFS Building",
+      "url": "https://en.wikipedia.org/wiki/PSFS_Building"
+     },
+     {
+      "title": "HABS PA-1533, Philadelphia Saving Fund Society, photographs 9, 12, 13, 37 and 39 (Library of Congress, on Wikimedia Commons)",
+      "url": "https://commons.wikimedia.org/wiki/File:PSFSBuilding1985.jpg"
+     }
+    ],
+    "roof_material": "membrane_grey",
+    "roof_material_source": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer",
+    "roof_material_note": "2025 aerial photo: a pale to mid grey roof; its covering is not known",
+    "material": "brick_dark",
+    "material_source": "https://npgallery.nps.gov/GetAsset/2861cab5-a55b-4327-80bc-63c926751620",
+    "material_note": "the elevator lobby block of good quality brick in black and gray",
+    "windows": {
+     "bay_m": 5.8,
+     "rows": 38,
+     "width_m": 4.0,
+     "height_m": 1.8,
+     "basis": "counted on the HABS photographs: windows in groups of four between limestone piers on the long sides, in unbroken bands on Market Street, and in one or two groups a storey on the black brick block; the storey height is a rule (# heuristic)"
+    },
+    "footprint_method": "rectangle or ring read from the 2025 LiDAR roof grid (tools/make_landmark_roofs.py)",
+    "height_source": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+    "notes": "The height is read from the roof grid."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.16007845,
+       39.95134447
+      ],
+      [
+       -75.16005815,
+       39.95144868
+      ],
+      [
+       -75.16015074,
+       39.95145935
+      ],
+      [
+       -75.16017103,
+       39.95135514
+      ],
+      [
+       -75.16007845,
+       39.95134447
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "service block west",
+    "height_m": 140.6,
+    "start_year": 1932.0,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "National Register nomination, Philadelphia Saving Fund Society Building",
+      "url": "https://npgallery.nps.gov/GetAsset/2861cab5-a55b-4327-80bc-63c926751620"
+     },
+     {
+      "title": "Wikipedia, PSFS Building",
+      "url": "https://en.wikipedia.org/wiki/PSFS_Building"
+     },
+     {
+      "title": "HABS PA-1533, Philadelphia Saving Fund Society, photographs 9, 12, 13, 37 and 39 (Library of Congress, on Wikimedia Commons)",
+      "url": "https://commons.wikimedia.org/wiki/File:PSFSBuilding1985.jpg"
+     }
+    ],
+    "roof_material": "membrane_grey",
+    "roof_material_source": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer",
+    "roof_material_note": "2025 aerial photo: a pale to mid grey roof; its covering is not known",
+    "material": "brick_dark",
+    "material_source": "https://npgallery.nps.gov/GetAsset/2861cab5-a55b-4327-80bc-63c926751620",
+    "material_note": "the elevator lobby block of good quality brick in black and gray",
+    "windows": {
+     "bay_m": 5.8,
+     "rows": 38,
+     "width_m": 4.0,
+     "height_m": 1.8,
+     "basis": "counted on the HABS photographs: windows in groups of four between limestone piers on the long sides, in unbroken bands on Market Street, and in one or two groups a storey on the black brick block; the storey height is a rule (# heuristic)"
+    },
+    "footprint_method": "rectangle or ring read from the 2025 LiDAR roof grid (tools/make_landmark_roofs.py)",
+    "height_source": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+    "notes": "The height is read from the roof grid."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.16048929,
+       39.95139185
+      ],
+      [
+       -75.16046899,
+       39.95149606
+      ],
+      [
+       -75.16055232,
+       39.95150567
+      ],
+      [
+       -75.16057261,
+       39.95140146
+      ],
+      [
+       -75.16048929,
+       39.95139185
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "service block east, top",
+    "height_m": 150.0,
+    "start_year": 1932.0,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "National Register nomination, Philadelphia Saving Fund Society Building",
+      "url": "https://npgallery.nps.gov/GetAsset/2861cab5-a55b-4327-80bc-63c926751620"
+     },
+     {
+      "title": "Wikipedia, PSFS Building",
+      "url": "https://en.wikipedia.org/wiki/PSFS_Building"
+     },
+     {
+      "title": "HABS PA-1533, Philadelphia Saving Fund Society, photographs 9, 12, 13, 37 and 39 (Library of Congress, on Wikimedia Commons)",
+      "url": "https://commons.wikimedia.org/wiki/File:PSFSBuilding1985.jpg"
+     }
+    ],
+    "roof_material": "membrane_grey",
+    "roof_material_source": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer",
+    "roof_material_note": "2025 aerial photo: a pale to mid grey roof; its covering is not known",
+    "base_m": 140.6,
+    "base_source": "38 storeys of 3.7 m (# heuristic)",
+    "material": "brick_dark",
+    "material_source": "https://npgallery.nps.gov/GetAsset/2861cab5-a55b-4327-80bc-63c926751620",
+    "material_note": "the elevator lobby block of good quality brick in black and gray",
+    "footprint_method": "rectangle or ring read from the 2025 LiDAR roof grid (tools/make_landmark_roofs.py)",
+    "height_source": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+    "notes": "The height is read from the roof grid."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.16007845,
+       39.95134447
+      ],
+      [
+       -75.16005815,
+       39.95144868
+      ],
+      [
+       -75.16015074,
+       39.95145935
+      ],
+      [
+       -75.16017103,
+       39.95135514
+      ],
+      [
+       -75.16007845,
+       39.95134447
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "service block west, top",
+    "height_m": 143.6,
+    "start_year": 1932.0,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "National Register nomination, Philadelphia Saving Fund Society Building",
+      "url": "https://npgallery.nps.gov/GetAsset/2861cab5-a55b-4327-80bc-63c926751620"
+     },
+     {
+      "title": "Wikipedia, PSFS Building",
+      "url": "https://en.wikipedia.org/wiki/PSFS_Building"
+     },
+     {
+      "title": "HABS PA-1533, Philadelphia Saving Fund Society, photographs 9, 12, 13, 37 and 39 (Library of Congress, on Wikimedia Commons)",
+      "url": "https://commons.wikimedia.org/wiki/File:PSFSBuilding1985.jpg"
+     }
+    ],
+    "roof_material": "membrane_grey",
+    "roof_material_source": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer",
+    "roof_material_note": "2025 aerial photo: a pale to mid grey roof; its covering is not known",
+    "base_m": 140.6,
+    "base_source": "38 storeys of 3.7 m (# heuristic)",
+    "material": "brick_dark",
+    "material_source": "https://npgallery.nps.gov/GetAsset/2861cab5-a55b-4327-80bc-63c926751620",
+    "material_note": "the elevator lobby block of good quality brick in black and gray",
+    "footprint_method": "rectangle or ring read from the 2025 LiDAR roof grid (tools/make_landmark_roofs.py)",
+    "height_source": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+    "notes": "The height is read from the roof grid."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.16048929,
+       39.95139185
+      ],
+      [
+       -75.16046899,
+       39.95149606
+      ],
+      [
+       -75.16055232,
+       39.95150567
+      ],
+      [
+       -75.16057261,
+       39.95140146
+      ],
+      [
+       -75.16048929,
+       39.95139185
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "service block middle east",
+    "height_m": 150.0,
+    "start_year": 1932.0,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "National Register nomination, Philadelphia Saving Fund Society Building",
+      "url": "https://npgallery.nps.gov/GetAsset/2861cab5-a55b-4327-80bc-63c926751620"
+     },
+     {
+      "title": "Wikipedia, PSFS Building",
+      "url": "https://en.wikipedia.org/wiki/PSFS_Building"
+     },
+     {
+      "title": "HABS PA-1533, Philadelphia Saving Fund Society, photographs 9, 12, 13, 37 and 39 (Library of Congress, on Wikimedia Commons)",
+      "url": "https://commons.wikimedia.org/wiki/File:PSFSBuilding1985.jpg"
+     }
+    ],
+    "roof_material": "membrane_grey",
+    "roof_material_source": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer",
+    "roof_material_note": "2025 aerial photo: a pale to mid grey roof; its covering is not known",
+    "material": "brick_dark",
+    "material_source": "https://npgallery.nps.gov/GetAsset/2861cab5-a55b-4327-80bc-63c926751620",
+    "material_note": "the elevator lobby block of good quality brick in black and gray",
+    "footprint_method": "rectangle or ring read from the 2025 LiDAR roof grid (tools/make_landmark_roofs.py)",
+    "height_source": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+    "notes": "Its south wall has no windows (the HABS photograph from the south)."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.16017103,
+       39.95135514
+      ],
+      [
+       -75.16015074,
+       39.95145935
+      ],
+      [
+       -75.16025489,
+       39.95147137
+      ],
+      [
+       -75.16027519,
+       39.95136716
+      ],
+      [
+       -75.16017103,
+       39.95135514
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "service block middle west",
+    "height_m": 146.0,
+    "start_year": 1932.0,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "National Register nomination, Philadelphia Saving Fund Society Building",
+      "url": "https://npgallery.nps.gov/GetAsset/2861cab5-a55b-4327-80bc-63c926751620"
+     },
+     {
+      "title": "Wikipedia, PSFS Building",
+      "url": "https://en.wikipedia.org/wiki/PSFS_Building"
+     },
+     {
+      "title": "HABS PA-1533, Philadelphia Saving Fund Society, photographs 9, 12, 13, 37 and 39 (Library of Congress, on Wikimedia Commons)",
+      "url": "https://commons.wikimedia.org/wiki/File:PSFSBuilding1985.jpg"
+     }
+    ],
+    "roof_material": "membrane_grey",
+    "roof_material_source": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer",
+    "roof_material_note": "2025 aerial photo: a pale to mid grey roof; its covering is not known",
+    "material": "brick_dark",
+    "material_source": "https://npgallery.nps.gov/GetAsset/2861cab5-a55b-4327-80bc-63c926751620",
+    "material_note": "the elevator lobby block of good quality brick in black and gray",
+    "footprint_method": "rectangle or ring read from the 2025 LiDAR roof grid (tools/make_landmark_roofs.py)",
+    "height_source": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+    "notes": "Its south wall has no windows (the HABS photograph from the south)."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.16027519,
+       39.95136716
+      ],
+      [
+       -75.16025489,
+       39.95147137
+      ],
+      [
+       -75.16046899,
+       39.95149606
+      ],
+      [
+       -75.16048929,
+       39.95139185
+      ],
+      [
+       -75.16027519,
+       39.95136716
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "banking hall, Twelfth Street",
+    "height_m": 24.0,
+    "start_year": 1932.0,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "National Register nomination, Philadelphia Saving Fund Society Building",
+      "url": "https://npgallery.nps.gov/GetAsset/2861cab5-a55b-4327-80bc-63c926751620"
+     },
+     {
+      "title": "Wikipedia, PSFS Building",
+      "url": "https://en.wikipedia.org/wiki/PSFS_Building"
+     },
+     {
+      "title": "HABS PA-1533, Philadelphia Saving Fund Society, photographs 9, 12, 13, 37 and 39 (Library of Congress, on Wikimedia Commons)",
+      "url": "https://commons.wikimedia.org/wiki/File:PSFSBuilding1985.jpg"
+     }
+    ],
+    "roof_material": "membrane_grey",
+    "roof_material_source": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer",
+    "roof_material_note": "2025 aerial photo: a pale to mid grey roof; its covering is not known",
+    "material": "stone_dark",
+    "material_source": "https://npgallery.nps.gov/GetAsset/2861cab5-a55b-4327-80bc-63c926751620",
+    "material_note": "The base is of dark gray polished granite up to the top of the banking room",
+    "windows": {
+     "bay_m": 6.414285714285714,
+     "rows": 2,
+     "width_m": 5.4,
+     "height_m": 6.4,
+     "basis": "large windows in the granite base (Wikipedia); their number and size are a rule (# heuristic)"
+    },
+    "footprint_method": "rectangle or ring read from the 2025 LiDAR roof grid (tools/make_landmark_roofs.py)",
+    "height_source": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+    "notes": "The banking hall stands out past the tower on Twelfth Street; the roof grid gives its edge, which the City's outline leaves out."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.16005815,
+       39.95144868
+      ],
+      [
+       -75.1599834,
+       39.95183256
+      ],
+      [
+       -75.1600349,
+       39.9518385
+      ],
+      [
+       -75.16010965,
+       39.95145462
+      ],
+      [
+       -75.16005815,
+       39.95144868
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "base, Market Street",
+    "height_m": 24.0,
+    "start_year": 1932.0,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "National Register nomination, Philadelphia Saving Fund Society Building",
+      "url": "https://npgallery.nps.gov/GetAsset/2861cab5-a55b-4327-80bc-63c926751620"
+     },
+     {
+      "title": "Wikipedia, PSFS Building",
+      "url": "https://en.wikipedia.org/wiki/PSFS_Building"
+     },
+     {
+      "title": "HABS PA-1533, Philadelphia Saving Fund Society, photographs 9, 12, 13, 37 and 39 (Library of Congress, on Wikimedia Commons)",
+      "url": "https://commons.wikimedia.org/wiki/File:PSFSBuilding1985.jpg"
+     }
+    ],
+    "roof_material": "membrane_grey",
+    "roof_material_source": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer",
+    "roof_material_note": "2025 aerial photo: a pale to mid grey roof; its covering is not known",
+    "material": "stone_dark",
+    "material_source": "https://npgallery.nps.gov/GetAsset/2861cab5-a55b-4327-80bc-63c926751620",
+    "material_note": "The base is of dark gray polished granite up to the top of the banking room",
+    "windows": {
+     "bay_m": 6.414285714285714,
+     "rows": 2,
+     "width_m": 5.4,
+     "height_m": 6.4,
+     "basis": "large windows in the granite base (Wikipedia); their number and size are a rule (# heuristic)"
+    },
+    "footprint_method": "rectangle or ring read from the 2025 LiDAR roof grid (tools/make_landmark_roofs.py)",
+    "height_source": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+    "notes": "The banking hall's storeys, in the granite of the base."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.16040013,
+       39.95148812
+      ],
+      [
+       -75.16032157,
+       39.9518916
+      ],
+      [
+       -75.16047954,
+       39.95190982
+      ],
+      [
+       -75.16055811,
+       39.95150634
+      ],
+      [
+       -75.16040013,
+       39.95148812
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "low wing, Market Street",
+    "height_m": 36.6,
+    "start_year": 1932.0,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "National Register nomination, Philadelphia Saving Fund Society Building",
+      "url": "https://npgallery.nps.gov/GetAsset/2861cab5-a55b-4327-80bc-63c926751620"
+     },
+     {
+      "title": "Wikipedia, PSFS Building",
+      "url": "https://en.wikipedia.org/wiki/PSFS_Building"
+     },
+     {
+      "title": "HABS PA-1533, Philadelphia Saving Fund Society, photographs 9, 12, 13, 37 and 39 (Library of Congress, on Wikimedia Commons)",
+      "url": "https://commons.wikimedia.org/wiki/File:PSFSBuilding1985.jpg"
+     }
+    ],
+    "roof_material": "membrane_grey",
+    "roof_material_source": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer",
+    "roof_material_note": "2025 aerial photo: a pale to mid grey roof; its covering is not known",
+    "base_m": 24.0,
+    "base_source": "the banking hall's roof on Twelfth Street, from the roof grid",
+    "material": "stone_golden",
+    "material_source": "https://en.wikipedia.org/wiki/PSFS_Building",
+    "material_note": "vertical piers of limestone and horizontal spandrels of matte buff brick; the scene's nearest tone to buff brick",
+    "windows": {
+     "bay_m": 11.0,
+     "rows": 3,
+     "width_m": 10.6,
+     "height_m": 1.9,
+     "basis": "counted on the HABS photographs: windows in groups of four between limestone piers on the long sides, in unbroken bands on Market Street, and in one or two groups a storey on the black brick block; the storey height is a rule (# heuristic)"
+    },
+    "footprint_method": "rectangle or ring read from the 2025 LiDAR roof grid (tools/make_landmark_roofs.py)",
+    "height_source": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+    "notes": "Three storeys in bands of windows over the banking hall, on the photographs."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.16040013,
+       39.95148812
+      ],
+      [
+       -75.16032157,
+       39.9518916
+      ],
+      [
+       -75.16047954,
+       39.95190982
+      ],
+      [
+       -75.16055811,
+       39.95150634
+      ],
+      [
+       -75.16040013,
+       39.95148812
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "annex",
+    "height_m": 28.0,
+    "start_year": 1932.0,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "National Register nomination, Philadelphia Saving Fund Society Building",
+      "url": "https://npgallery.nps.gov/GetAsset/2861cab5-a55b-4327-80bc-63c926751620"
+     },
+     {
+      "title": "Wikipedia, PSFS Building",
+      "url": "https://en.wikipedia.org/wiki/PSFS_Building"
+     },
+     {
+      "title": "HABS PA-1533, Philadelphia Saving Fund Society, photographs 9, 12, 13, 37 and 39 (Library of Congress, on Wikimedia Commons)",
+      "url": "https://commons.wikimedia.org/wiki/File:PSFSBuilding1985.jpg"
+     }
+    ],
+    "roof_material": "membrane_grey",
+    "roof_material_source": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer",
+    "roof_material_note": "2025 aerial photo: a pale to mid grey roof; its covering is not known",
+    "material": "stone_dark",
+    "material_source": "https://npgallery.nps.gov/GetAsset/2861cab5-a55b-4327-80bc-63c926751620",
+    "material_note": "The base is of dark gray polished granite up to the top of the banking room",
+    "windows": {
+     "bay_m": 6.414285714285714,
+     "rows": 7,
+     "width_m": 4.4,
+     "height_m": 1.8,
+     "basis": "a rule for its height (# heuristic)"
+    },
+    "footprint_method": "rectangle or ring read from the 2025 LiDAR roof grid (tools/make_landmark_roofs.py)",
+    "height_source": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+    "notes": "The height is read from the roof grid."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.16012671,
+       39.95103584
+      ],
+      [
+       -75.16006687,
+       39.95134313
+      ],
+      [
+       -75.16033884,
+       39.9513745
+      ],
+      [
+       -75.16039867,
+       39.95106721
+      ],
+      [
+       -75.16012671,
+       39.95103584
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "annex north",
+    "height_m": 28.0,
+    "start_year": 1932.0,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "National Register nomination, Philadelphia Saving Fund Society Building",
+      "url": "https://npgallery.nps.gov/GetAsset/2861cab5-a55b-4327-80bc-63c926751620"
+     },
+     {
+      "title": "Wikipedia, PSFS Building",
+      "url": "https://en.wikipedia.org/wiki/PSFS_Building"
+     },
+     {
+      "title": "HABS PA-1533, Philadelphia Saving Fund Society, photographs 9, 12, 13, 37 and 39 (Library of Congress, on Wikimedia Commons)",
+      "url": "https://commons.wikimedia.org/wiki/File:PSFSBuilding1985.jpg"
+     }
+    ],
+    "roof_material": "membrane_grey",
+    "roof_material_source": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer",
+    "roof_material_note": "2025 aerial photo: a pale to mid grey roof; its covering is not known",
+    "material": "stone_dark",
+    "material_source": "https://npgallery.nps.gov/GetAsset/2861cab5-a55b-4327-80bc-63c926751620",
+    "material_note": "The base is of dark gray polished granite up to the top of the banking room",
+    "footprint_method": "rectangle or ring read from the 2025 LiDAR roof grid (tools/make_landmark_roofs.py)",
+    "height_source": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+    "notes": "The height is read from the roof grid."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.16038046,
+       39.95116073
+      ],
+      [
+       -75.16033884,
+       39.9513745
+      ],
+      [
+       -75.16048929,
+       39.95139185
+      ],
+      [
+       -75.16053091,
+       39.95117809
+      ],
+      [
+       -75.16038046,
+       39.95116073
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "annex edge 1",
+    "height_m": 22.6,
+    "start_year": 1932.0,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "National Register nomination, Philadelphia Saving Fund Society Building",
+      "url": "https://npgallery.nps.gov/GetAsset/2861cab5-a55b-4327-80bc-63c926751620"
+     },
+     {
+      "title": "Wikipedia, PSFS Building",
+      "url": "https://en.wikipedia.org/wiki/PSFS_Building"
+     },
+     {
+      "title": "HABS PA-1533, Philadelphia Saving Fund Society, photographs 9, 12, 13, 37 and 39 (Library of Congress, on Wikimedia Commons)",
+      "url": "https://commons.wikimedia.org/wiki/File:PSFSBuilding1985.jpg"
+     }
+    ],
+    "roof_material": "membrane_grey",
+    "roof_material_source": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer",
+    "roof_material_note": "2025 aerial photo: a pale to mid grey roof; its covering is not known",
+    "footprint_method": "City of Philadelphia building footprint less the parts beside it (tools/make_landmark_roofs.py)",
+    "material": "stone_dark",
+    "material_source": "https://npgallery.nps.gov/GetAsset/2861cab5-a55b-4327-80bc-63c926751620",
+    "material_note": "The base is of dark gray polished granite up to the top of the banking room",
+    "height_source": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+    "notes": "The rest of the City's outline, at the median of the roof grid's cells in it."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.16062752747281,
+       39.95102018644487
+      ],
+      [
+       -75.16059265040177,
+       39.95118520710758
+      ],
+      [
+       -75.16053202691232,
+       39.951178215085264
+      ],
+      [
+       -75.160531259268,
+       39.95117772871408
+      ],
+      [
+       -75.1605312115764,
+       39.95117770410722
+      ],
+      [
+       -75.1605311609807,
+       39.951177683216336
+      ],
+      [
+       -75.16053110796814,
+       39.95117766624267
+      ],
+      [
+       -75.16053105304923,
+       39.951177653349596
+      ],
+      [
+       -75.16053099675283,
+       39.95117764466135
+      ],
+      [
+       -75.16038112683701,
+       39.951160351595995
+      ],
+      [
+       -75.16039924864704,
+       39.95106727673373
+      ],
+      [
+       -75.16039925435962,
+       39.95106723276179
+      ],
+      [
+       -75.16039925444466,
+       39.951067188570605
+      ],
+      [
+       -75.16039924890136,
+       39.95106714458582
+      ],
+      [
+       -75.16039923778311,
+       39.95106710123097
+      ],
+      [
+       -75.16039922119697,
+       39.951067058923606
+      ],
+      [
+       -75.16039919930265,
+       39.95106701807114
+      ],
+      [
+       -75.160399172311,
+       39.95106697906701
+      ],
+      [
+       -75.16039914048201,
+       39.95106694228679
+      ],
+      [
+       -75.16039910412216,
+       39.951066908084755
+      ],
+      [
+       -75.1603990635816,
+       39.9510668767902
+      ],
+      [
+       -75.16039901925075,
+       39.95106684870455
+      ],
+      [
+       -75.16039897155652,
+       39.951066824098255
+      ],
+      [
+       -75.16039892095824,
+       39.95106680320831
+      ],
+      [
+       -75.16039886794317,
+       39.95106678623587
+      ],
+      [
+       -75.16039881302186,
+       39.951066773344344
+      ],
+      [
+       -75.16039875672323,
+       39.95106676465794
+      ],
+      [
+       -75.16014586898548,
+       39.95103759462427
+      ],
+      [
+       -75.16014682494153,
+       39.9510330711465
+      ],
+      [
+       -75.16015987669377,
+       39.95097131730926
+      ],
+      [
+       -75.16016186857468,
+       39.9509618897371
+      ],
+      [
+       -75.16017779800359,
+       39.95096388387845
+      ],
+      [
+       -75.1602021113074,
+       39.950966927708905
+      ],
+      [
+       -75.16062752747281,
+       39.95102018644487
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "annex court 1",
+    "height_m": 19.7,
+    "start_year": 1932.0,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "National Register nomination, Philadelphia Saving Fund Society Building",
+      "url": "https://npgallery.nps.gov/GetAsset/2861cab5-a55b-4327-80bc-63c926751620"
+     },
+     {
+      "title": "Wikipedia, PSFS Building",
+      "url": "https://en.wikipedia.org/wiki/PSFS_Building"
+     },
+     {
+      "title": "HABS PA-1533, Philadelphia Saving Fund Society, photographs 9, 12, 13, 37 and 39 (Library of Congress, on Wikimedia Commons)",
+      "url": "https://commons.wikimedia.org/wiki/File:PSFSBuilding1985.jpg"
+     }
+    ],
+    "roof_material": "membrane_grey",
+    "roof_material_source": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer",
+    "roof_material_note": "2025 aerial photo: a pale to mid grey roof; its covering is not known",
+    "footprint_method": "City of Philadelphia building footprint less the parts beside it (tools/make_landmark_roofs.py)",
+    "material": "stone_dark",
+    "material_source": "https://npgallery.nps.gov/GetAsset/2861cab5-a55b-4327-80bc-63c926751620",
+    "material_note": "The base is of dark gray polished granite up to the top of the banking room",
+    "height_source": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+    "notes": "The rest of the City's outline, at the median of the roof grid's cells in it."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.16056669946,
+       39.95130799310942
+      ],
+      [
+       -75.16056495687577,
+       39.95131624045279
+      ],
+      [
+       -75.1605623902567,
+       39.951328385052484
+      ],
+      [
+       -75.16054764982673,
+       39.95139812579422
+      ],
+      [
+       -75.16048995535905,
+       39.95139147139707
+      ],
+      [
+       -75.16053140264812,
+       39.95117859842979
+      ],
+      [
+       -75.16059255645472,
+       39.95118565161647
+      ],
+      [
+       -75.1605700129818,
+       39.95129231549629
+      ],
+      [
+       -75.16056669946,
+       39.95130799310942
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "sign board east",
+    "height_m": 147.3,
+    "start_year": 1932.0,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "National Register nomination, Philadelphia Saving Fund Society Building",
+      "url": "https://npgallery.nps.gov/GetAsset/2861cab5-a55b-4327-80bc-63c926751620"
+     },
+     {
+      "title": "Wikipedia, PSFS Building",
+      "url": "https://en.wikipedia.org/wiki/PSFS_Building"
+     },
+     {
+      "title": "HABS PA-1533, Philadelphia Saving Fund Society, photographs 9, 12, 13, 37 and 39 (Library of Congress, on Wikimedia Commons)",
+      "url": "https://commons.wikimedia.org/wiki/File:PSFSBuilding1985.jpg"
+     }
+    ],
+    "roof_material": "sign_blue",
+    "roof_material_source": "https://commons.wikimedia.org/wiki/File:PSFSBuilding1985.jpg",
+    "roof_material_note": "the photographs show a bright blue ribbed board behind the letters, on both sides",
+    "form": "loft",
+    "eave_m": 139.35000000000002,
+    "top": [
+     [
+      -75.16024107,
+      39.95148161,
+      147.3
+     ],
+     [
+      -75.16024048,
+      39.95148163,
+      147.3
+     ],
+     [
+      -75.16026225,
+      39.95188029,
+      147.3
+     ],
+     [
+      -75.16026284,
+      39.95188027,
+      147.3
+     ]
+    ],
+    "base_m": 139.3,
+    "base_source": "a frame carries the board clear of the roof (the photographs)",
+    "material": "metal_dark",
+    "material_source": "https://commons.wikimedia.org/wiki/File:PSFSBuilding1985.jpg",
+    "material_note": "the board's back, on a steel frame",
+    "footprint_method": "rectangle or ring read from the 2025 LiDAR roof grid (tools/make_landmark_roofs.py)",
+    "height_source": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+    "notes": "The boards' lines and top are read from the roof grid. Each leans outward at its foot so that the face takes the blue (# heuristic)."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.16024107,
+       39.95148161
+      ],
+      [
+       -75.16022353,
+       39.95148218
+      ],
+      [
+       -75.1602453,
+       39.95188084
+      ],
+      [
+       -75.16026284,
+       39.95188027
+      ],
+      [
+       -75.16024107,
+       39.95148161
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "sign east, letter 1 P, stroke 1",
+    "height_m": 147.4,
+    "start_year": 1932.0,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "National Register nomination, Philadelphia Saving Fund Society Building",
+      "url": "https://npgallery.nps.gov/GetAsset/2861cab5-a55b-4327-80bc-63c926751620"
+     },
+     {
+      "title": "Wikipedia, PSFS Building",
+      "url": "https://en.wikipedia.org/wiki/PSFS_Building"
+     },
+     {
+      "title": "HABS PA-1533, Philadelphia Saving Fund Society, photographs 9, 12, 13, 37 and 39 (Library of Congress, on Wikimedia Commons)",
+      "url": "https://commons.wikimedia.org/wiki/File:PSFSBuilding1985.jpg"
+     }
+    ],
+    "roof_material": "membrane_white",
+    "roof_material_source": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer",
+    "roof_material_note": "2025 aerial photo: a pale to mid grey roof; its covering is not known",
+    "base_m": 139.2,
+    "base_source": "the letters stand in front of the board (the photographs)",
+    "height_source": "https://en.wikipedia.org/wiki/PSFS_Building",
+    "material": "painted_wood_white",
+    "material_source": "https://en.wikipedia.org/wiki/PSFS_Building",
+    "material_note": "The 27-foot-high (8.2 m) letters are white by day",
+    "footprint_method": "rectangle or ring read from the 2025 LiDAR roof grid (tools/make_landmark_roofs.py)",
+    "notes": "27 ft letters, white by day (Wikipedia); squared off, with their spacing and stroke read from the photographs (# heuristic)."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.16022363,
+       39.95150557
+      ],
+      [
+       -75.16021896,
+       39.95150572
+      ],
+      [
+       -75.16021928,
+       39.95151157
+      ],
+      [
+       -75.16022395,
+       39.95151142
+      ],
+      [
+       -75.16022363,
+       39.95150557
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "sign east, letter 1 P, stroke 2",
+    "height_m": 147.4,
+    "start_year": 1932.0,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "National Register nomination, Philadelphia Saving Fund Society Building",
+      "url": "https://npgallery.nps.gov/GetAsset/2861cab5-a55b-4327-80bc-63c926751620"
+     },
+     {
+      "title": "Wikipedia, PSFS Building",
+      "url": "https://en.wikipedia.org/wiki/PSFS_Building"
+     },
+     {
+      "title": "HABS PA-1533, Philadelphia Saving Fund Society, photographs 9, 12, 13, 37 and 39 (Library of Congress, on Wikimedia Commons)",
+      "url": "https://commons.wikimedia.org/wiki/File:PSFSBuilding1985.jpg"
+     }
+    ],
+    "roof_material": "membrane_white",
+    "roof_material_source": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer",
+    "roof_material_note": "2025 aerial photo: a pale to mid grey roof; its covering is not known",
+    "base_m": 146.75,
+    "base_source": "the letters stand in front of the board (the photographs)",
+    "height_source": "https://en.wikipedia.org/wiki/PSFS_Building",
+    "material": "painted_wood_white",
+    "material_source": "https://en.wikipedia.org/wiki/PSFS_Building",
+    "material_note": "The 27-foot-high (8.2 m) letters are white by day",
+    "footprint_method": "rectangle or ring read from the 2025 LiDAR roof grid (tools/make_landmark_roofs.py)",
+    "notes": "27 ft letters, white by day (Wikipedia); squared off, with their spacing and stroke read from the photographs (# heuristic)."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.16022395,
+       39.95151142
+      ],
+      [
+       -75.16021928,
+       39.95151157
+      ],
+      [
+       -75.16022141,
+       39.95155071
+      ],
+      [
+       -75.16022609,
+       39.95155056
+      ],
+      [
+       -75.16022395,
+       39.95151142
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "sign east, letter 1 P, stroke 3",
+    "height_m": 143.75,
+    "start_year": 1932.0,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "National Register nomination, Philadelphia Saving Fund Society Building",
+      "url": "https://npgallery.nps.gov/GetAsset/2861cab5-a55b-4327-80bc-63c926751620"
+     },
+     {
+      "title": "Wikipedia, PSFS Building",
+      "url": "https://en.wikipedia.org/wiki/PSFS_Building"
+     },
+     {
+      "title": "HABS PA-1533, Philadelphia Saving Fund Society, photographs 9, 12, 13, 37 and 39 (Library of Congress, on Wikimedia Commons)",
+      "url": "https://commons.wikimedia.org/wiki/File:PSFSBuilding1985.jpg"
+     }
+    ],
+    "roof_material": "membrane_white",
+    "roof_material_source": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer",
+    "roof_material_note": "2025 aerial photo: a pale to mid grey roof; its covering is not known",
+    "base_m": 143.1,
+    "base_source": "the letters stand in front of the board (the photographs)",
+    "height_source": "https://en.wikipedia.org/wiki/PSFS_Building",
+    "material": "painted_wood_white",
+    "material_source": "https://en.wikipedia.org/wiki/PSFS_Building",
+    "material_note": "The 27-foot-high (8.2 m) letters are white by day",
+    "footprint_method": "rectangle or ring read from the 2025 LiDAR roof grid (tools/make_landmark_roofs.py)",
+    "notes": "27 ft letters, white by day (Wikipedia); squared off, with their spacing and stroke read from the photographs (# heuristic)."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.16022395,
+       39.95151142
+      ],
+      [
+       -75.16021928,
+       39.95151157
+      ],
+      [
+       -75.16022141,
+       39.95155071
+      ],
+      [
+       -75.16022609,
+       39.95155056
+      ],
+      [
+       -75.16022395,
+       39.95151142
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "sign east, letter 1 P, stroke 4",
+    "height_m": 146.75,
+    "start_year": 1932.0,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "National Register nomination, Philadelphia Saving Fund Society Building",
+      "url": "https://npgallery.nps.gov/GetAsset/2861cab5-a55b-4327-80bc-63c926751620"
+     },
+     {
+      "title": "Wikipedia, PSFS Building",
+      "url": "https://en.wikipedia.org/wiki/PSFS_Building"
+     },
+     {
+      "title": "HABS PA-1533, Philadelphia Saving Fund Society, photographs 9, 12, 13, 37 and 39 (Library of Congress, on Wikimedia Commons)",
+      "url": "https://commons.wikimedia.org/wiki/File:PSFSBuilding1985.jpg"
+     }
+    ],
+    "roof_material": "membrane_white",
+    "roof_material_source": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer",
+    "roof_material_note": "2025 aerial photo: a pale to mid grey roof; its covering is not known",
+    "base_m": 143.75,
+    "base_source": "the letters stand in front of the board (the photographs)",
+    "height_source": "https://en.wikipedia.org/wiki/PSFS_Building",
+    "material": "painted_wood_white",
+    "material_source": "https://en.wikipedia.org/wiki/PSFS_Building",
+    "material_note": "The 27-foot-high (8.2 m) letters are white by day",
+    "footprint_method": "rectangle or ring read from the 2025 LiDAR roof grid (tools/make_landmark_roofs.py)",
+    "notes": "27 ft letters, white by day (Wikipedia); squared off, with their spacing and stroke read from the photographs (# heuristic)."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.16022577,
+       39.95154471
+      ],
+      [
+       -75.16022109,
+       39.95154486
+      ],
+      [
+       -75.16022141,
+       39.95155071
+      ],
+      [
+       -75.16022609,
+       39.95155056
+      ],
+      [
+       -75.16022577,
+       39.95154471
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "sign east, letter 2 S, stroke 1",
+    "height_m": 147.4,
+    "start_year": 1932.0,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "National Register nomination, Philadelphia Saving Fund Society Building",
+      "url": "https://npgallery.nps.gov/GetAsset/2861cab5-a55b-4327-80bc-63c926751620"
+     },
+     {
+      "title": "Wikipedia, PSFS Building",
+      "url": "https://en.wikipedia.org/wiki/PSFS_Building"
+     },
+     {
+      "title": "HABS PA-1533, Philadelphia Saving Fund Society, photographs 9, 12, 13, 37 and 39 (Library of Congress, on Wikimedia Commons)",
+      "url": "https://commons.wikimedia.org/wiki/File:PSFSBuilding1985.jpg"
+     }
+    ],
+    "roof_material": "membrane_white",
+    "roof_material_source": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer",
+    "roof_material_note": "2025 aerial photo: a pale to mid grey roof; its covering is not known",
+    "base_m": 146.75,
+    "base_source": "the letters stand in front of the board (the photographs)",
+    "height_source": "https://en.wikipedia.org/wiki/PSFS_Building",
+    "material": "painted_wood_white",
+    "material_source": "https://en.wikipedia.org/wiki/PSFS_Building",
+    "material_note": "The 27-foot-high (8.2 m) letters are white by day",
+    "footprint_method": "rectangle or ring read from the 2025 LiDAR roof grid (tools/make_landmark_roofs.py)",
+    "notes": "27 ft letters, white by day (Wikipedia); squared off, with their spacing and stroke read from the photographs (# heuristic)."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.16022929,
+       39.95160922
+      ],
+      [
+       -75.16022462,
+       39.95160937
+      ],
+      [
+       -75.16022707,
+       39.95165436
+      ],
+      [
+       -75.16023175,
+       39.95165421
+      ],
+      [
+       -75.16022929,
+       39.95160922
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "sign east, letter 2 S, stroke 2",
+    "height_m": 146.75,
+    "start_year": 1932.0,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "National Register nomination, Philadelphia Saving Fund Society Building",
+      "url": "https://npgallery.nps.gov/GetAsset/2861cab5-a55b-4327-80bc-63c926751620"
+     },
+     {
+      "title": "Wikipedia, PSFS Building",
+      "url": "https://en.wikipedia.org/wiki/PSFS_Building"
+     },
+     {
+      "title": "HABS PA-1533, Philadelphia Saving Fund Society, photographs 9, 12, 13, 37 and 39 (Library of Congress, on Wikimedia Commons)",
+      "url": "https://commons.wikimedia.org/wiki/File:PSFSBuilding1985.jpg"
+     }
+    ],
+    "roof_material": "membrane_white",
+    "roof_material_source": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer",
+    "roof_material_note": "2025 aerial photo: a pale to mid grey roof; its covering is not known",
+    "base_m": 143.6,
+    "base_source": "the letters stand in front of the board (the photographs)",
+    "height_source": "https://en.wikipedia.org/wiki/PSFS_Building",
+    "material": "painted_wood_white",
+    "material_source": "https://en.wikipedia.org/wiki/PSFS_Building",
+    "material_note": "The 27-foot-high (8.2 m) letters are white by day",
+    "footprint_method": "rectangle or ring read from the 2025 LiDAR roof grid (tools/make_landmark_roofs.py)",
+    "notes": "27 ft letters, white by day (Wikipedia); squared off, with their spacing and stroke read from the photographs (# heuristic)."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.16022929,
+       39.95160922
+      ],
+      [
+       -75.16022462,
+       39.95160937
+      ],
+      [
+       -75.16022494,
+       39.95161522
+      ],
+      [
+       -75.16022961,
+       39.95161507
+      ],
+      [
+       -75.16022929,
+       39.95160922
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "sign east, letter 2 S, stroke 3",
+    "height_m": 143.6,
+    "start_year": 1932.0,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "National Register nomination, Philadelphia Saving Fund Society Building",
+      "url": "https://npgallery.nps.gov/GetAsset/2861cab5-a55b-4327-80bc-63c926751620"
+     },
+     {
+      "title": "Wikipedia, PSFS Building",
+      "url": "https://en.wikipedia.org/wiki/PSFS_Building"
+     },
+     {
+      "title": "HABS PA-1533, Philadelphia Saving Fund Society, photographs 9, 12, 13, 37 and 39 (Library of Congress, on Wikimedia Commons)",
+      "url": "https://commons.wikimedia.org/wiki/File:PSFSBuilding1985.jpg"
+     }
+    ],
+    "roof_material": "membrane_white",
+    "roof_material_source": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer",
+    "roof_material_note": "2025 aerial photo: a pale to mid grey roof; its covering is not known",
+    "base_m": 142.95,
+    "base_source": "the letters stand in front of the board (the photographs)",
+    "height_source": "https://en.wikipedia.org/wiki/PSFS_Building",
+    "material": "painted_wood_white",
+    "material_source": "https://en.wikipedia.org/wiki/PSFS_Building",
+    "material_note": "The 27-foot-high (8.2 m) letters are white by day",
+    "footprint_method": "rectangle or ring read from the 2025 LiDAR roof grid (tools/make_landmark_roofs.py)",
+    "notes": "27 ft letters, white by day (Wikipedia); squared off, with their spacing and stroke read from the photographs (# heuristic)."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.16022929,
+       39.95160922
+      ],
+      [
+       -75.16022462,
+       39.95160937
+      ],
+      [
+       -75.16022707,
+       39.95165436
+      ],
+      [
+       -75.16023175,
+       39.95165421
+      ],
+      [
+       -75.16022929,
+       39.95160922
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "sign east, letter 2 S, stroke 4",
+    "height_m": 142.95,
+    "start_year": 1932.0,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "National Register nomination, Philadelphia Saving Fund Society Building",
+      "url": "https://npgallery.nps.gov/GetAsset/2861cab5-a55b-4327-80bc-63c926751620"
+     },
+     {
+      "title": "Wikipedia, PSFS Building",
+      "url": "https://en.wikipedia.org/wiki/PSFS_Building"
+     },
+     {
+      "title": "HABS PA-1533, Philadelphia Saving Fund Society, photographs 9, 12, 13, 37 and 39 (Library of Congress, on Wikimedia Commons)",
+      "url": "https://commons.wikimedia.org/wiki/File:PSFSBuilding1985.jpg"
+     }
+    ],
+    "roof_material": "membrane_white",
+    "roof_material_source": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer",
+    "roof_material_note": "2025 aerial photo: a pale to mid grey roof; its covering is not known",
+    "base_m": 139.85,
+    "base_source": "the letters stand in front of the board (the photographs)",
+    "height_source": "https://en.wikipedia.org/wiki/PSFS_Building",
+    "material": "painted_wood_white",
+    "material_source": "https://en.wikipedia.org/wiki/PSFS_Building",
+    "material_note": "The 27-foot-high (8.2 m) letters are white by day",
+    "footprint_method": "rectangle or ring read from the 2025 LiDAR roof grid (tools/make_landmark_roofs.py)",
+    "notes": "27 ft letters, white by day (Wikipedia); squared off, with their spacing and stroke read from the photographs (# heuristic)."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.16023143,
+       39.95164836
+      ],
+      [
+       -75.16022675,
+       39.95164851
+      ],
+      [
+       -75.16022707,
+       39.95165436
+      ],
+      [
+       -75.16023175,
+       39.95165421
+      ],
+      [
+       -75.16023143,
+       39.95164836
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "sign east, letter 2 S, stroke 5",
+    "height_m": 139.85,
+    "start_year": 1932.0,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "National Register nomination, Philadelphia Saving Fund Society Building",
+      "url": "https://npgallery.nps.gov/GetAsset/2861cab5-a55b-4327-80bc-63c926751620"
+     },
+     {
+      "title": "Wikipedia, PSFS Building",
+      "url": "https://en.wikipedia.org/wiki/PSFS_Building"
+     },
+     {
+      "title": "HABS PA-1533, Philadelphia Saving Fund Society, photographs 9, 12, 13, 37 and 39 (Library of Congress, on Wikimedia Commons)",
+      "url": "https://commons.wikimedia.org/wiki/File:PSFSBuilding1985.jpg"
+     }
+    ],
+    "roof_material": "membrane_white",
+    "roof_material_source": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer",
+    "roof_material_note": "2025 aerial photo: a pale to mid grey roof; its covering is not known",
+    "base_m": 139.2,
+    "base_source": "the letters stand in front of the board (the photographs)",
+    "height_source": "https://en.wikipedia.org/wiki/PSFS_Building",
+    "material": "painted_wood_white",
+    "material_source": "https://en.wikipedia.org/wiki/PSFS_Building",
+    "material_note": "The 27-foot-high (8.2 m) letters are white by day",
+    "footprint_method": "rectangle or ring read from the 2025 LiDAR roof grid (tools/make_landmark_roofs.py)",
+    "notes": "27 ft letters, white by day (Wikipedia); squared off, with their spacing and stroke read from the photographs (# heuristic)."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.16022929,
+       39.95160922
+      ],
+      [
+       -75.16022462,
+       39.95160937
+      ],
+      [
+       -75.16022707,
+       39.95165436
+      ],
+      [
+       -75.16023175,
+       39.95165421
+      ],
+      [
+       -75.16022929,
+       39.95160922
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "sign east, letter 3 F, stroke 1",
+    "height_m": 147.4,
+    "start_year": 1932.0,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "National Register nomination, Philadelphia Saving Fund Society Building",
+      "url": "https://npgallery.nps.gov/GetAsset/2861cab5-a55b-4327-80bc-63c926751620"
+     },
+     {
+      "title": "Wikipedia, PSFS Building",
+      "url": "https://en.wikipedia.org/wiki/PSFS_Building"
+     },
+     {
+      "title": "HABS PA-1533, Philadelphia Saving Fund Society, photographs 9, 12, 13, 37 and 39 (Library of Congress, on Wikimedia Commons)",
+      "url": "https://commons.wikimedia.org/wiki/File:PSFSBuilding1985.jpg"
+     }
+    ],
+    "roof_material": "membrane_white",
+    "roof_material_source": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer",
+    "roof_material_note": "2025 aerial photo: a pale to mid grey roof; its covering is not known",
+    "base_m": 139.2,
+    "base_source": "the letters stand in front of the board (the photographs)",
+    "height_source": "https://en.wikipedia.org/wiki/PSFS_Building",
+    "material": "painted_wood_white",
+    "material_source": "https://en.wikipedia.org/wiki/PSFS_Building",
+    "material_note": "The 27-foot-high (8.2 m) letters are white by day",
+    "footprint_method": "rectangle or ring read from the 2025 LiDAR roof grid (tools/make_landmark_roofs.py)",
+    "notes": "27 ft letters, white by day (Wikipedia); squared off, with their spacing and stroke read from the photographs (# heuristic)."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.16023506,
+       39.95171486
+      ],
+      [
+       -75.16023039,
+       39.95171501
+      ],
+      [
+       -75.16023071,
+       39.95172086
+      ],
+      [
+       -75.16023538,
+       39.95172071
+      ],
+      [
+       -75.16023506,
+       39.95171486
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "sign east, letter 3 F, stroke 2",
+    "height_m": 147.4,
+    "start_year": 1932.0,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "National Register nomination, Philadelphia Saving Fund Society Building",
+      "url": "https://npgallery.nps.gov/GetAsset/2861cab5-a55b-4327-80bc-63c926751620"
+     },
+     {
+      "title": "Wikipedia, PSFS Building",
+      "url": "https://en.wikipedia.org/wiki/PSFS_Building"
+     },
+     {
+      "title": "HABS PA-1533, Philadelphia Saving Fund Society, photographs 9, 12, 13, 37 and 39 (Library of Congress, on Wikimedia Commons)",
+      "url": "https://commons.wikimedia.org/wiki/File:PSFSBuilding1985.jpg"
+     }
+    ],
+    "roof_material": "membrane_white",
+    "roof_material_source": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer",
+    "roof_material_note": "2025 aerial photo: a pale to mid grey roof; its covering is not known",
+    "base_m": 146.75,
+    "base_source": "the letters stand in front of the board (the photographs)",
+    "height_source": "https://en.wikipedia.org/wiki/PSFS_Building",
+    "material": "painted_wood_white",
+    "material_source": "https://en.wikipedia.org/wiki/PSFS_Building",
+    "material_note": "The 27-foot-high (8.2 m) letters are white by day",
+    "footprint_method": "rectangle or ring read from the 2025 LiDAR roof grid (tools/make_landmark_roofs.py)",
+    "notes": "27 ft letters, white by day (Wikipedia); squared off, with their spacing and stroke read from the photographs (# heuristic)."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.16023538,
+       39.95172071
+      ],
+      [
+       -75.16023071,
+       39.95172086
+      ],
+      [
+       -75.16023245,
+       39.95175281
+      ],
+      [
+       -75.16023713,
+       39.95175266
+      ],
+      [
+       -75.16023538,
+       39.95172071
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "sign east, letter 3 F, stroke 3",
+    "height_m": 143.75,
+    "start_year": 1932.0,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "National Register nomination, Philadelphia Saving Fund Society Building",
+      "url": "https://npgallery.nps.gov/GetAsset/2861cab5-a55b-4327-80bc-63c926751620"
+     },
+     {
+      "title": "Wikipedia, PSFS Building",
+      "url": "https://en.wikipedia.org/wiki/PSFS_Building"
+     },
+     {
+      "title": "HABS PA-1533, Philadelphia Saving Fund Society, photographs 9, 12, 13, 37 and 39 (Library of Congress, on Wikimedia Commons)",
+      "url": "https://commons.wikimedia.org/wiki/File:PSFSBuilding1985.jpg"
+     }
+    ],
+    "roof_material": "membrane_white",
+    "roof_material_source": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer",
+    "roof_material_note": "2025 aerial photo: a pale to mid grey roof; its covering is not known",
+    "base_m": 143.1,
+    "base_source": "the letters stand in front of the board (the photographs)",
+    "height_source": "https://en.wikipedia.org/wiki/PSFS_Building",
+    "material": "painted_wood_white",
+    "material_source": "https://en.wikipedia.org/wiki/PSFS_Building",
+    "material_note": "The 27-foot-high (8.2 m) letters are white by day",
+    "footprint_method": "rectangle or ring read from the 2025 LiDAR roof grid (tools/make_landmark_roofs.py)",
+    "notes": "27 ft letters, white by day (Wikipedia); squared off, with their spacing and stroke read from the photographs (# heuristic)."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.16023538,
+       39.95172071
+      ],
+      [
+       -75.16023071,
+       39.95172086
+      ],
+      [
+       -75.16023215,
+       39.95174741
+      ],
+      [
+       -75.16023683,
+       39.95174726
+      ],
+      [
+       -75.16023538,
+       39.95172071
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "sign east, letter 4 S, stroke 1",
+    "height_m": 147.4,
+    "start_year": 1932.0,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "National Register nomination, Philadelphia Saving Fund Society Building",
+      "url": "https://npgallery.nps.gov/GetAsset/2861cab5-a55b-4327-80bc-63c926751620"
+     },
+     {
+      "title": "Wikipedia, PSFS Building",
+      "url": "https://en.wikipedia.org/wiki/PSFS_Building"
+     },
+     {
+      "title": "HABS PA-1533, Philadelphia Saving Fund Society, photographs 9, 12, 13, 37 and 39 (Library of Congress, on Wikimedia Commons)",
+      "url": "https://commons.wikimedia.org/wiki/File:PSFSBuilding1985.jpg"
+     }
+    ],
+    "roof_material": "membrane_white",
+    "roof_material_source": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer",
+    "roof_material_note": "2025 aerial photo: a pale to mid grey roof; its covering is not known",
+    "base_m": 146.75,
+    "base_source": "the letters stand in front of the board (the photographs)",
+    "height_source": "https://en.wikipedia.org/wiki/PSFS_Building",
+    "material": "painted_wood_white",
+    "material_source": "https://en.wikipedia.org/wiki/PSFS_Building",
+    "material_note": "The 27-foot-high (8.2 m) letters are white by day",
+    "footprint_method": "rectangle or ring read from the 2025 LiDAR roof grid (tools/make_landmark_roofs.py)",
+    "notes": "27 ft letters, white by day (Wikipedia); squared off, with their spacing and stroke read from the photographs (# heuristic)."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.16024061,
+       39.95181652
+      ],
+      [
+       -75.16023594,
+       39.95181667
+      ],
+      [
+       -75.16023839,
+       39.95186167
+      ],
+      [
+       -75.16024307,
+       39.95186151
+      ],
+      [
+       -75.16024061,
+       39.95181652
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "sign east, letter 4 S, stroke 2",
+    "height_m": 146.75,
+    "start_year": 1932.0,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "National Register nomination, Philadelphia Saving Fund Society Building",
+      "url": "https://npgallery.nps.gov/GetAsset/2861cab5-a55b-4327-80bc-63c926751620"
+     },
+     {
+      "title": "Wikipedia, PSFS Building",
+      "url": "https://en.wikipedia.org/wiki/PSFS_Building"
+     },
+     {
+      "title": "HABS PA-1533, Philadelphia Saving Fund Society, photographs 9, 12, 13, 37 and 39 (Library of Congress, on Wikimedia Commons)",
+      "url": "https://commons.wikimedia.org/wiki/File:PSFSBuilding1985.jpg"
+     }
+    ],
+    "roof_material": "membrane_white",
+    "roof_material_source": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer",
+    "roof_material_note": "2025 aerial photo: a pale to mid grey roof; its covering is not known",
+    "base_m": 143.6,
+    "base_source": "the letters stand in front of the board (the photographs)",
+    "height_source": "https://en.wikipedia.org/wiki/PSFS_Building",
+    "material": "painted_wood_white",
+    "material_source": "https://en.wikipedia.org/wiki/PSFS_Building",
+    "material_note": "The 27-foot-high (8.2 m) letters are white by day",
+    "footprint_method": "rectangle or ring read from the 2025 LiDAR roof grid (tools/make_landmark_roofs.py)",
+    "notes": "27 ft letters, white by day (Wikipedia); squared off, with their spacing and stroke read from the photographs (# heuristic)."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.16024061,
+       39.95181652
+      ],
+      [
+       -75.16023594,
+       39.95181667
+      ],
+      [
+       -75.16023626,
+       39.95182252
+      ],
+      [
+       -75.16024093,
+       39.95182237
+      ],
+      [
+       -75.16024061,
+       39.95181652
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "sign east, letter 4 S, stroke 3",
+    "height_m": 143.6,
+    "start_year": 1932.0,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "National Register nomination, Philadelphia Saving Fund Society Building",
+      "url": "https://npgallery.nps.gov/GetAsset/2861cab5-a55b-4327-80bc-63c926751620"
+     },
+     {
+      "title": "Wikipedia, PSFS Building",
+      "url": "https://en.wikipedia.org/wiki/PSFS_Building"
+     },
+     {
+      "title": "HABS PA-1533, Philadelphia Saving Fund Society, photographs 9, 12, 13, 37 and 39 (Library of Congress, on Wikimedia Commons)",
+      "url": "https://commons.wikimedia.org/wiki/File:PSFSBuilding1985.jpg"
+     }
+    ],
+    "roof_material": "membrane_white",
+    "roof_material_source": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer",
+    "roof_material_note": "2025 aerial photo: a pale to mid grey roof; its covering is not known",
+    "base_m": 142.95,
+    "base_source": "the letters stand in front of the board (the photographs)",
+    "height_source": "https://en.wikipedia.org/wiki/PSFS_Building",
+    "material": "painted_wood_white",
+    "material_source": "https://en.wikipedia.org/wiki/PSFS_Building",
+    "material_note": "The 27-foot-high (8.2 m) letters are white by day",
+    "footprint_method": "rectangle or ring read from the 2025 LiDAR roof grid (tools/make_landmark_roofs.py)",
+    "notes": "27 ft letters, white by day (Wikipedia); squared off, with their spacing and stroke read from the photographs (# heuristic)."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.16024061,
+       39.95181652
+      ],
+      [
+       -75.16023594,
+       39.95181667
+      ],
+      [
+       -75.16023839,
+       39.95186167
+      ],
+      [
+       -75.16024307,
+       39.95186151
+      ],
+      [
+       -75.16024061,
+       39.95181652
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "sign east, letter 4 S, stroke 4",
+    "height_m": 142.95,
+    "start_year": 1932.0,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "National Register nomination, Philadelphia Saving Fund Society Building",
+      "url": "https://npgallery.nps.gov/GetAsset/2861cab5-a55b-4327-80bc-63c926751620"
+     },
+     {
+      "title": "Wikipedia, PSFS Building",
+      "url": "https://en.wikipedia.org/wiki/PSFS_Building"
+     },
+     {
+      "title": "HABS PA-1533, Philadelphia Saving Fund Society, photographs 9, 12, 13, 37 and 39 (Library of Congress, on Wikimedia Commons)",
+      "url": "https://commons.wikimedia.org/wiki/File:PSFSBuilding1985.jpg"
+     }
+    ],
+    "roof_material": "membrane_white",
+    "roof_material_source": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer",
+    "roof_material_note": "2025 aerial photo: a pale to mid grey roof; its covering is not known",
+    "base_m": 139.85,
+    "base_source": "the letters stand in front of the board (the photographs)",
+    "height_source": "https://en.wikipedia.org/wiki/PSFS_Building",
+    "material": "painted_wood_white",
+    "material_source": "https://en.wikipedia.org/wiki/PSFS_Building",
+    "material_note": "The 27-foot-high (8.2 m) letters are white by day",
+    "footprint_method": "rectangle or ring read from the 2025 LiDAR roof grid (tools/make_landmark_roofs.py)",
+    "notes": "27 ft letters, white by day (Wikipedia); squared off, with their spacing and stroke read from the photographs (# heuristic)."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.16024275,
+       39.95185566
+      ],
+      [
+       -75.16023807,
+       39.95185582
+      ],
+      [
+       -75.16023839,
+       39.95186167
+      ],
+      [
+       -75.16024307,
+       39.95186151
+      ],
+      [
+       -75.16024275,
+       39.95185566
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "sign east, letter 4 S, stroke 5",
+    "height_m": 139.85,
+    "start_year": 1932.0,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "National Register nomination, Philadelphia Saving Fund Society Building",
+      "url": "https://npgallery.nps.gov/GetAsset/2861cab5-a55b-4327-80bc-63c926751620"
+     },
+     {
+      "title": "Wikipedia, PSFS Building",
+      "url": "https://en.wikipedia.org/wiki/PSFS_Building"
+     },
+     {
+      "title": "HABS PA-1533, Philadelphia Saving Fund Society, photographs 9, 12, 13, 37 and 39 (Library of Congress, on Wikimedia Commons)",
+      "url": "https://commons.wikimedia.org/wiki/File:PSFSBuilding1985.jpg"
+     }
+    ],
+    "roof_material": "membrane_white",
+    "roof_material_source": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer",
+    "roof_material_note": "2025 aerial photo: a pale to mid grey roof; its covering is not known",
+    "base_m": 139.2,
+    "base_source": "the letters stand in front of the board (the photographs)",
+    "height_source": "https://en.wikipedia.org/wiki/PSFS_Building",
+    "material": "painted_wood_white",
+    "material_source": "https://en.wikipedia.org/wiki/PSFS_Building",
+    "material_note": "The 27-foot-high (8.2 m) letters are white by day",
+    "footprint_method": "rectangle or ring read from the 2025 LiDAR roof grid (tools/make_landmark_roofs.py)",
+    "notes": "27 ft letters, white by day (Wikipedia); squared off, with their spacing and stroke read from the photographs (# heuristic)."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.16024061,
+       39.95181652
+      ],
+      [
+       -75.16023594,
+       39.95181667
+      ],
+      [
+       -75.16023839,
+       39.95186167
+      ],
+      [
+       -75.16024307,
+       39.95186151
+      ],
+      [
+       -75.16024061,
+       39.95181652
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "sign board north",
+    "height_m": 147.3,
+    "start_year": 1932.0,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "National Register nomination, Philadelphia Saving Fund Society Building",
+      "url": "https://npgallery.nps.gov/GetAsset/2861cab5-a55b-4327-80bc-63c926751620"
+     },
+     {
+      "title": "Wikipedia, PSFS Building",
+      "url": "https://en.wikipedia.org/wiki/PSFS_Building"
+     },
+     {
+      "title": "HABS PA-1533, Philadelphia Saving Fund Society, photographs 9, 12, 13, 37 and 39 (Library of Congress, on Wikimedia Commons)",
+      "url": "https://commons.wikimedia.org/wiki/File:PSFSBuilding1985.jpg"
+     }
+    ],
+    "roof_material": "sign_blue",
+    "roof_material_source": "https://commons.wikimedia.org/wiki/File:PSFSBuilding1985.jpg",
+    "roof_material_note": "the photographs show a bright blue ribbed board behind the letters, on both sides",
+    "form": "loft",
+    "eave_m": 139.35000000000002,
+    "top": [
+     [
+      -75.16026284,
+      39.95188027,
+      147.3
+     ],
+     [
+      -75.16026275,
+      39.95188072,
+      147.3
+     ],
+     [
+      -75.16029747,
+      39.95188472,
+      147.3
+     ],
+     [
+      -75.16029755,
+      39.95188428,
+      147.3
+     ]
+    ],
+    "base_m": 139.3,
+    "base_source": "a frame carries the board clear of the roof (the photographs)",
+    "material": "metal_dark",
+    "material_source": "https://commons.wikimedia.org/wiki/File:PSFSBuilding1985.jpg",
+    "material_note": "the board's back, on a steel frame",
+    "footprint_method": "rectangle or ring read from the 2025 LiDAR roof grid (tools/make_landmark_roofs.py)",
+    "height_source": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+    "notes": "The boards' lines and top are read from the roof grid. Each leans outward at its foot so that the face takes the blue (# heuristic)."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.16026284,
+       39.95188027
+      ],
+      [
+       -75.16026023,
+       39.95189363
+      ],
+      [
+       -75.16029495,
+       39.95189764
+      ],
+      [
+       -75.16029755,
+       39.95188428
+      ],
+      [
+       -75.16026284,
+       39.95188027
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "sign board west",
+    "height_m": 147.3,
+    "start_year": 1932.0,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "National Register nomination, Philadelphia Saving Fund Society Building",
+      "url": "https://npgallery.nps.gov/GetAsset/2861cab5-a55b-4327-80bc-63c926751620"
+     },
+     {
+      "title": "Wikipedia, PSFS Building",
+      "url": "https://en.wikipedia.org/wiki/PSFS_Building"
+     },
+     {
+      "title": "HABS PA-1533, Philadelphia Saving Fund Society, photographs 9, 12, 13, 37 and 39 (Library of Congress, on Wikimedia Commons)",
+      "url": "https://commons.wikimedia.org/wiki/File:PSFSBuilding1985.jpg"
+     }
+    ],
+    "roof_material": "sign_blue",
+    "roof_material_source": "https://commons.wikimedia.org/wiki/File:PSFSBuilding1985.jpg",
+    "roof_material_note": "the photographs show a bright blue ribbed board behind the letters, on both sides",
+    "form": "loft",
+    "eave_m": 139.35000000000002,
+    "top": [
+     [
+      -75.16029755,
+      39.95188428,
+      147.3
+     ],
+     [
+      -75.16029813,
+      39.95188435,
+      147.3
+     ],
+     [
+      -75.16037589,
+      39.95149716,
+      147.3
+     ],
+     [
+      -75.16037531,
+      39.9514971,
+      147.3
+     ]
+    ],
+    "base_m": 139.3,
+    "base_source": "a frame carries the board clear of the roof (the photographs)",
+    "material": "metal_dark",
+    "material_source": "https://commons.wikimedia.org/wiki/File:PSFSBuilding1985.jpg",
+    "material_note": "the board's back, on a steel frame",
+    "footprint_method": "rectangle or ring read from the 2025 LiDAR roof grid (tools/make_landmark_roofs.py)",
+    "height_source": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+    "notes": "The boards' lines and top are read from the roof grid. Each leans outward at its foot so that the face takes the blue (# heuristic)."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.16029755,
+       39.95188428
+      ],
+      [
+       -75.1603149,
+       39.95188634
+      ],
+      [
+       -75.16039266,
+       39.95149916
+      ],
+      [
+       -75.16037531,
+       39.9514971
+      ],
+      [
+       -75.16029755,
+       39.95188428
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "sign west, letter 1 P, stroke 1",
+    "height_m": 147.4,
+    "start_year": 1932.0,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "National Register nomination, Philadelphia Saving Fund Society Building",
+      "url": "https://npgallery.nps.gov/GetAsset/2861cab5-a55b-4327-80bc-63c926751620"
+     },
+     {
+      "title": "Wikipedia, PSFS Building",
+      "url": "https://en.wikipedia.org/wiki/PSFS_Building"
+     },
+     {
+      "title": "HABS PA-1533, Philadelphia Saving Fund Society, photographs 9, 12, 13, 37 and 39 (Library of Congress, on Wikimedia Commons)",
+      "url": "https://commons.wikimedia.org/wiki/File:PSFSBuilding1985.jpg"
+     }
+    ],
+    "roof_material": "membrane_white",
+    "roof_material_source": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer",
+    "roof_material_note": "2025 aerial photo: a pale to mid grey roof; its covering is not known",
+    "base_m": 139.2,
+    "base_source": "the letters stand in front of the board (the photographs)",
+    "height_source": "https://en.wikipedia.org/wiki/PSFS_Building",
+    "material": "painted_wood_white",
+    "material_source": "https://en.wikipedia.org/wiki/PSFS_Building",
+    "material_note": "The 27-foot-high (8.2 m) letters are white by day",
+    "footprint_method": "rectangle or ring read from the 2025 LiDAR roof grid (tools/make_landmark_roofs.py)",
+    "notes": "27 ft letters, white by day (Wikipedia); squared off, with their spacing and stroke read from the photographs (# heuristic)."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.16032053,
+       39.9518642
+      ],
+      [
+       -75.16032516,
+       39.95186475
+      ],
+      [
+       -75.16032632,
+       39.95185897
+      ],
+      [
+       -75.16032169,
+       39.95185842
+      ],
+      [
+       -75.16032053,
+       39.9518642
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "sign west, letter 1 P, stroke 2",
+    "height_m": 147.4,
+    "start_year": 1932.0,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "National Register nomination, Philadelphia Saving Fund Society Building",
+      "url": "https://npgallery.nps.gov/GetAsset/2861cab5-a55b-4327-80bc-63c926751620"
+     },
+     {
+      "title": "Wikipedia, PSFS Building",
+      "url": "https://en.wikipedia.org/wiki/PSFS_Building"
+     },
+     {
+      "title": "HABS PA-1533, Philadelphia Saving Fund Society, photographs 9, 12, 13, 37 and 39 (Library of Congress, on Wikimedia Commons)",
+      "url": "https://commons.wikimedia.org/wiki/File:PSFSBuilding1985.jpg"
+     }
+    ],
+    "roof_material": "membrane_white",
+    "roof_material_source": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer",
+    "roof_material_note": "2025 aerial photo: a pale to mid grey roof; its covering is not known",
+    "base_m": 146.75,
+    "base_source": "the letters stand in front of the board (the photographs)",
+    "height_source": "https://en.wikipedia.org/wiki/PSFS_Building",
+    "material": "painted_wood_white",
+    "material_source": "https://en.wikipedia.org/wiki/PSFS_Building",
+    "material_note": "The 27-foot-high (8.2 m) letters are white by day",
+    "footprint_method": "rectangle or ring read from the 2025 LiDAR roof grid (tools/make_landmark_roofs.py)",
+    "notes": "27 ft letters, white by day (Wikipedia); squared off, with their spacing and stroke read from the photographs (# heuristic)."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.16032169,
+       39.95185842
+      ],
+      [
+       -75.16032632,
+       39.95185897
+      ],
+      [
+       -75.1603341,
+       39.95182025
+      ],
+      [
+       -75.16032947,
+       39.9518197
+      ],
+      [
+       -75.16032169,
+       39.95185842
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "sign west, letter 1 P, stroke 3",
+    "height_m": 143.75,
+    "start_year": 1932.0,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "National Register nomination, Philadelphia Saving Fund Society Building",
+      "url": "https://npgallery.nps.gov/GetAsset/2861cab5-a55b-4327-80bc-63c926751620"
+     },
+     {
+      "title": "Wikipedia, PSFS Building",
+      "url": "https://en.wikipedia.org/wiki/PSFS_Building"
+     },
+     {
+      "title": "HABS PA-1533, Philadelphia Saving Fund Society, photographs 9, 12, 13, 37 and 39 (Library of Congress, on Wikimedia Commons)",
+      "url": "https://commons.wikimedia.org/wiki/File:PSFSBuilding1985.jpg"
+     }
+    ],
+    "roof_material": "membrane_white",
+    "roof_material_source": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer",
+    "roof_material_note": "2025 aerial photo: a pale to mid grey roof; its covering is not known",
+    "base_m": 143.1,
+    "base_source": "the letters stand in front of the board (the photographs)",
+    "height_source": "https://en.wikipedia.org/wiki/PSFS_Building",
+    "material": "painted_wood_white",
+    "material_source": "https://en.wikipedia.org/wiki/PSFS_Building",
+    "material_note": "The 27-foot-high (8.2 m) letters are white by day",
+    "footprint_method": "rectangle or ring read from the 2025 LiDAR roof grid (tools/make_landmark_roofs.py)",
+    "notes": "27 ft letters, white by day (Wikipedia); squared off, with their spacing and stroke read from the photographs (# heuristic)."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.16032169,
+       39.95185842
+      ],
+      [
+       -75.16032632,
+       39.95185897
+      ],
+      [
+       -75.1603341,
+       39.95182025
+      ],
+      [
+       -75.16032947,
+       39.9518197
+      ],
+      [
+       -75.16032169,
+       39.95185842
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "sign west, letter 1 P, stroke 4",
+    "height_m": 146.75,
+    "start_year": 1932.0,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "National Register nomination, Philadelphia Saving Fund Society Building",
+      "url": "https://npgallery.nps.gov/GetAsset/2861cab5-a55b-4327-80bc-63c926751620"
+     },
+     {
+      "title": "Wikipedia, PSFS Building",
+      "url": "https://en.wikipedia.org/wiki/PSFS_Building"
+     },
+     {
+      "title": "HABS PA-1533, Philadelphia Saving Fund Society, photographs 9, 12, 13, 37 and 39 (Library of Congress, on Wikimedia Commons)",
+      "url": "https://commons.wikimedia.org/wiki/File:PSFSBuilding1985.jpg"
+     }
+    ],
+    "roof_material": "membrane_white",
+    "roof_material_source": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer",
+    "roof_material_note": "2025 aerial photo: a pale to mid grey roof; its covering is not known",
+    "base_m": 143.75,
+    "base_source": "the letters stand in front of the board (the photographs)",
+    "height_source": "https://en.wikipedia.org/wiki/PSFS_Building",
+    "material": "painted_wood_white",
+    "material_source": "https://en.wikipedia.org/wiki/PSFS_Building",
+    "material_note": "The 27-foot-high (8.2 m) letters are white by day",
+    "footprint_method": "rectangle or ring read from the 2025 LiDAR roof grid (tools/make_landmark_roofs.py)",
+    "notes": "27 ft letters, white by day (Wikipedia); squared off, with their spacing and stroke read from the photographs (# heuristic)."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.16032831,
+       39.95182549
+      ],
+      [
+       -75.16033293,
+       39.95182604
+      ],
+      [
+       -75.1603341,
+       39.95182025
+      ],
+      [
+       -75.16032947,
+       39.9518197
+      ],
+      [
+       -75.16032831,
+       39.95182549
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "sign west, letter 2 S, stroke 1",
+    "height_m": 147.4,
+    "start_year": 1932.0,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "National Register nomination, Philadelphia Saving Fund Society Building",
+      "url": "https://npgallery.nps.gov/GetAsset/2861cab5-a55b-4327-80bc-63c926751620"
+     },
+     {
+      "title": "Wikipedia, PSFS Building",
+      "url": "https://en.wikipedia.org/wiki/PSFS_Building"
+     },
+     {
+      "title": "HABS PA-1533, Philadelphia Saving Fund Society, photographs 9, 12, 13, 37 and 39 (Library of Congress, on Wikimedia Commons)",
+      "url": "https://commons.wikimedia.org/wiki/File:PSFSBuilding1985.jpg"
+     }
+    ],
+    "roof_material": "membrane_white",
+    "roof_material_source": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer",
+    "roof_material_note": "2025 aerial photo: a pale to mid grey roof; its covering is not known",
+    "base_m": 146.75,
+    "base_source": "the letters stand in front of the board (the photographs)",
+    "height_source": "https://en.wikipedia.org/wiki/PSFS_Building",
+    "material": "painted_wood_white",
+    "material_source": "https://en.wikipedia.org/wiki/PSFS_Building",
+    "material_note": "The 27-foot-high (8.2 m) letters are white by day",
+    "footprint_method": "rectangle or ring read from the 2025 LiDAR roof grid (tools/make_landmark_roofs.py)",
+    "notes": "27 ft letters, white by day (Wikipedia); squared off, with their spacing and stroke read from the photographs (# heuristic)."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.16034075,
+       39.95176354
+      ],
+      [
+       -75.16034537,
+       39.95176409
+      ],
+      [
+       -75.16035431,
+       39.95171958
+      ],
+      [
+       -75.16034969,
+       39.95171903
+      ],
+      [
+       -75.16034075,
+       39.95176354
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "sign west, letter 2 S, stroke 2",
+    "height_m": 146.75,
+    "start_year": 1932.0,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "National Register nomination, Philadelphia Saving Fund Society Building",
+      "url": "https://npgallery.nps.gov/GetAsset/2861cab5-a55b-4327-80bc-63c926751620"
+     },
+     {
+      "title": "Wikipedia, PSFS Building",
+      "url": "https://en.wikipedia.org/wiki/PSFS_Building"
+     },
+     {
+      "title": "HABS PA-1533, Philadelphia Saving Fund Society, photographs 9, 12, 13, 37 and 39 (Library of Congress, on Wikimedia Commons)",
+      "url": "https://commons.wikimedia.org/wiki/File:PSFSBuilding1985.jpg"
+     }
+    ],
+    "roof_material": "membrane_white",
+    "roof_material_source": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer",
+    "roof_material_note": "2025 aerial photo: a pale to mid grey roof; its covering is not known",
+    "base_m": 143.6,
+    "base_source": "the letters stand in front of the board (the photographs)",
+    "height_source": "https://en.wikipedia.org/wiki/PSFS_Building",
+    "material": "painted_wood_white",
+    "material_source": "https://en.wikipedia.org/wiki/PSFS_Building",
+    "material_note": "The 27-foot-high (8.2 m) letters are white by day",
+    "footprint_method": "rectangle or ring read from the 2025 LiDAR roof grid (tools/make_landmark_roofs.py)",
+    "notes": "27 ft letters, white by day (Wikipedia); squared off, with their spacing and stroke read from the photographs (# heuristic)."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.16034075,
+       39.95176354
+      ],
+      [
+       -75.16034537,
+       39.95176409
+      ],
+      [
+       -75.16034654,
+       39.9517583
+      ],
+      [
+       -75.16034191,
+       39.95175775
+      ],
+      [
+       -75.16034075,
+       39.95176354
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "sign west, letter 2 S, stroke 3",
+    "height_m": 143.6,
+    "start_year": 1932.0,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "National Register nomination, Philadelphia Saving Fund Society Building",
+      "url": "https://npgallery.nps.gov/GetAsset/2861cab5-a55b-4327-80bc-63c926751620"
+     },
+     {
+      "title": "Wikipedia, PSFS Building",
+      "url": "https://en.wikipedia.org/wiki/PSFS_Building"
+     },
+     {
+      "title": "HABS PA-1533, Philadelphia Saving Fund Society, photographs 9, 12, 13, 37 and 39 (Library of Congress, on Wikimedia Commons)",
+      "url": "https://commons.wikimedia.org/wiki/File:PSFSBuilding1985.jpg"
+     }
+    ],
+    "roof_material": "membrane_white",
+    "roof_material_source": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer",
+    "roof_material_note": "2025 aerial photo: a pale to mid grey roof; its covering is not known",
+    "base_m": 142.95,
+    "base_source": "the letters stand in front of the board (the photographs)",
+    "height_source": "https://en.wikipedia.org/wiki/PSFS_Building",
+    "material": "painted_wood_white",
+    "material_source": "https://en.wikipedia.org/wiki/PSFS_Building",
+    "material_note": "The 27-foot-high (8.2 m) letters are white by day",
+    "footprint_method": "rectangle or ring read from the 2025 LiDAR roof grid (tools/make_landmark_roofs.py)",
+    "notes": "27 ft letters, white by day (Wikipedia); squared off, with their spacing and stroke read from the photographs (# heuristic)."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.16034075,
+       39.95176354
+      ],
+      [
+       -75.16034537,
+       39.95176409
+      ],
+      [
+       -75.16035431,
+       39.95171958
+      ],
+      [
+       -75.16034969,
+       39.95171903
+      ],
+      [
+       -75.16034075,
+       39.95176354
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "sign west, letter 2 S, stroke 4",
+    "height_m": 142.95,
+    "start_year": 1932.0,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "National Register nomination, Philadelphia Saving Fund Society Building",
+      "url": "https://npgallery.nps.gov/GetAsset/2861cab5-a55b-4327-80bc-63c926751620"
+     },
+     {
+      "title": "Wikipedia, PSFS Building",
+      "url": "https://en.wikipedia.org/wiki/PSFS_Building"
+     },
+     {
+      "title": "HABS PA-1533, Philadelphia Saving Fund Society, photographs 9, 12, 13, 37 and 39 (Library of Congress, on Wikimedia Commons)",
+      "url": "https://commons.wikimedia.org/wiki/File:PSFSBuilding1985.jpg"
+     }
+    ],
+    "roof_material": "membrane_white",
+    "roof_material_source": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer",
+    "roof_material_note": "2025 aerial photo: a pale to mid grey roof; its covering is not known",
+    "base_m": 139.85,
+    "base_source": "the letters stand in front of the board (the photographs)",
+    "height_source": "https://en.wikipedia.org/wiki/PSFS_Building",
+    "material": "painted_wood_white",
+    "material_source": "https://en.wikipedia.org/wiki/PSFS_Building",
+    "material_note": "The 27-foot-high (8.2 m) letters are white by day",
+    "footprint_method": "rectangle or ring read from the 2025 LiDAR roof grid (tools/make_landmark_roofs.py)",
+    "notes": "27 ft letters, white by day (Wikipedia); squared off, with their spacing and stroke read from the photographs (# heuristic)."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.16034852,
+       39.95172482
+      ],
+      [
+       -75.16035315,
+       39.95172537
+      ],
+      [
+       -75.16035431,
+       39.95171958
+      ],
+      [
+       -75.16034969,
+       39.95171903
+      ],
+      [
+       -75.16034852,
+       39.95172482
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "sign west, letter 2 S, stroke 5",
+    "height_m": 139.85,
+    "start_year": 1932.0,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "National Register nomination, Philadelphia Saving Fund Society Building",
+      "url": "https://npgallery.nps.gov/GetAsset/2861cab5-a55b-4327-80bc-63c926751620"
+     },
+     {
+      "title": "Wikipedia, PSFS Building",
+      "url": "https://en.wikipedia.org/wiki/PSFS_Building"
+     },
+     {
+      "title": "HABS PA-1533, Philadelphia Saving Fund Society, photographs 9, 12, 13, 37 and 39 (Library of Congress, on Wikimedia Commons)",
+      "url": "https://commons.wikimedia.org/wiki/File:PSFSBuilding1985.jpg"
+     }
+    ],
+    "roof_material": "membrane_white",
+    "roof_material_source": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer",
+    "roof_material_note": "2025 aerial photo: a pale to mid grey roof; its covering is not known",
+    "base_m": 139.2,
+    "base_source": "the letters stand in front of the board (the photographs)",
+    "height_source": "https://en.wikipedia.org/wiki/PSFS_Building",
+    "material": "painted_wood_white",
+    "material_source": "https://en.wikipedia.org/wiki/PSFS_Building",
+    "material_note": "The 27-foot-high (8.2 m) letters are white by day",
+    "footprint_method": "rectangle or ring read from the 2025 LiDAR roof grid (tools/make_landmark_roofs.py)",
+    "notes": "27 ft letters, white by day (Wikipedia); squared off, with their spacing and stroke read from the photographs (# heuristic)."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.16034075,
+       39.95176354
+      ],
+      [
+       -75.16034537,
+       39.95176409
+      ],
+      [
+       -75.16035431,
+       39.95171958
+      ],
+      [
+       -75.16034969,
+       39.95171903
+      ],
+      [
+       -75.16034075,
+       39.95176354
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "sign west, letter 3 F, stroke 1",
+    "height_m": 147.4,
+    "start_year": 1932.0,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "National Register nomination, Philadelphia Saving Fund Society Building",
+      "url": "https://npgallery.nps.gov/GetAsset/2861cab5-a55b-4327-80bc-63c926751620"
+     },
+     {
+      "title": "Wikipedia, PSFS Building",
+      "url": "https://en.wikipedia.org/wiki/PSFS_Building"
+     },
+     {
+      "title": "HABS PA-1533, Philadelphia Saving Fund Society, photographs 9, 12, 13, 37 and 39 (Library of Congress, on Wikimedia Commons)",
+      "url": "https://commons.wikimedia.org/wiki/File:PSFSBuilding1985.jpg"
+     }
+    ],
+    "roof_material": "membrane_white",
+    "roof_material_source": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer",
+    "roof_material_note": "2025 aerial photo: a pale to mid grey roof; its covering is not known",
+    "base_m": 139.2,
+    "base_source": "the letters stand in front of the board (the photographs)",
+    "height_source": "https://en.wikipedia.org/wiki/PSFS_Building",
+    "material": "painted_wood_white",
+    "material_source": "https://en.wikipedia.org/wiki/PSFS_Building",
+    "material_note": "The 27-foot-high (8.2 m) letters are white by day",
+    "footprint_method": "rectangle or ring read from the 2025 LiDAR roof grid (tools/make_landmark_roofs.py)",
+    "notes": "27 ft letters, white by day (Wikipedia); squared off, with their spacing and stroke read from the photographs (# heuristic)."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.16036136,
+       39.95166093
+      ],
+      [
+       -75.16036598,
+       39.95166148
+      ],
+      [
+       -75.16036714,
+       39.9516557
+      ],
+      [
+       -75.16036252,
+       39.95165515
+      ],
+      [
+       -75.16036136,
+       39.95166093
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "sign west, letter 3 F, stroke 2",
+    "height_m": 147.4,
+    "start_year": 1932.0,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "National Register nomination, Philadelphia Saving Fund Society Building",
+      "url": "https://npgallery.nps.gov/GetAsset/2861cab5-a55b-4327-80bc-63c926751620"
+     },
+     {
+      "title": "Wikipedia, PSFS Building",
+      "url": "https://en.wikipedia.org/wiki/PSFS_Building"
+     },
+     {
+      "title": "HABS PA-1533, Philadelphia Saving Fund Society, photographs 9, 12, 13, 37 and 39 (Library of Congress, on Wikimedia Commons)",
+      "url": "https://commons.wikimedia.org/wiki/File:PSFSBuilding1985.jpg"
+     }
+    ],
+    "roof_material": "membrane_white",
+    "roof_material_source": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer",
+    "roof_material_note": "2025 aerial photo: a pale to mid grey roof; its covering is not known",
+    "base_m": 146.75,
+    "base_source": "the letters stand in front of the board (the photographs)",
+    "height_source": "https://en.wikipedia.org/wiki/PSFS_Building",
+    "material": "painted_wood_white",
+    "material_source": "https://en.wikipedia.org/wiki/PSFS_Building",
+    "material_note": "The 27-foot-high (8.2 m) letters are white by day",
+    "footprint_method": "rectangle or ring read from the 2025 LiDAR roof grid (tools/make_landmark_roofs.py)",
+    "notes": "27 ft letters, white by day (Wikipedia); squared off, with their spacing and stroke read from the photographs (# heuristic)."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.16036252,
+       39.95165515
+      ],
+      [
+       -75.16036714,
+       39.9516557
+      ],
+      [
+       -75.16037349,
+       39.9516241
+      ],
+      [
+       -75.16036886,
+       39.95162355
+      ],
+      [
+       -75.16036252,
+       39.95165515
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "sign west, letter 3 F, stroke 3",
+    "height_m": 143.75,
+    "start_year": 1932.0,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "National Register nomination, Philadelphia Saving Fund Society Building",
+      "url": "https://npgallery.nps.gov/GetAsset/2861cab5-a55b-4327-80bc-63c926751620"
+     },
+     {
+      "title": "Wikipedia, PSFS Building",
+      "url": "https://en.wikipedia.org/wiki/PSFS_Building"
+     },
+     {
+      "title": "HABS PA-1533, Philadelphia Saving Fund Society, photographs 9, 12, 13, 37 and 39 (Library of Congress, on Wikimedia Commons)",
+      "url": "https://commons.wikimedia.org/wiki/File:PSFSBuilding1985.jpg"
+     }
+    ],
+    "roof_material": "membrane_white",
+    "roof_material_source": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer",
+    "roof_material_note": "2025 aerial photo: a pale to mid grey roof; its covering is not known",
+    "base_m": 143.1,
+    "base_source": "the letters stand in front of the board (the photographs)",
+    "height_source": "https://en.wikipedia.org/wiki/PSFS_Building",
+    "material": "painted_wood_white",
+    "material_source": "https://en.wikipedia.org/wiki/PSFS_Building",
+    "material_note": "The 27-foot-high (8.2 m) letters are white by day",
+    "footprint_method": "rectangle or ring read from the 2025 LiDAR roof grid (tools/make_landmark_roofs.py)",
+    "notes": "27 ft letters, white by day (Wikipedia); squared off, with their spacing and stroke read from the photographs (# heuristic)."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.16036252,
+       39.95165515
+      ],
+      [
+       -75.16036714,
+       39.9516557
+      ],
+      [
+       -75.16037242,
+       39.95162944
+      ],
+      [
+       -75.16036779,
+       39.95162889
+      ],
+      [
+       -75.16036252,
+       39.95165515
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "sign west, letter 4 S, stroke 1",
+    "height_m": 147.4,
+    "start_year": 1932.0,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "National Register nomination, Philadelphia Saving Fund Society Building",
+      "url": "https://npgallery.nps.gov/GetAsset/2861cab5-a55b-4327-80bc-63c926751620"
+     },
+     {
+      "title": "Wikipedia, PSFS Building",
+      "url": "https://en.wikipedia.org/wiki/PSFS_Building"
+     },
+     {
+      "title": "HABS PA-1533, Philadelphia Saving Fund Society, photographs 9, 12, 13, 37 and 39 (Library of Congress, on Wikimedia Commons)",
+      "url": "https://commons.wikimedia.org/wiki/File:PSFSBuilding1985.jpg"
+     }
+    ],
+    "roof_material": "membrane_white",
+    "roof_material_source": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer",
+    "roof_material_note": "2025 aerial photo: a pale to mid grey roof; its covering is not known",
+    "base_m": 146.75,
+    "base_source": "the letters stand in front of the board (the photographs)",
+    "height_source": "https://en.wikipedia.org/wiki/PSFS_Building",
+    "material": "painted_wood_white",
+    "material_source": "https://en.wikipedia.org/wiki/PSFS_Building",
+    "material_note": "The 27-foot-high (8.2 m) letters are white by day",
+    "footprint_method": "rectangle or ring read from the 2025 LiDAR roof grid (tools/make_landmark_roofs.py)",
+    "notes": "27 ft letters, white by day (Wikipedia); squared off, with their spacing and stroke read from the photographs (# heuristic)."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.16038118,
+       39.9515622
+      ],
+      [
+       -75.16038581,
+       39.95156275
+      ],
+      [
+       -75.16039475,
+       39.95151825
+      ],
+      [
+       -75.16039012,
+       39.9515177
+      ],
+      [
+       -75.16038118,
+       39.9515622
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "sign west, letter 4 S, stroke 2",
+    "height_m": 146.75,
+    "start_year": 1932.0,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "National Register nomination, Philadelphia Saving Fund Society Building",
+      "url": "https://npgallery.nps.gov/GetAsset/2861cab5-a55b-4327-80bc-63c926751620"
+     },
+     {
+      "title": "Wikipedia, PSFS Building",
+      "url": "https://en.wikipedia.org/wiki/PSFS_Building"
+     },
+     {
+      "title": "HABS PA-1533, Philadelphia Saving Fund Society, photographs 9, 12, 13, 37 and 39 (Library of Congress, on Wikimedia Commons)",
+      "url": "https://commons.wikimedia.org/wiki/File:PSFSBuilding1985.jpg"
+     }
+    ],
+    "roof_material": "membrane_white",
+    "roof_material_source": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer",
+    "roof_material_note": "2025 aerial photo: a pale to mid grey roof; its covering is not known",
+    "base_m": 143.6,
+    "base_source": "the letters stand in front of the board (the photographs)",
+    "height_source": "https://en.wikipedia.org/wiki/PSFS_Building",
+    "material": "painted_wood_white",
+    "material_source": "https://en.wikipedia.org/wiki/PSFS_Building",
+    "material_note": "The 27-foot-high (8.2 m) letters are white by day",
+    "footprint_method": "rectangle or ring read from the 2025 LiDAR roof grid (tools/make_landmark_roofs.py)",
+    "notes": "27 ft letters, white by day (Wikipedia); squared off, with their spacing and stroke read from the photographs (# heuristic)."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.16038118,
+       39.9515622
+      ],
+      [
+       -75.16038581,
+       39.95156275
+      ],
+      [
+       -75.16038697,
+       39.95155697
+      ],
+      [
+       -75.16038235,
+       39.95155642
+      ],
+      [
+       -75.16038118,
+       39.9515622
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "sign west, letter 4 S, stroke 3",
+    "height_m": 143.6,
+    "start_year": 1932.0,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "National Register nomination, Philadelphia Saving Fund Society Building",
+      "url": "https://npgallery.nps.gov/GetAsset/2861cab5-a55b-4327-80bc-63c926751620"
+     },
+     {
+      "title": "Wikipedia, PSFS Building",
+      "url": "https://en.wikipedia.org/wiki/PSFS_Building"
+     },
+     {
+      "title": "HABS PA-1533, Philadelphia Saving Fund Society, photographs 9, 12, 13, 37 and 39 (Library of Congress, on Wikimedia Commons)",
+      "url": "https://commons.wikimedia.org/wiki/File:PSFSBuilding1985.jpg"
+     }
+    ],
+    "roof_material": "membrane_white",
+    "roof_material_source": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer",
+    "roof_material_note": "2025 aerial photo: a pale to mid grey roof; its covering is not known",
+    "base_m": 142.95,
+    "base_source": "the letters stand in front of the board (the photographs)",
+    "height_source": "https://en.wikipedia.org/wiki/PSFS_Building",
+    "material": "painted_wood_white",
+    "material_source": "https://en.wikipedia.org/wiki/PSFS_Building",
+    "material_note": "The 27-foot-high (8.2 m) letters are white by day",
+    "footprint_method": "rectangle or ring read from the 2025 LiDAR roof grid (tools/make_landmark_roofs.py)",
+    "notes": "27 ft letters, white by day (Wikipedia); squared off, with their spacing and stroke read from the photographs (# heuristic)."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.16038118,
+       39.9515622
+      ],
+      [
+       -75.16038581,
+       39.95156275
+      ],
+      [
+       -75.16039475,
+       39.95151825
+      ],
+      [
+       -75.16039012,
+       39.9515177
+      ],
+      [
+       -75.16038118,
+       39.9515622
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "sign west, letter 4 S, stroke 4",
+    "height_m": 142.95,
+    "start_year": 1932.0,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "National Register nomination, Philadelphia Saving Fund Society Building",
+      "url": "https://npgallery.nps.gov/GetAsset/2861cab5-a55b-4327-80bc-63c926751620"
+     },
+     {
+      "title": "Wikipedia, PSFS Building",
+      "url": "https://en.wikipedia.org/wiki/PSFS_Building"
+     },
+     {
+      "title": "HABS PA-1533, Philadelphia Saving Fund Society, photographs 9, 12, 13, 37 and 39 (Library of Congress, on Wikimedia Commons)",
+      "url": "https://commons.wikimedia.org/wiki/File:PSFSBuilding1985.jpg"
+     }
+    ],
+    "roof_material": "membrane_white",
+    "roof_material_source": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer",
+    "roof_material_note": "2025 aerial photo: a pale to mid grey roof; its covering is not known",
+    "base_m": 139.85,
+    "base_source": "the letters stand in front of the board (the photographs)",
+    "height_source": "https://en.wikipedia.org/wiki/PSFS_Building",
+    "material": "painted_wood_white",
+    "material_source": "https://en.wikipedia.org/wiki/PSFS_Building",
+    "material_note": "The 27-foot-high (8.2 m) letters are white by day",
+    "footprint_method": "rectangle or ring read from the 2025 LiDAR roof grid (tools/make_landmark_roofs.py)",
+    "notes": "27 ft letters, white by day (Wikipedia); squared off, with their spacing and stroke read from the photographs (# heuristic)."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.16038896,
+       39.95152348
+      ],
+      [
+       -75.16039359,
+       39.95152403
+      ],
+      [
+       -75.16039475,
+       39.95151825
+      ],
+      [
+       -75.16039012,
+       39.9515177
+      ],
+      [
+       -75.16038896,
+       39.95152348
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "sign west, letter 4 S, stroke 5",
+    "height_m": 139.85,
+    "start_year": 1932.0,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "National Register nomination, Philadelphia Saving Fund Society Building",
+      "url": "https://npgallery.nps.gov/GetAsset/2861cab5-a55b-4327-80bc-63c926751620"
+     },
+     {
+      "title": "Wikipedia, PSFS Building",
+      "url": "https://en.wikipedia.org/wiki/PSFS_Building"
+     },
+     {
+      "title": "HABS PA-1533, Philadelphia Saving Fund Society, photographs 9, 12, 13, 37 and 39 (Library of Congress, on Wikimedia Commons)",
+      "url": "https://commons.wikimedia.org/wiki/File:PSFSBuilding1985.jpg"
+     }
+    ],
+    "roof_material": "membrane_white",
+    "roof_material_source": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer",
+    "roof_material_note": "2025 aerial photo: a pale to mid grey roof; its covering is not known",
+    "base_m": 139.2,
+    "base_source": "the letters stand in front of the board (the photographs)",
+    "height_source": "https://en.wikipedia.org/wiki/PSFS_Building",
+    "material": "painted_wood_white",
+    "material_source": "https://en.wikipedia.org/wiki/PSFS_Building",
+    "material_note": "The 27-foot-high (8.2 m) letters are white by day",
+    "footprint_method": "rectangle or ring read from the 2025 LiDAR roof grid (tools/make_landmark_roofs.py)",
+    "notes": "27 ft letters, white by day (Wikipedia); squared off, with their spacing and stroke read from the photographs (# heuristic)."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.16038118,
+       39.9515622
+      ],
+      [
+       -75.16038581,
+       39.95156275
+      ],
+      [
+       -75.16039475,
+       39.95151825
+      ],
+      [
+       -75.16039012,
+       39.9515177
+      ],
+      [
+       -75.16038118,
+       39.9515622
+      ]
+     ]
+    ]
+   }
+  }
+ ]
+}

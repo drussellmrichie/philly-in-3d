@@ -1,0 +1,2572 @@
+{
+ "type": "FeatureCollection",
+ "name": "memorial-hall",
+ "landmark": "Memorial Hall",
+ "lidar_footprint": {
+  "type": "Polygon",
+  "coordinates": [
+   [
+    [
+     -75.2091161,
+     39.9798188
+    ],
+    [
+     -75.2090989,
+     39.9798463
+    ],
+    [
+     -75.2090723,
+     39.9798889
+    ],
+    [
+     -75.2090718,
+     39.9798896
+    ],
+    [
+     -75.2090276,
+     39.9798733
+    ],
+    [
+     -75.2090284,
+     39.979872
+    ],
+    [
+     -75.2090524,
+     39.9798337
+    ],
+    [
+     -75.2088375,
+     39.9797542
+    ],
+    [
+     -75.2088129,
+     39.9797936
+    ],
+    [
+     -75.2088126,
+     39.9797941
+    ],
+    [
+     -75.2087712,
+     39.9797789
+    ],
+    [
+     -75.2087981,
+     39.9797359
+    ],
+    [
+     -75.2088134,
+     39.9797113
+    ],
+    [
+     -75.2088041,
+     39.9797079
+    ],
+    [
+     -75.2088134,
+     39.979693
+    ],
+    [
+     -75.2086463,
+     39.9796312
+    ],
+    [
+     -75.2085849,
+     39.9796085
+    ],
+    [
+     -75.2085696,
+     39.979626
+    ],
+    [
+     -75.2084583,
+     39.9795848
+    ],
+    [
+     -75.2084596,
+     39.9795829
+    ],
+    [
+     -75.2084016,
+     39.9795615
+    ],
+    [
+     -75.2083996,
+     39.9795645
+    ],
+    [
+     -75.2083426,
+     39.9795434
+    ],
+    [
+     -75.2083702,
+     39.9794992
+    ],
+    [
+     -75.2083734,
+     39.9795004
+    ],
+    [
+     -75.2084014,
+     39.9794556
+    ],
+    [
+     -75.2083986,
+     39.9794545
+    ],
+    [
+     -75.2084245,
+     39.979413
+    ],
+    [
+     -75.2084261,
+     39.9794105
+    ],
+    [
+     -75.2084306,
+     39.9794122
+    ],
+    [
+     -75.2084553,
+     39.9794213
+    ],
+    [
+     -75.2084669,
+     39.9794027
+    ],
+    [
+     -75.2084944,
+     39.9793586
+    ],
+    [
+     -75.2084812,
+     39.9793537
+    ],
+    [
+     -75.2083717,
+     39.9793832
+    ],
+    [
+     -75.2083244,
+     39.9793657
+    ],
+    [
+     -75.208284,
+     39.9793508
+    ],
+    [
+     -75.2082681,
+     39.9793449
+    ],
+    [
+     -75.2082514,
+     39.9793043
+    ],
+    [
+     -75.2082379,
+     39.9792715
+    ],
+    [
+     -75.2082337,
+     39.9792613
+    ],
+    [
+     -75.2081912,
+     39.9792456
+    ],
+    [
+     -75.208235,
+     39.9791756
+    ],
+    [
+     -75.2082434,
+     39.9791622
+    ],
+    [
+     -75.2082869,
+     39.9790925
+    ],
+    [
+     -75.2082888,
+     39.9790895
+    ],
+    [
+     -75.2083292,
+     39.9791044
+    ],
+    [
+     -75.2083343,
+     39.9791031
+    ],
+    [
+     -75.2084381,
+     39.9790758
+    ],
+    [
+     -75.2084712,
+     39.979088
+    ],
+    [
+     -75.2085014,
+     39.9790396
+    ],
+    [
+     -75.2085128,
+     39.9790438
+    ],
+    [
+     -75.2085241,
+     39.979048
+    ],
+    [
+     -75.2085512,
+     39.979058
+    ],
+    [
+     -75.2085205,
+     39.9791072
+    ],
+    [
+     -75.2085421,
+     39.9791152
+    ],
+    [
+     -75.2085473,
+     39.9791267
+    ],
+    [
+     -75.2085785,
+     39.9791971
+    ],
+    [
+     -75.2085925,
+     39.9792022
+    ],
+    [
+     -75.2086083,
+     39.9791769
+    ],
+    [
+     -75.208631,
+     39.9791405
+    ],
+    [
+     -75.2086023,
+     39.9791299
+    ],
+    [
+     -75.2086296,
+     39.9790862
+    ],
+    [
+     -75.2086325,
+     39.9790873
+    ],
+    [
+     -75.208661,
+     39.9790417
+    ],
+    [
+     -75.2086581,
+     39.9790406
+    ],
+    [
+     -75.208685,
+     39.9789975
+    ],
+    [
+     -75.208742,
+     39.9790186
+    ],
+    [
+     -75.2087407,
+     39.9790208
+    ],
+    [
+     -75.2087994,
+     39.9790425
+    ],
+    [
+     -75.2088008,
+     39.9790403
+    ],
+    [
+     -75.2088577,
+     39.9790614
+    ],
+    [
+     -75.208844,
+     39.9790834
+    ],
+    [
+     -75.2089691,
+     39.9791297
+    ],
+    [
+     -75.2090231,
+     39.9791497
+    ],
+    [
+     -75.2090844,
+     39.9791723
+    ],
+    [
+     -75.2091165,
+     39.9791842
+    ],
+    [
+     -75.2091489,
+     39.9791323
+    ],
+    [
+     -75.2091707,
+     39.9791404
+    ],
+    [
+     -75.2091732,
+     39.9791413
+    ],
+    [
+     -75.2091839,
+     39.9791244
+    ],
+    [
+     -75.2092121,
+     39.9790791
+    ],
+    [
+     -75.2092515,
+     39.9790937
+    ],
+    [
+     -75.2092254,
+     39.9791355
+    ],
+    [
+     -75.2094436,
+     39.9792161
+    ],
+    [
+     -75.2094692,
+     39.979175
+    ],
+    [
+     -75.2095099,
+     39.9791901
+    ],
+    [
+     -75.2094918,
+     39.979219
+    ],
+    [
+     -75.2097545,
+     39.9793162
+    ],
+    [
+     -75.2097384,
+     39.9793419
+    ],
+    [
+     -75.2094766,
+     39.979245
+    ],
+    [
+     -75.2094762,
+     39.9792449
+    ],
+    [
+     -75.209469,
+     39.9792564
+    ],
+    [
+     -75.2094403,
+     39.9793023
+    ],
+    [
+     -75.2097148,
+     39.9794038
+    ],
+    [
+     -75.2097274,
+     39.9793836
+    ],
+    [
+     -75.2097843,
+     39.9794047
+    ],
+    [
+     -75.2097825,
+     39.9794075
+    ],
+    [
+     -75.2098396,
+     39.9794286
+    ],
+    [
+     -75.2098411,
+     39.9794262
+    ],
+    [
+     -75.2098992,
+     39.9794477
+    ],
+    [
+     -75.2098718,
+     39.9794915
+    ],
+    [
+     -75.2098689,
+     39.97949
+    ],
+    [
+     -75.2098407,
+     39.9795352
+    ],
+    [
+     -75.2098441,
+     39.9795365
+    ],
+    [
+     -75.209816,
+     39.9795814
+    ],
+    [
+     -75.2097921,
+     39.9795725
+    ],
+    [
+     -75.209778,
+     39.979595
+    ],
+    [
+     -75.209764,
+     39.9796176
+    ],
+    [
+     -75.2096443,
+     39.9798091
+    ],
+    [
+     -75.2096314,
+     39.9798297
+    ],
+    [
+     -75.2096176,
+     39.9798518
+    ],
+    [
+     -75.2096414,
+     39.9798606
+    ],
+    [
+     -75.2096139,
+     39.9799045
+    ],
+    [
+     -75.2096104,
+     39.9799032
+    ],
+    [
+     -75.2095824,
+     39.9799481
+    ],
+    [
+     -75.2095855,
+     39.9799492
+    ],
+    [
+     -75.2095578,
+     39.9799935
+    ],
+    [
+     -75.2095008,
+     39.9799725
+    ],
+    [
+     -75.2095028,
+     39.9799693
+    ],
+    [
+     -75.2094455,
+     39.9799481
+    ],
+    [
+     -75.2094437,
+     39.979951
+    ],
+    [
+     -75.2093854,
+     39.9799294
+    ],
+    [
+     -75.2093981,
+     39.9799091
+    ],
+    [
+     -75.2091232,
+     39.9798074
+    ],
+    [
+     -75.2091161,
+     39.9798188
+    ]
+   ]
+  ]
+ },
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "corner pavilion, northeast",
+    "height_m": 18.6,
+    "start_year": 1876.0,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "HABS PA-1659, data pages (date of construction 1874-76)",
+      "url": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa0900/pa0944/data/pa0944data.pdf"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "USGS 3D Elevation Program, Lidar Point Cloud PA_17County_D24 (flown 2024), public domain",
+      "url": "https://www.usgs.gov/3d-elevation-program"
+     },
+     {
+      "title": "Wikipedia, Memorial Hall (Philadelphia)",
+      "url": "https://en.wikipedia.org/wiki/Memorial_Hall_(Philadelphia)"
+     },
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     }
+    ],
+    "material": "stone_light",
+    "material_source": "https://en.wikipedia.org/wiki/Memorial_Hall_(Philadelphia)",
+    "material_note": "The exterior is finished with granite",
+    "roof_material": "slate",
+    "roof_material_source": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer",
+    "roof_material_note": "2025 aerial photo: a dark grey pitched roof; its covering is not known",
+    "windows": {
+     "bay_m": 5.2,
+     "rows": 1,
+     "width_m": 2.2,
+     "height_m": 5.0,
+     "basis": "a rule for the building's age and height, not its own windows (# heuristic)"
+    },
+    "footprint_method": "rectangle or ring read from the 2025 LiDAR roof grid (tools/make_landmark_roofs.py)",
+    "height_source": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+    "notes": "The height is read from the roof grid."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.20835152,
+       39.97953586
+      ],
+      [
+       -75.20853824,
+       39.97960498
+      ],
+      [
+       -75.2086225,
+       39.97947026
+      ],
+      [
+       -75.20843578,
+       39.97940114
+      ],
+      [
+       -75.20835152,
+       39.97953586
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "corner pavilion, southeast",
+    "height_m": 18.6,
+    "start_year": 1876.0,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "HABS PA-1659, data pages (date of construction 1874-76)",
+      "url": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa0900/pa0944/data/pa0944data.pdf"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "USGS 3D Elevation Program, Lidar Point Cloud PA_17County_D24 (flown 2024), public domain",
+      "url": "https://www.usgs.gov/3d-elevation-program"
+     },
+     {
+      "title": "Wikipedia, Memorial Hall (Philadelphia)",
+      "url": "https://en.wikipedia.org/wiki/Memorial_Hall_(Philadelphia)"
+     },
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     }
+    ],
+    "material": "stone_light",
+    "material_source": "https://en.wikipedia.org/wiki/Memorial_Hall_(Philadelphia)",
+    "material_note": "The exterior is finished with granite",
+    "roof_material": "slate",
+    "roof_material_source": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer",
+    "roof_material_note": "2025 aerial photo: a dark grey pitched roof; its covering is not known",
+    "windows": {
+     "bay_m": 5.2,
+     "rows": 1,
+     "width_m": 2.2,
+     "height_m": 5.0,
+     "basis": "a rule for the building's age and height, not its own windows (# heuristic)"
+    },
+    "footprint_method": "rectangle or ring read from the 2025 LiDAR roof grid (tools/make_landmark_roofs.py)",
+    "height_source": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+    "notes": "The height is read from the roof grid."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.20860328,
+       39.97913332
+      ],
+      [
+       -75.20879001,
+       39.97920244
+      ],
+      [
+       -75.20887427,
+       39.97906772
+      ],
+      [
+       -75.20868754,
+       39.9789986
+      ],
+      [
+       -75.20860328,
+       39.97913332
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "corner pavilion, northwest",
+    "height_m": 18.6,
+    "start_year": 1876.0,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "HABS PA-1659, data pages (date of construction 1874-76)",
+      "url": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa0900/pa0944/data/pa0944data.pdf"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "USGS 3D Elevation Program, Lidar Point Cloud PA_17County_D24 (flown 2024), public domain",
+      "url": "https://www.usgs.gov/3d-elevation-program"
+     },
+     {
+      "title": "Wikipedia, Memorial Hall (Philadelphia)",
+      "url": "https://en.wikipedia.org/wiki/Memorial_Hall_(Philadelphia)"
+     },
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     }
+    ],
+    "material": "stone_light",
+    "material_source": "https://en.wikipedia.org/wiki/Memorial_Hall_(Philadelphia)",
+    "material_note": "The exterior is finished with granite",
+    "roof_material": "slate",
+    "roof_material_source": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer",
+    "roof_material_note": "2025 aerial photo: a dark grey pitched roof; its covering is not known",
+    "windows": {
+     "bay_m": 5.2,
+     "rows": 1,
+     "width_m": 2.2,
+     "height_m": 5.0,
+     "basis": "a rule for the building's age and height, not its own windows (# heuristic)"
+    },
+    "footprint_method": "rectangle or ring read from the 2025 LiDAR roof grid (tools/make_landmark_roofs.py)",
+    "height_source": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+    "notes": "The height is read from the roof grid."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.20938431,
+       39.97991816
+      ],
+      [
+       -75.20956365,
+       39.97998454
+      ],
+      [
+       -75.20964791,
+       39.97984982
+      ],
+      [
+       -75.20946857,
+       39.97978343
+      ],
+      [
+       -75.20938431,
+       39.97991816
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "corner pavilion, southwest",
+    "height_m": 18.6,
+    "start_year": 1876.0,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "HABS PA-1659, data pages (date of construction 1874-76)",
+      "url": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa0900/pa0944/data/pa0944data.pdf"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "USGS 3D Elevation Program, Lidar Point Cloud PA_17County_D24 (flown 2024), public domain",
+      "url": "https://www.usgs.gov/3d-elevation-program"
+     },
+     {
+      "title": "Wikipedia, Memorial Hall (Philadelphia)",
+      "url": "https://en.wikipedia.org/wiki/Memorial_Hall_(Philadelphia)"
+     },
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     }
+    ],
+    "material": "stone_light",
+    "material_source": "https://en.wikipedia.org/wiki/Memorial_Hall_(Philadelphia)",
+    "material_note": "The exterior is finished with granite",
+    "roof_material": "slate",
+    "roof_material_source": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer",
+    "roof_material_note": "2025 aerial photo: a dark grey pitched roof; its covering is not known",
+    "windows": {
+     "bay_m": 5.2,
+     "rows": 1,
+     "width_m": 2.2,
+     "height_m": 5.0,
+     "basis": "a rule for the building's age and height, not its own windows (# heuristic)"
+    },
+    "footprint_method": "rectangle or ring read from the 2025 LiDAR roof grid (tools/make_landmark_roofs.py)",
+    "height_source": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+    "notes": "The height is read from the roof grid."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.20963607,
+       39.97951561
+      ],
+      [
+       -75.20981541,
+       39.979582
+      ],
+      [
+       -75.20989967,
+       39.97944727
+      ],
+      [
+       -75.20972033,
+       39.97938089
+      ],
+      [
+       -75.20963607,
+       39.97951561
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "central hall, front",
+    "height_m": 20.0,
+    "start_year": 1876.0,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "HABS PA-1659, data pages (date of construction 1874-76)",
+      "url": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa0900/pa0944/data/pa0944data.pdf"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "USGS 3D Elevation Program, Lidar Point Cloud PA_17County_D24 (flown 2024), public domain",
+      "url": "https://www.usgs.gov/3d-elevation-program"
+     },
+     {
+      "title": "Wikipedia, Memorial Hall (Philadelphia)",
+      "url": "https://en.wikipedia.org/wiki/Memorial_Hall_(Philadelphia)"
+     },
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     }
+    ],
+    "material": "stone_light",
+    "material_source": "https://en.wikipedia.org/wiki/Memorial_Hall_(Philadelphia)",
+    "material_note": "The exterior is finished with granite",
+    "roof_material": "membrane_white",
+    "roof_material_source": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer",
+    "roof_material_note": "2025 aerial photo: a white roof; its covering is not known",
+    "windows": {
+     "bay_m": 5.2,
+     "rows": 1,
+     "width_m": 2.2,
+     "height_m": 5.0,
+     "basis": "a rule for the building's age and height, not its own windows (# heuristic)"
+    },
+    "footprint_method": "rectangle or ring read from the 2025 LiDAR roof grid (tools/make_landmark_roofs.py)",
+    "height_source": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+    "notes": "The height is read from the roof grid."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.20902297,
+       39.97933265
+      ],
+      [
+       -75.20935,
+       39.9794537
+      ],
+      [
+       -75.20947791,
+       39.97924918
+      ],
+      [
+       -75.20915088,
+       39.97912813
+      ],
+      [
+       -75.20902297,
+       39.97933265
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "central hall",
+    "height_m": 20.6,
+    "start_year": 1876.0,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "HABS PA-1659, data pages (date of construction 1874-76)",
+      "url": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa0900/pa0944/data/pa0944data.pdf"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "USGS 3D Elevation Program, Lidar Point Cloud PA_17County_D24 (flown 2024), public domain",
+      "url": "https://www.usgs.gov/3d-elevation-program"
+     },
+     {
+      "title": "Wikipedia, Memorial Hall (Philadelphia)",
+      "url": "https://en.wikipedia.org/wiki/Memorial_Hall_(Philadelphia)"
+     },
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     }
+    ],
+    "material": "stone_light",
+    "material_source": "https://en.wikipedia.org/wiki/Memorial_Hall_(Philadelphia)",
+    "material_note": "The exterior is finished with granite",
+    "roof_material": "membrane_white",
+    "roof_material_source": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer",
+    "roof_material_note": "2025 aerial photo: a white roof; its covering is not known",
+    "footprint_method": "rectangle or ring read from the 2025 LiDAR roof grid (tools/make_landmark_roofs.py)",
+    "height_source": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+    "notes": "The height is read from the roof grid."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.20888084,
+       39.97955989
+      ],
+      [
+       -75.20920788,
+       39.97968094
+      ],
+      [
+       -75.20935,
+       39.9794537
+      ],
+      [
+       -75.20902297,
+       39.97933265
+      ],
+      [
+       -75.20888084,
+       39.97955989
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "dome",
+    "height_m": 35.8,
+    "start_year": 1876.0,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "HABS PA-1659, data pages (date of construction 1874-76)",
+      "url": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa0900/pa0944/data/pa0944data.pdf"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "USGS 3D Elevation Program, Lidar Point Cloud PA_17County_D24 (flown 2024), public domain",
+      "url": "https://www.usgs.gov/3d-elevation-program"
+     },
+     {
+      "title": "Wikipedia, Memorial Hall (Philadelphia)",
+      "url": "https://en.wikipedia.org/wiki/Memorial_Hall_(Philadelphia)"
+     },
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     }
+    ],
+    "material": "glass_light",
+    "material_source": "https://en.wikipedia.org/wiki/Memorial_Hall_(Philadelphia)",
+    "material_note": "an iron and glass dome",
+    "form": "loft",
+    "eave_m": 24.6,
+    "top": [
+     [
+      -75.20906522,
+      39.9795102,
+      35.8
+     ],
+     [
+      -75.2091454,
+      39.97953988,
+      35.8
+     ],
+     [
+      -75.20918499,
+      39.97947658,
+      35.8
+     ],
+     [
+      -75.20910481,
+      39.9794469,
+      35.8
+     ]
+    ],
+    "roof_material": "glass_roof",
+    "roof_material_source": "https://en.wikipedia.org/wiki/Memorial_Hall_(Philadelphia)",
+    "roof_material_note": "an iron and glass dome",
+    "footprint_method": "rectangle or ring read from the 2025 LiDAR roof grid (tools/make_landmark_roofs.py)",
+    "height_source": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+    "notes": "Slopes and top are read from the roof grid."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.20893287,
+       39.97954317
+      ],
+      [
+       -75.20919661,
+       39.97964079
+      ],
+      [
+       -75.20932046,
+       39.97944277
+      ],
+      [
+       -75.20905673,
+       39.97934515
+      ],
+      [
+       -75.20893287,
+       39.97954317
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "dome, lantern",
+    "height_m": 42.7,
+    "start_year": 1876.0,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "HABS PA-1659, data pages (date of construction 1874-76)",
+      "url": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa0900/pa0944/data/pa0944data.pdf"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "USGS 3D Elevation Program, Lidar Point Cloud PA_17County_D24 (flown 2024), public domain",
+      "url": "https://www.usgs.gov/3d-elevation-program"
+     },
+     {
+      "title": "Wikipedia, Memorial Hall (Philadelphia)",
+      "url": "https://en.wikipedia.org/wiki/Memorial_Hall_(Philadelphia)"
+     },
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     }
+    ],
+    "material": "glass_light",
+    "material_source": "https://en.wikipedia.org/wiki/Memorial_Hall_(Philadelphia)",
+    "material_note": "an iron and glass dome",
+    "form": "loft",
+    "eave_m": 38.5,
+    "top": [
+     [
+      -75.20913044,
+      39.97949445,
+      42.7
+     ],
+     [
+      -75.20912896,
+      39.9794912,
+      42.7
+     ],
+     [
+      -75.20912492,
+      39.97948971,
+      42.7
+     ],
+     [
+      -75.2091207,
+      39.97949085,
+      42.7
+     ],
+     [
+      -75.20911875,
+      39.97949395,
+      42.7
+     ],
+     [
+      -75.20912023,
+      39.9794972,
+      42.7
+     ],
+     [
+      -75.20912427,
+      39.9794987,
+      42.7
+     ],
+     [
+      -75.2091285,
+      39.97949756,
+      42.7
+     ]
+    ],
+    "base_m": 35.0,
+    "base_source": "the roof it stands on, from the roof grid",
+    "footprint_method": "rectangle or ring read from the 2025 LiDAR roof grid (tools/make_landmark_roofs.py)",
+    "height_source": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+    "notes": "The highest point is the City's maximum height for the building (140 ft); its width is from the roof grid."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.20915499,
+       39.97949551
+      ],
+      [
+       -75.20914729,
+       39.97947859
+      ],
+      [
+       -75.20912629,
+       39.97947082
+      ],
+      [
+       -75.20910431,
+       39.97947675
+      ],
+      [
+       -75.20909421,
+       39.9794929
+      ],
+      [
+       -75.20910191,
+       39.97950981
+      ],
+      [
+       -75.2091229,
+       39.97951758
+      ],
+      [
+       -75.20914489,
+       39.97951166
+      ],
+      [
+       -75.20915499,
+       39.97949551
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "east gallery",
+    "height_m": 18.4,
+    "start_year": 1876.0,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "HABS PA-1659, data pages (date of construction 1874-76)",
+      "url": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa0900/pa0944/data/pa0944data.pdf"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "USGS 3D Elevation Program, Lidar Point Cloud PA_17County_D24 (flown 2024), public domain",
+      "url": "https://www.usgs.gov/3d-elevation-program"
+     },
+     {
+      "title": "Wikipedia, Memorial Hall (Philadelphia)",
+      "url": "https://en.wikipedia.org/wiki/Memorial_Hall_(Philadelphia)"
+     },
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     }
+    ],
+    "material": "stone_light",
+    "material_source": "https://en.wikipedia.org/wiki/Memorial_Hall_(Philadelphia)",
+    "material_note": "The exterior is finished with granite",
+    "form": "loft",
+    "eave_m": 14.6,
+    "top": [
+     [
+      -75.20888389,
+      39.97955502,
+      14.7
+     ],
+     [
+      -75.20896155,
+      39.97943085,
+      18.4
+     ],
+     [
+      -75.20903921,
+      39.97930668,
+      14.7
+     ],
+     [
+      -75.2087586,
+      39.97920281,
+      14.7
+     ],
+     [
+      -75.20868094,
+      39.97932698,
+      18.4
+     ],
+     [
+      -75.20860327,
+      39.97945115,
+      14.7
+     ]
+    ],
+    "top_faces": [
+     [
+      0,
+      1,
+      4
+     ],
+     [
+      0,
+      4,
+      5
+     ],
+     [
+      1,
+      2,
+      3
+     ],
+     [
+      1,
+      3,
+      4
+     ]
+    ],
+    "roof_material": "slate",
+    "roof_material_source": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer",
+    "roof_material_note": "2025 aerial photo: a dark grey pitched roof; its covering is not known",
+    "windows": {
+     "bay_m": 5.2,
+     "rows": 1,
+     "width_m": 2.2,
+     "height_m": 5.0,
+     "basis": "a rule for the building's age and height, not its own windows (# heuristic)"
+    },
+    "footprint_method": "rectangle or ring read from the 2025 LiDAR roof grid (tools/make_landmark_roofs.py)",
+    "height_source": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+    "notes": "The roof's section is read from the roof grid."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.20888389,
+       39.97955502
+      ],
+      [
+       -75.20896155,
+       39.97943085
+      ],
+      [
+       -75.20903921,
+       39.97930668
+      ],
+      [
+       -75.2087586,
+       39.97920281
+      ],
+      [
+       -75.20868094,
+       39.97932698
+      ],
+      [
+       -75.20860327,
+       39.97945115
+      ],
+      [
+       -75.20888389,
+       39.97955502
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "west gallery",
+    "height_m": 18.4,
+    "start_year": 1876.0,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "HABS PA-1659, data pages (date of construction 1874-76)",
+      "url": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa0900/pa0944/data/pa0944data.pdf"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "USGS 3D Elevation Program, Lidar Point Cloud PA_17County_D24 (flown 2024), public domain",
+      "url": "https://www.usgs.gov/3d-elevation-program"
+     },
+     {
+      "title": "Wikipedia, Memorial Hall (Philadelphia)",
+      "url": "https://en.wikipedia.org/wiki/Memorial_Hall_(Philadelphia)"
+     },
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     }
+    ],
+    "material": "stone_light",
+    "material_source": "https://en.wikipedia.org/wiki/Memorial_Hall_(Philadelphia)",
+    "material_note": "The exterior is finished with granite",
+    "form": "loft",
+    "eave_m": 14.6,
+    "top": [
+     [
+      -75.20949998,
+      39.97978307,
+      14.7
+     ],
+     [
+      -75.20957764,
+      39.9796589,
+      18.4
+     ],
+     [
+      -75.2096553,
+      39.97953472,
+      14.7
+     ],
+     [
+      -75.20936624,
+      39.97942773,
+      14.7
+     ],
+     [
+      -75.20928858,
+      39.9795519,
+      18.4
+     ],
+     [
+      -75.20921092,
+      39.97967607,
+      14.7
+     ]
+    ],
+    "top_faces": [
+     [
+      0,
+      1,
+      4
+     ],
+     [
+      0,
+      4,
+      5
+     ],
+     [
+      1,
+      2,
+      3
+     ],
+     [
+      1,
+      3,
+      4
+     ]
+    ],
+    "roof_material": "slate",
+    "roof_material_source": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer",
+    "roof_material_note": "2025 aerial photo: a dark grey pitched roof; its covering is not known",
+    "windows": {
+     "bay_m": 5.2,
+     "rows": 1,
+     "width_m": 2.2,
+     "height_m": 5.0,
+     "basis": "a rule for the building's age and height, not its own windows (# heuristic)"
+    },
+    "footprint_method": "rectangle or ring read from the 2025 LiDAR roof grid (tools/make_landmark_roofs.py)",
+    "height_source": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+    "notes": "The roof's section is read from the roof grid."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.20949998,
+       39.97978307
+      ],
+      [
+       -75.20957764,
+       39.9796589
+      ],
+      [
+       -75.2096553,
+       39.97953472
+      ],
+      [
+       -75.20936624,
+       39.97942773
+      ],
+      [
+       -75.20928858,
+       39.9795519
+      ],
+      [
+       -75.20921092,
+       39.97967607
+      ],
+      [
+       -75.20949998,
+       39.97978307
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "east end hall",
+    "height_m": 17.4,
+    "start_year": 1876.0,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "HABS PA-1659, data pages (date of construction 1874-76)",
+      "url": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa0900/pa0944/data/pa0944data.pdf"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "USGS 3D Elevation Program, Lidar Point Cloud PA_17County_D24 (flown 2024), public domain",
+      "url": "https://www.usgs.gov/3d-elevation-program"
+     },
+     {
+      "title": "Wikipedia, Memorial Hall (Philadelphia)",
+      "url": "https://en.wikipedia.org/wiki/Memorial_Hall_(Philadelphia)"
+     },
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     }
+    ],
+    "material": "stone_light",
+    "material_source": "https://en.wikipedia.org/wiki/Memorial_Hall_(Philadelphia)",
+    "material_note": "The exterior is finished with granite",
+    "form": "gable",
+    "eave_m": 14.2,
+    "roof_material": "slate",
+    "roof_material_source": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer",
+    "roof_material_note": "2025 aerial photo: a dark grey pitched roof; its covering is not known",
+    "windows": {
+     "bay_m": 5.2,
+     "rows": 1,
+     "width_m": 2.2,
+     "height_m": 5.0,
+     "basis": "a rule for the building's age and height, not its own windows (# heuristic)"
+    },
+    "footprint_method": "rectangle or ring read from the 2025 LiDAR roof grid (tools/make_landmark_roofs.py)",
+    "height_source": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+    "notes": "Eave and ridge are read from the roof grid."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.20846215,
+       39.97941091
+      ],
+      [
+       -75.20859718,
+       39.97946089
+      ],
+      [
+       -75.20876469,
+       39.97919307
+      ],
+      [
+       -75.20862966,
+       39.97914309
+      ],
+      [
+       -75.20846215,
+       39.97941091
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "west end hall",
+    "height_m": 17.0,
+    "start_year": 1876.0,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "HABS PA-1659, data pages (date of construction 1874-76)",
+      "url": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa0900/pa0944/data/pa0944data.pdf"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "USGS 3D Elevation Program, Lidar Point Cloud PA_17County_D24 (flown 2024), public domain",
+      "url": "https://www.usgs.gov/3d-elevation-program"
+     },
+     {
+      "title": "Wikipedia, Memorial Hall (Philadelphia)",
+      "url": "https://en.wikipedia.org/wiki/Memorial_Hall_(Philadelphia)"
+     },
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     }
+    ],
+    "material": "stone_light",
+    "material_source": "https://en.wikipedia.org/wiki/Memorial_Hall_(Philadelphia)",
+    "material_note": "The exterior is finished with granite",
+    "form": "gable",
+    "eave_m": 14.2,
+    "roof_material": "slate",
+    "roof_material_source": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer",
+    "roof_material_note": "2025 aerial photo: a dark grey pitched roof; its covering is not known",
+    "windows": {
+     "bay_m": 5.2,
+     "rows": 1,
+     "width_m": 2.2,
+     "height_m": 5.0,
+     "basis": "a rule for the building's age and height, not its own windows (# heuristic)"
+    },
+    "footprint_method": "rectangle or ring read from the 2025 LiDAR roof grid (tools/make_landmark_roofs.py)",
+    "height_source": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+    "notes": "Eave and ridge are read from the roof grid."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.20949389,
+       39.97979281
+      ],
+      [
+       -75.2096247,
+       39.97984123
+      ],
+      [
+       -75.2097922,
+       39.97957341
+      ],
+      [
+       -75.20966139,
+       39.97952499
+      ],
+      [
+       -75.20949389,
+       39.97979281
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "carousel house",
+    "height_m": 14.2,
+    "start_year": 1876.0,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "HABS PA-1659, data pages (date of construction 1874-76)",
+      "url": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa0900/pa0944/data/pa0944data.pdf"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "USGS 3D Elevation Program, Lidar Point Cloud PA_17County_D24 (flown 2024), public domain",
+      "url": "https://www.usgs.gov/3d-elevation-program"
+     },
+     {
+      "title": "Wikipedia, Memorial Hall (Philadelphia)",
+      "url": "https://en.wikipedia.org/wiki/Memorial_Hall_(Philadelphia)"
+     },
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     }
+    ],
+    "material": "stone_light",
+    "material_source": "https://en.wikipedia.org/wiki/Memorial_Hall_(Philadelphia)",
+    "material_note": "The exterior is finished with granite",
+    "form": "loft",
+    "eave_m": 9.6,
+    "top": [
+     [
+      -75.2083617,
+      39.97925579,
+      14.2
+     ],
+     [
+      -75.2083617,
+      39.97925579,
+      14.2
+     ],
+     [
+      -75.20835702,
+      39.97928404,
+      14.2
+     ],
+     [
+      -75.20838867,
+      39.97929575,
+      14.2
+     ],
+     [
+      -75.20841444,
+      39.97927531,
+      14.2
+     ],
+     [
+      -75.2084652,
+      39.97919415,
+      14.2
+     ],
+     [
+      -75.2084648,
+      39.97917402,
+      14.2
+     ],
+     [
+      -75.20843316,
+      39.9791623,
+      14.2
+     ],
+     [
+      -75.20840738,
+      39.97918274,
+      14.2
+     ],
+     [
+      -75.20840738,
+      39.97918274,
+      14.2
+     ]
+    ],
+    "roof_material": "slate",
+    "roof_material_source": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer",
+    "roof_material_note": "2025 aerial photo: a dark grey pitched roof; its covering is not known",
+    "footprint_method": "rectangle or ring read from the 2025 LiDAR roof grid (tools/make_landmark_roofs.py)",
+    "height_source": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+    "notes": "The roof's edge and top are read from the roof grid."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.20819183,
+       39.97924488
+      ],
+      [
+       -75.20823403,
+       39.9792605
+      ],
+      [
+       -75.20826761,
+       39.97934389
+      ],
+      [
+       -75.20837311,
+       39.97938294
+      ],
+      [
+       -75.20849354,
+       39.97935656
+      ],
+      [
+       -75.208591,
+       39.97920074
+      ],
+      [
+       -75.20854214,
+       39.97911269
+      ],
+      [
+       -75.20843664,
+       39.97907364
+      ],
+      [
+       -75.20833149,
+       39.97910468
+      ],
+      [
+       -75.20828929,
+       39.97908906
+      ],
+      [
+       -75.20819183,
+       39.97924488
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "front galleries 1",
+    "height_m": 11.6,
+    "start_year": 1876.0,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "HABS PA-1659, data pages (date of construction 1874-76)",
+      "url": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa0900/pa0944/data/pa0944data.pdf"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "USGS 3D Elevation Program, Lidar Point Cloud PA_17County_D24 (flown 2024), public domain",
+      "url": "https://www.usgs.gov/3d-elevation-program"
+     },
+     {
+      "title": "Wikipedia, Memorial Hall (Philadelphia)",
+      "url": "https://en.wikipedia.org/wiki/Memorial_Hall_(Philadelphia)"
+     },
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     }
+    ],
+    "material": "stone_light",
+    "material_source": "https://en.wikipedia.org/wiki/Memorial_Hall_(Philadelphia)",
+    "material_note": "The exterior is finished with granite",
+    "footprint_method": "City of Philadelphia building footprint less the parts beside it (tools/make_landmark_roofs.py)",
+    "roof_material": "metal_dark",
+    "roof_material_source": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer",
+    "roof_material_note": "2025 aerial photo: a dark flat roof with white air ducts",
+    "windows": {
+     "bay_m": 5.2,
+     "rows": 1,
+     "width_m": 2.2,
+     "height_m": 5.0,
+     "basis": "a rule for the building's age and height, not its own windows (# heuristic)"
+    },
+    "height_source": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+    "notes": "The rest of the City's outline, at the median of the roof grid's cells in it."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.20851280000002,
+       39.97904380000001
+      ],
+      [
+       -75.20852410000003,
+       39.97904800000001
+      ],
+      [
+       -75.2085512,
+       39.979058
+      ],
+      [
+       -75.20852203065378,
+       39.97910474696719
+      ],
+      [
+       -75.20847224805736,
+       39.979086320333224
+      ],
+      [
+       -75.2085014,
+       39.9790396
+      ],
+      [
+       -75.20851280000002,
+       39.97904380000001
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "front galleries 2",
+    "height_m": 11.6,
+    "start_year": 1876.0,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "HABS PA-1659, data pages (date of construction 1874-76)",
+      "url": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa0900/pa0944/data/pa0944data.pdf"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "USGS 3D Elevation Program, Lidar Point Cloud PA_17County_D24 (flown 2024), public domain",
+      "url": "https://www.usgs.gov/3d-elevation-program"
+     },
+     {
+      "title": "Wikipedia, Memorial Hall (Philadelphia)",
+      "url": "https://en.wikipedia.org/wiki/Memorial_Hall_(Philadelphia)"
+     },
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     }
+    ],
+    "material": "stone_light",
+    "material_source": "https://en.wikipedia.org/wiki/Memorial_Hall_(Philadelphia)",
+    "material_note": "The exterior is finished with granite",
+    "footprint_method": "City of Philadelphia building footprint less the parts beside it (tools/make_landmark_roofs.py)",
+    "roof_material": "metal_dark",
+    "roof_material_source": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer",
+    "roof_material_note": "2025 aerial photo: a dark flat roof with white air ducts",
+    "windows": {
+     "bay_m": 5.2,
+     "rows": 1,
+     "width_m": 2.2,
+     "height_m": 5.0,
+     "basis": "a rule for the building's age and height, not its own windows (# heuristic)"
+    },
+    "height_source": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+    "notes": "The rest of the City's outline, at the median of the roof grid's cells in it."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.2090231,
+       39.97914970000001
+      ],
+      [
+       -75.2090844,
+       39.979172299999995
+      ],
+      [
+       -75.20911541501053,
+       39.979183797776706
+      ],
+      [
+       -75.20903893801608,
+       39.97930607959307
+      ],
+      [
+       -75.20875937970135,
+       39.979202598882786
+      ],
+      [
+       -75.20876496490129,
+       39.979193669060024
+      ],
+      [
+       -75.20878975620505,
+       39.979202845786524
+      ],
+      [
+       -75.2087898091279,
+       39.979202862970055
+      ],
+      [
+       -75.20878986398525,
+       39.97920287608019
+      ],
+      [
+       -75.20878992024879,
+       39.97920288499066
+      ],
+      [
+       -75.20878997737668,
+       39.97920288961566
+      ],
+      [
+       -75.20879003481875,
+       39.9792028899106
+      ],
+      [
+       -75.2087900920218,
+       39.97920288587271
+      ],
+      [
+       -75.20879014843494,
+       39.97920287754085
+      ],
+      [
+       -75.20879020351488,
+       39.97920286499522
+      ],
+      [
+       -75.20879025673118,
+       39.979202848356714
+      ],
+      [
+       -75.20879030757136,
+       39.97920282778552
+      ],
+      [
+       -75.20879035554574,
+       39.97920280347977
+      ],
+      [
+       -75.20879040019237,
+       39.979202775673514
+      ],
+      [
+       -75.20879044108126,
+       39.97920274463455
+      ],
+      [
+       -75.20879047781861,
+       39.97920271066184
+      ],
+      [
+       -75.20879051005063,
+       39.97920267408251
+      ],
+      [
+       -75.20879053746692,
+       39.97920263524885
+      ],
+      [
+       -75.20886114410457,
+       39.979089745112034
+      ],
+      [
+       -75.20896909955236,
+       39.979129699834324
+      ],
+      [
+       -75.2090231,
+       39.97914970000001
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "front galleries 3",
+    "height_m": 11.6,
+    "start_year": 1876.0,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "HABS PA-1659, data pages (date of construction 1874-76)",
+      "url": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa0900/pa0944/data/pa0944data.pdf"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "USGS 3D Elevation Program, Lidar Point Cloud PA_17County_D24 (flown 2024), public domain",
+      "url": "https://www.usgs.gov/3d-elevation-program"
+     },
+     {
+      "title": "Wikipedia, Memorial Hall (Philadelphia)",
+      "url": "https://en.wikipedia.org/wiki/Memorial_Hall_(Philadelphia)"
+     },
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     }
+    ],
+    "material": "stone_light",
+    "material_source": "https://en.wikipedia.org/wiki/Memorial_Hall_(Philadelphia)",
+    "material_note": "The exterior is finished with granite",
+    "footprint_method": "City of Philadelphia building footprint less the parts beside it (tools/make_landmark_roofs.py)",
+    "roof_material": "metal_dark",
+    "roof_material_source": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer",
+    "roof_material_note": "2025 aerial photo: a dark flat roof with white air ducts",
+    "windows": {
+     "bay_m": 5.2,
+     "rows": 1,
+     "width_m": 2.2,
+     "height_m": 5.0,
+     "basis": "a rule for the building's age and height, not its own windows (# heuristic)"
+    },
+    "height_source": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+    "notes": "The rest of the City's outline, at the median of the roof grid's cells in it."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.20963554253018,
+       39.979515414751866
+      ],
+      [
+       -75.209635520194,
+       39.97951545546513
+      ],
+      [
+       -75.20963550315254,
+       39.979515497666576
+      ],
+      [
+       -75.20963549156988,
+       39.97951554094982
+      ],
+      [
+       -75.20963548555758,
+       39.979515584898024
+      ],
+      [
+       -75.20963548517355,
+       39.979515629087956
+      ],
+      [
+       -75.20963549042146,
+       39.97951567309406
+      ],
+      [
+       -75.20963550125082,
+       39.97951571649258
+      ],
+      [
+       -75.20963551755727,
+       39.979515758865546
+      ],
+      [
+       -75.20963553918385,
+       39.979515799804936
+      ],
+      [
+       -75.20963556592224,
+       39.97951583891649
+      ],
+      [
+       -75.20963559751496,
+       39.979515875823495
+      ],
+      [
+       -75.20963563365778,
+       39.97951591017064
+      ],
+      [
+       -75.20963567400263,
+       39.97951594162705
+      ],
+      [
+       -75.20963571816098,
+       39.979515969889874
+      ],
+      [
+       -75.20963576570762,
+       39.97951599468693
+      ],
+      [
+       -75.2096358161846,
+       39.97951601577936
+      ],
+      [
+       -75.209660612177,
+       39.979525195049575
+      ],
+      [
+       -75.20965503011702,
+       39.97953412038468
+      ],
+      [
+       -75.2093670229622,
+       39.97942752007524
+      ],
+      [
+       -75.20944439141823,
+       39.97930381286297
+      ],
+      [
+       -75.20970712617614,
+       39.97940096251533
+      ],
+      [
+       -75.20963554253018,
+       39.979515414751866
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "rear galleries 1",
+    "height_m": 11.4,
+    "start_year": 1876.0,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "HABS PA-1659, data pages (date of construction 1874-76)",
+      "url": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa0900/pa0944/data/pa0944data.pdf"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "USGS 3D Elevation Program, Lidar Point Cloud PA_17County_D24 (flown 2024), public domain",
+      "url": "https://www.usgs.gov/3d-elevation-program"
+     },
+     {
+      "title": "Wikipedia, Memorial Hall (Philadelphia)",
+      "url": "https://en.wikipedia.org/wiki/Memorial_Hall_(Philadelphia)"
+     },
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     }
+    ],
+    "material": "stone_light",
+    "material_source": "https://en.wikipedia.org/wiki/Memorial_Hall_(Philadelphia)",
+    "material_note": "The exterior is finished with granite",
+    "footprint_method": "City of Philadelphia building footprint less the parts beside it (tools/make_landmark_roofs.py)",
+    "roof_material": "metal_dark",
+    "roof_material_source": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer",
+    "roof_material_note": "2025 aerial photo: a dark flat roof with white air ducts",
+    "windows": {
+     "bay_m": 5.2,
+     "rows": 1,
+     "width_m": 2.2,
+     "height_m": 5.0,
+     "basis": "a rule for the building's age and height, not its own windows (# heuristic)"
+    },
+    "height_source": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+    "notes": "The rest of the City's outline, at the median of the roof grid's cells in it."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.2088134,
+       39.97969299999999
+      ],
+      [
+       -75.20864630022415,
+       39.97963120008291
+      ],
+      [
+       -75.2085849,
+       39.979608500000005
+      ],
+      [
+       -75.20857845601648,
+       39.979615870570726
+      ],
+      [
+       -75.20854079675719,
+       39.979601930708405
+      ],
+      [
+       -75.20862302746986,
+       39.97947045524748
+      ],
+      [
+       -75.20862304980609,
+       39.97947041453389
+      ],
+      [
+       -75.20862306684752,
+       39.97947037233208
+      ],
+      [
+       -75.20862307843008,
+       39.97947032904844
+      ],
+      [
+       -75.20862308444218,
+       39.97947028509987
+      ],
+      [
+       -75.20862308482593,
+       39.979470240909585
+      ],
+      [
+       -75.20862307957763,
+       39.97947019690316
+      ],
+      [
+       -75.20862306874784,
+       39.97947015350433
+      ],
+      [
+       -75.20862305244086,
+       39.97947011113113
+      ],
+      [
+       -75.20862303081368,
+       39.97947007019154
+      ],
+      [
+       -75.20862300407465,
+       39.97947003107989
+      ],
+      [
+       -75.20862297248124,
+       39.9794699941728
+      ],
+      [
+       -75.20862293633766,
+       39.97946995982569
+      ],
+      [
+       -75.20862289599205,
+       39.97946992836935
+      ],
+      [
+       -75.20862285183294,
+       39.97946990010671
+      ],
+      [
+       -75.20862280428554,
+       39.97946987530995
+      ],
+      [
+       -75.2086227538078,
+       39.97946985421787
+      ],
+      [
+       -75.20859796275441,
+       39.979460677092604
+      ],
+      [
+       -75.20860354527964,
+       39.97945175162197
+      ],
+      [
+       -75.20888310548328,
+       39.97955522934409
+      ],
+      [
+       -75.20888031253257,
+       39.97955969474752
+      ],
+      [
+       -75.208880290195,
+       39.97955973546231
+      ],
+      [
+       -75.20888027315256,
+       39.97955977766546
+      ],
+      [
+       -75.20888026156938,
+       39.97955982095046
+      ],
+      [
+       -75.20888025555702,
+       39.9795598649005
+      ],
+      [
+       -75.20888025517341,
+       39.979559909092266
+      ],
+      [
+       -75.2088802604222,
+       39.97955995310015
+      ],
+      [
+       -75.20888027125288,
+       39.97955999650033
+      ],
+      [
+       -75.20888028756112,
+       39.979560038874794
+      ],
+      [
+       -75.20888030918985,
+       39.979560079815485
+      ],
+      [
+       -75.20888033593077,
+       39.97956011892805
+      ],
+      [
+       -75.20888036752635,
+       39.97956015583583
+      ],
+      [
+       -75.2088804036723,
+       39.979560190183385
+      ],
+      [
+       -75.20888044402048,
+       39.97956022163988
+      ],
+      [
+       -75.2088804881823,
+       39.97956024990236
+      ],
+      [
+       -75.20888053573246,
+       39.979560274698656
+      ],
+      [
+       -75.208880586213,
+       39.97956029578996
+      ],
+      [
+       -75.20920762621449,
+       39.97968134579069
+      ],
+      [
+       -75.20920767913812,
+       39.979681362973345
+      ],
+      [
+       -75.20920773399614,
+       39.97968137608255
+      ],
+      [
+       -75.20920779026025,
+       39.9796813849921
+      ],
+      [
+       -75.2092078473886,
+       39.979681389616154
+      ],
+      [
+       -75.209207904831,
+       39.979681389910205
+      ],
+      [
+       -75.20920796203427,
+       39.979681385871395
+      ],
+      [
+       -75.20920801844751,
+       39.979681377538675
+      ],
+      [
+       -75.20920807352744,
+       39.97968136499222
+      ],
+      [
+       -75.2092081267436,
+       39.979681348352905
+      ],
+      [
+       -75.2092081775835,
+       39.979681327780945
+      ],
+      [
+       -75.20920822555756,
+       39.97968130347447
+      ],
+      [
+       -75.20920827020373,
+       39.97968127566759
+      ],
+      [
+       -75.20920831109204,
+       39.97968124462807
+      ],
+      [
+       -75.20920834782876,
+       39.97968121065482
+      ],
+      [
+       -75.20920838006003,
+       39.97968117407508
+      ],
+      [
+       -75.20920840747551,
+       39.979681135241044
+      ],
+      [
+       -75.20921119838721,
+       39.97967667278355
+      ],
+      [
+       -75.20949920005293,
+       39.97978328102499
+      ],
+      [
+       -75.20949361975302,
+       39.97979220347013
+      ],
+      [
+       -75.2094688238172,
+       39.97978302422089
+      ],
+      [
+       -75.20946877089229,
+       39.97978300703509
+      ],
+      [
+       -75.20946871603248,
+       39.979782993923045
+      ],
+      [
+       -75.20946865976619,
+       39.97978298501101
+      ],
+      [
+       -75.20946860263531,
+       39.97978298038484
+      ],
+      [
+       -75.20946854519012,
+       39.97978298008909
+      ],
+      [
+       -75.2094684879839,
+       39.97978298412657
+      ],
+      [
+       -75.20946843156759,
+       39.97978299245844
+      ],
+      [
+       -75.20946837648457,
+       39.979783005004435
+      ],
+      [
+       -75.20946832326538,
+       39.97978302164375
+      ],
+      [
+       -75.20946827242257,
+       39.97978304221606
+      ],
+      [
+       -75.20946822444586,
+       39.979783066523275
+      ],
+      [
+       -75.2094681797973,
+       39.97978309433127
+      ],
+      [
+       -75.20946813890693,
+       39.97978312537223
+      ],
+      [
+       -75.20946810216859,
+       39.97978315934715
+      ],
+      [
+       -75.20946806993608,
+       39.979783195928846
+      ],
+      [
+       -75.2094680425199,
+       39.97978323476496
+      ],
+      [
+       -75.20939097503074,
+       39.97990646411047
+      ],
+      [
+       -75.2091232,
+       39.97980739999999
+      ],
+      [
+       -75.20911808320054,
+       39.97981561570661
+      ],
+      [
+       -75.20880841270301,
+       39.979700990401426
+      ],
+      [
+       -75.2088134,
+       39.97969299999999
+      ]
+     ]
+    ]
+   }
+  }
+ ]
+}

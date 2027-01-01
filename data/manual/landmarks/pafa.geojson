@@ -1,0 +1,667 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "galleries",
+    "height_m": 19.8,
+    "start_year": 1876.0,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "Pennsylvania Academy of the Fine Arts, History of PAFA",
+      "url": "https://www.pafa.org/about/history-pafa"
+     },
+     {
+      "title": "Wikipedia, Pennsylvania Academy of the Fine Arts",
+      "url": "https://en.wikipedia.org/wiki/Pennsylvania_Academy_of_the_Fine_Arts"
+     }
+    ],
+    "material": "brick",
+    "material_source": "https://en.wikipedia.org/wiki/Pennsylvania_Academy_of_the_Fine_Arts",
+    "material_note": "rusticated brownstone, dressed sandstone, polished pink granite, red pressed brick, and purplish terra-cotta",
+    "roof_material": "metal_dark",
+    "roof_material_source": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer",
+    "roof_material_note": "2025 aerial photo: dark grey roofs with long skylights; the covering is not known",
+    "form": "loft",
+    "eave_m": 15.1,
+    "top": [
+     [
+      -75.16401151,
+      39.95541438,
+      15.2
+     ],
+     [
+      -75.16402204,
+      39.95536277,
+      16.2
+     ],
+     [
+      -75.1640302,
+      39.95532273,
+      18.0
+     ],
+     [
+      -75.16403437,
+      39.95530227,
+      19.8
+     ],
+     [
+      -75.16404707,
+      39.95523999,
+      19.8
+     ],
+     [
+      -75.16405033,
+      39.95522397,
+      18.0
+     ],
+     [
+      -75.16406104,
+      39.95517148,
+      16.2
+     ],
+     [
+      -75.16406702,
+      39.95514212,
+      15.2
+     ],
+     [
+      -75.16347971,
+      39.95507119,
+      15.2
+     ],
+     [
+      -75.16347372,
+      39.95510056,
+      16.2
+     ],
+     [
+      -75.16346302,
+      39.95515305,
+      18.0
+     ],
+     [
+      -75.16345975,
+      39.95516907,
+      19.8
+     ],
+     [
+      -75.16344705,
+      39.95523135,
+      19.8
+     ],
+     [
+      -75.16344288,
+      39.95525181,
+      18.0
+     ],
+     [
+      -75.16343471,
+      39.95529185,
+      16.2
+     ],
+     [
+      -75.16342419,
+      39.95534346,
+      15.2
+     ]
+    ],
+    "top_faces": [
+     [
+      0,
+      1,
+      14
+     ],
+     [
+      0,
+      14,
+      15
+     ],
+     [
+      1,
+      2,
+      13
+     ],
+     [
+      1,
+      13,
+      14
+     ],
+     [
+      2,
+      3,
+      12
+     ],
+     [
+      2,
+      12,
+      13
+     ],
+     [
+      3,
+      4,
+      11
+     ],
+     [
+      3,
+      11,
+      12
+     ],
+     [
+      4,
+      5,
+      10
+     ],
+     [
+      4,
+      10,
+      11
+     ],
+     [
+      5,
+      6,
+      9
+     ],
+     [
+      5,
+      9,
+      10
+     ],
+     [
+      6,
+      7,
+      8
+     ],
+     [
+      6,
+      8,
+      9
+     ]
+    ],
+    "footprint_method": "rectangle or ring read from the 2025 LiDAR roof grid (tools/make_landmark_roofs.py)",
+    "height_source": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+    "notes": "The roof's section is read from the roof grid."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.16401151,
+       39.95541438
+      ],
+      [
+       -75.16402204,
+       39.95536277
+      ],
+      [
+       -75.1640302,
+       39.95532273
+      ],
+      [
+       -75.16403437,
+       39.95530227
+      ],
+      [
+       -75.16404707,
+       39.95523999
+      ],
+      [
+       -75.16405033,
+       39.95522397
+      ],
+      [
+       -75.16406104,
+       39.95517148
+      ],
+      [
+       -75.16406702,
+       39.95514212
+      ],
+      [
+       -75.16347971,
+       39.95507119
+      ],
+      [
+       -75.16347372,
+       39.95510056
+      ],
+      [
+       -75.16346302,
+       39.95515305
+      ],
+      [
+       -75.16345975,
+       39.95516907
+      ],
+      [
+       -75.16344705,
+       39.95523135
+      ],
+      [
+       -75.16344288,
+       39.95525181
+      ],
+      [
+       -75.16343471,
+       39.95529185
+      ],
+      [
+       -75.16342419,
+       39.95534346
+      ],
+      [
+       -75.16401151,
+       39.95541438
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "galleries, west end",
+    "height_m": 19.8,
+    "start_year": 1876.0,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "Pennsylvania Academy of the Fine Arts, History of PAFA",
+      "url": "https://www.pafa.org/about/history-pafa"
+     },
+     {
+      "title": "Wikipedia, Pennsylvania Academy of the Fine Arts",
+      "url": "https://en.wikipedia.org/wiki/Pennsylvania_Academy_of_the_Fine_Arts"
+     }
+    ],
+    "material": "brick",
+    "material_source": "https://en.wikipedia.org/wiki/Pennsylvania_Academy_of_the_Fine_Arts",
+    "material_note": "rusticated brownstone, dressed sandstone, polished pink granite, red pressed brick, and purplish terra-cotta",
+    "roof_material": "metal_dark",
+    "roof_material_source": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer",
+    "roof_material_note": "2025 aerial photo: dark grey roofs with long skylights; the covering is not known",
+    "form": "loft",
+    "eave_m": 15.2,
+    "top": [
+     [
+      -75.16403437,
+      39.95530227,
+      19.8
+     ],
+     [
+      -75.16403668,
+      39.95530255,
+      19.8
+     ],
+     [
+      -75.16404938,
+      39.95524027,
+      19.8
+     ],
+     [
+      -75.16404707,
+      39.95523999,
+      19.8
+     ]
+    ],
+    "footprint_method": "rectangle or ring read from the 2025 LiDAR roof grid (tools/make_landmark_roofs.py)",
+    "height_source": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+    "notes": "The roof's edge and top are read from the roof grid. The end wall is held clear of the nominal widths of Burns and Appletree Streets."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.16401151,
+       39.95541438
+      ],
+      [
+       -75.16409013,
+       39.95542387
+      ],
+      [
+       -75.16414401,
+       39.95515962
+      ],
+      [
+       -75.16406539,
+       39.95515012
+      ],
+      [
+       -75.16401151,
+       39.95541438
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "front wings",
+    "height_m": 15.8,
+    "start_year": 1876.0,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "Pennsylvania Academy of the Fine Arts, History of PAFA",
+      "url": "https://www.pafa.org/about/history-pafa"
+     },
+     {
+      "title": "Wikipedia, Pennsylvania Academy of the Fine Arts",
+      "url": "https://en.wikipedia.org/wiki/Pennsylvania_Academy_of_the_Fine_Arts"
+     }
+    ],
+    "material": "brick",
+    "material_source": "https://en.wikipedia.org/wiki/Pennsylvania_Academy_of_the_Fine_Arts",
+    "material_note": "rusticated brownstone, dressed sandstone, polished pink granite, red pressed brick, and purplish terra-cotta",
+    "roof_material": "metal_dark",
+    "roof_material_source": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer",
+    "roof_material_note": "2025 aerial photo: dark grey roofs with long skylights; the covering is not known",
+    "windows": {
+     "bay_m": 4.0,
+     "rows": 2,
+     "width_m": 1.8,
+     "height_m": 3.4,
+     "basis": "a rule for the building's age and height, not its own windows (# heuristic)"
+    },
+    "footprint_method": "rectangle or ring read from the 2025 LiDAR roof grid (tools/make_landmark_roofs.py)",
+    "height_source": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+    "notes": "The height is read from the roof grid."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.16319065,
+       39.95531525
+      ],
+      [
+       -75.16342419,
+       39.95534346
+      ],
+      [
+       -75.16347971,
+       39.95507119
+      ],
+      [
+       -75.16324617,
+       39.95504299
+      ],
+      [
+       -75.16319065,
+       39.95531525
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "front pavilion",
+    "height_m": 20.6,
+    "start_year": 1876.0,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "Pennsylvania Academy of the Fine Arts, History of PAFA",
+      "url": "https://www.pafa.org/about/history-pafa"
+     },
+     {
+      "title": "Wikipedia, Pennsylvania Academy of the Fine Arts",
+      "url": "https://en.wikipedia.org/wiki/Pennsylvania_Academy_of_the_Fine_Arts"
+     }
+    ],
+    "material": "brick",
+    "material_source": "https://en.wikipedia.org/wiki/Pennsylvania_Academy_of_the_Fine_Arts",
+    "material_note": "rusticated brownstone, dressed sandstone, polished pink granite, red pressed brick, and purplish terra-cotta",
+    "roof_material": "metal_dark",
+    "roof_material_source": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer",
+    "roof_material_note": "2025 aerial photo: dark grey roofs with long skylights; the covering is not known",
+    "windows": {
+     "bay_m": 4.0,
+     "rows": 2,
+     "width_m": 1.8,
+     "height_m": 3.4,
+     "basis": "a rule for the building's age and height, not its own windows (# heuristic)"
+    },
+    "footprint_method": "rectangle or ring read from the 2025 LiDAR roof grid (tools/make_landmark_roofs.py)",
+    "height_source": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+    "notes": "The height is read from the roof grid."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.16318739,
+       39.95523828
+      ],
+      [
+       -75.16343943,
+       39.95526872
+      ],
+      [
+       -75.16346864,
+       39.95512547
+      ],
+      [
+       -75.1632166,
+       39.95509503
+      ],
+      [
+       -75.16318739,
+       39.95523828
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "front pavilion, roof",
+    "height_m": 26.2,
+    "start_year": 1876.0,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "Pennsylvania Academy of the Fine Arts, History of PAFA",
+      "url": "https://www.pafa.org/about/history-pafa"
+     },
+     {
+      "title": "Wikipedia, Pennsylvania Academy of the Fine Arts",
+      "url": "https://en.wikipedia.org/wiki/Pennsylvania_Academy_of_the_Fine_Arts"
+     }
+    ],
+    "material": "brick",
+    "material_source": "https://en.wikipedia.org/wiki/Pennsylvania_Academy_of_the_Fine_Arts",
+    "material_note": "rusticated brownstone, dressed sandstone, polished pink granite, red pressed brick, and purplish terra-cotta",
+    "roof_material": "metal_dark",
+    "roof_material_source": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer",
+    "roof_material_note": "2025 aerial photo: dark grey roofs with long skylights; the covering is not known",
+    "form": "loft",
+    "eave_m": 22.8,
+    "top": [
+     [
+      -75.16325706,
+      39.95519291,
+      26.2
+     ],
+     [
+      -75.16339002,
+      39.95520896,
+      26.2
+     ],
+     [
+      -75.16339763,
+      39.95517159,
+      26.2
+     ],
+     [
+      -75.16326468,
+      39.95515554,
+      26.2
+     ]
+    ],
+    "footprint_method": "rectangle or ring read from the 2025 LiDAR roof grid (tools/make_landmark_roofs.py)",
+    "height_source": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+    "notes": "The roof's edge and top are read from the roof grid."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.16320222,
+       39.95522366
+      ],
+      [
+       -75.16342651,
+       39.95525075
+      ],
+      [
+       -75.16344901,
+       39.95514042
+      ],
+      [
+       -75.16322472,
+       39.95511333
+      ],
+      [
+       -75.16320222,
+       39.95522366
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "rear lantern",
+    "height_m": 21.6,
+    "start_year": 1876.0,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "Pennsylvania Academy of the Fine Arts, History of PAFA",
+      "url": "https://www.pafa.org/about/history-pafa"
+     },
+     {
+      "title": "Wikipedia, Pennsylvania Academy of the Fine Arts",
+      "url": "https://en.wikipedia.org/wiki/Pennsylvania_Academy_of_the_Fine_Arts"
+     }
+    ],
+    "material": "brick",
+    "material_source": "https://en.wikipedia.org/wiki/Pennsylvania_Academy_of_the_Fine_Arts",
+    "material_note": "rusticated brownstone, dressed sandstone, polished pink granite, red pressed brick, and purplish terra-cotta",
+    "roof_material": "metal_dark",
+    "roof_material_source": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer",
+    "roof_material_note": "2025 aerial photo: dark grey roofs with long skylights; the covering is not known",
+    "footprint_method": "rectangle or ring read from the 2025 LiDAR roof grid (tools/make_landmark_roofs.py)",
+    "height_source": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+    "notes": "The height is read from the roof grid."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.16404471,
+       39.95529805
+      ],
+      [
+       -75.16410483,
+       39.95530531
+      ],
+      [
+       -75.16411607,
+       39.95525014
+      ],
+      [
+       -75.16405596,
+       39.95524288
+      ],
+      [
+       -75.16404471,
+       39.95529805
+      ]
+     ]
+    ]
+   }
+  }
+ ]
+}

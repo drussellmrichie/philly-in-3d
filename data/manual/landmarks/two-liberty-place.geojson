@@ -1,0 +1,1444 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "lower block",
+    "height_m": 146.7,
+    "start_year": 1990.0,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "CTBUH Skyscraper Center, Philadelphia list (building id 783): height 258.47 m, roof 252.00 m",
+      "url": "https://www.skyscrapercenter.com/city/philadelphia/map"
+     },
+     {
+      "title": "Wikimedia Commons, Two Liberty Place",
+      "url": "https://commons.wikimedia.org/wiki/File:Two_Liberty_Place.jpg"
+     }
+    ],
+    "material": "glass",
+    "material_source": "https://homepages.bluffton.edu/~sullivanm/pennsylvania/philadelphia/liberty/jahn.html",
+    "material_note": "Both towers have blue and silver metallic glass and masonry bands in gray granite.",
+    "footprint_method": "rectangle or ring read from the 2025 LiDAR roof grid (tools/make_landmark_roofs.py)",
+    "height_source": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+    "notes": "A flat roof, read from the roof grid. It ends at the City outline's north edge."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.16772671,
+       39.95149623
+      ],
+      [
+       -75.16726007,
+       39.95143784
+      ],
+      [
+       -75.16716955,
+       39.95186631
+      ],
+      [
+       -75.16763619,
+       39.95192471
+      ],
+      [
+       -75.16772671,
+       39.95149623
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "shoulders, across",
+    "height_m": 177.0,
+    "start_year": 1990.0,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "CTBUH Skyscraper Center, Philadelphia list (building id 783): height 258.47 m, roof 252.00 m",
+      "url": "https://www.skyscrapercenter.com/city/philadelphia/map"
+     },
+     {
+      "title": "Wikimedia Commons, Two Liberty Place",
+      "url": "https://commons.wikimedia.org/wiki/File:Two_Liberty_Place.jpg"
+     }
+    ],
+    "material": "glass",
+    "material_source": "https://homepages.bluffton.edu/~sullivanm/pennsylvania/philadelphia/liberty/jahn.html",
+    "material_note": "Both towers have blue and silver metallic glass and masonry bands in gray granite.",
+    "footprint_method": "rectangle or ring read from the 2025 LiDAR roof grid (tools/make_landmark_roofs.py)",
+    "height_source": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+    "notes": "A flat roof, read from the roof grid."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.1677085,
+       39.95158246
+      ],
+      [
+       -75.16724185,
+       39.95152407
+      ],
+      [
+       -75.1671825,
+       39.95180498
+      ],
+      [
+       -75.16764915,
+       39.95186337
+      ],
+      [
+       -75.1677085,
+       39.95158246
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "shoulders, along",
+    "height_m": 177.0,
+    "start_year": 1990.0,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "CTBUH Skyscraper Center, Philadelphia list (building id 783): height 258.47 m, roof 252.00 m",
+      "url": "https://www.skyscrapercenter.com/city/philadelphia/map"
+     },
+     {
+      "title": "Wikimedia Commons, Two Liberty Place",
+      "url": "https://commons.wikimedia.org/wiki/File:Two_Liberty_Place.jpg"
+     }
+    ],
+    "material": "glass",
+    "material_source": "https://homepages.bluffton.edu/~sullivanm/pennsylvania/philadelphia/liberty/jahn.html",
+    "material_note": "Both towers have blue and silver metallic glass and masonry bands in gray granite.",
+    "footprint_method": "rectangle or ring read from the 2025 LiDAR roof grid (tools/make_landmark_roofs.py)",
+    "height_source": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+    "notes": "A flat roof, read from the roof grid."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.16767589,
+       39.95148987
+      ],
+      [
+       -75.16731089,
+       39.9514442
+      ],
+      [
+       -75.16721661,
+       39.95189045
+      ],
+      [
+       -75.16758161,
+       39.95193613
+      ],
+      [
+       -75.16767589,
+       39.95148987
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "arm u+",
+    "height_m": 234.2,
+    "start_year": 1990.0,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "CTBUH Skyscraper Center, Philadelphia list (building id 783): height 258.47 m, roof 252.00 m",
+      "url": "https://www.skyscrapercenter.com/city/philadelphia/map"
+     },
+     {
+      "title": "Wikimedia Commons, Two Liberty Place",
+      "url": "https://commons.wikimedia.org/wiki/File:Two_Liberty_Place.jpg"
+     }
+    ],
+    "form": "loft",
+    "eave_m": 202.6,
+    "top": [
+     [
+      -75.16723072,
+      39.95156556,
+      202.7
+     ],
+     [
+      -75.16720987,
+      39.95166423,
+      213.79999999999998
+     ],
+     [
+      -75.16718902,
+      39.95176291,
+      202.7
+     ],
+     [
+      -75.16742465,
+      39.95179239,
+      223.1
+     ],
+     [
+      -75.1674455,
+      39.95169372,
+      234.2
+     ],
+     [
+      -75.16746635,
+      39.95159504,
+      223.1
+     ]
+    ],
+    "top_faces": [
+     [
+      0,
+      1,
+      4
+     ],
+     [
+      0,
+      4,
+      5
+     ],
+     [
+      1,
+      2,
+      3
+     ],
+     [
+      1,
+      3,
+      4
+     ]
+    ],
+    "material": "glass",
+    "material_source": "https://homepages.bluffton.edu/~sullivanm/pennsylvania/philadelphia/liberty/jahn.html",
+    "material_note": "Both towers have blue and silver metallic glass and masonry bands in gray granite.",
+    "footprint_method": "rectangle or ring read from the 2025 LiDAR roof grid (tools/make_landmark_roofs.py)",
+    "height_source": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+    "notes": "A gabled arm: The grid's roofs fit 234.2 m less the distance from the axis each way."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.16723072,
+       39.95156556
+      ],
+      [
+       -75.16720987,
+       39.95166423
+      ],
+      [
+       -75.16718902,
+       39.95176291
+      ],
+      [
+       -75.16742465,
+       39.95179239
+      ],
+      [
+       -75.1674455,
+       39.95169372
+      ],
+      [
+       -75.16746635,
+       39.95159504
+      ],
+      [
+       -75.16723072,
+       39.95156556
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "arm u-",
+    "height_m": 234.2,
+    "start_year": 1990.0,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "CTBUH Skyscraper Center, Philadelphia list (building id 783): height 258.47 m, roof 252.00 m",
+      "url": "https://www.skyscrapercenter.com/city/philadelphia/map"
+     },
+     {
+      "title": "Wikimedia Commons, Two Liberty Place",
+      "url": "https://commons.wikimedia.org/wiki/File:Two_Liberty_Place.jpg"
+     }
+    ],
+    "form": "loft",
+    "eave_m": 202.6,
+    "top": [
+     [
+      -75.16746635,
+      39.95159504,
+      223.1
+     ],
+     [
+      -75.1674455,
+      39.95169372,
+      234.2
+     ],
+     [
+      -75.16742465,
+      39.95179239,
+      223.1
+     ],
+     [
+      -75.16766029,
+      39.95182188,
+      202.7
+     ],
+     [
+      -75.16768113,
+      39.95172321,
+      213.79999999999998
+     ],
+     [
+      -75.16770198,
+      39.95162453,
+      202.7
+     ]
+    ],
+    "top_faces": [
+     [
+      0,
+      1,
+      4
+     ],
+     [
+      0,
+      4,
+      5
+     ],
+     [
+      1,
+      2,
+      3
+     ],
+     [
+      1,
+      3,
+      4
+     ]
+    ],
+    "material": "glass",
+    "material_source": "https://homepages.bluffton.edu/~sullivanm/pennsylvania/philadelphia/liberty/jahn.html",
+    "material_note": "Both towers have blue and silver metallic glass and masonry bands in gray granite.",
+    "footprint_method": "rectangle or ring read from the 2025 LiDAR roof grid (tools/make_landmark_roofs.py)",
+    "height_source": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+    "notes": "A gabled arm: The grid's roofs fit 234.2 m less the distance from the axis each way."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.16746635,
+       39.95159504
+      ],
+      [
+       -75.1674455,
+       39.95169372
+      ],
+      [
+       -75.16742465,
+       39.95179239
+      ],
+      [
+       -75.16766029,
+       39.95182188
+      ],
+      [
+       -75.16768113,
+       39.95172321
+      ],
+      [
+       -75.16770198,
+       39.95162453
+      ],
+      [
+       -75.16746635,
+       39.95159504
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "arm v+",
+    "height_m": 234.2,
+    "start_year": 1990.0,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "CTBUH Skyscraper Center, Philadelphia list (building id 783): height 258.47 m, roof 252.00 m",
+      "url": "https://www.skyscrapercenter.com/city/philadelphia/map"
+     },
+     {
+      "title": "Wikimedia Commons, Two Liberty Place",
+      "url": "https://commons.wikimedia.org/wiki/File:Two_Liberty_Place.jpg"
+     }
+    ],
+    "form": "loft",
+    "eave_m": 202.6,
+    "top": [
+     [
+      -75.16757371,
+      39.95170976,
+      223.1
+     ],
+     [
+      -75.1674455,
+      39.95169372,
+      234.2
+     ],
+     [
+      -75.16731729,
+      39.95167767,
+      223.1
+     ],
+     [
+      -75.16727898,
+      39.95185902,
+      202.7
+     ],
+     [
+      -75.16740719,
+      39.95187507,
+      213.79999999999998
+     ],
+     [
+      -75.1675354,
+      39.95189111,
+      202.7
+     ]
+    ],
+    "top_faces": [
+     [
+      0,
+      1,
+      4
+     ],
+     [
+      0,
+      4,
+      5
+     ],
+     [
+      1,
+      2,
+      3
+     ],
+     [
+      1,
+      3,
+      4
+     ]
+    ],
+    "material": "glass",
+    "material_source": "https://homepages.bluffton.edu/~sullivanm/pennsylvania/philadelphia/liberty/jahn.html",
+    "material_note": "Both towers have blue and silver metallic glass and masonry bands in gray granite.",
+    "footprint_method": "rectangle or ring read from the 2025 LiDAR roof grid (tools/make_landmark_roofs.py)",
+    "height_source": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+    "notes": "A gabled arm: The grid's roofs fit 234.2 m less the distance from the axis each way."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.16757371,
+       39.95170976
+      ],
+      [
+       -75.1674455,
+       39.95169372
+      ],
+      [
+       -75.16731729,
+       39.95167767
+      ],
+      [
+       -75.16727898,
+       39.95185902
+      ],
+      [
+       -75.16740719,
+       39.95187507
+      ],
+      [
+       -75.1675354,
+       39.95189111
+      ],
+      [
+       -75.16757371,
+       39.95170976
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "arm v-",
+    "height_m": 234.2,
+    "start_year": 1990.0,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "CTBUH Skyscraper Center, Philadelphia list (building id 783): height 258.47 m, roof 252.00 m",
+      "url": "https://www.skyscrapercenter.com/city/philadelphia/map"
+     },
+     {
+      "title": "Wikimedia Commons, Two Liberty Place",
+      "url": "https://commons.wikimedia.org/wiki/File:Two_Liberty_Place.jpg"
+     }
+    ],
+    "form": "loft",
+    "eave_m": 202.6,
+    "top": [
+     [
+      -75.16761203,
+      39.95152842,
+      202.7
+     ],
+     [
+      -75.16748381,
+      39.95151237,
+      213.79999999999998
+     ],
+     [
+      -75.1673556,
+      39.95149633,
+      202.7
+     ],
+     [
+      -75.16731729,
+      39.95167767,
+      223.1
+     ],
+     [
+      -75.1674455,
+      39.95169372,
+      234.2
+     ],
+     [
+      -75.16757371,
+      39.95170976,
+      223.1
+     ]
+    ],
+    "top_faces": [
+     [
+      0,
+      1,
+      4
+     ],
+     [
+      0,
+      4,
+      5
+     ],
+     [
+      1,
+      2,
+      3
+     ],
+     [
+      1,
+      3,
+      4
+     ]
+    ],
+    "material": "glass",
+    "material_source": "https://homepages.bluffton.edu/~sullivanm/pennsylvania/philadelphia/liberty/jahn.html",
+    "material_note": "Both towers have blue and silver metallic glass and masonry bands in gray granite.",
+    "footprint_method": "rectangle or ring read from the 2025 LiDAR roof grid (tools/make_landmark_roofs.py)",
+    "height_source": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+    "notes": "A gabled arm: The grid's roofs fit 234.2 m less the distance from the axis each way."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.16761203,
+       39.95152842
+      ],
+      [
+       -75.16748381,
+       39.95151237
+      ],
+      [
+       -75.1673556,
+       39.95149633
+      ],
+      [
+       -75.16731729,
+       39.95167767
+      ],
+      [
+       -75.1674455,
+       39.95169372
+      ],
+      [
+       -75.16757371,
+       39.95170976
+      ],
+      [
+       -75.16761203,
+       39.95152842
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "upper stage u+",
+    "height_m": 242.7,
+    "start_year": 1990.0,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "CTBUH Skyscraper Center, Philadelphia list (building id 783): height 258.47 m, roof 252.00 m",
+      "url": "https://www.skyscrapercenter.com/city/philadelphia/map"
+     },
+     {
+      "title": "Wikimedia Commons, Two Liberty Place",
+      "url": "https://commons.wikimedia.org/wiki/File:Two_Liberty_Place.jpg"
+     }
+    ],
+    "form": "loft",
+    "eave_m": 211.0,
+    "top": [
+     [
+      -75.16729268,
+      39.95153043,
+      211.09999999999997
+     ],
+     [
+      -75.167263,
+      39.95167088,
+      226.89999999999998
+     ],
+     [
+      -75.16723333,
+      39.95181134,
+      211.09999999999997
+     ],
+     [
+      -75.16741583,
+      39.95183417,
+      226.89999999999998
+     ],
+     [
+      -75.1674455,
+      39.95169372,
+      242.7
+     ],
+     [
+      -75.16747518,
+      39.95155326,
+      226.89999999999998
+     ]
+    ],
+    "top_faces": [
+     [
+      0,
+      1,
+      4
+     ],
+     [
+      0,
+      4,
+      5
+     ],
+     [
+      1,
+      2,
+      3
+     ],
+     [
+      1,
+      3,
+      4
+     ]
+    ],
+    "material": "glass",
+    "material_source": "https://homepages.bluffton.edu/~sullivanm/pennsylvania/philadelphia/liberty/jahn.html",
+    "material_note": "Both towers have blue and silver metallic glass and masonry bands in gray granite.",
+    "footprint_method": "rectangle or ring read from the 2025 LiDAR roof grid (tools/make_landmark_roofs.py)",
+    "height_source": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+    "notes": "The grid's roofs fit 242.7 m less the distance from the axis each way."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.16729268,
+       39.95153043
+      ],
+      [
+       -75.167263,
+       39.95167088
+      ],
+      [
+       -75.16723333,
+       39.95181134
+      ],
+      [
+       -75.16741583,
+       39.95183417
+      ],
+      [
+       -75.1674455,
+       39.95169372
+      ],
+      [
+       -75.16747518,
+       39.95155326
+      ],
+      [
+       -75.16729268,
+       39.95153043
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "upper stage u-",
+    "height_m": 242.7,
+    "start_year": 1990.0,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "CTBUH Skyscraper Center, Philadelphia list (building id 783): height 258.47 m, roof 252.00 m",
+      "url": "https://www.skyscrapercenter.com/city/philadelphia/map"
+     },
+     {
+      "title": "Wikimedia Commons, Two Liberty Place",
+      "url": "https://commons.wikimedia.org/wiki/File:Two_Liberty_Place.jpg"
+     }
+    ],
+    "form": "loft",
+    "eave_m": 211.0,
+    "top": [
+     [
+      -75.16747518,
+      39.95155326,
+      226.89999999999998
+     ],
+     [
+      -75.1674455,
+      39.95169372,
+      242.7
+     ],
+     [
+      -75.16741583,
+      39.95183417,
+      226.89999999999998
+     ],
+     [
+      -75.16759833,
+      39.95185701,
+      211.09999999999997
+     ],
+     [
+      -75.167628,
+      39.95171656,
+      226.89999999999998
+     ],
+     [
+      -75.16765767,
+      39.9515761,
+      211.09999999999997
+     ]
+    ],
+    "top_faces": [
+     [
+      0,
+      1,
+      4
+     ],
+     [
+      0,
+      4,
+      5
+     ],
+     [
+      1,
+      2,
+      3
+     ],
+     [
+      1,
+      3,
+      4
+     ]
+    ],
+    "material": "glass",
+    "material_source": "https://homepages.bluffton.edu/~sullivanm/pennsylvania/philadelphia/liberty/jahn.html",
+    "material_note": "Both towers have blue and silver metallic glass and masonry bands in gray granite.",
+    "footprint_method": "rectangle or ring read from the 2025 LiDAR roof grid (tools/make_landmark_roofs.py)",
+    "height_source": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+    "notes": "The grid's roofs fit 242.7 m less the distance from the axis each way."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.16747518,
+       39.95155326
+      ],
+      [
+       -75.1674455,
+       39.95169372
+      ],
+      [
+       -75.16741583,
+       39.95183417
+      ],
+      [
+       -75.16759833,
+       39.95185701
+      ],
+      [
+       -75.167628,
+       39.95171656
+      ],
+      [
+       -75.16765767,
+       39.9515761
+      ],
+      [
+       -75.16747518,
+       39.95155326
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "finial foot",
+    "height_m": 243.9,
+    "start_year": 1990.0,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "CTBUH Skyscraper Center, Philadelphia list (building id 783): height 258.47 m, roof 252.00 m",
+      "url": "https://www.skyscrapercenter.com/city/philadelphia/map"
+     },
+     {
+      "title": "Wikimedia Commons, Two Liberty Place",
+      "url": "https://commons.wikimedia.org/wiki/File:Two_Liberty_Place.jpg"
+     }
+    ],
+    "material": "glass_light",
+    "material_source": "https://homepages.bluffton.edu/~sullivanm/pennsylvania/philadelphia/liberty/jahn.html",
+    "material_note": "Both towers have blue and silver metallic glass; the finial is silver on the photographs, and this is the nearest tone",
+    "roof_material": "membrane_grey",
+    "roof_material_source": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer",
+    "roof_material_note": "2025 aerial photo: a pale to mid grey roof; its covering is not known",
+    "base_m": 236.0,
+    "base_source": "the roof it stands on, from the roof grid",
+    "footprint_method": "rectangle or ring read from the 2025 LiDAR roof grid (tools/make_landmark_roofs.py)",
+    "height_source": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+    "notes": "The roof grid finds a flat 4 m square at this height on the peak."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.16742081,
+       39.9517074
+      ],
+      [
+       -75.16746328,
+       39.95171272
+      ],
+      [
+       -75.16747019,
+       39.95168003
+      ],
+      [
+       -75.16742772,
+       39.95167472
+      ],
+      [
+       -75.16742081,
+       39.9517074
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "finial",
+    "height_m": 250.37,
+    "start_year": 1990.0,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "CTBUH Skyscraper Center, Philadelphia list (building id 783): height 258.47 m, roof 252.00 m",
+      "url": "https://www.skyscrapercenter.com/city/philadelphia/map"
+     },
+     {
+      "title": "Wikimedia Commons, Two Liberty Place",
+      "url": "https://commons.wikimedia.org/wiki/File:Two_Liberty_Place.jpg"
+     }
+    ],
+    "form": "loft",
+    "eave_m": 244.0,
+    "top": [
+     [
+      -75.16744436,
+      39.95169435,
+      250.37
+     ],
+     [
+      -75.16744632,
+      39.9516946,
+      250.37
+     ],
+     [
+      -75.16744664,
+      39.95169309,
+      250.37
+     ],
+     [
+      -75.16744468,
+      39.95169284,
+      250.37
+     ]
+    ],
+    "material": "glass_light",
+    "material_source": "https://homepages.bluffton.edu/~sullivanm/pennsylvania/philadelphia/liberty/jahn.html",
+    "material_note": "Both towers have blue and silver metallic glass; the finial is silver on the photographs, and this is the nearest tone",
+    "roof_material": "membrane_grey",
+    "roof_material_source": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer",
+    "roof_material_note": "2025 aerial photo: a pale to mid grey roof; its covering is not known",
+    "height_source": "CTBUH's total height less its roof height (6.47 m), on the peak measured by the 2025 LiDAR",
+    "base_m": 243.9,
+    "base_source": "the roof it stands on, from the roof grid",
+    "footprint_method": "rectangle or ring read from the 2025 LiDAR roof grid (tools/make_landmark_roofs.py)",
+    "notes": "Its length is CTBUH's: the whole height less the roof's. It stands on the measured peak, which is 8 m under CTBUH's roof height, so the tip is that much under CTBUH's 258.47 m; on the photographs the finial is a short one, not much taller than it is wide."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.16742461,
+       39.9517053
+      ],
+      [
+       -75.16746055,
+       39.9517098
+      ],
+      [
+       -75.16746639,
+       39.95168214
+      ],
+      [
+       -75.16743045,
+       39.95167764
+      ],
+      [
+       -75.16742461,
+       39.9517053
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "base 1",
+    "height_m": 12.1,
+    "start_year": 1990.0,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "CTBUH Skyscraper Center, Philadelphia list (building id 783): height 258.47 m, roof 252.00 m",
+      "url": "https://www.skyscrapercenter.com/city/philadelphia/map"
+     },
+     {
+      "title": "Wikimedia Commons, Two Liberty Place",
+      "url": "https://commons.wikimedia.org/wiki/File:Two_Liberty_Place.jpg"
+     }
+    ],
+    "footprint_method": "City of Philadelphia building footprint less the parts beside it (tools/make_landmark_roofs.py)",
+    "height_source": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+    "notes": "The low roofs round the tower inside the City's outline, at the median of the grid's cells south of it."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.16722738280737,
+       39.95157854751369
+      ],
+      [
+       -75.16720929247488,
+       39.95166415771448
+      ],
+      [
+       -75.1671884424724,
+       39.95176283772224
+      ],
+      [
+       -75.16718843604812,
+       39.95176288163809
+      ],
+      [
+       -75.16718843524797,
+       39.95176292582703
+      ],
+      [
+       -75.16718844007963,
+       39.95176296986355
+      ],
+      [
+       -75.16718845049658,
+       39.95176301332354
+      ],
+      [
+       -75.1671884663985,
+       39.95176305578839
+      ],
+      [
+       -75.16718848763223,
+       39.951763096849135
+      ],
+      [
+       -75.16718851399327,
+       39.95176313611029
+      ],
+      [
+       -75.16718854522773,
+       39.95176317319378
+      ],
+      [
+       -75.16718858103475,
+       39.9517632077424
+      ],
+      [
+       -75.16718862106954,
+       39.95176323942344
+      ],
+      [
+       -75.16718866494648,
+       39.951763267931724
+      ],
+      [
+       -75.16719051315324,
+       39.95176424724192
+      ],
+      [
+       -75.16718527094068,
+       39.95178905911966
+      ],
+      [
+       -75.1671566023929,
+       39.9517854851214
+      ],
+      [
+       -75.1671779833699,
+       39.951683911203695
+      ],
+      [
+       -75.1671604750721,
+       39.951681727579704
+      ],
+      [
+       -75.1671691238334,
+       39.951640626068404
+      ],
+      [
+       -75.1671872664308,
+       39.95164287713259
+      ],
+      [
+       -75.1672014919456,
+       39.95157533383949
+      ],
+      [
+       -75.16722738280737,
+       39.95157854751369
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "base 2",
+    "height_m": 12.1,
+    "start_year": 1990.0,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "CTBUH Skyscraper Center, Philadelphia list (building id 783): height 258.47 m, roof 252.00 m",
+      "url": "https://www.skyscrapercenter.com/city/philadelphia/map"
+     },
+     {
+      "title": "Wikimedia Commons, Two Liberty Place",
+      "url": "https://commons.wikimedia.org/wiki/File:Two_Liberty_Place.jpg"
+     }
+    ],
+    "footprint_method": "City of Philadelphia building footprint less the parts beside it (tools/make_landmark_roofs.py)",
+    "height_source": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+    "notes": "The low roofs round the tower inside the City's outline, at the median of the grid's cells south of it."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.16717791385989,
+       39.951823901482136
+      ],
+      [
+       -75.16716899923296,
+       39.95186611104986
+      ],
+      [
+       -75.1671581000447,
+       39.95186475234101
+      ],
+      [
+       -75.1671669776675,
+       39.951822558545516
+      ],
+      [
+       -75.16717791385989,
+       39.951823901482136
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "base 3",
+    "height_m": 12.1,
+    "start_year": 1990.0,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "CTBUH Skyscraper Center, Philadelphia list (building id 783): height 258.47 m, roof 252.00 m",
+      "url": "https://www.skyscrapercenter.com/city/philadelphia/map"
+     },
+     {
+      "title": "Wikimedia Commons, Two Liberty Place",
+      "url": "https://commons.wikimedia.org/wiki/File:Two_Liberty_Place.jpg"
+     }
+    ],
+    "footprint_method": "City of Philadelphia building footprint less the parts beside it (tools/make_landmark_roofs.py)",
+    "height_source": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+    "notes": "The low roofs round the tower inside the City's outline, at the median of the grid's cells south of it."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.16772788000358,
+       39.951495920192286
+      ],
+      [
+       -75.16767598394618,
+       39.95148942552655
+      ],
+      [
+       -75.16747516035713,
+       39.95146429797012
+      ],
+      [
+       -75.16738619718463,
+       39.95145316608351
+      ],
+      [
+       -75.16739085361532,
+       39.951431100849405
+      ],
+      [
+       -75.1673814360756,
+       39.951422576058
+      ],
+      [
+       -75.16743153396985,
+       39.951396039256366
+      ],
+      [
+       -75.1674411078152,
+       39.951390969340096
+      ],
+      [
+       -75.16744776862305,
+       39.9513981866405
+      ],
+      [
+       -75.167448374878,
+       39.95139884383429
+      ],
+      [
+       -75.1675165517475,
+       39.95140734443749
+      ],
+      [
+       -75.1675183382607,
+       39.951398843030496
+      ],
+      [
+       -75.16759539073891,
+       39.95140844261171
+      ],
+      [
+       -75.1675938150517,
+       39.9514159252122
+      ],
+      [
+       -75.1676132041043,
+       39.9514183385214
+      ],
+      [
+       -75.1676145667492,
+       39.95141193324421
+      ],
+      [
+       -75.1676913220724,
+       39.951421497238286
+      ],
+      [
+       -75.1676902461891,
+       39.95142661060849
+      ],
+      [
+       -75.1677078943938,
+       39.95142880811441
+      ],
+      [
+       -75.1677091110944,
+       39.95142306990629
+      ],
+      [
+       -75.1677284243609,
+       39.951425475182816
+      ],
+      [
+       -75.167729204128,
+       39.95142180758323
+      ],
+      [
+       -75.1677436304793,
+       39.951423605489
+      ],
+      [
+       -75.16772788000358,
+       39.951495920192286
+      ]
+     ]
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,274 @@
+# Outlines in the City's footprint layer whose building is gone, or that take in open ground, looked at one by one (docs/height_check.md).
+#
+# The 2025 survey can miss a real roof (a large flat or dark one is sometimes classed as ground), so a rule cannot tell a missed roof from a cleared
+# lot. Each outline here was looked at in the City's April 2025 aerial photo beside the survey's roofs, on 2026-12-29 (reader: Claude, from the images).
+# bin: the City's building number. photo: what the photo shows there.
+# what: gone - no building stands on the outline: it ends at the survey's date (pipeline/gone.py).
+#       part - a building stands on part of it, and the ground where the survey finds no roof is open in the photo: that ground is cut away (pipeline/roof_levels.py).
+#       low - a low cover, such as a reservoir's, which the survey counts as ground, so the City's height is far too much: it is drawn as low as a building goes (pipeline/roof_levels.py).
+#       replaced - the outline is a building's that is gone, and a newer building, which the City's file lacks, stands across it: it ends at the survey's
+#              date (pipeline/gone.py), and the newer building is traced whole (tools/make_traced_buildings.py `replaced`).
+#       stands - a traced building touches it on the same lot (`old`, same tool), and the outline is right, or the survey finds next to no roof on it and the photo shows one
+#              (`pipeline validate`, yards): nothing changes.
+#       sheds - a pier (bins of 3998) with sheds newer than the City's outlines: `at` has a point (longitude, latitude) in each. Any other raised piece of a
+#              pier that no outline covers is a stack of containers, a crane, or a wreck, and is drawn as the deck (pipeline/pier_decks.py).
+# survey: none - the survey reaches the outline and finds no roof, or next to none; roof - the survey finds a roof on part or all of the outline; hole - the outline lies in a hole in the survey's files, so the photo alone says so.
+source: City of Philadelphia, 2025 orthophotos and LiDAR 2025 (docs/sources.md)
+buildings:
+  - {bin: "1001935", what: low, survey: none, photo: "two covered basins of a reservoir"}
+  - {bin: "3998085", what: sheds, at: [[-75.14048, 39.89832], [-75.13674, 39.90613]], survey: roof, photo: "a long white shed with doors for trucks at the south end, and a gray shed by the bridge"}
+  - {bin: "3998106", what: sheds, at: [[-75.08707, 39.97986]], survey: roof, photo: "a long shed with a pale pitched roof"}
+  - {bin: "3998129", what: sheds, at: [[-75.19133, 39.88636], [-75.1912, 39.88646]], survey: roof, photo: "a group of white sheds in the shipyard"}
+  - {bin: "1508325", what: gone, survey: none, photo: "a contractor's yard: heaps of stone, steel, and machines, no building"}
+  - {bin: "1048944", what: gone, survey: none, photo: "the bare deck of a wharf beside its track"}
+  - {bin: "1371719", what: stands, survey: roof, photo: "two round tanks, open or with low roofs"}
+  - {bin: "1514040", what: stands, survey: none, photo: "a covered basin with rows of vents, grown pale"}
+  - {bin: "1453978", what: stands, survey: none, photo: "a long pier shed with a pale roof"}
+  - {bin: "1547036", what: stands, survey: none, photo: "a pier building with a row of roof frames down its middle"}
+  - {bin: "1203998", what: stands, survey: none, photo: "a dark flat roof with skylights"}
+  - {bin: "1204451", what: stands, survey: none, photo: "a dark flat roof with rooftop units"}
+  - {bin: "1005867", what: stands, survey: roof, photo: "a treatment plant's basins and the building beside them"}
+  - {bin: "1004744", what: stands, survey: none, photo: "a works of joined dark roofs"}
+  - {bin: "1025620", what: stands, survey: none, photo: "a pier shed with a gray roof"}
+  - {bin: "1072435", what: stands, survey: none, photo: "a long pier shed"}
+  - {bin: "1063948", what: stands, survey: none, photo: "a wide shed with a ribbed roof"}
+  - {bin: "1126956", what: part, survey: roof, photo: "an apartment house round a garden court with trees, pools, and lawns"}
+  - {bin: "1007232", what: part, survey: roof, photo: "campus buildings round an open plaza with trees and a lawn"}
+  - {bin: "1507244", what: gone, survey: roof, photo: "two rows of stacked containers and the lane between them, no building"}
+  - {bin: "1491800", what: gone, survey: roof, photo: "a yard packed with rows of containers and trailers, no building"}
+  - {bin: "1429424", what: gone, survey: none, photo: "rows of containers on racks at the marine terminal, no building"}
+  - {bin: "1495406", what: gone, survey: none, photo: "an electrical substation's yard, no building"}
+  - {bin: "1438732", what: gone, survey: none, photo: "parking"}
+  - {bin: "1300752", what: gone, survey: none, photo: "a yard of parked cars"}
+  - {bin: "1428440", what: gone, survey: none, photo: "parking"}
+  - {bin: "1266240", what: gone, survey: none, photo: "a truck yard"}
+  - {bin: "1311310", what: gone, survey: none, photo: "parking"}
+  - {bin: "1442799", what: gone, survey: none, photo: "an open-air pool and its deck"}
+  - {bin: "1408293", what: gone, survey: none, photo: "a loading yard"}
+  - {bin: "1550192", what: gone, survey: none, photo: "cleared ground"}
+  - {bin: "1171368", what: gone, survey: none, photo: "rubble and earth"}
+  - {bin: "1119777", what: gone, survey: none, photo: "trees and brush"}
+  - {bin: "1084103", what: gone, survey: none, photo: "cleared ground"}
+  - {bin: "1534046", what: gone, survey: none, photo: "cleared ground at a plant"}
+  - {bin: "1313630", what: gone, survey: none, photo: "parking beside the building of this lot"}
+  - {bin: "1052667", what: gone, survey: none, photo: "a bare slab"}
+  - {bin: "1067311", what: gone, survey: none, photo: "a cleared lot"}
+  - {bin: "1479242", what: gone, survey: none, photo: "grass"}
+  - {bin: "1534430", what: gone, survey: none, photo: "parking"}
+  - {bin: "1424907", what: gone, survey: none, photo: "a yard of parked cars"}
+  - {bin: "1470037", what: gone, survey: none, photo: "a cleared lot"}
+  - {bin: "1022534", what: gone, survey: none, photo: "a bare slab in a parking lot"}
+  - {bin: "1488077", what: gone, survey: none, photo: "rubble of a building taken down"}
+  - {bin: "1144162", what: gone, survey: none, photo: "grass"}
+  - {bin: "1187933", what: gone, survey: none, photo: "a bare slab"}
+  - {bin: "1519873", what: gone, survey: none, photo: "a yard of parked trailers"}
+  - {bin: "1218490", what: gone, survey: none, photo: "a cleared lot"}
+  - {bin: "1402938", what: gone, survey: none, photo: "an open yard"}
+  - {bin: "1007937", what: gone, survey: none, photo: "parking beside the building"}
+  - {bin: "1136071", what: gone, survey: none, photo: "grass and trees"}
+  - {bin: "1130946", what: gone, survey: none, photo: "trees and brush, no roof"}
+  - {bin: "1195197", what: gone, survey: none, photo: "grass"}
+  - {bin: "1103564", what: gone, survey: none, photo: "parking"}
+  - {bin: "1221208", what: gone, survey: none, photo: "grass and trees"}
+  - {bin: "1054007", what: gone, survey: none, photo: "a yard of parked buses"}
+  - {bin: "1126959", what: gone, survey: none, photo: "trees and brush"}
+  - {bin: "1145952", what: gone, survey: none, photo: "grass"}
+  - {bin: "1056420", what: gone, survey: none, photo: "parking"}
+  - {bin: "1426912", what: gone, survey: none, photo: "parking"}
+  - {bin: "1071525", what: gone, survey: none, photo: "a strip of brush beside the highway"}
+  - {bin: "1541846", what: gone, survey: none, photo: "the lawn and drive of a drive-through"}
+  - {bin: "1127617", what: gone, survey: none, photo: "grass and trees"}
+  - {bin: "1200200", what: gone, survey: none, photo: "a cleared lot"}
+  - {bin: "1084331", what: gone, survey: none, photo: "bare ground under power lines"}
+  - {bin: "1447534", what: gone, survey: none, photo: "a walled yard of gravel and weeds"}
+  - {bin: "1218157", what: gone, survey: none, photo: "a bare slab"}
+  - {bin: "1436127", what: gone, survey: none, photo: "a bare slab"}
+  - {bin: "1242306", what: gone, survey: hole, photo: "rubble and slabs"}
+  - {bin: "1213518", what: gone, survey: hole, photo: "cleared ground"}
+  - {bin: "1515663", what: gone, survey: hole, photo: "a bare slab"}
+  - {bin: "1267700", what: gone, survey: hole, photo: "paved ground"}
+  - {bin: "1529062", what: gone, survey: hole, photo: "grass"}
+  - {bin: "1063204", what: gone, survey: hole, photo: "an excavated lot"}
+  - {bin: "1433658", what: gone, survey: hole, photo: "grass"}
+  - {bin: "1033233", what: gone, survey: hole, photo: "a bare slab"}
+  - {bin: "1269476", what: gone, survey: hole, photo: "a bare slab"}
+  - {bin: "1439442", what: gone, survey: hole, photo: "a bare slab in a parking lot"}
+  - {bin: "1269258", what: gone, survey: hole, photo: "a bare slab"}
+  - {bin: "1269479", what: gone, survey: hole, photo: "a bare slab"}
+  - {bin: "1299532", what: gone, survey: hole, photo: "a mound of brush in an open yard"}
+  - {bin: "1015848", what: gone, survey: hole, photo: "cleared ground"}
+  - {bin: "1095743", what: gone, survey: hole, photo: "a sports field"}
+  - {bin: "1391795", what: gone, survey: hole, photo: "a bare slab"}
+  - {bin: "1498711", what: gone, survey: hole, photo: "a bare slab"}
+  - {bin: "1171367", what: gone, survey: hole, photo: "rubble and earth"}
+  - {bin: "1213519", what: gone, survey: hole, photo: "cleared ground"}
+  - {bin: "1509439", what: gone, survey: hole, photo: "cleared ground"}
+  - {bin: "1213520", what: gone, survey: hole, photo: "cleared ground"}
+  - {bin: "1528865", what: gone, survey: hole, photo: "grass"}
+  - {bin: "1171272", what: gone, survey: hole, photo: "grass"}
+  - {bin: "1239397", what: gone, survey: hole, photo: "a bare slab"}
+  - {bin: "1394498", what: gone, survey: hole, photo: "a bare slab"}
+  - {bin: "1502885", what: gone, survey: hole, photo: "grass"}
+  - {bin: "1537763", what: gone, survey: hole, photo: "a bare slab"}
+  - {bin: "1536640", what: gone, survey: hole, photo: "grass"}
+  - {bin: "1517239", what: gone, survey: hole, photo: "cleared ground"}
+  - {bin: "1269376", what: gone, survey: hole, photo: "cleared ground"}
+  - {bin: "1526321", what: gone, survey: hole, photo: "cleared ground"}
+  - {bin: "1218660", what: gone, survey: hole, photo: "cleared ground"}
+  - {bin: "1433110", what: gone, survey: hole, photo: "grass"}
+  - {bin: "1433657", what: gone, survey: hole, photo: "grass"}
+  - {bin: "1515271", what: gone, survey: hole, photo: "a bare slab"}
+  - {bin: "1503075", what: gone, survey: hole, photo: "cleared ground"}
+  - {bin: "1530748", what: gone, survey: hole, photo: "heaps of earth"}
+  - {bin: "1502699", what: gone, survey: hole, photo: "heaps of earth"}
+  - {bin: "1095741", what: gone, survey: hole, photo: "a sports field"}
+  - {bin: "1508246", what: gone, survey: hole, photo: "cleared ground"}
+  - {bin: "1526575", what: gone, survey: hole, photo: "rubble and slabs"}
+  - {bin: "1260577", what: gone, survey: hole, photo: "rubble and slabs"}
+  - {bin: "1214646", what: gone, survey: hole, photo: "paving in a park"}
+  - {bin: "1426368", what: gone, survey: hole, photo: "a bare slab"}
+  - {bin: "1440280", what: gone, survey: hole, photo: "the drive beside a store"}
+  - {bin: "1027451", what: part, photo: "open ground inside the outline, beside the building"}
+  - {bin: "1261012", what: replaced, survey: roof, photo: "a store built since stands across its west end, and the rest is parking"}
+  - {bin: "1158732", what: part, photo: "open ground inside the outline, beside the building"}
+  - {bin: "1305567", what: replaced, survey: roof, photo: "a school built since, whose wings cross the outline; the rest of the outline is parking, paths, and grass"}
+  - {bin: "1536499", what: part, photo: "open ground inside the outline, beside the building"}
+  - {bin: "1415466", what: part, photo: "open ground inside the outline, beside the building"}
+  - {bin: "1259261", what: part, photo: "open ground inside the outline, beside the building"}
+  - {bin: "1199245", what: part, photo: "open ground inside the outline, beside the building"}
+  - {bin: "1054038", what: part, photo: "open ground inside the outline, beside the building"}
+  - {bin: "1049111", what: replaced, survey: roof, photo: "a store built since stands across its north end, and the rest is parking"}
+  - {bin: "1048846", what: part, photo: "open ground inside the outline, beside the building"}
+  - {bin: "1438175", what: part, photo: "open ground inside the outline, beside the building"}
+  - {bin: "1227287", what: part, photo: "open ground inside the outline, beside the building"}
+  - {bin: "1193365", what: part, photo: "open ground inside the outline, beside the building"}
+  - {bin: "1078212", what: part, photo: "open ground inside the outline, beside the building"}
+  - {bin: "1018224", what: part, photo: "open ground inside the outline, beside the building"}
+  - {bin: "1134927", what: part, photo: "open ground inside the outline, beside the building"}
+  - {bin: "1076020", what: part, photo: "open ground inside the outline, beside the building"}
+  - {bin: "1375060", what: part, photo: "open ground inside the outline, beside the building"}
+  - {bin: "1067642", what: part, photo: "open ground inside the outline, beside the building"}
+  - {bin: "1330642", what: part, photo: "open ground inside the outline, beside the building"}
+  - {bin: "1046469", what: part, photo: "open ground inside the outline, beside the building"}
+  - {bin: "1171288", what: part, photo: "open ground inside the outline, beside the building"}
+  - {bin: "1221856", what: part, photo: "open ground inside the outline, beside the building"}
+  - {bin: "1264267", what: part, photo: "open ground inside the outline, beside the building"}
+  - {bin: "1505492", what: part, photo: "open ground inside the outline, beside the building"}
+  - {bin: "1074351", what: part, photo: "open ground inside the outline, beside the building"}
+  - {bin: "1343344", what: part, photo: "open ground inside the outline, beside the building"}
+  - {bin: "1049112", what: replaced, survey: roof, photo: "a store built since stands across its west end, and the rest is parking"}
+  - {bin: "1443442", what: part, photo: "open ground inside the outline, beside the building"}
+  - {bin: "1314987", what: replaced, survey: roof, photo: "a store built since stands across its corner, and the rest is parking"}
+  - {bin: "1224831", what: part, photo: "open ground inside the outline, beside the building"}
+  - {bin: "1127895", what: part, photo: "open ground inside the outline, beside the building"}
+  - {bin: "1121665", what: part, photo: "open ground inside the outline, beside the building"}
+  - {bin: "1204962", what: part, photo: "open ground inside the outline, beside the building"}
+  - {bin: "1529699", what: part, photo: "open ground inside the outline, beside the building"}
+  - {bin: "1153953", what: part, photo: "open ground inside the outline, beside the building"}
+  - {bin: "1217002", what: part, photo: "open ground inside the outline, beside the building"}
+  - {bin: "1204225", what: part, photo: "open ground inside the outline, beside the building"}
+  - {bin: "1103020", what: part, photo: "open ground inside the outline, beside the building"}
+  - {bin: "1522543", what: part, photo: "open ground inside the outline, beside the building"}
+  - {bin: "1255457", what: part, photo: "open ground inside the outline, beside the building"}
+  - {bin: "1088231", what: part, photo: "open ground inside the outline, beside the building"}
+  - {bin: "1115182", what: part, photo: "open ground inside the outline, beside the building"}
+  - {bin: "1468724", what: part, photo: "open ground inside the outline, beside the building"}
+  - {bin: "1290508", what: part, photo: "open ground inside the outline, beside the building"}
+  - {bin: "1523260", what: part, photo: "open ground inside the outline, beside the building"}
+  - {bin: "1464981", what: part, photo: "open ground inside the outline, beside the building"}
+  - {bin: "1000775", what: replaced, survey: roof, photo: "new rows stand across it, with a court between"}
+  - {bin: "1085324", what: replaced, survey: roof, photo: "new houses stand across part of it, and the rest is parking"}
+  - {bin: "1175431", what: part, photo: "open ground inside the outline, beside the building"}
+  - {bin: "1005640", what: part, photo: "open ground inside the outline, beside the building"}
+  - {bin: "1048261", what: part, photo: "open ground inside the outline, beside the building"}
+  - {bin: "1069282", what: part, photo: "open ground inside the outline, beside the building"}
+  - {bin: "1187884", what: part, photo: "open ground inside the outline, beside the building"}
+  - {bin: "1093615", what: replaced, survey: roof, photo: "a new building stands across it, and the rest is open ground"}
+  - {bin: "1302192", what: part, photo: "open ground inside the outline, beside the building"}
+  - {bin: "1491211", what: part, photo: "open ground inside the outline, beside the building"}
+  - {bin: "1286932", what: part, photo: "open ground inside the outline, beside the building"}
+  - {bin: "1452495", what: part, photo: "open ground inside the outline, beside the building"}
+  - {bin: "1142981", what: part, photo: "open ground inside the outline, beside the building"}
+  - {bin: "1216261", what: part, photo: "open ground inside the outline, beside the building"}
+  - {bin: "1520078", what: part, photo: "open ground inside the outline, beside the building"}
+  - {bin: "1003289", what: part, photo: "open ground inside the outline, beside the building"}
+  - {bin: "1295976", what: replaced, survey: roof, photo: "a store built since stands across part of it, and the rest is parking"}
+  - {bin: "1051560", what: part, photo: "open ground inside the outline, beside the building"}
+  - {bin: "1291025", what: replaced, survey: roof, photo: "one new roof runs over it and past it"}
+  - {bin: "1305514", what: replaced, survey: roof, photo: "one new roof runs over most of it, at another angle"}
+  - {bin: "1106174", what: replaced, survey: roof, photo: "one new roof runs over most of it, at another angle, and the rest is parking"}
+  - {bin: "1537904", what: replaced, survey: roof, photo: "one new roof runs over its east side, and the rest is parking"}
+  - {bin: "1494373", what: replaced, survey: roof, photo: "it lies inside one large new roof"}
+  - {bin: "1235744", what: replaced, survey: roof, photo: "it lies inside one large new roof"}
+  - {bin: "1135608", what: replaced, survey: roof, photo: "it lies inside one new roof"}
+  - {bin: "1460170", what: replaced, survey: roof, photo: "it lies inside one new roof"}
+  - {bin: "1151643", what: replaced, survey: roof, photo: "it lies inside one new roof"}
+  - {bin: "1014664", what: replaced, survey: roof, photo: "it lies inside one new roof"}
+  - {bin: "1001776", what: replaced, survey: roof, photo: "it lies inside one large new roof"}
+  - {bin: "1012431", what: replaced, survey: roof, photo: "it lies inside one new roof"}
+  - {bin: "1109518", what: replaced, survey: roof, photo: "it lies inside one new roof"}
+  - {bin: "1056286", what: replaced, survey: roof, photo: "it lies inside one new roof"}
+  - {bin: "1063957", what: replaced, survey: roof, photo: "it lies inside one new roof"}
+  - {bin: "1153032", what: replaced, survey: roof, photo: "it lies inside one new roof"}
+  - {bin: "1089966", what: replaced, survey: roof, photo: "it lies inside one new roof round a court"}
+  - {bin: "1102907", what: replaced, survey: roof, photo: "it lies inside one new roof round a court"}
+  - {bin: "1066315", what: replaced, survey: roof, photo: "it lies inside one new roof"}
+  - {bin: "1066430", what: replaced, survey: roof, photo: "it lies inside one new roof"}
+  - {bin: "1010017", what: replaced, survey: roof, photo: "it lies inside one new roof"}
+  - {bin: "1036072", what: replaced, survey: roof, photo: "it lies inside one new roof"}
+  - {bin: "1002412", what: replaced, survey: roof, photo: "it lies inside one new roof"}
+  - {bin: "1025114", what: replaced, survey: roof, photo: "it lies inside one new roof"}
+  - {bin: "1537069", what: replaced, survey: roof, photo: "it lies inside one new roof round a court"}
+  - {bin: "1271333", what: replaced, survey: roof, photo: "it lies between the wings of one new building"}
+  - {bin: "1497687", what: replaced, survey: roof, photo: "a large tent stands across it"}
+  - {bin: "1146814", what: replaced, survey: roof, photo: "a barn-roofed building stands across part of it, and the rest is grass"}
+  - {bin: "1139567", what: replaced, survey: roof, photo: "a building stands across its end, and the rest is grass"}
+  - {bin: "1525959", what: replaced, survey: roof, photo: "it lies inside a building going up"}
+  - {bin: "1528812", what: replaced, survey: roof, photo: "it lies inside a building going up"}
+  - {bin: "1050062", what: replaced, survey: roof, photo: "a building going up stands across it"}
+  - {bin: "1100868", what: replaced, survey: roof, photo: "a new house stands across part of it"}
+  - {bin: "1101966", what: replaced, survey: roof, photo: "new houses stand across it, in other lines"}
+  - {bin: "1324648", what: replaced, survey: roof, photo: "a new house stands across part of it, and the rest is grass"}
+  - {bin: "1265432", what: replaced, survey: roof, photo: "a new house stands across part of it, and the rest is grass"}
+  - {bin: "1130303", what: replaced, survey: roof, photo: "two new houses stand across its ends, and the rest is grass"}
+  - {bin: "1113684", what: replaced, survey: roof, photo: "two new houses stand across its ends, and the rest is grass"}
+  - {bin: "1106099", what: replaced, survey: roof, photo: "new houses stand across its ends, and the rest is yards"}
+  - {bin: "1154093", what: replaced, survey: roof, photo: "two new houses stand across its ends"}
+  - {bin: "1114319", what: replaced, survey: roof, photo: "new houses stand across part of it, and the rest is yards"}
+  - {bin: "1471779", what: replaced, survey: roof, photo: "a new building stands across its south edge, and the rest is parking"}
+  - {bin: "1050373", what: replaced, survey: roof, photo: "new houses and a block behind them stand across its ends, with a gap between"}
+  - {bin: "1007935", what: replaced, survey: roof, photo: "new rows stand across it, with a gap between"}
+  - {bin: "1007936", what: replaced, survey: roof, photo: "new rows stand across it, with a court between"}
+  - {bin: "1502693", what: gone, survey: roof, photo: "a gravel yard, no tank"}
+  - {bin: "1529360", what: gone, survey: roof, photo: "a concrete slab"}
+  - {bin: "1357394", what: gone, survey: roof, photo: "pavement beside a store"}
+  - {bin: "1396263", what: gone, survey: roof, photo: "pavement beside a warehouse"}
+  - {bin: "1239968", what: gone, survey: roof, photo: "grass beside a new house"}
+  - {bin: "1278778", what: gone, survey: roof, photo: "grass and a path between new houses"}
+  - {bin: "1081969", what: gone, survey: roof, photo: "bare ground beside a new building"}
+  - {bin: "1549676", what: gone, survey: roof, photo: "a cleared lot"}
+  - {bin: "1429697", what: stands, survey: roof, photo: "a warehouse, with a newer wing traced beside it"}
+  - {bin: "1263261", what: stands, survey: roof, photo: "a building, with a newer hall traced beside it"}
+  - {bin: "1072245", what: stands, survey: roof, photo: "a building, with a hall traced beside it"}
+  - {bin: "1500381", what: stands, survey: roof, photo: "a building, with a lower one traced beside it"}
+  - {bin: "1546711", what: stands, survey: roof, photo: "one of two buildings joined by a bridge"}
+  - {bin: "1389630", what: stands, survey: roof, photo: "the end of a building, lower than the rest"}
+  - {bin: "1176456", what: stands, survey: roof, photo: "a wing of a school, with the others traced beside it"}
+  - {bin: "1035334", what: stands, survey: roof, photo: "the end of a building, lower than the rest"}
+  - {bin: "1502100", what: stands, survey: roof, photo: "one of a row of buildings"}
+  - {bin: "1535790", what: stands, survey: roof, photo: "one of a row of buildings"}
+  - {bin: "1153419", what: stands, survey: roof, photo: "a building, with a newer one traced behind it"}
+  - {bin: "1021671", what: stands, survey: roof, photo: "one of a row of new houses"}
+  - {bin: "1021665", what: stands, survey: roof, photo: "one of a row of new houses"}
+  - {bin: "1037496", what: stands, survey: roof, photo: "one of a row of new houses"}
+  - {bin: "1059091", what: stands, survey: roof, photo: "the end of a building going up"}
+  - {bin: "1451937", what: stands, survey: roof, photo: "one of a row of buildings"}
+  - {bin: "1373370", what: stands, survey: roof, photo: "a block of flats, with another traced beside it"}
+  - {bin: "1545973", what: stands, survey: roof, photo: "one of a row of houses"}
+  - {bin: "1395246", what: stands, survey: roof, photo: "the end of a building, with more traced beside it"}
+  - {bin: "1020369", what: stands, survey: roof, photo: "a building, with another traced beside it"}
+  - {bin: "1045952", what: stands, survey: roof, photo: "one of a row of houses"}
+  - {bin: "1547553", what: stands, survey: roof, photo: "one of a row of new houses"}
+  - {bin: "1514459", what: stands, survey: roof, photo: "one of a row of buildings"}
+  - {bin: "1001506", what: stands, survey: roof, photo: "a lower building beside the one traced"}
+  - {bin: "1294509", what: stands, survey: roof, photo: "a porch or a low wing behind a house"}

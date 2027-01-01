@@ -1,0 +1,143 @@
+# Rail yards (DESIGN.md 7, Rail yards). The tracks are today's, from OpenStreetMap (`pipeline fetch --only
+# osm_rail_yards`); this file dates them, one entry per yard. `pipeline yards` puts each yard, siding, crossover, and
+# spur track in the first yard here whose area holds its midpoint; tracks in no yard, and in a yard marked needs_check,
+# take the inheritance rule (pipeline/yards.py: the fill start of the blocks the track borders, never before the
+# railroad it branches from) with confidence 0.
+#
+#   osm       OSM areas and points that make the yard's area: way/<id> or relation/<id> (railway land), node/<id> (a
+#             yard's point, covering config.YARD_POINT_RADIUS_M or the entry's radius_m)
+#   bounds    boxes [lon0, lat0, lon1, lat1] added to the area, for a yard OSM does not outline
+#   start     the first yard at the site: ISO date (YYYY, YYYY-MM, or YYYY-MM-DD). None with needs_check.
+#   parts     optional: a box of the yard with its own start (an expansion), each with its own source
+#   not_before, in_use_by  for a needs_check yard: sourced bounds on the rule's year. not_before: the yard cannot be
+#             older (its land was bought, its line reached the site); in_use_by: a source shows the yard there that year
+#   status    verified (a source with a URL that was opened gives the date), needs_url (the date rests on an enthusiast
+#             site or Wikipedia only), needs_check (no source: the inheritance rule, confidence 0)
+#   sources   title, url, note (the words that give the date)
+#
+# Only today's tracks are drawn: tracks that have been taken up are not in OpenStreetMap and are not drawn, and a
+# yard's tracks today are drawn back to its opening (or a part's).
+
+# Sources used by several yards (archive.org scans, public domain; each was opened and its words are quoted):
+#   Wilson 1899: W. B. Wilson, History of the Pennsylvania Railroad Company (Philadelphia: Henry T. Coates, 1899).
+#   Railway Age 1934: N. D. Howard, "Philadelphia Improvements of the Pennsylvania Near Completion", Railway Age 97:4.
+#   Port Series 1922, 1938: U.S. Board of Engineers for Rivers and Harbors and U.S. Shipping Board, Port Series No. 4,
+#     The Port of Philadelphia (GPO, 1922), and The Ports of Philadelphia, Pa., Camden and Gloucester, N.J. (rev. 1938).
+#   South Philadelphia 1913: Philadelphia Dept. of Public Works, South Philadelphia: The Abolishment of Grade Crossings.
+# Researched 2026-12-09; the open questions and the sources still to fetch are in docs/sources.md (Rail yards).
+
+yards:
+  - id: penn-coach-yard
+    name: Penn Coach Yard (Amtrak)
+    osm: [way/784606921, way/784606920]
+    not_before: 1849
+    in_use_by: 1899
+    status: needs_check
+    sources:
+      - {title: "Wilson 1899, vol. 2, p. 237", url: "https://archive.org/details/historypennsylv01wilsgoog", note: "'the Powelton tract, now occupied by the West Philadelphia Yards' (bought 1849 to 1852)"}
+      - {title: "Railway Age 1934 (July 28)", url: "https://archive.org/details/sim_railway-age_1934-07-28_97_4", note: "'The through coach yard, which has 27 tracks'; nine older yards 'have been replaced by two modern yards'"}
+    note: "Today's 27-track yard is the 1934 layout; the yards before it on the tract are not drawn as they were."
+
+  - id: powelton-yard
+    name: Powelton Yard (SEPTA; the PRR's multiple-unit yard)
+    osm: [way/784606922, node/13707068015]
+    radius_m: 150
+    not_before: 1849
+    in_use_by: 1899
+    status: needs_check
+    sources:
+      - {title: "Wilson 1899, vol. 2, p. 237", url: "https://archive.org/details/historypennsylv01wilsgoog", note: "'the Powelton tract, now occupied by the West Philadelphia Yards'"}
+      - {title: "Railway Age 1934 (July 28)", url: "https://archive.org/details/sim_railway-age_1934-07-28_97_4", note: "'lies directly west of the through coach yard'; 'has 16 tracks with capacity for 263 cars'"}
+
+  - id: zoo-yard
+    name: Zoo Yard (Amtrak)
+    osm: [way/1433180398]
+    start: 2025-05-05
+    status: verified
+    sources:
+      - {title: "Amtrak Northeast Corridor Employee Timetable, Special Instructions, eff. 2025-11-03", url: "https://archive.org/details/AMTK-NEC-employee-timetable-20251103-si", note: "'05/05/25 Zoo Yard added.'; 'Zoo Yard is new'"}
+
+  - id: greenwich-yard
+    name: Greenwich Yard (CSX), with Pier 124 (Eco-Energy)
+    osm: [way/707137780, way/707137777, node/12004994467]
+    in_use_by: 1938
+    status: needs_check
+    sources:
+      - {title: "South Philadelphia 1913", url: "https://archive.org/details/southphiladelphi00phil", note: "'the Pennsylvania is to abandon the Greenwich yard' for a terminal yard on fill toward League Island"}
+      - {title: "Port Series 1938 (GPO 1939), p. 16", url: "https://archive.org/details/portsofphiladelp00unit", note: "'Pennsylvania Railroad Co. has completed a new modern coal terminal' below Greenwich Point"}
+      - {title: "Wilson 1899, vol. 1, pp. 73-74", url: "https://archive.org/details/historypennsylv00wilsgoog", note: "'by the erection of a pier at Greenwich for anthracite coal' (1874; the older yard north of today's)"}
+    note: "Today's yard lies south of Packer Avenue, on the terminal yards the 1913 agreement planned; their opening year (between 1922 and 1938) is not found."
+
+  - id: eastside-yard
+    name: Eastside Yard (CSX; the B&O's East Side yard)
+    osm: [way/784613552, node/12004994468]
+    not_before: 1886
+    in_use_by: 1913
+    status: needs_check
+    sources:
+      - {title: "Encyclopedia of Greater Philadelphia, 'Railroads'", url: "https://philadelphiaencyclopedia.org/archive/railroads", note: "the B&O 'extended its line [...] to Wilmington and Philadelphia in 1886'"}
+      - {title: "South Philadelphia 1913", url: "https://archive.org/details/southphiladelphi00phil", note: "'the East Side yard of the Baltimore & Ohio Railroad'"}
+
+  - id: point-breeze-north-yard
+    name: Point Breeze North Yard (refinery)
+    osm: [way/335368037]
+    status: needs_check
+
+  - id: wayne-yard
+    name: Wayne Yard (SEPTA; the Reading's Wayne Junction car yard)
+    osm: [way/783986127]
+    start: 1931-07-26
+    status: verified
+    sources:
+      - {title: "Wright, 'The Reading Company's Philadelphia Suburban Electrification', Electrical Engineering 52:3 (March 1933)", url: "https://archive.org/details/sim_electrical-engineering_electrical-engineering_1933-03_52_3", note: "'placed in operation July 26, 1931'; 'a new yard for storing cars at Wayne Junction'"}
+
+  - id: roberts-yard
+    name: Roberts Yard (SEPTA)
+    osm: [way/644935411]
+    in_use_by: 1983
+    status: needs_check
+    sources:
+      - {title: "SEPTA Timetable No. 1, Philadelphia and Reading Districts (cover date 1983-01-01)", url: "https://archive.org/details/septa-ett-phila-reading-districts-1-1-1-1983", note: "a section headed 'ROBERTS AVENUE YARD'"}
+
+  - id: liberty-yard
+    name: Liberty Yard (SEPTA)
+    osm: [way/644927815]
+    in_use_by: 2000
+    status: needs_check
+    sources:
+      - {title: "SEPTA Railroad Division Timetable No. 1, eff. 2000-01-17", url: "https://archive.org/details/septa-ett-railroad-division-1-1-17-2000", note: "'The Towerperson at Wayne is in charge of Liberty Yard.'"}
+
+  - id: west-falls-yard
+    name: West Falls Yard (Norfolk Southern)
+    osm: [node/7826330163]
+    bounds: [[-75.2174, 40.0063, -75.1954, 40.0186]]
+    status: needs_check
+
+  - id: overbrook
+    name: Overbrook Maintenance Facility (SEPTA)
+    osm: [way/784608416, node/13117153985]
+    start: 1995
+    status: needs_url
+    sources:
+      - {title: "Railfan & Railroad, September 1995", url: "https://archive.org/details/railfan-railroad-sept-1995-20260213-120741", note: "'opened early in 1995 at a cost of $35 million'"}
+    note: "The Port Series of 1922 lists a PRR 'Overbrook yard'; whether it stood on this ground is not confirmed."
+
+  - id: port-richmond
+    name: Port Richmond (Conrail; the Reading's coal terminal)
+    osm: [way/788712001]
+    bounds: [[-75.1228, 39.9787, -75.1123, 39.9886]]
+    not_before: 1842
+    in_use_by: 1884
+    status: needs_check
+    sources:
+      - {title: "Scharf and Westcott, History of Philadelphia, 1609-1884, vol. 3 (1884), p. 2165", url: "https://archive.org/details/historyofphilade03scha", note: "'The branch, five miles long, from Falls of Schuylkill to Port Richmond on the Delaware, was completed in 1842' (the branch, not the yard)"}
+    note: "In 1884 Scharf and Westcott give 36 miles of track on the wharves; in 1913 the terminal covered 156 acres (South Philadelphia 1913). Only the few tracks left today are drawn."
+
+  - id: pavonia-yard
+    name: Pavonia Yard (Conrail, Camden)
+    osm: [way/784622994, node/11133096881]
+    start: 1888
+    status: needs_url
+    sources:
+      - {title: "Wikipedia, 'Pavonia Yard' (citing Dorwart, Camden County, New Jersey, 2001)", url: "https://en.wikipedia.org/wiki/Pavonia_Yard", note: "'It was built by the Pennsylvania Railroad (PRR) and opened in 1888.'"}
+      - {title: "Annual Report of the State Board of Assessors of New Jersey, 1913", url: "https://archive.org/details/annualreportsta06assegoog", note: "'in yard between State street and Cooper road, 27.755 acres'"}

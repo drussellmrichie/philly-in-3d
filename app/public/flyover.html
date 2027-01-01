@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Open Philly: a short flight</title>
+<meta name="description" content="A short flight over a 3D model of Philadelphia as it stands today, drawn from public records." />
+<link rel="icon" type="image/svg+xml" href="favicon.svg" />
+<!-- For a device that cannot hold the 3D map. index.html's first script sends a visitor here when the map closed itself last
+     time, or when a phone reports too little memory; the title card and the "cannot draw" message link here too. -->
+<style>
+  body { margin: 0; background: #14181c; color: #f4f1ea; font: 16px/1.5 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+  main { max-width: 1000px; margin: 0 auto; padding: 22px 18px 40px; }
+  h1 { font: 400 32px/1.15 Georgia, "Times New Roman", serif; margin: 0 0 6px; }
+  p { margin: 0 0 14px; max-width: 640px; }
+  video { display: block; width: 100%; max-height: 76vh; background: #000; border-radius: 8px; margin: 0 0 16px; }
+  @media (orientation: portrait) and (max-width: 700px) { video { max-height: 58vh; } main { padding-top: 14px; } p { margin-bottom: 10px; } }
+  .go { display: inline-block; padding: 11px 18px; border-radius: 6px; background: #ece8dc; color: #14181c; text-decoration: none; font-weight: 600; }
+  .small { font-size: 13px; opacity: .8; margin-top: 18px; }
+  a { color: #f6c46a; } .go:focus-visible, a:focus-visible { outline: 3px solid #f6c46a; outline-offset: 3px; }
+  [hidden] { display: none; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Open Philly</h1>
+  <p id="why-died" hidden>The 3D map closed itself here last time, most likely because it ran short of memory. This short flight shows the same city.</p>
+  <p id="why-memory" hidden>The 3D map needs more memory than this device seems to have. This short flight shows the same city.</p>
+  <p id="why-none">A short flight over the city as it stands today, drawn from public records.</p>
+  <video id="flight" controls muted playsinline loop preload="metadata" poster="flyover/wide.jpg" src="flyover/wide.mp4"
+    aria-label="A flight over a 3D model of Philadelphia: the skyline, City Hall, the Art Museum, 30th Street Station, Independence Hall, and South Philly rowhouses, ending at the Dilworth Park ice rink with the words Go Birds. It has no sound."></video>
+  <p>The full map lets you fly anywhere, look up an address, and see when a building was built. It works best on a computer.</p>
+  <p><a class="go" id="go" href="./">Try the 3D map</a></p>
+  <p class="small">Map data © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a>, the City of Philadelphia, and others. Hills are drawn
+    twice as tall as they are. <a href="methodology.html">How it was made</a>.</p>
+</main>
+<script src="flyover.js"></script>
+</body>
+</html>

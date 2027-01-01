@@ -1,0 +1,178 @@
+# Illustrative traffic (DESIGN.md 2 rule 8, 10.5). Each kind is drawn from its `not_before` year, which comes from
+# the source quoted; a kind is drawn only when `verified`. Shapes are typical dimensions and are `# heuristic`
+# unless a source is given for them. No caption may point to traffic as evidence.
+# Reaches of the ships' channel line (data/manual/channel.geojson; DESIGN.md 10.5). Each line runs upstream; a reach
+# begins at the point on its line nearest `from` (the line's start when it has none) and runs to the next reach's
+# start. A kind runs only on its `reaches` (every reach when it has none). Moored ships take the reach of the nearest
+# point of the channel. `density` steps multiply the reach's ship density from their year on.
+reaches:
+  - id: delaware_port
+    line: Delaware
+    name: "Delaware, from the scene's south edge to the Delair Railroad Bridge (the port: Packer Avenue to Tioga)"
+
+  - id: delaware_upper
+    line: Delaware
+    name: "Delaware above the Delair Railroad Bridge"
+    from:
+      point: [-75.07095, 39.98389]     # the scene's Delair Railroad Bridge (railStructures), just above Tioga
+      sources:
+        - title: "NOAA, U.S. Coast Pilot 3, chapter 6 (edition headed 06 Dec 2026), pilots' advisories, 'Upper Delaware River'"
+          url: https://nauticalcharts.noaa.gov/publications/coast-pilot/files/cp3/CPB3_C06_WEB.pdf
+          note: "'The Upper Delaware River pertains to the area of navigation from Delair, New Jersey to the head of navigation ... at Trenton'. Tioga I (39°58'42\"N, 75°05'10\"W, para. 326) lies below the bridge."
+
+  - id: schuylkill_lower
+    line: lower Schuylkill
+    name: "Schuylkill, from its mouth to the Passyunk Avenue bridge"
+    density:
+      - from: 2020                     # the refinery closed in 2019; the river's 2023 tonnage over its 2006 tonnage
+        factor: 0.1212
+        sources:
+          - title: "USACE, 'Pennsylvania, 2023 State Quick Facts' (via Waterways Council), Pennsylvania 2023 top 5 waterways"
+            url: https://waterwayscouncil.org/file/694
+            note: "'Schuylkill River, PA ... 881.8' thousand short tons in 2023"
+          - title: "USACE, Waterborne Commerce of the United States, Calendar Year 2006, Part 1, Atlantic Coast, p. 91, 'Schuylkill River, PA'"
+            url: https://webarchive.library.unt.edu/web/20130216042143/http:/www.ndc.iwr.usace.army.mil/wcsc/pdf/wcusatl06.pdf
+            note: "7,276 thousand short tons in 2006; 881.8 / 7,276 = 0.1212. Tonnage, not trips."
+
+  - id: schuylkill_upper
+    line: lower Schuylkill
+    name: "Schuylkill above the Passyunk Avenue bridge, to Gray's Ferry"
+    from:
+      point: [-75.20167, 39.91972]     # 39°55'11"N, 75°12'06"W
+      sources:
+        - title: "NOAA, U.S. Coast Pilot 3, chapter 6 (edition headed 06 Dec 2026), Schuylkill River bridge table and para. 334"
+          url: https://nauticalcharts.noaa.gov/publications/coast-pilot/files/cp3/CPB3_C06_WEB.pdf
+          note: "Passyunk Avenue bridge, bascule, 39°55'11\"N., 75°12'06\"W.; the 33-foot federal channel runs 'to Passyunk Avenue bridge, 3.1 miles above the mouth'."
+    density:
+      - from: 1932                     # after the Schuylkill Navigation's last commercial cargo, 1931
+        heuristic: SHIP_SCHUYLKILL_UPPER_SHARE
+      - from: 2020
+        factor: 0.1212
+        sources:
+          - title: "USACE, 'Pennsylvania, 2023 State Quick Facts' (via Waterways Council), and WCUS 2006 p. 91 (as on schuylkill_lower)"
+            url: https://waterwayscouncil.org/file/694
+            note: "The river's 2023 tonnage over its 2006 tonnage."
+
+kinds:
+  - id: sail
+    class: ship
+    not_before: 1682
+    until: 2000     # heuristic: no cargo under sail on today's river; a visiting tall ship is no part of its traffic
+    # No dry-cargo ship on the Schuylkill: none in WCUS 2006's trips, and only barges above Passyunk (USCG 2015).
+    share:
+      schuylkill_lower: {value: 0, from: 2006, sources: [{title: "USACE, WCUS 2006 Part 1, Atlantic Coast, 'Trips and Drafts of Vessels', Schuylkill River, PA (PDF p. 247): 0 self-propelled dry cargo trips", url: "https://webarchive.library.unt.edu/web/20130216042143/http:/www.ndc.iwr.usace.army.mil/wcsc/pdf/wcusatl06.pdf"}]}
+      schuylkill_upper: {value: 0, from: 2015, sources: [{title: "USCG final rule USCG-2015-0094 (33 CFR 165.784), p. 5: above the Passyunk Avenue Bridge the only commercial traffic is 'an occasional barge'", url: "https://s3.amazonaws.com/public-inspection.federalregister.gov/2015-21687.pdf"}]}
+    shape: {length_m: 30, beam_m: 8, height_m: 4, masts: 3, mast_m: 26}     # heuristic
+    sources:
+      - title: "Independence Hall Association (ushistory.org), 'Penn's Landing'"
+        url: https://ushistory.org/TOUR/penns-landing.htm
+        note: "'William Penn first sailed up the Delaware River in the fall of 1682 aboard the ship Welcome'"
+    status: verified
+
+  - id: steam
+    class: ship
+    not_before: 1790
+    displaces: [sail]
+    # No dry-cargo ship on the Schuylkill: none in WCUS 2006's trips, and only barges above Passyunk (USCG 2015).
+    share:
+      schuylkill_lower: {value: 0, from: 2006, sources: [{title: "USACE, WCUS 2006 Part 1, Atlantic Coast, 'Trips and Drafts of Vessels', Schuylkill River, PA (PDF p. 247): 0 self-propelled dry cargo trips", url: "https://webarchive.library.unt.edu/web/20130216042143/http:/www.ndc.iwr.usace.army.mil/wcsc/pdf/wcusatl06.pdf"}]}
+      schuylkill_upper: {value: 0, from: 2015, sources: [{title: "USCG final rule USCG-2015-0094 (33 CFR 165.784), p. 5: above the Passyunk Avenue Bridge the only commercial traffic is 'an occasional barge'", url: "https://s3.amazonaws.com/public-inspection.federalregister.gov/2015-21687.pdf"}]}
+    shape: {length_m: 70, beam_m: 11, height_m: 6, funnels: 1, funnel_m: 14}  # heuristic
+    sources:
+      - title: "ExplorePAhistory.com, 'John Fitch's Steamboat' historical marker"
+        url: "https://explorepahistory.com/hmarker.php?markerId=1-A-394"
+        note: "'in 1790 Fitch's company offered the first steamboat passenger service on the Delaware between Philadelphia' and Burlington and Trenton"
+    status: verified
+
+  - id: container
+    class: ship
+    not_before: 1968
+    displaces: [steam]
+    # Container ships only at the port: no source puts one on the Schuylkill in any year, and the general cargo piers
+    # are on the Delaware between the Walt Whitman Bridge and Port Richmond (Coast Pilot 3 ch. 6, para. 307).
+    reaches: [delaware_port]
+    shape: {length_m: 240, beam_m: 32, height_m: 14, stack_m: 12}             # heuristic
+    sources:
+      - title: "Maritime Reporter, 15 July 1969, p. 39, 'Northern Metal Company: Philadelphia Terminal Enters Commercial Container Field'"
+        url: https://magazines.marinelink.com/Magazines/MaritimeReporter/19690715/page/41
+        note: "'Since 1968 containers have been stuffed at this facility.' The first container-ship call is not dated; this is the earliest container handling found at a Philadelphia terminal."
+      - title: "Encyclopedia of Greater Philadelphia, 'Philadelphia Regional Port Authority' (photo caption)"
+        url: https://philadelphiaencyclopedia.org/essays/philadelphia-regional-port-authority/
+        note: "'The Packer Avenue Marine Terminal, photographed here in 1972 ... is a 160-acre terminal for cargo containers.'"
+    status: verified
+
+  # The first bulk tanker at a Philadelphia wharf is not dated by any source found; 1941 is the earliest year a source
+  # ties one to the city, so tankers are not drawn before it (oil went out in barrels on sail and steam ships before).
+  - id: tanker
+    class: ship
+    not_before: 1941
+    reaches: [delaware_port, delaware_upper, schuylkill_lower]
+    reach_until: {schuylkill_lower: 2020}
+    reach_until_sources:
+      schuylkill_lower:
+        - title: "Reuters (via Hydrocarbon Processing), 'Refinery expected to shut remaining units as crude dwindles', 18 July 2019"
+          url: https://hydrocarbonprocessing.com/news/2019/07/refinery-expected-to-shut-remaining-units-as-crude-dwindles/
+          note: "The Philadelphia Energy Solutions refinery 'is expected to shut its remaining units on Monday'; 'Crude shipments destined for PES have been diverted' after the 21 June fire."
+    # Shares of trips (upbound, 2006): self-propelled tankers over self-propelled dry cargo + tankers + tows.
+    share:
+      delaware_port: {value: 0.0535, from: 2006, sources: [{title: "USACE, WCUS 2006 Part 1, Atlantic Coast, Trips and Drafts of Vessels, 'Delaware River, Philadelphia, PA (to the sea)', upbound: 7,785 dry cargo, 1,132 tanker, 12,237 tow/tug", url: "https://webarchive.library.unt.edu/web/20130216042143/http:/www.ndc.iwr.usace.army.mil/wcsc/pdf/wcusatl06.pdf"}]}
+      delaware_upper: {value: 0.0309, from: 2006, sources: [{title: "USACE, WCUS 2006 Part 1, Atlantic Coast, Trips and Drafts of Vessels, 'Delaware River between Philadelphia, PA, and Trenton, NJ', upbound: 209 dry cargo, 88 tanker, 2,552 tow/tug", url: "https://webarchive.library.unt.edu/web/20130216042143/http:/www.ndc.iwr.usace.army.mil/wcsc/pdf/wcusatl06.pdf"}]}
+      schuylkill_lower: {value: 0.0071, from: 2006, sources: [{title: "USACE, WCUS 2006 Part 1, Atlantic Coast, Trips and Drafts of Vessels, 'Schuylkill River, PA', upbound: 0 dry cargo, 11 tanker, 1,539 tow/tug", url: "https://webarchive.library.unt.edu/web/20130216042143/http:/www.ndc.iwr.usace.army.mil/wcsc/pdf/wcusatl06.pdf"}]}
+    shape: {length_m: 180, beam_m: 27, height_m: 8, house_aft_m: 11, funnel_m: 6}  # heuristic
+    sources:
+      - title: "Pacific Marine Review, May 1941, on Atlantic Refining's tanker E. H. Blum (transcribed by Auke Visser)"
+        url: https://www.aukevisser.nl/t2tanker/t-tankers-2/id1091.htm
+        note: "'She will ply between Texas ports and Philadelphia with cargoes of crude oil for the Point Breeze refinery.'"
+      - title: "Coast Guard final rule, Safety Zone, Point Breeze (2014): PES lightered product by barge to its Point Breeze docks; and WCUS 2006 counts foreign tankers on the Schuylkill"
+        url: https://www.govinfo.gov/content/pkg/FR-2014-06-24/pdf/2014-14631.pdf
+    status: verified
+
+  # A tug pushing a barge (a tank barge or a coal or stone scow). The first steam towing at Philadelphia is not dated by
+  # any source found; 1902 is the earliest a source puts a steam tug to work in the harbor.
+  - id: tug_barge
+    class: ship
+    not_before: 1902
+    share:
+      delaware_port: {value: 0.5785, from: 2006, sources: [{title: "USACE, WCUS 2006 Part 1, Atlantic Coast, Trips and Drafts of Vessels, 'Delaware River, Philadelphia, PA (to the sea)' (tows over dry cargo + tanker + tows, upbound)", url: "https://webarchive.library.unt.edu/web/20130216042143/http:/www.ndc.iwr.usace.army.mil/wcsc/pdf/wcusatl06.pdf"}]}
+      delaware_upper: {value: 0.8957, from: 2006, sources: [{title: "USACE, WCUS 2006 Part 1, Atlantic Coast, Trips and Drafts of Vessels, 'Delaware River between Philadelphia, PA, and Trenton, NJ'", url: "https://webarchive.library.unt.edu/web/20130216042143/http:/www.ndc.iwr.usace.army.mil/wcsc/pdf/wcusatl06.pdf"}]}
+      schuylkill_lower: {value: 0.9929, from: 2006, sources: [{title: "USACE, WCUS 2006 Part 1, Atlantic Coast, Trips and Drafts of Vessels, 'Schuylkill River, PA': 1,539 tow/tug and 1,291 tank barge trips upbound", url: "https://webarchive.library.unt.edu/web/20130216042143/http:/www.ndc.iwr.usace.army.mil/wcsc/pdf/wcusatl06.pdf"}]}
+      schuylkill_upper: {value: 1, from: 2015, sources: [{title: "USCG final rule USCG-2015-0094 (33 CFR 165.784), p. 5: 'the only commercial vessel traffic utilizing the waterway upriver of the Passyunk Avenue Bridge is an occasional barge'", url: "https://s3.amazonaws.com/public-inspection.federalregister.gov/2015-21687.pdf"}]}
+    shape: {length_m: 90, beam_m: 16, height_m: 3, tug_m: 26, tug_beam_m: 9, tug_h_m: 9}  # heuristic
+    sources:
+      - title: "Wikipedia, 'Jupiter (tugboat)'"
+        url: https://en.wikipedia.org/wiki/Jupiter_(tugboat)
+        note: "'built in Philadelphia in 1902 by Neafie & Levy for the Standard Oil Company of New York'; worked Philadelphia and Boston harbors under steam until 1949."
+      - title: "Coast Guard final rule, Safety Zone, Point Breeze (2014)"
+        url: https://www.govinfo.gov/content/pkg/FR-2014-06-24/pdf/2014-14631.pdf
+        note: "'PES presently contracts a smaller barge to lighter product' from a larger barge anchored in the Delaware to the Point Breeze docks."
+    status: verified
+
+  - id: train
+    class: train
+    not_before: 1832
+    shape: {length_m: 160, car_m: 20, width_m: 3.2, height_m: 4.2}           # heuristic
+    sources:
+      - title: "ExplorePAhistory.com, Pennsylvania industry timeline (1832)"
+        url: "https://explorepahistory.com/storydetails.php?storyId=1-9-10&chapter=2"
+        note: "Baldwin 'builds his first locomotive, Old Ironsides, which begins service on the Philadelphia, Germantown and Norristown Railroad.'"
+    status: verified
+
+  - id: motor
+    class: road
+    not_before: 1899
+    shape: {length_m: 4.6, width_m: 1.9, height_m: 1.5}                       # heuristic
+    sources:
+      - title: "Stephen Nepa, 'Automobiles', Encyclopedia of Greater Philadelphia"
+        url: https://philadelphiaencyclopedia.org/?p=17824
+        note: "'The first car in Philadelphia, a French import owned by merchant Jules Junker (c.1858-?), was registered in 1899.'"
+    # Density follows Pennsylvania's registered motor vehicles (autos, buses, and trucks), scaled so that the
+    # series' largest value gives ROAD_VEHICLES_PER_KM. Statewide, not Philadelphia; FHWA notes the early years are
+    # incomplete and partly estimated (Pennsylvania had no registration law before 1903). Held at the last value.
+    density_series:
+      title: "FHWA, Highway Statistics Summary to 1995, Table MV-201 (Pennsylvania)"
+      url: https://www.fhwa.dot.gov/ohim/Summary95/mv201.pdf
+      values: {1900: 1480, 1903: 5280, 1905: 9130, 1910: 37350, 1915: 160137, 1920: 570164, 1925: 1340189,
+               1930: 1775262, 1935: 1764914, 1940: 2168289, 1945: 1983174, 1950: 3009820, 1955: 3737260,
+               1960: 4286898, 1965: 4967768, 1970: 5818553, 1975: 7659305, 1980: 6925855, 1985: 7209093,
+               1990: 7971470, 1995: 8480526}
+    status: verified

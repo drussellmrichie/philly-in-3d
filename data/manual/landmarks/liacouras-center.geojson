@@ -1,0 +1,946 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "arena roof",
+    "height_m": 26.5,
+    "start_year": 1997.0,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "Liacouras Center, History",
+      "url": "https://www.liacourascenter.com/arena-info/history"
+     }
+    ],
+    "roof_material": "membrane_white",
+    "roof_material_source": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer",
+    "roof_material_note": "2025 aerial photo: a white roof; its covering is not known",
+    "form": "loft",
+    "eave_m": 18.1,
+    "top": [
+     [
+      -75.15901488,
+      39.98037099,
+      19.4
+     ],
+     [
+      -75.15903364,
+      39.98028392,
+      21.8
+     ],
+     [
+      -75.15905087,
+      39.98020395,
+      23.6
+     ],
+     [
+      -75.1590681,
+      39.98012399,
+      25.0
+     ],
+     [
+      -75.15908724,
+      39.98003514,
+      26.1
+     ],
+     [
+      -75.15910639,
+      39.97994629,
+      26.5
+     ],
+     [
+      -75.15912553,
+      39.97985744,
+      26.1
+     ],
+     [
+      -75.15914276,
+      39.97977747,
+      25.2
+     ],
+     [
+      -75.15915999,
+      39.9796975,
+      23.9
+     ],
+     [
+      -75.15917914,
+      39.97960865,
+      21.7
+     ],
+     [
+      -75.15920441,
+      39.97949137,
+      18.2
+     ],
+     [
+      -75.15818113,
+      39.97936088,
+      18.2
+     ],
+     [
+      -75.15815585,
+      39.97947816,
+      21.7
+     ],
+     [
+      -75.15813671,
+      39.97956701,
+      23.9
+     ],
+     [
+      -75.15811948,
+      39.97964698,
+      25.2
+     ],
+     [
+      -75.15810225,
+      39.97972694,
+      26.1
+     ],
+     [
+      -75.1580831,
+      39.97981579,
+      26.5
+     ],
+     [
+      -75.15806396,
+      39.97990464,
+      26.1
+     ],
+     [
+      -75.15804481,
+      39.9799935,
+      25.0
+     ],
+     [
+      -75.15802758,
+      39.98007346,
+      23.6
+     ],
+     [
+      -75.15801035,
+      39.98015343,
+      21.8
+     ],
+     [
+      -75.15799159,
+      39.9802405,
+      19.4
+     ]
+    ],
+    "top_faces": [
+     [
+      0,
+      1,
+      20
+     ],
+     [
+      0,
+      20,
+      21
+     ],
+     [
+      1,
+      2,
+      19
+     ],
+     [
+      1,
+      19,
+      20
+     ],
+     [
+      2,
+      3,
+      18
+     ],
+     [
+      2,
+      18,
+      19
+     ],
+     [
+      3,
+      4,
+      17
+     ],
+     [
+      3,
+      17,
+      18
+     ],
+     [
+      4,
+      5,
+      16
+     ],
+     [
+      4,
+      16,
+      17
+     ],
+     [
+      5,
+      6,
+      15
+     ],
+     [
+      5,
+      15,
+      16
+     ],
+     [
+      6,
+      7,
+      14
+     ],
+     [
+      6,
+      14,
+      15
+     ],
+     [
+      7,
+      8,
+      13
+     ],
+     [
+      7,
+      13,
+      14
+     ],
+     [
+      8,
+      9,
+      12
+     ],
+     [
+      8,
+      12,
+      13
+     ],
+     [
+      9,
+      10,
+      11
+     ],
+     [
+      9,
+      11,
+      12
+     ]
+    ],
+    "footprint_method": "rectangle or ring read from the 2025 LiDAR roof grid (tools/make_landmark_roofs.py)",
+    "height_source": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+    "notes": "One section, read where the roof grid has points, over a roof whose middle it does not see.",
+    "material": "stone_light",
+    "material_source": "https://commons.wikimedia.org/wiki/File:The_Liacouras_Center_-_Temple_University_(53564503499).jpg",
+    "material_note": "The wall of the arena's drum is pale beige panels on the photograph; the panels are not named, and this is the nearest tone"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.15901488,
+       39.98037099
+      ],
+      [
+       -75.15903364,
+       39.98028392
+      ],
+      [
+       -75.15905087,
+       39.98020395
+      ],
+      [
+       -75.1590681,
+       39.98012399
+      ],
+      [
+       -75.15908724,
+       39.98003514
+      ],
+      [
+       -75.15910639,
+       39.97994629
+      ],
+      [
+       -75.15912553,
+       39.97985744
+      ],
+      [
+       -75.15914276,
+       39.97977747
+      ],
+      [
+       -75.15915999,
+       39.9796975
+      ],
+      [
+       -75.15917914,
+       39.97960865
+      ],
+      [
+       -75.15920441,
+       39.97949137
+      ],
+      [
+       -75.15818113,
+       39.97936088
+      ],
+      [
+       -75.15815585,
+       39.97947816
+      ],
+      [
+       -75.15813671,
+       39.97956701
+      ],
+      [
+       -75.15811948,
+       39.97964698
+      ],
+      [
+       -75.15810225,
+       39.97972694
+      ],
+      [
+       -75.1580831,
+       39.97981579
+      ],
+      [
+       -75.15806396,
+       39.97990464
+      ],
+      [
+       -75.15804481,
+       39.9799935
+      ],
+      [
+       -75.15802758,
+       39.98007346
+      ],
+      [
+       -75.15801035,
+       39.98015343
+      ],
+      [
+       -75.15799159,
+       39.9802405
+      ],
+      [
+       -75.15901488,
+       39.98037099
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "concourse, west 1",
+    "height_m": 11.9,
+    "start_year": 1997.0,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "Liacouras Center, History",
+      "url": "https://www.liacourascenter.com/arena-info/history"
+     }
+    ],
+    "roof_material": "membrane_white",
+    "roof_material_source": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer",
+    "roof_material_note": "2025 aerial photo: a white roof; its covering is not known",
+    "footprint_method": "City of Philadelphia building footprint less the parts beside it (tools/make_landmark_roofs.py)",
+    "height_source": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+    "notes": "The rest of the City's outline, at the median of the roof grid's cells in it."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.15930542067387,
+       39.97955418825827
+      ],
+      [
+       -75.15930167762468,
+       39.979571563701086
+      ],
+      [
+       -75.15930161205169,
+       39.9795718703687
+      ],
+      [
+       -75.1593010456992,
+       39.9795744975641
+      ],
+      [
+       -75.1593211252487,
+       39.97957706734341
+      ],
+      [
+       -75.1592852581379,
+       39.97974354950909
+      ],
+      [
+       -75.15925132676337,
+       39.9797392227968
+      ],
+      [
+       -75.15925093759026,
+       39.97973917335667
+      ],
+      [
+       -75.1592542210964,
+       39.9797620630388
+      ],
+      [
+       -75.1592562320715,
+       39.97978724050889
+      ],
+      [
+       -75.1592575732582,
+       39.97981652861599
+      ],
+      [
+       -75.1592567862935,
+       39.97985570509721
+      ],
+      [
+       -75.1592159681834,
+       39.9800445081024
+      ],
+      [
+       -75.1591864935748,
+       39.98010735269651
+      ],
+      [
+       -75.15916418511792,
+       39.98014672178099
+      ],
+      [
+       -75.15918797481969,
+       39.980149761869626
+      ],
+      [
+       -75.1591966219834,
+       39.9801508671177
+      ],
+      [
+       -75.1591603785007,
+       39.9803190941378
+      ],
+      [
+       -75.1591390014764,
+       39.98031635899001
+      ],
+      [
+       -75.1591318241029,
+       39.980349675148496
+      ],
+      [
+       -75.15902305091943,
+       39.9803358205546
+      ],
+      [
+       -75.15903421748035,
+       39.98028399363511
+      ],
+      [
+       -75.15905144747416,
+       39.98020402366075
+      ],
+      [
+       -75.15906867746925,
+       39.98012406368027
+      ],
+      [
+       -75.15908781745128,
+       39.98003521376028
+      ],
+      [
+       -75.1591069674566,
+       39.97994636373202
+      ],
+      [
+       -75.15912610747687,
+       39.97985751363446
+      ],
+      [
+       -75.15914333747594,
+       39.979777543635635
+      ],
+      [
+       -75.15916056745448,
+       39.97969757373213
+      ],
+      [
+       -75.15917971746136,
+       39.97960872369663
+      ],
+      [
+       -75.15920498747266,
+       39.97949144363954
+      ],
+      [
+       -75.15920499407437,
+       39.97949139974034
+      ],
+      [
+       -75.1592049950511,
+       39.97949135555471
+      ],
+      [
+       -75.15920499039343,
+       39.97949131150821
+      ],
+      [
+       -75.15920498014621,
+       39.97949126802501
+      ],
+      [
+       -75.15920496440815,
+       39.9794912255239
+      ],
+      [
+       -75.15920459593899,
+       39.979490506853736
+      ],
+      [
+       -75.15921359164591,
+       39.97944873960105
+      ],
+      [
+       -75.1593250191276,
+       39.97946322252719
+      ],
+      [
+       -75.15930542067387,
+       39.97955418825827
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "concourse, east 1",
+    "height_m": 12.9,
+    "start_year": 1997.0,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "Liacouras Center, History",
+      "url": "https://www.liacourascenter.com/arena-info/history"
+     }
+    ],
+    "roof_material": "membrane_white",
+    "roof_material_source": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer",
+    "roof_material_note": "2025 aerial photo: a white roof; its covering is not known",
+    "footprint_method": "City of Philadelphia building footprint less the parts beside it (tools/make_landmark_roofs.py)",
+    "height_source": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+    "notes": "The rest of the City's outline, at the median of the roof grid's cells in it.",
+    "material": "brick",
+    "material_source": "https://commons.wikimedia.org/wiki/File:The_Liacouras_Center_-_Temple_University_(53564503499).jpg",
+    "material_note": "The Broad St side on the photograph: orange-brown masonry in darker and lighter bands"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.1579101562659,
+       39.979632469219396
+      ],
+      [
+       -75.15792611394035,
+       39.97955841413683
+      ],
+      [
+       -75.15813230331247,
+       39.97958470899736
+      ],
+      [
+       -75.15811890253724,
+       39.97964690630835
+      ],
+      [
+       -75.15810167253672,
+       39.97972686630769
+      ],
+      [
+       -75.15808252254605,
+       39.9798157162608
+      ],
+      [
+       -75.15806338254141,
+       39.97990456627882
+      ],
+      [
+       -75.15804614832082,
+       39.97998453666975
+      ],
+      [
+       -75.15784740194742,
+       39.97995919100088
+      ],
+      [
+       -75.1578520974171,
+       39.9799374659746
+      ],
+      [
+       -75.15785652819383,
+       39.9799169643479
+      ],
+      [
+       -75.1578581484079,
+       39.97990946567269
+      ],
+      [
+       -75.1578495508415,
+       39.979908365011674
+      ],
+      [
+       -75.15790903247735,
+       39.97963232590139
+      ],
+      [
+       -75.1579101562659,
+       39.979632469219396
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "concourse, corner 1",
+    "height_m": 7.0,
+    "start_year": 1997.0,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "Liacouras Center, History",
+      "url": "https://www.liacourascenter.com/arena-info/history"
+     }
+    ],
+    "roof_material": "membrane_white",
+    "roof_material_source": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer",
+    "roof_material_note": "2025 aerial photo: a white roof; its covering is not known",
+    "footprint_method": "City of Philadelphia building footprint less the parts beside it (tools/make_landmark_roofs.py)",
+    "height_source": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+    "notes": "The rest of the City's outline, at the median of the roof grid's cells in it.",
+    "material": "brick",
+    "material_source": "https://commons.wikimedia.org/wiki/File:The_Liacouras_Center_-_Temple_University_(53564503499).jpg",
+    "material_note": "The Broad St side on the photograph: orange-brown masonry in darker and lighter bands"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.15784730593793,
+       39.97995963521796
+      ],
+      [
+       -75.15804605258117,
+       39.97998498092124
+      ],
+      [
+       -75.15804423252737,
+       39.97999342634059
+      ],
+      [
+       -75.15802700252145,
+       39.980073386364836
+      ],
+      [
+       -75.15800977252096,
+       39.980153356363935
+      ],
+      [
+       -75.15800206250749,
+       39.98018914055155
+      ],
+      [
+       -75.157803204465,
+       39.980163691105055
+      ],
+      [
+       -75.15780813972285,
+       39.98014085188897
+      ],
+      [
+       -75.15780848967427,
+       39.98013923168536
+      ],
+      [
+       -75.15780872144722,
+       39.98013815812072
+      ],
+      [
+       -75.15780906839271,
+       39.98013655650791
+      ],
+      [
+       -75.15782737488081,
+       39.980051852190286
+      ],
+      [
+       -75.15784730593793,
+       39.97995963521796
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "concourse, corner 2",
+    "height_m": 7.0,
+    "start_year": 1997.0,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "Liacouras Center, History",
+      "url": "https://www.liacourascenter.com/arena-info/history"
+     }
+    ],
+    "roof_material": "membrane_white",
+    "roof_material_source": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer",
+    "roof_material_note": "2025 aerial photo: a white roof; its covering is not known",
+    "footprint_method": "City of Philadelphia building footprint less the parts beside it (tools/make_landmark_roofs.py)",
+    "height_source": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+    "notes": "The rest of the City's outline, at the median of the roof grid's cells in it.",
+    "material": "brick",
+    "material_source": "https://commons.wikimedia.org/wiki/File:The_Liacouras_Center_-_Temple_University_(53564503499).jpg",
+    "material_note": "The Broad St side on the photograph: orange-brown masonry in darker and lighter bands"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.15797411875103,
+       39.97938375356209
+      ],
+      [
+       -75.1579785684173,
+       39.979384321694994
+      ],
+      [
+       -75.15817021509605,
+       39.97940876424334
+      ],
+      [
+       -75.15815527255295,
+       39.979478086242125
+      ],
+      [
+       -75.15813613253884,
+       39.97956693630403
+      ],
+      [
+       -75.15813239902958,
+       39.97958426474307
+      ],
+      [
+       -75.15792620966954,
+       39.97955796988409
+      ],
+      [
+       -75.15793539254932,
+       39.97951535464486
+      ],
+      [
+       -75.1579533418332,
+       39.979432050993985
+      ],
+      [
+       -75.1579559065693,
+       39.979420148853514
+      ],
+      [
+       -75.1579579490474,
+       39.97941066855623
+      ],
+      [
+       -75.1579599086849,
+       39.97940157461137
+      ],
+      [
+       -75.1579699872924,
+       39.979402858263406
+      ],
+      [
+       -75.15797193856044,
+       39.979393834512784
+      ],
+      [
+       -75.15797411875103,
+       39.97938375356209
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "entrance 1",
+    "height_m": 6.9,
+    "start_year": 1997.0,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "Liacouras Center, History",
+      "url": "https://www.liacourascenter.com/arena-info/history"
+     }
+    ],
+    "roof_material": "membrane_white",
+    "roof_material_source": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer",
+    "roof_material_note": "2025 aerial photo: a white roof; its covering is not known",
+    "footprint_method": "City of Philadelphia building footprint less the parts beside it (tools/make_landmark_roofs.py)",
+    "height_source": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+    "notes": "The rest of the City's outline, at the median of the roof grid's cells in it.",
+    "material": "glass",
+    "material_source": "https://commons.wikimedia.org/wiki/File:Liacouras_Center,_Temple_University_-_2009.jpg",
+    "material_note": "The entrance on Broad St on the photograph: glass under a pale canopy"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.15790845500482,
+       39.97963225225568
+      ],
+      [
+       -75.15784897342591,
+       39.97990829109085
+      ],
+      [
+       -75.15783950173638,
+       39.97990707852367
+      ],
+      [
+       -75.15783826519497,
+       39.97990691995276
+      ],
+      [
+       -75.1578064564477,
+       39.979902848728806
+      ],
+      [
+       -75.1577572562869,
+       39.979896552040216
+      ],
+      [
+       -75.1578124266103,
+       39.97964128751981
+      ],
+      [
+       -75.1578124421281,
+       39.979641218492034
+      ],
+      [
+       -75.1578136751745,
+       39.97963551530727
+      ],
+      [
+       -75.15781690986601,
+       39.9796205770817
+      ],
+      [
+       -75.15786917015971,
+       39.97962724200256
+      ],
+      [
+       -75.1578986943789,
+       39.97963100747178
+      ],
+      [
+       -75.15790845500482,
+       39.97963225225568
+      ]
+     ]
+    ]
+   }
+  }
+ ]
+}

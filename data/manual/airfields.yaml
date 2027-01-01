@@ -1,0 +1,30 @@
+# The two airports whose airfields the scene draws (pipeline/airfields.py). The lines and outlines come from
+# OpenStreetMap; this file holds what OSM lacks: each runway's published width, paint class, and displaced thresholds.
+#
+# width_ft: the runway's published width. pavement_m: the paved width where it is not the published width (the EPA
+#   EnviroAtlas 2022 land cover's paved band across the runway, median; reports/airfields.md prints the measurement).
+# basic: runway ends with basic markings only (no threshold stripes). displaced_ft: a displaced threshold's distance
+#   from the runway's end.
+# taxiway_m: the paved width of a taxiway with its shoulders, from the same land cover where a taxiway stands alone
+#   (reports/airfields.md). Lanes across an apron take the same width.
+airfields:
+  - icao: KPHL
+    name: Philadelphia International Airport
+    status: verified
+    source: https://www.airnav.com/airport/KPHL
+    source_note: FAA runway data as AirNav lists it, opened 2026-12-23
+    taxiway_m: 36
+    runways:
+      "09R/27L": {width_ft: 200, displaced_ft: {"27L": 1913}}
+      "09L/27R": {width_ft: 150}
+      "17/35": {width_ft: 150}
+      "08/26": {width_ft: 150, basic: ["08"]}
+  - icao: KPNE
+    name: Northeast Philadelphia Airport
+    status: verified
+    source: https://www.airnav.com/airport/KPNE
+    source_note: FAA runway data as AirNav lists it, opened 2026-12-23
+    taxiway_m: 24
+    runways:
+      "06/24": {width_ft: 100, pavement_m: 42.5, displaced_ft: {"06": 498}}
+      "15/33": {width_ft: 150}

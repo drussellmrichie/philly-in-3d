@@ -1,0 +1,908 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "building",
+    "height_m": 18.8,
+    "start_year": 1797.0,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "National Park Service, First Bank FAQ",
+      "url": "https://www.nps.gov/inde/learn/historyculture/firstbank-faq.htm"
+     },
+     {
+      "title": "cultureNOW, The 1st Bank of the United States",
+      "url": "https://culturenow.org/site/the-1st-bank-of-the-united-states"
+     },
+     {
+      "title": "Visit Philadelphia, First Bank of the United States",
+      "url": "https://www.visitphilly.com/?p=139048"
+     }
+    ],
+    "form": "hip",
+    "eave_m": 14.3,
+    "hip_in_m": 11.5,
+    "material": "brick",
+    "material_source": "https://culturenow.org/site/the-1st-bank-of-the-united-states",
+    "material_note": "the rest of the structure is brick",
+    "roof_material": "copper_brown",
+    "roof_material_source": "https://culturenow.org/site/the-1st-bank-of-the-united-states",
+    "roof_material_note": "hipped copper roof; the 2025 aerial photo shows it weathered brown",
+    "windows": {
+     "bay_m": 4.2,
+     "rows": 3,
+     "width_m": 1.2,
+     "height_m": 2.0,
+     "basis": "a rule for the building's age and height, not its own windows (# heuristic)"
+    },
+    "height_source": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+    "footprint_method": "rectangle or ring read from the 2025 LiDAR roof grid (tools/make_landmark_details.py)",
+    "notes": ""
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.14632648,
+       39.94790824
+      ],
+      [
+       -75.14626722,
+       39.94817455
+      ],
+      [
+       -75.14654403,
+       39.94821104
+      ],
+      [
+       -75.14660329,
+       39.94794472
+      ],
+      [
+       -75.14632648,
+       39.94790824
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "marble front",
+    "height_m": 14.3,
+    "start_year": 1797.0,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "National Park Service, First Bank FAQ",
+      "url": "https://www.nps.gov/inde/learn/historyculture/firstbank-faq.htm"
+     },
+     {
+      "title": "cultureNOW, The 1st Bank of the United States",
+      "url": "https://culturenow.org/site/the-1st-bank-of-the-united-states"
+     },
+     {
+      "title": "Visit Philadelphia, First Bank of the United States",
+      "url": "https://www.visitphilly.com/?p=139048"
+     }
+    ],
+    "material": "stone_light",
+    "material_source": "https://culturenow.org/site/the-1st-bank-of-the-united-states",
+    "material_note": "The front is clad in Pennsylvania blue-gray marble",
+    "windows": {
+     "bay_m": 4.2,
+     "rows": 3,
+     "width_m": 1.2,
+     "height_m": 2.0,
+     "basis": "Its seven-bay facade (cultureNOW); three storeys (National Park Service); the windows' size is a rule (# heuristic)"
+    },
+    "height_source": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+    "footprint_method": "rectangle or ring read from the 2025 LiDAR roof grid (tools/make_landmark_details.py)",
+    "notes": "The marble face of the Third Street front."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.14632302,
+       39.94790778
+      ],
+      [
+       -75.14626376,
+       39.94817409
+      ],
+      [
+       -75.14626722,
+       39.94817455
+      ],
+      [
+       -75.14632648,
+       39.94790824
+      ],
+      [
+       -75.14632302,
+       39.94790778
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "portico steps",
+    "height_m": 2.9,
+    "start_year": 1797.0,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "National Park Service, First Bank FAQ",
+      "url": "https://www.nps.gov/inde/learn/historyculture/firstbank-faq.htm"
+     },
+     {
+      "title": "cultureNOW, The 1st Bank of the United States",
+      "url": "https://culturenow.org/site/the-1st-bank-of-the-united-states"
+     },
+     {
+      "title": "Visit Philadelphia, First Bank of the United States",
+      "url": "https://www.visitphilly.com/?p=139048"
+     }
+    ],
+    "material": "stone_light",
+    "material_source": "https://culturenow.org/site/the-1st-bank-of-the-united-states",
+    "material_note": "The front is clad in Pennsylvania blue-gray marble",
+    "height_source": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+    "footprint_method": "rectangle or ring read from the 2025 LiDAR roof grid (tools/make_landmark_details.py)",
+    "notes": "So that 30 ft columns reach under the measured entablature."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.14626284,
+       39.94796747
+      ],
+      [
+       -75.14623401,
+       39.94809707
+      ],
+      [
+       -75.14627956,
+       39.94810308
+      ],
+      [
+       -75.1463084,
+       39.94797347
+      ],
+      [
+       -75.14626284,
+       39.94796747
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "portico column 1",
+    "height_m": 12.044,
+    "start_year": 1797.0,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "National Park Service, First Bank FAQ",
+      "url": "https://www.nps.gov/inde/learn/historyculture/firstbank-faq.htm"
+     },
+     {
+      "title": "cultureNOW, The 1st Bank of the United States",
+      "url": "https://culturenow.org/site/the-1st-bank-of-the-united-states"
+     },
+     {
+      "title": "Visit Philadelphia, First Bank of the United States",
+      "url": "https://www.visitphilly.com/?p=139048"
+     }
+    ],
+    "material": "stone_light",
+    "material_source": "https://culturenow.org/site/the-1st-bank-of-the-united-states",
+    "material_note": "The front is clad in Pennsylvania blue-gray marble",
+    "height_source": "https://www.visitphilly.com/?p=139048",
+    "footprint_method": "rectangle or ring read from the 2025 LiDAR roof grid (tools/make_landmark_details.py)",
+    "notes": "Six Corinthian columns that rise 30 feet (Visit Philadelphia), the outer pairs closer together; their thickness is a rule of proportion."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.14627534,
+       39.94797838
+      ],
+      [
+       -75.14627881,
+       39.94797648
+      ],
+      [
+       -75.14627953,
+       39.94797326
+      ],
+      [
+       -75.14627707,
+       39.94797058
+      ],
+      [
+       -75.14627288,
+       39.94797003
+      ],
+      [
+       -75.14626941,
+       39.94797192
+      ],
+      [
+       -75.14626869,
+       39.94797515
+      ],
+      [
+       -75.14627114,
+       39.94797782
+      ],
+      [
+       -75.14627534,
+       39.94797838
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "portico column 2",
+    "height_m": 12.044,
+    "start_year": 1797.0,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "National Park Service, First Bank FAQ",
+      "url": "https://www.nps.gov/inde/learn/historyculture/firstbank-faq.htm"
+     },
+     {
+      "title": "cultureNOW, The 1st Bank of the United States",
+      "url": "https://culturenow.org/site/the-1st-bank-of-the-united-states"
+     },
+     {
+      "title": "Visit Philadelphia, First Bank of the United States",
+      "url": "https://www.visitphilly.com/?p=139048"
+     }
+    ],
+    "material": "stone_light",
+    "material_source": "https://culturenow.org/site/the-1st-bank-of-the-united-states",
+    "material_note": "The front is clad in Pennsylvania blue-gray marble",
+    "height_source": "https://www.visitphilly.com/?p=139048",
+    "footprint_method": "rectangle or ring read from the 2025 LiDAR roof grid (tools/make_landmark_details.py)",
+    "notes": "Six Corinthian columns that rise 30 feet (Visit Philadelphia), the outer pairs closer together; their thickness is a rule of proportion."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.14627099,
+       39.94799791
+      ],
+      [
+       -75.14627446,
+       39.94799601
+      ],
+      [
+       -75.14627518,
+       39.94799279
+      ],
+      [
+       -75.14627273,
+       39.94799011
+      ],
+      [
+       -75.14626853,
+       39.94798956
+      ],
+      [
+       -75.14626506,
+       39.94799145
+      ],
+      [
+       -75.14626434,
+       39.94799468
+      ],
+      [
+       -75.1462668,
+       39.94799735
+      ],
+      [
+       -75.14627099,
+       39.94799791
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "portico column 3",
+    "height_m": 12.044,
+    "start_year": 1797.0,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "National Park Service, First Bank FAQ",
+      "url": "https://www.nps.gov/inde/learn/historyculture/firstbank-faq.htm"
+     },
+     {
+      "title": "cultureNOW, The 1st Bank of the United States",
+      "url": "https://culturenow.org/site/the-1st-bank-of-the-united-states"
+     },
+     {
+      "title": "Visit Philadelphia, First Bank of the United States",
+      "url": "https://www.visitphilly.com/?p=139048"
+     }
+    ],
+    "material": "stone_light",
+    "material_source": "https://culturenow.org/site/the-1st-bank-of-the-united-states",
+    "material_note": "The front is clad in Pennsylvania blue-gray marble",
+    "height_source": "https://www.visitphilly.com/?p=139048",
+    "footprint_method": "rectangle or ring read from the 2025 LiDAR roof grid (tools/make_landmark_details.py)",
+    "notes": "Six Corinthian columns that rise 30 feet (Visit Philadelphia), the outer pairs closer together; their thickness is a rule of proportion."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.14626503,
+       39.94802468
+      ],
+      [
+       -75.14626851,
+       39.94802279
+      ],
+      [
+       -75.14626922,
+       39.94801957
+      ],
+      [
+       -75.14626677,
+       39.94801689
+      ],
+      [
+       -75.14626257,
+       39.94801634
+      ],
+      [
+       -75.1462591,
+       39.94801823
+      ],
+      [
+       -75.14625838,
+       39.94802146
+      ],
+      [
+       -75.14626084,
+       39.94802413
+      ],
+      [
+       -75.14626503,
+       39.94802468
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "portico column 4",
+    "height_m": 12.044,
+    "start_year": 1797.0,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "National Park Service, First Bank FAQ",
+      "url": "https://www.nps.gov/inde/learn/historyculture/firstbank-faq.htm"
+     },
+     {
+      "title": "cultureNOW, The 1st Bank of the United States",
+      "url": "https://culturenow.org/site/the-1st-bank-of-the-united-states"
+     },
+     {
+      "title": "Visit Philadelphia, First Bank of the United States",
+      "url": "https://www.visitphilly.com/?p=139048"
+     }
+    ],
+    "material": "stone_light",
+    "material_source": "https://culturenow.org/site/the-1st-bank-of-the-united-states",
+    "material_note": "The front is clad in Pennsylvania blue-gray marble",
+    "height_source": "https://www.visitphilly.com/?p=139048",
+    "footprint_method": "rectangle or ring read from the 2025 LiDAR roof grid (tools/make_landmark_details.py)",
+    "notes": "Six Corinthian columns that rise 30 feet (Visit Philadelphia), the outer pairs closer together; their thickness is a rule of proportion."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.14625907,
+       39.94805146
+      ],
+      [
+       -75.14626255,
+       39.94804957
+      ],
+      [
+       -75.14626327,
+       39.94804635
+      ],
+      [
+       -75.14626081,
+       39.94804367
+      ],
+      [
+       -75.14625661,
+       39.94804312
+      ],
+      [
+       -75.14625314,
+       39.94804501
+      ],
+      [
+       -75.14625242,
+       39.94804824
+      ],
+      [
+       -75.14625488,
+       39.94805091
+      ],
+      [
+       -75.14625907,
+       39.94805146
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "portico column 5",
+    "height_m": 12.044,
+    "start_year": 1797.0,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "National Park Service, First Bank FAQ",
+      "url": "https://www.nps.gov/inde/learn/historyculture/firstbank-faq.htm"
+     },
+     {
+      "title": "cultureNOW, The 1st Bank of the United States",
+      "url": "https://culturenow.org/site/the-1st-bank-of-the-united-states"
+     },
+     {
+      "title": "Visit Philadelphia, First Bank of the United States",
+      "url": "https://www.visitphilly.com/?p=139048"
+     }
+    ],
+    "material": "stone_light",
+    "material_source": "https://culturenow.org/site/the-1st-bank-of-the-united-states",
+    "material_note": "The front is clad in Pennsylvania blue-gray marble",
+    "height_source": "https://www.visitphilly.com/?p=139048",
+    "footprint_method": "rectangle or ring read from the 2025 LiDAR roof grid (tools/make_landmark_details.py)",
+    "notes": "Six Corinthian columns that rise 30 feet (Visit Philadelphia), the outer pairs closer together; their thickness is a rule of proportion."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.14625312,
+       39.94807824
+      ],
+      [
+       -75.14625659,
+       39.94807635
+      ],
+      [
+       -75.14625731,
+       39.94807312
+      ],
+      [
+       -75.14625485,
+       39.94807045
+      ],
+      [
+       -75.14625066,
+       39.9480699
+      ],
+      [
+       -75.14624718,
+       39.94807179
+      ],
+      [
+       -75.14624647,
+       39.94807502
+      ],
+      [
+       -75.14624892,
+       39.94807769
+      ],
+      [
+       -75.14625312,
+       39.94807824
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "portico column 6",
+    "height_m": 12.044,
+    "start_year": 1797.0,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "National Park Service, First Bank FAQ",
+      "url": "https://www.nps.gov/inde/learn/historyculture/firstbank-faq.htm"
+     },
+     {
+      "title": "cultureNOW, The 1st Bank of the United States",
+      "url": "https://culturenow.org/site/the-1st-bank-of-the-united-states"
+     },
+     {
+      "title": "Visit Philadelphia, First Bank of the United States",
+      "url": "https://www.visitphilly.com/?p=139048"
+     }
+    ],
+    "material": "stone_light",
+    "material_source": "https://culturenow.org/site/the-1st-bank-of-the-united-states",
+    "material_note": "The front is clad in Pennsylvania blue-gray marble",
+    "height_source": "https://www.visitphilly.com/?p=139048",
+    "footprint_method": "rectangle or ring read from the 2025 LiDAR roof grid (tools/make_landmark_details.py)",
+    "notes": "Six Corinthian columns that rise 30 feet (Visit Philadelphia), the outer pairs closer together; their thickness is a rule of proportion."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.14624877,
+       39.94809777
+      ],
+      [
+       -75.14625224,
+       39.94809588
+      ],
+      [
+       -75.14625296,
+       39.94809265
+      ],
+      [
+       -75.1462505,
+       39.94808998
+      ],
+      [
+       -75.14624631,
+       39.94808943
+      ],
+      [
+       -75.14624284,
+       39.94809132
+      ],
+      [
+       -75.14624212,
+       39.94809455
+      ],
+      [
+       -75.14624458,
+       39.94809722
+      ],
+      [
+       -75.14624877,
+       39.94809777
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "portico pediment",
+    "height_m": 16.7,
+    "start_year": 1797.0,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "National Park Service, First Bank FAQ",
+      "url": "https://www.nps.gov/inde/learn/historyculture/firstbank-faq.htm"
+     },
+     {
+      "title": "cultureNOW, The 1st Bank of the United States",
+      "url": "https://culturenow.org/site/the-1st-bank-of-the-united-states"
+     },
+     {
+      "title": "Visit Philadelphia, First Bank of the United States",
+      "url": "https://www.visitphilly.com/?p=139048"
+     }
+    ],
+    "form": "loft",
+    "eave_m": 14.2,
+    "top": [
+     [
+      -75.14625535,
+      39.94803318,
+      16.7
+     ],
+     [
+      -75.14625535,
+      39.94803318,
+      16.7
+     ],
+     [
+      -75.14629398,
+      39.94803827,
+      16.7
+     ],
+     [
+      -75.14629398,
+      39.94803827,
+      16.7
+     ]
+    ],
+    "base_m": 12.044,
+    "base_source": "Roof from the LiDAR.",
+    "material": "stone_light",
+    "material_source": "https://culturenow.org/site/the-1st-bank-of-the-united-states",
+    "material_note": "The front is clad in Pennsylvania blue-gray marble",
+    "roof_material": "copper_brown",
+    "roof_material_source": "https://culturenow.org/site/the-1st-bank-of-the-united-states",
+    "roof_material_note": "hipped copper roof; the 2025 aerial photo shows it weathered brown",
+    "height_source": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+    "footprint_method": "rectangle or ring read from the 2025 LiDAR roof grid (tools/make_landmark_details.py)",
+    "notes": "Roof from the LiDAR."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.14626976,
+       39.94796838
+      ],
+      [
+       -75.14624093,
+       39.94809798
+      ],
+      [
+       -75.14627956,
+       39.94810308
+      ],
+      [
+       -75.1463084,
+       39.94797347
+      ],
+      [
+       -75.14626976,
+       39.94796838
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "rear addition",
+    "height_m": 16.4,
+    "start_year": 1797.0,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "National Park Service, First Bank FAQ",
+      "url": "https://www.nps.gov/inde/learn/historyculture/firstbank-faq.htm"
+     },
+     {
+      "title": "cultureNOW, The 1st Bank of the United States",
+      "url": "https://culturenow.org/site/the-1st-bank-of-the-united-states"
+     },
+     {
+      "title": "Visit Philadelphia, First Bank of the United States",
+      "url": "https://www.visitphilly.com/?p=139048"
+     }
+    ],
+    "form": "loft",
+    "eave_m": 12.4,
+    "top": [
+     [
+      -75.14657939,
+      39.94805214,
+      16.4
+     ],
+     [
+      -75.14657939,
+      39.94805214,
+      16.4
+     ],
+     [
+      -75.1466532,
+      39.94806187,
+      16.4
+     ],
+     [
+      -75.1466532,
+      39.94806187,
+      16.4
+     ]
+    ],
+    "height_source": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+    "footprint_method": "rectangle or ring read from the 2025 LiDAR roof grid (tools/make_landmark_details.py)",
+    "notes": "The new wing behind the bank, surveyed and photographed while it was being built; its walls are not known."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.14659381,
+       39.94798733
+      ],
+      [
+       -75.14656497,
+       39.94811694
+      ],
+      [
+       -75.14663878,
+       39.94812667
+      ],
+      [
+       -75.14666762,
+       39.94799706
+      ],
+      [
+       -75.14659381,
+       39.94798733
+      ]
+     ]
+    ]
+   }
+  }
+ ]
+}

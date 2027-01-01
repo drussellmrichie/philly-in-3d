@@ -1,0 +1,298 @@
+{
+ "note": "written by tools/make_city_hall.py model from pipeline/config.py CITY_HALL_MODEL; do not edit",
+ "place": {
+  "origin": [
+   -75.1635927,
+   39.9524014
+  ],
+  "east": [
+   -75.1624369,
+   39.9522605
+  ],
+  "north": [
+   -75.1634095,
+   39.953291
+  ]
+ },
+ "levels": {
+  "basement": 5.56,
+  "first": 16.41,
+  "second": 26.2,
+  "cornice": 27.2,
+  "attic": 39.4,
+  "wing_roof": 36.3,
+  "flat": 36.1,
+  "inter_roof": 39.2,
+  "centre_roof": 48.8
+ },
+ "edges": {
+  "south": {
+   "wing": 64.6,
+   "inter": 66.9,
+   "side": 71.7,
+   "mid": 73.2
+  },
+  "east": {
+   "wing": 63.1,
+   "inter": 65.4,
+   "side": 70.2,
+   "mid": 71.8
+  },
+  "north": {
+   "wing": 61.4,
+   "inter": 67.6,
+   "side": 73.6,
+   "mid": 75.2
+  },
+  "west": {
+   "wing": 63.1,
+   "inter": 65.4,
+   "side": 70.2,
+   "mid": 71.8
+  }
+ },
+ "roofs": {
+  "south": {
+   "inter_back": 50.0,
+   "centre_back": 47.0,
+   "turret": 63.7,
+   "passage": 34.6
+  },
+  "east": {
+   "inter_back": 51.0,
+   "centre_back": 46.0,
+   "turret": 62.2,
+   "passage": 33.5
+  },
+  "north": {
+   "inter_back": 39.0,
+   "centre_back": 48.0,
+   "turret": 65.7,
+   "passage": 52.0
+  },
+  "west": {
+   "inter_back": 51.0,
+   "centre_back": 46.0,
+   "turret": 62.2,
+   "passage": 33.5
+  }
+ },
+ "centre": {
+  "half": 13.7,
+  "mid": 7.0,
+  "ew": -1.35,
+  "tiers": [
+   {
+    "foot": 2.5,
+    "top": 14.4,
+    "floor": 16.6,
+    "r": 0.72
+   },
+   {
+    "foot": 18.5,
+    "top": 24.9,
+    "floor": 27.3,
+    "r": 0.56
+   },
+   {
+    "foot": 28.9,
+    "top": 34.2,
+    "floor": 36.5,
+    "r": 0.44
+   }
+  ]
+ },
+ "crown": {
+  "foot": 7.0,
+  "top": 5.3,
+  "cornice": 58.6,
+  "peak": 61.6
+ },
+ "inter": {
+  "half": 28.3
+ },
+ "corner": {
+  "x": 57.5,
+  "north": 56.0,
+  "south": -59.3,
+  "wall": 8.6,
+  "foot": 8.3,
+  "top": 5.0,
+  "cornice": 43.6,
+  "peak": 48.9
+ },
+ "portal": {
+  "width": 5.49,
+  "height": 10.97
+ },
+ "court": {
+  "x": 33.4,
+  "south": -20.2,
+  "north": 38.0,
+  "recess": {
+   "half": 7.0,
+   "south": -34.4
+  },
+  "turrets": {
+   "x": [
+    -9.4,
+    9.2
+   ],
+   "y": -20.0,
+   "r": 2.9,
+   "eaves": 32.0,
+   "peak": 43.5
+  }
+ },
+ "wells": [
+  [
+   -45.0,
+   -46.5,
+   -26.0,
+   -32.0
+  ],
+  [
+   25.5,
+   -46.5,
+   44.0,
+   -32.0
+  ]
+ ],
+ "block": {
+  "south": -13.0,
+  "north": 10.4,
+  "inner": 33.8,
+  "top": 44.3,
+  "pinnacle": 48.4
+ },
+ "stairs": [
+  [
+   -52.0,
+   49.8,
+   -45.2,
+   57.8,
+   43.1
+  ],
+  [
+   45.2,
+   49.0,
+   52.0,
+   57.8,
+   43.1
+  ],
+  [
+   -52.0,
+   -61.0,
+   -45.0,
+   -52.0,
+   43.1
+  ],
+  [
+   44.5,
+   -61.0,
+   51.5,
+   -52.0,
+   43.1
+  ],
+  [
+   -47.0,
+   39.0,
+   -43.5,
+   45.0,
+   40.4
+  ],
+  [
+   43.3,
+   39.0,
+   48.6,
+   44.4,
+   43.2
+  ],
+  [
+   -46.8,
+   -50.0,
+   -42.0,
+   -45.0,
+   43.9
+  ],
+  [
+   41.0,
+   -50.5,
+   46.0,
+   -45.5,
+   43.6
+  ]
+ ],
+ "tower": {
+  "x": 0.49,
+  "y": 35.64,
+  "half": 12.6,
+  "stages": [
+   {
+    "half": 11.7
+   },
+   {
+    "half": 10.5
+   },
+   {
+    "half": 10.2
+   },
+   {
+    "half": 9.3
+   },
+   {
+    "half": 9.6
+   }
+  ],
+  "balcony": 12.3,
+  "chamfer": 0.4,
+  "clock": {
+   "centre_ft": 361,
+   "radius": 3.75
+  },
+  "dome": [
+   [
+    29.5,
+    404
+   ],
+   [
+    28.9,
+    413
+   ],
+   [
+    27.4,
+    425
+   ],
+   [
+    25.5,
+    436
+   ],
+   [
+    23.0,
+    448
+   ],
+   [
+    19.8,
+    459
+   ],
+   [
+    16.3,
+    467
+   ]
+  ],
+  "lantern": {
+   "balcony_ft": 484.5,
+   "balcony_half_ft": 15.0
+  },
+  "statue": {
+   "base_ft": 511,
+   "top_ft": 548,
+   "facing": 52.3
+  },
+  "apse": {
+   "y": 24.4,
+   "r": 7.0,
+   "top": 25.7
+  }
+ }
+}

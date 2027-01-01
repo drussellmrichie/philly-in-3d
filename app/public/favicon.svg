@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <title>Open Philly</title>
+  <defs><clipPath id="tile"><rect width="64" height="64" rx="12"/></clipPath></defs>
+  <g clip-path="url(#tile)">
+    <rect width="64" height="64" fill="#22394a"/>
+    <!-- the river -->
+    <rect x="0" y="53" width="64" height="11" fill="#4f84a1"/>
+    <!-- rowhouses -->
+    <rect x="5" y="40" width="9" height="13" fill="#d9c6a3"/>
+    <rect x="15" y="35" width="8" height="18" fill="#efe3c9"/>
+    <rect x="50" y="39" width="9" height="14" fill="#d9c6a3"/>
+    <!-- a tower with a spire -->
+    <polygon points="40,27 44,19 48,27 48,53 40,53" fill="#efe3c9"/>
+    <!-- City Hall: the building, the tower, and the figure on top -->
+    <rect x="24" y="37" width="14" height="16" fill="#e2b866"/>
+    <rect x="28.5" y="19" width="5" height="18" fill="#e2b866"/>
+    <polygon points="28.5,19 31,12 33.5,19" fill="#e2b866"/>
+    <rect x="30.4" y="7" width="1.2" height="5" fill="#e2b866"/>
+  </g>
+</svg>

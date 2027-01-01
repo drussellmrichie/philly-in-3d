@@ -1,0 +1,1885 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "bridge": "Benjamin Franklin Bridge",
+    "osm_way": 45333094,
+    "lanes": 3,
+    "width_m": 14.1,
+    "start_year": 1926.5,
+    "end_year": 9999,
+    "date_source": "Opened 1 July 1926 (DRPA)",
+    "status": "needs_url",
+    "geometry_source": "OpenStreetMap (c) OpenStreetMap contributors, ODbL; Overpass, cached in data/raw/osm_bridges.json"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -75.1343604,
+      39.9528789
+     ],
+     [
+      -75.1240876,
+      39.9510809
+     ],
+     [
+      -75.1237789,
+      39.9510239
+     ],
+     [
+      -75.1235089,
+      39.9509698
+     ],
+     [
+      -75.1231526,
+      39.9508858
+     ],
+     [
+      -75.1229432,
+      39.9508314
+     ],
+     [
+      -75.1226735,
+      39.9507522
+     ],
+     [
+      -75.1224804,
+      39.9506868
+     ],
+     [
+      -75.1222413,
+      39.9506061
+     ],
+     [
+      -75.122004,
+      39.9505149
+     ],
+     [
+      -75.1217332,
+      39.9504001
+     ],
+     [
+      -75.1213539,
+      39.9502225
+     ],
+     [
+      -75.1211502,
+      39.9501098
+     ],
+     [
+      -75.1208229,
+      39.9499208
+     ],
+     [
+      -75.1206696,
+      39.9498289
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "bridge": "Benjamin Franklin Bridge",
+    "osm_way": 45333096,
+    "lanes": 4,
+    "width_m": 17.8,
+    "start_year": 1926.5,
+    "end_year": 9999,
+    "date_source": "Opened 1 July 1926 (DRPA)",
+    "status": "needs_url",
+    "geometry_source": "OpenStreetMap (c) OpenStreetMap contributors, ODbL; Overpass, cached in data/raw/osm_bridges.json"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -75.12052,
+      39.94987
+     ],
+     [
+      -75.1207904,
+      39.950047
+     ],
+     [
+      -75.1208723,
+      39.9500965
+     ],
+     [
+      -75.1211599,
+      39.9502542
+     ],
+     [
+      -75.1213762,
+      39.9503639
+     ],
+     [
+      -75.1218373,
+      39.9505781
+     ],
+     [
+      -75.1220723,
+      39.9506732
+     ],
+     [
+      -75.1223243,
+      39.9507628
+     ],
+     [
+      -75.1224994,
+      39.9508198
+     ],
+     [
+      -75.122739,
+      39.9508961
+     ],
+     [
+      -75.1230225,
+      39.9509719
+     ],
+     [
+      -75.1234491,
+      39.9510726
+     ],
+     [
+      -75.1237864,
+      39.9511379
+     ],
+     [
+      -75.1240629,
+      39.9511884
+     ],
+     [
+      -75.1343341,
+      39.9529794
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "bridge": "Benjamin Franklin Bridge",
+    "osm_way": 45333099,
+    "lanes": 3,
+    "width_m": 14.1,
+    "start_year": 1926.5,
+    "end_year": 9999,
+    "date_source": "Opened 1 July 1926 (DRPA)",
+    "status": "needs_url",
+    "geometry_source": "OpenStreetMap (c) OpenStreetMap contributors, ODbL; Overpass, cached in data/raw/osm_bridges.json"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -75.1343341,
+      39.9529794
+     ],
+     [
+      -75.1463771,
+      39.9550839
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "bridge": "Benjamin Franklin Bridge",
+    "osm_way": 51015453,
+    "lanes": 3,
+    "width_m": 14.1,
+    "start_year": 1926.5,
+    "end_year": 9999,
+    "date_source": "Opened 1 July 1926 (DRPA)",
+    "status": "needs_url",
+    "geometry_source": "OpenStreetMap (c) OpenStreetMap contributors, ODbL; Overpass, cached in data/raw/osm_bridges.json"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -75.1197343,
+      39.9492672
+     ],
+     [
+      -75.119966,
+      39.949469
+     ],
+     [
+      -75.12052,
+      39.94987
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "bridge": "Benjamin Franklin Bridge",
+    "osm_way": 62154291,
+    "lanes": 3,
+    "width_m": 14.1,
+    "start_year": 1926.5,
+    "end_year": 9999,
+    "date_source": "Opened 1 July 1926 (DRPA)",
+    "status": "needs_url",
+    "geometry_source": "OpenStreetMap (c) OpenStreetMap contributors, ODbL; Overpass, cached in data/raw/osm_bridges.json"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -75.1464078,
+      39.954976
+     ],
+     [
+      -75.1343604,
+      39.9528789
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "bridge": "Benjamin Franklin Bridge",
+    "osm_way": 584038580,
+    "lanes": 3,
+    "width_m": 14.1,
+    "start_year": 1926.5,
+    "end_year": 9999,
+    "date_source": "Opened 1 July 1926 (DRPA)",
+    "status": "needs_url",
+    "geometry_source": "OpenStreetMap (c) OpenStreetMap contributors, ODbL; Overpass, cached in data/raw/osm_bridges.json"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -75.1206696,
+      39.9498289
+     ],
+     [
+      -75.1201755,
+      39.9494753
+     ],
+     [
+      -75.120003,
+      39.9493387
+     ],
+     [
+      -75.1198972,
+      39.9492589
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "bridge": "Benjamin Franklin Bridge",
+    "osm_way": 1225129208,
+    "lanes": 3,
+    "width_m": 14.1,
+    "start_year": 1926.5,
+    "end_year": 9999,
+    "date_source": "Opened 1 July 1926 (DRPA)",
+    "status": "needs_url",
+    "geometry_source": "OpenStreetMap (c) OpenStreetMap contributors, ODbL; Overpass, cached in data/raw/osm_bridges.json"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -75.1197195,
+      39.9491096
+     ],
+     [
+      -75.1196603,
+      39.9490392
+     ],
+     [
+      -75.1196058,
+      39.9489631
+     ],
+     [
+      -75.1195658,
+      39.9488768
+     ],
+     [
+      -75.1195172,
+      39.9487657
+     ],
+     [
+      -75.1194654,
+      39.9486432
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "bridge": "Benjamin Franklin Bridge",
+    "osm_way": 1422180060,
+    "lanes": 3,
+    "width_m": 14.1,
+    "start_year": 1926.5,
+    "end_year": 9999,
+    "date_source": "Opened 1 July 1926 (DRPA)",
+    "status": "needs_url",
+    "geometry_source": "OpenStreetMap (c) OpenStreetMap contributors, ODbL; Overpass, cached in data/raw/osm_bridges.json"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -75.1198972,
+      39.9492589
+     ],
+     [
+      -75.1197998,
+      39.9491807
+     ],
+     [
+      -75.1197195,
+      39.9491096
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "bridge": "Walt Whitman Bridge",
+    "osm_way": 28660798,
+    "lanes": 3,
+    "width_m": 14.1,
+    "start_year": 1957.374,
+    "end_year": 9999,
+    "date_source": "Opened 16 May 1957 (DRPA)",
+    "status": "needs_url",
+    "geometry_source": "OpenStreetMap (c) OpenStreetMap contributors, ODbL; Overpass, cached in data/raw/osm_bridges.json"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -75.1100519,
+      39.8992199
+     ],
+     [
+      -75.1099119,
+      39.8990309
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "bridge": "Walt Whitman Bridge",
+    "osm_way": 31909710,
+    "lanes": 3,
+    "width_m": 14.1,
+    "start_year": 1957.374,
+    "end_year": 9999,
+    "date_source": "Opened 16 May 1957 (DRPA)",
+    "status": "needs_url",
+    "geometry_source": "OpenStreetMap (c) OpenStreetMap contributors, ODbL; Overpass, cached in data/raw/osm_bridges.json"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -75.1123159,
+      39.9016723
+     ],
+     [
+      -75.1124936,
+      39.9017719
+     ],
+     [
+      -75.1130456,
+      39.9020849
+     ],
+     [
+      -75.113357,
+      39.9022357
+     ],
+     [
+      -75.1134733,
+      39.9022865
+     ],
+     [
+      -75.1135716,
+      39.9023269
+     ],
+     [
+      -75.1137098,
+      39.9023816
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "bridge": "Walt Whitman Bridge",
+    "osm_way": 123617847,
+    "lanes": 3,
+    "width_m": 14.1,
+    "start_year": 1957.374,
+    "end_year": 9999,
+    "date_source": "Opened 16 May 1957 (DRPA)",
+    "status": "needs_url",
+    "geometry_source": "OpenStreetMap (c) OpenStreetMap contributors, ODbL; Overpass, cached in data/raw/osm_bridges.json"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -75.1163469,
+      39.9029248
+     ],
+     [
+      -75.1156749,
+      39.9028073
+     ],
+     [
+      -75.1152973,
+      39.9027376
+     ],
+     [
+      -75.114909,
+      39.9026481
+     ],
+     [
+      -75.1146463,
+      39.9025791
+     ],
+     [
+      -75.1143664,
+      39.9024999
+     ],
+     [
+      -75.1140973,
+      39.9024128
+     ],
+     [
+      -75.1137145,
+      39.9022713
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "bridge": "Walt Whitman Bridge",
+    "osm_way": 123617848,
+    "lanes": 3,
+    "width_m": 14.1,
+    "start_year": 1957.374,
+    "end_year": 9999,
+    "date_source": "Opened 16 May 1957 (DRPA)",
+    "status": "needs_url",
+    "geometry_source": "OpenStreetMap (c) OpenStreetMap contributors, ODbL; Overpass, cached in data/raw/osm_bridges.json"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -75.1155024,
+      39.9029112
+     ],
+     [
+      -75.1224994,
+      39.9041239
+     ],
+     [
+      -75.125997,
+      39.9047319
+     ],
+     [
+      -75.1277605,
+      39.9050195
+     ],
+     [
+      -75.1295069,
+      39.9053294
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "bridge": "Walt Whitman Bridge",
+    "osm_way": 424803351,
+    "lanes": 3,
+    "width_m": 14.1,
+    "start_year": 1957.374,
+    "end_year": 9999,
+    "date_source": "Opened 16 May 1957 (DRPA)",
+    "status": "needs_url",
+    "geometry_source": "OpenStreetMap (c) OpenStreetMap contributors, ODbL; Overpass, cached in data/raw/osm_bridges.json"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -75.1525992,
+      39.9091188
+     ],
+     [
+      -75.1524417,
+      39.9090944
+     ],
+     [
+      -75.1295453,
+      39.9051984
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "bridge": "Walt Whitman Bridge",
+    "osm_way": 775090267,
+    "lanes": 3,
+    "width_m": 14.1,
+    "start_year": 1957.374,
+    "end_year": 9999,
+    "date_source": "Opened 16 May 1957 (DRPA)",
+    "status": "needs_url",
+    "geometry_source": "OpenStreetMap (c) OpenStreetMap contributors, ODbL; Overpass, cached in data/raw/osm_bridges.json"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -75.1097983,
+      39.8990856
+     ],
+     [
+      -75.1099208,
+      39.8992652
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "bridge": "Walt Whitman Bridge",
+    "osm_way": 886672856,
+    "lanes": 3,
+    "width_m": 14.1,
+    "start_year": 1957.374,
+    "end_year": 9999,
+    "date_source": "Opened 16 May 1957 (DRPA)",
+    "status": "needs_url",
+    "geometry_source": "OpenStreetMap (c) OpenStreetMap contributors, ODbL; Overpass, cached in data/raw/osm_bridges.json"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -75.1295453,
+      39.9051984
+     ],
+     [
+      -75.1231659,
+      39.9041064
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "bridge": "Walt Whitman Bridge",
+    "osm_way": 886672857,
+    "lanes": 3,
+    "width_m": 14.1,
+    "start_year": 1957.374,
+    "end_year": 9999,
+    "date_source": "Opened 16 May 1957 (DRPA)",
+    "status": "needs_url",
+    "geometry_source": "OpenStreetMap (c) OpenStreetMap contributors, ODbL; Overpass, cached in data/raw/osm_bridges.json"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -75.1295069,
+      39.9053294
+     ],
+     [
+      -75.1407746,
+      39.9072519
+     ],
+     [
+      -75.1520672,
+      39.9091625
+     ],
+     [
+      -75.1522349,
+      39.9091922
+     ],
+     [
+      -75.1523773,
+      39.9092184
+     ],
+     [
+      -75.152565,
+      39.9092541
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "bridge": "Walt Whitman Bridge",
+    "osm_way": 994853977,
+    "lanes": 3,
+    "width_m": 14.1,
+    "start_year": 1957.374,
+    "end_year": 9999,
+    "date_source": "Opened 16 May 1957 (DRPA)",
+    "status": "needs_url",
+    "geometry_source": "OpenStreetMap (c) OpenStreetMap contributors, ODbL; Overpass, cached in data/raw/osm_bridges.json"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -75.1153152,
+      39.9028385
+     ],
+     [
+      -75.1155024,
+      39.9029112
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "bridge": "Walt Whitman Bridge",
+    "osm_way": 1027616621,
+    "lanes": 3,
+    "width_m": 14.1,
+    "start_year": 1957.374,
+    "end_year": 9999,
+    "date_source": "Opened 16 May 1957 (DRPA)",
+    "status": "needs_url",
+    "geometry_source": "OpenStreetMap (c) OpenStreetMap contributors, ODbL; Overpass, cached in data/raw/osm_bridges.json"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -75.1231659,
+      39.9041064
+     ],
+     [
+      -75.1163469,
+      39.9029248
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "bridge": "Walt Whitman Bridge",
+    "osm_way": 1311279172,
+    "lanes": 3,
+    "width_m": 14.1,
+    "start_year": 1957.374,
+    "end_year": 9999,
+    "date_source": "Opened 16 May 1957 (DRPA)",
+    "status": "needs_url",
+    "geometry_source": "OpenStreetMap (c) OpenStreetMap contributors, ODbL; Overpass, cached in data/raw/osm_bridges.json"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -75.1137145,
+      39.9022713
+     ],
+     [
+      -75.1136015,
+      39.9022233
+     ],
+     [
+      -75.1133235,
+      39.9020984
+     ],
+     [
+      -75.11295,
+      39.90191
+     ],
+     [
+      -75.112393,
+      39.901581
+     ],
+     [
+      -75.1122057,
+      39.9014648
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "bridge": "Walt Whitman Bridge",
+    "osm_way": 1311279173,
+    "lanes": 3,
+    "width_m": 14.1,
+    "start_year": 1957.374,
+    "end_year": 9999,
+    "date_source": "Opened 16 May 1957 (DRPA)",
+    "status": "needs_url",
+    "geometry_source": "OpenStreetMap (c) OpenStreetMap contributors, ODbL; Overpass, cached in data/raw/osm_bridges.json"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -75.1137098,
+      39.9023816
+     ],
+     [
+      -75.113855,
+      39.902441
+     ],
+     [
+      -75.1140607,
+      39.9025101
+     ],
+     [
+      -75.1143775,
+      39.9026067
+     ],
+     [
+      -75.1147065,
+      39.9026971
+     ],
+     [
+      -75.1150592,
+      39.9027742
+     ],
+     [
+      -75.1153152,
+      39.9028385
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "bridge": "Betsy Ross Bridge",
+    "osm_way": 11595932,
+    "lanes": 3,
+    "width_m": 14.1,
+    "start_year": 1976.329,
+    "end_year": 9999,
+    "date_source": "Opened 30 Apr 1976 (DRPA)",
+    "status": "needs_url",
+    "geometry_source": "OpenStreetMap (c) OpenStreetMap contributors, ODbL; Overpass, cached in data/raw/osm_bridges.json"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -75.0656909,
+      39.984631
+     ],
+     [
+      -75.0583942,
+      39.9815323
+     ],
+     [
+      -75.0580216,
+      39.9813718
+     ],
+     [
+      -75.0576412,
+      39.9812095
+     ],
+     [
+      -75.0572865,
+      39.9810542
+     ],
+     [
+      -75.0569235,
+      39.9808924
+     ],
+     [
+      -75.0565644,
+      39.9807285
+     ],
+     [
+      -75.056199,
+      39.980558
+     ],
+     [
+      -75.0558481,
+      39.9803917
+     ],
+     [
+      -75.0554788,
+      39.9802169
+     ],
+     [
+      -75.0551146,
+      39.9800406
+     ],
+     [
+      -75.054748,
+      39.9798627
+     ],
+     [
+      -75.0543754,
+      39.979677
+     ],
+     [
+      -75.0519307,
+      39.9784437
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "bridge": "Betsy Ross Bridge",
+    "osm_way": 11595934,
+    "lanes": 3,
+    "width_m": 14.1,
+    "start_year": 1976.329,
+    "end_year": 9999,
+    "date_source": "Opened 30 Apr 1976 (DRPA)",
+    "status": "needs_url",
+    "geometry_source": "OpenStreetMap (c) OpenStreetMap contributors, ODbL; Overpass, cached in data/raw/osm_bridges.json"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -75.0518539,
+      39.9785337
+     ],
+     [
+      -75.0541129,
+      39.979672
+     ],
+     [
+      -75.0544689,
+      39.9798499
+     ],
+     [
+      -75.0547142,
+      39.9799708
+     ],
+     [
+      -75.0550802,
+      39.9801503
+     ],
+     [
+      -75.0554457,
+      39.9803264
+     ],
+     [
+      -75.0558069,
+      39.980502
+     ],
+     [
+      -75.0561579,
+      39.9806695
+     ],
+     [
+      -75.0565175,
+      39.9808344
+     ],
+     [
+      -75.0568842,
+      39.9810008
+     ],
+     [
+      -75.0572503,
+      39.9811617
+     ],
+     [
+      -75.0576201,
+      39.981324
+     ],
+     [
+      -75.0579851,
+      39.9814822
+     ],
+     [
+      -75.0583438,
+      39.9816347
+     ],
+     [
+      -75.0656259,
+      39.9847247
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "bridge": "Betsy Ross Bridge",
+    "osm_way": 11609636,
+    "lanes": 2,
+    "width_m": 10.4,
+    "start_year": 1976.329,
+    "end_year": 9999,
+    "date_source": "Opened 30 Apr 1976 (DRPA)",
+    "status": "needs_url",
+    "geometry_source": "OpenStreetMap (c) OpenStreetMap contributors, ODbL; Overpass, cached in data/raw/osm_bridges.json"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -75.0159889,
+      39.9759672
+     ],
+     [
+      -75.0146909,
+      39.9759117
+     ],
+     [
+      -75.0145092,
+      39.9759031
+     ],
+     [
+      -75.0143287,
+      39.9758932
+     ],
+     [
+      -75.0141695,
+      39.9758817
+     ],
+     [
+      -75.0140174,
+      39.9758683
+     ],
+     [
+      -75.0138581,
+      39.9758509
+     ],
+     [
+      -75.0136928,
+      39.9758299
+     ],
+     [
+      -75.0135384,
+      39.9758057
+     ],
+     [
+      -75.0133823,
+      39.975778
+     ],
+     [
+      -75.0132138,
+      39.9757452
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "bridge": "Betsy Ross Bridge",
+    "osm_way": 12155721,
+    "lanes": 3,
+    "width_m": 14.1,
+    "start_year": 1976.329,
+    "end_year": 9999,
+    "date_source": "Opened 30 Apr 1976 (DRPA)",
+    "status": "needs_url",
+    "geometry_source": "OpenStreetMap (c) OpenStreetMap contributors, ODbL; Overpass, cached in data/raw/osm_bridges.json"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -75.0656259,
+      39.9847247
+     ],
+     [
+      -75.0697317,
+      39.9864574
+     ],
+     [
+      -75.0699816,
+      39.9865638
+     ],
+     [
+      -75.070231,
+      39.9866704
+     ],
+     [
+      -75.0704774,
+      39.9867805
+     ],
+     [
+      -75.0707322,
+      39.9868977
+     ],
+     [
+      -75.0709694,
+      39.987011
+     ],
+     [
+      -75.0712135,
+      39.9871304
+     ],
+     [
+      -75.0714515,
+      39.9872517
+     ],
+     [
+      -75.0716864,
+      39.9873749
+     ],
+     [
+      -75.0719208,
+      39.9875002
+     ],
+     [
+      -75.0721521,
+      39.9876277
+     ],
+     [
+      -75.0723844,
+      39.9877595
+     ],
+     [
+      -75.072614,
+      39.9878933
+     ],
+     [
+      -75.0728276,
+      39.9880202
+     ],
+     [
+      -75.0730657,
+      39.9881677
+     ],
+     [
+      -75.0732881,
+      39.9883099
+     ],
+     [
+      -75.0735015,
+      39.988445
+     ],
+     [
+      -75.0737204,
+      39.9885917
+     ],
+     [
+      -75.0739319,
+      39.9887358
+     ],
+     [
+      -75.0741471,
+      39.9888873
+     ],
+     [
+      -75.0743532,
+      39.9890461
+     ],
+     [
+      -75.0750782,
+      39.9896025
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "bridge": "Betsy Ross Bridge",
+    "osm_way": 30070699,
+    "lanes": 2,
+    "width_m": 10.4,
+    "start_year": 1976.329,
+    "end_year": 9999,
+    "date_source": "Opened 30 Apr 1976 (DRPA)",
+    "status": "needs_url",
+    "geometry_source": "OpenStreetMap (c) OpenStreetMap contributors, ODbL; Overpass, cached in data/raw/osm_bridges.json"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -75.0131081,
+      39.9759331
+     ],
+     [
+      -75.0133042,
+      39.9759448
+     ],
+     [
+      -75.0134685,
+      39.9759537
+     ],
+     [
+      -75.0136365,
+      39.9759612
+     ],
+     [
+      -75.0159836,
+      39.9760678
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "bridge": "Betsy Ross Bridge",
+    "osm_way": 30070741,
+    "lanes": 2,
+    "width_m": 10.4,
+    "start_year": 1976.329,
+    "end_year": 9999,
+    "date_source": "Opened 30 Apr 1976 (DRPA)",
+    "status": "needs_url",
+    "geometry_source": "OpenStreetMap (c) OpenStreetMap contributors, ODbL; Overpass, cached in data/raw/osm_bridges.json"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -75.0109577,
+      39.9753379
+     ],
+     [
+      -75.0110799,
+      39.975408
+     ],
+     [
+      -75.011209,
+      39.9754753
+     ],
+     [
+      -75.0113459,
+      39.9755385
+     ],
+     [
+      -75.0115003,
+      39.9755995
+     ],
+     [
+      -75.0116491,
+      39.9756553
+     ],
+     [
+      -75.0118004,
+      39.975707
+     ],
+     [
+      -75.0119326,
+      39.9757426
+     ],
+     [
+      -75.0120842,
+      39.9757804
+     ],
+     [
+      -75.0122622,
+      39.9758165
+     ],
+     [
+      -75.0124264,
+      39.9758486
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "bridge": "Betsy Ross Bridge",
+    "osm_way": 30071082,
+    "lanes": 4,
+    "width_m": 17.8,
+    "start_year": 1976.329,
+    "end_year": 9999,
+    "date_source": "Opened 30 Apr 1976 (DRPA)",
+    "status": "needs_url",
+    "geometry_source": "OpenStreetMap (c) OpenStreetMap contributors, ODbL; Overpass, cached in data/raw/osm_bridges.json"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -75.0383687,
+      39.9729203
+     ],
+     [
+      -75.0386265,
+      39.9729502
+     ],
+     [
+      -75.0388253,
+      39.9729745
+     ],
+     [
+      -75.0390394,
+      39.9730045
+     ],
+     [
+      -75.0392115,
+      39.9730323
+     ],
+     [
+      -75.0394045,
+      39.9730647
+     ],
+     [
+      -75.0396173,
+      39.9731013
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "bridge": "Betsy Ross Bridge",
+    "osm_way": 30071113,
+    "lanes": 5,
+    "width_m": 21.5,
+    "start_year": 1976.329,
+    "end_year": 9999,
+    "date_source": "Opened 30 Apr 1976 (DRPA)",
+    "status": "needs_url",
+    "geometry_source": "OpenStreetMap (c) OpenStreetMap contributors, ODbL; Overpass, cached in data/raw/osm_bridges.json"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -75.0399381,
+      39.9729489
+     ],
+     [
+      -75.039703,
+      39.9729035
+     ],
+     [
+      -75.0394177,
+      39.9728542
+     ],
+     [
+      -75.0391363,
+      39.9728063
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "bridge": "Betsy Ross Bridge",
+    "osm_way": 30071135,
+    "lanes": 5,
+    "width_m": 21.5,
+    "start_year": 1976.329,
+    "end_year": 9999,
+    "date_source": "Opened 30 Apr 1976 (DRPA)",
+    "status": "needs_url",
+    "geometry_source": "OpenStreetMap (c) OpenStreetMap contributors, ODbL; Overpass, cached in data/raw/osm_bridges.json"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -75.0423778,
+      39.9738684
+     ],
+     [
+      -75.0426038,
+      39.9739539
+     ],
+     [
+      -75.0428512,
+      39.9740502
+     ],
+     [
+      -75.0430899,
+      39.9741466
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "bridge": "Betsy Ross Bridge",
+    "osm_way": 30071145,
+    "lanes": 5,
+    "width_m": 21.5,
+    "start_year": 1976.329,
+    "end_year": 9999,
+    "date_source": "Opened 30 Apr 1976 (DRPA)",
+    "status": "needs_url",
+    "geometry_source": "OpenStreetMap (c) OpenStreetMap contributors, ODbL; Overpass, cached in data/raw/osm_bridges.json"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -75.0428621,
+      39.9738019
+     ],
+     [
+      -75.042645,
+      39.9737178
+     ],
+     [
+      -75.0424169,
+      39.9736355
+     ],
+     [
+      -75.042129,
+      39.9735334
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "bridge": "Betsy Ross Bridge",
+    "osm_way": 30071247,
+    "lanes": 3,
+    "width_m": 14.1,
+    "start_year": 1976.329,
+    "end_year": 9999,
+    "date_source": "Opened 30 Apr 1976 (DRPA)",
+    "status": "needs_url",
+    "geometry_source": "OpenStreetMap (c) OpenStreetMap contributors, ODbL; Overpass, cached in data/raw/osm_bridges.json"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -75.0770093,
+      39.9912215
+     ],
+     [
+      -75.0768029,
+      39.9910074
+     ],
+     [
+      -75.0766209,
+      39.9908207
+     ],
+     [
+      -75.0764478,
+      39.9906469
+     ],
+     [
+      -75.0762236,
+      39.9904323
+     ],
+     [
+      -75.076027,
+      39.9902506
+     ],
+     [
+      -75.0758416,
+      39.9900825
+     ],
+     [
+      -75.0755891,
+      39.9898616
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "bridge": "Betsy Ross Bridge",
+    "osm_way": 63580713,
+    "lanes": 3,
+    "width_m": 14.1,
+    "start_year": 1976.329,
+    "end_year": 9999,
+    "date_source": "Opened 30 Apr 1976 (DRPA)",
+    "status": "needs_url",
+    "geometry_source": "OpenStreetMap (c) OpenStreetMap contributors, ODbL; Overpass, cached in data/raw/osm_bridges.json"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -75.0793236,
+      39.9941527
+     ],
+     [
+      -75.0794765,
+      39.9943879
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "bridge": "Betsy Ross Bridge",
+    "osm_way": 122747095,
+    "lanes": 3,
+    "width_m": 14.1,
+    "start_year": 1976.329,
+    "end_year": 9999,
+    "date_source": "Opened 30 Apr 1976 (DRPA)",
+    "status": "needs_url",
+    "geometry_source": "OpenStreetMap (c) OpenStreetMap contributors, ODbL; Overpass, cached in data/raw/osm_bridges.json"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -75.0755891,
+      39.9898616
+     ],
+     [
+      -75.0754084,
+      39.9897105
+     ],
+     [
+      -75.0752028,
+      39.9895413
+     ],
+     [
+      -75.0750154,
+      39.989392
+     ],
+     [
+      -75.074804,
+      39.98923
+     ],
+     [
+      -75.0746073,
+      39.9890791
+     ],
+     [
+      -75.0744303,
+      39.9889492
+     ],
+     [
+      -75.0742208,
+      39.9887972
+     ],
+     [
+      -75.0740072,
+      39.9886456
+     ],
+     [
+      -75.0737901,
+      39.9884985
+     ],
+     [
+      -75.073574,
+      39.9883564
+     ],
+     [
+      -75.0733581,
+      39.9882148
+     ],
+     [
+      -75.0731381,
+      39.988077
+     ],
+     [
+      -75.0729109,
+      39.9879365
+     ],
+     [
+      -75.0726785,
+      39.9877998
+     ],
+     [
+      -75.072441,
+      39.9876607
+     ],
+     [
+      -75.0721932,
+      39.9875206
+     ],
+     [
+      -75.0719433,
+      39.9873825
+     ],
+     [
+      -75.0717041,
+      39.9872562
+     ],
+     [
+      -75.0714697,
+      39.9871336
+     ],
+     [
+      -75.071231,
+      39.9870144
+     ],
+     [
+      -75.070995,
+      39.9868987
+     ],
+     [
+      -75.0707468,
+      39.9867813
+     ],
+     [
+      -75.0705002,
+      39.9866677
+     ],
+     [
+      -75.0702588,
+      39.9865609
+     ],
+     [
+      -75.0700049,
+      39.9864521
+     ],
+     [
+      -75.0697513,
+      39.9863442
+     ],
+     [
+      -75.0656909,
+      39.984631
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "bridge": "Betsy Ross Bridge",
+    "osm_way": 973956403,
+    "lanes": 4,
+    "width_m": 17.8,
+    "start_year": 1976.329,
+    "end_year": 9999,
+    "date_source": "Opened 30 Apr 1976 (DRPA)",
+    "status": "needs_url",
+    "geometry_source": "OpenStreetMap (c) OpenStreetMap contributors, ODbL; Overpass, cached in data/raw/osm_bridges.json"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -75.0391363,
+      39.9728063
+     ],
+     [
+      -75.03876,
+      39.9727651
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "bridge": "Betsy Ross Bridge",
+    "osm_way": 1223978463,
+    "lanes": 2,
+    "width_m": 10.4,
+    "start_year": 1976.329,
+    "end_year": 9999,
+    "date_source": "Opened 30 Apr 1976 (DRPA)",
+    "status": "needs_url",
+    "geometry_source": "OpenStreetMap (c) OpenStreetMap contributors, ODbL; Overpass, cached in data/raw/osm_bridges.json"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -75.0750782,
+      39.9896025
+     ],
+     [
+      -75.0753217,
+      39.9898021
+     ],
+     [
+      -75.0754009,
+      39.9898691
+     ],
+     [
+      -75.0756386,
+      39.9900625
+     ],
+     [
+      -75.0758283,
+      39.9902275
+     ],
+     [
+      -75.0760517,
+      39.9904367
+     ],
+     [
+      -75.0763113,
+      39.990683
+     ],
+     [
+      -75.0765544,
+      39.9909221
+     ],
+     [
+      -75.0769029,
+      39.9912873
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "bridge": "Tacony-Palmyra Bridge",
+    "osm_way": 30112133,
+    "lanes": 3,
+    "width_m": 14.1,
+    "start_year": 1929.619,
+    "end_year": 9999,
+    "date_source": "Opened 14 Aug 1929",
+    "status": "needs_url",
+    "geometry_source": "OpenStreetMap (c) OpenStreetMap contributors, ODbL; Overpass, cached in data/raw/osm_bridges.json"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -75.0398979,
+      40.007998
+     ],
+     [
+      -75.0399173,
+      40.0080188
+     ],
+     [
+      -75.0399387,
+      40.0080419
+     ],
+     [
+      -75.0400576,
+      40.0081734
+     ],
+     [
+      -75.0401707,
+      40.0083051
+     ],
+     [
+      -75.0402783,
+      40.0084401
+     ],
+     [
+      -75.04038,
+      40.008576
+     ],
+     [
+      -75.0404817,
+      40.0087104
+     ],
+     [
+      -75.0410995,
+      40.0095367
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "bridge": "Tacony-Palmyra Bridge",
+    "osm_way": 34900049,
+    "lanes": 3,
+    "width_m": 14.1,
+    "start_year": 1929.619,
+    "end_year": 9999,
+    "date_source": "Opened 14 Aug 1929",
+    "status": "needs_url",
+    "geometry_source": "OpenStreetMap (c) OpenStreetMap contributors, ODbL; Overpass, cached in data/raw/osm_bridges.json"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -75.0398155,
+      40.0079092
+     ],
+     [
+      -75.0398979,
+      40.007998
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "bridge": "Tacony-Palmyra Bridge",
+    "osm_way": 43032037,
+    "lanes": 3,
+    "width_m": 14.1,
+    "start_year": 1929.619,
+    "end_year": 9999,
+    "date_source": "Opened 14 Aug 1929",
+    "status": "needs_url",
+    "geometry_source": "OpenStreetMap (c) OpenStreetMap contributors, ODbL; Overpass, cached in data/raw/osm_bridges.json"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -75.0429651,
+      40.0120116
+     ],
+     [
+      -75.0439344,
+      40.0133271
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "bridge": "Tacony-Palmyra Bridge",
+    "osm_way": 265732671,
+    "lanes": 3,
+    "width_m": 14.1,
+    "start_year": 1929.619,
+    "end_year": 9999,
+    "date_source": "Opened 14 Aug 1929",
+    "status": "needs_url",
+    "geometry_source": "OpenStreetMap (c) OpenStreetMap contributors, ODbL; Overpass, cached in data/raw/osm_bridges.json"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -75.0410995,
+      40.0095367
+     ],
+     [
+      -75.0429651,
+      40.0120116
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "bridge": "Tacony-Palmyra Bridge",
+    "osm_way": 265732672,
+    "lanes": 3,
+    "width_m": 14.1,
+    "start_year": 1929.619,
+    "end_year": 9999,
+    "date_source": "Opened 14 Aug 1929",
+    "status": "needs_url",
+    "geometry_source": "OpenStreetMap (c) OpenStreetMap contributors, ODbL; Overpass, cached in data/raw/osm_bridges.json"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -75.0439344,
+      40.0133271
+     ],
+     [
+      -75.0452472,
+      40.0150637
+     ],
+     [
+      -75.0454554,
+      40.0153459
+     ],
+     [
+      -75.0455331,
+      40.0154449
+     ],
+     [
+      -75.0456109,
+      40.0155376
+     ],
+     [
+      -75.0456935,
+      40.0156284
+     ],
+     [
+      -75.045784,
+      40.015719
+     ],
+     [
+      -75.0458653,
+      40.0158013
+     ],
+     [
+      -75.0459586,
+      40.0158917
+     ],
+     [
+      -75.0460494,
+      40.0159744
+     ],
+     [
+      -75.046152,
+      40.0160621
+     ],
+     [
+      -75.0462446,
+      40.0161397
+     ],
+     [
+      -75.0463385,
+      40.0162128
+     ],
+     [
+      -75.0464394,
+      40.0162921
+     ],
+     [
+      -75.0465423,
+      40.0163713
+     ],
+     [
+      -75.0469348,
+      40.0166781
+     ]
+    ]
+   }
+  }
+ ]
+}

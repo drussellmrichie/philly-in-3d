@@ -1,0 +1,34 @@
+# The City's street centerline put right where its 2025 aerial photo shows the road elsewhere (pipeline/centerline.py,
+# read_streets). Traced from the photo with tools/junction_photos.py; the photo itself is not kept here.
+#   seg_id: the City's segment
+#   line: lon/lat vertices that replace the City's own between its first and last, which stay (the joins to other roads)
+#   free_end: true: the line ends at its own last vertex, not the City's (a dead end)
+#   hide: true: the segment is not drawn (it still bounds its block)
+#   basis: what the photo shows; guess: what it does not
+source:
+  title: City of Philadelphia aerial photography, 2025 (tools/junction_photos.py gives the service and its terms)
+  photo_year: 2025
+roads:
+  - seg_id: 560150          # Betsy Ross Bridge ramp RS
+    basis: the ramp's pavement beside the bridge's westbound lanes; the City's line runs about 15 m southwest of it, through trees
+    guess: from the photo's edge back to the ramp's far end the line runs straight
+    line: [[-75.078849, 39.992762], [-75.078617, 39.992476], [-75.078297, 39.992187], [-75.077955, 39.991898],
+           [-75.077575, 39.991608], [-75.077252, 39.991319], [-75.076919, 39.991030], [-75.076622, 39.990742],
+           [-75.076315, 39.990454], [-75.076000, 39.990165]]
+  - seg_id: 760064          # I-95 ramp D at Cottman Avenue
+    basis: the ramp's pavement, with a planted strip between it and I-95; the City's line runs 6 to 8 m nearer I-95
+    guess: the last 30 m, where the photo shows the ramp still beside I-95 and the City's line joins it
+    line: [[-75.027696, 40.026427], [-75.027509, 40.026515], [-75.027136, 40.026703], [-75.026763, 40.026871],
+           [-75.026391, 40.027037], [-75.026018, 40.027211], [-75.025645, 40.027383], [-75.025326, 40.027520]]
+  - seg_id: 322975          # Schuylkill Expressway ramp 8018C at University Avenue
+    hide: true
+    basis: grass and a path where the City has this line; the road runs by the junction south of it
+  - seg_id: 722241          # Pipers Glen Way
+    free_end: true
+    basis: the drive's pavement between the two rows of houses; the City's line runs about 6 m northwest of it, along the house fronts
+    guess: the bend at the parking court, where the pavement is one wide apron; read to about 1 m
+    line: [[-75.189242, 40.058086], [-75.189324, 40.057942], [-75.189324, 40.057852], [-75.189289, 40.05778], [-75.189312, 40.057708],
+           [-75.189383, 40.057636], [-75.1895, 40.057528], [-75.189641, 40.057402], [-75.189735, 40.057303], [-75.189793, 40.057249]]
+  - seg_id: 413732          # Meeting House Lane, North 53rd Street to Poplar Street
+    hide: true
+    basis: a new building and its yard stand where the City has this line; no pavement, curb, or gap between them

@@ -1,0 +1,676 @@
+# Sourced completion years by footprint, read by pipeline/tall.py: tall buildings that the CTBUH match misses
+# (DESIGN.md 6.2 rule 7), and older buildings that have a documented date but no assessor's year.
+# Keyed by the city footprint's `bin`. Each entry needs a source; no year from memory. status: verified | needs_check
+# (needs_check entries are ignored). The unmatched and moved buildings are listed in reports/tall_buildings.md.
+buildings:
+  - bin: "1491276"
+    year: 1915
+    name: Steam plant at 2600 Christian Street
+    source: "WHYY, 'Could Philly's steam system provide a climate solution? PGW says no' (September 2022): 'A red brick
+      building built in 1915 now houses modern boilers.' No assessor's year."
+    url: https://whyy.org/articles/philadelphia-pgw-vicinity-customers-gas-steam-loop-climate-change
+    status: verified
+  - bin: "1529755"
+    year: 1969
+    name: United States Mint
+    source: "ushistory.org (Independence Hall Association), 'United States Mint': 'Built: 1969', architect Vincent G. Kling and Associates.
+      Wikimedia Commons' category says the same; the Treasury's page on the mint's buildings says only 'in the 1970s'. No assessor's year."
+    url: https://ushistory.org/tour/usmint.htm
+    status: verified
+  - bin: "1542127"
+    year: 2022
+    name: The Laurel (second footprint of the tower)
+    source: "CTBUH Skyscraper Center, 'The Laurel', completed 2022. The city's footprints split the tower in two: this
+      one (LiDAR roof 173 m) adjoins bin 2000030 (184 m), which the CTBUH point matches; their centroids are about
+      15 m apart. The assessor's record for the parcel gives 1800."
+    url: https://www.skyscrapercenter.com/building/the-laurel/26891
+    status: verified
+  - bin: "1528262"
+    year: 1789
+    name: Congress Hall (built as the County Court House)
+    source: "NPS, 'Independence Hall: Change over Time': 'the County Courthouse (1787-1789)'. The assessor's record has
+      no year, so the footprint took its block's first year (1750) and stood beside the State House before it was built."
+    url: https://home.nps.gov/inde/learn/historyculture/places-independencehall-architecture-changeovertime.htm
+    status: verified
+  - bin: "1505981"
+    year: 1791
+    name: Old City Hall
+    source: "NPS, 'Independence Hall: Change over Time': 'City Hall (1790-1791)'. No assessor's year (block year 1750)."
+    url: https://home.nps.gov/inde/learn/historyculture/places-independencehall-architecture-changeovertime.htm
+    status: verified
+  - bin: "1528261"
+    year: 1789
+    name: Philosophical Hall (American Philosophical Society)
+    source: "American Philosophical Society, 'History': 'erected Philosophical Hall in 1785-1789'. No assessor's year
+      (block year 1750)."
+    url: https://www.amphilsoc.org/about/history
+    status: verified
+  - bin: "1459836"
+    year: 2000
+    name: Federal Detention Center, Philadelphia
+    source: "Building Design+Construction, 'Camouflaged confinement' (11 Aug 2010), project data: 'Construction time:
+      January 1997 to June 2000.' The assessor's record for the parcel gives 1750, as a recorded year; the footprint is
+      50 m tall."
+    url: https://www.bdcnetwork.com/home/article/55143842/camouflaged-confinement
+    status: verified
+  - bin: "1370681"
+    year: 2001
+    name: Independence Visitor Center
+    source: "NPS, Independence National Historical Park, 'Finding Aid: Independence Mall Records': 'The Independence
+      Visitor Center (IVC) was the first to open in November 2001.' No assessor's year (block year 1750)."
+    url: https://www.nps.gov/inde/learn/historyculture/archives-findingaids-indemall.htm
+    status: verified
+
+  # Large buildings with no assessor year that the scene stood before 1900 (DESIGN.md 6.2 rule 6c, reports/photo_dates.md).
+  # Each building was matched to its footprint by the institution's map marker or the nearest parcel (within 35 m).
+  - bin: "1545324"
+    year: 1928
+    name: Curtis Hall (Drexel University)
+    source: "Drexel University Archives, 'Timeline of Construction of Drexel Buildings', column 'Completed': 'Curtis Hall |
+      Engineering | 1928' (no asterisk, which on that page marks a year of acquisition). No assessor's year."
+    url: https://library.drexel.edu/archives-collections/university-archives/drexel-history-resources/du-history-reference-tools/timeline-drexel-buildings
+    status: verified
+  - bin: "1545322"
+    year: 1951
+    name: Alumni Engineering Labs (Drexel University)
+    source: "Drexel University Archives, 'Timeline of Construction of Drexel Buildings', column 'Completed': 'Alumni
+      Engineering Labs | Engineering | 1951'. No assessor's year."
+    url: https://library.drexel.edu/archives-collections/university-archives/drexel-history-resources/du-history-reference-tools/timeline-drexel-buildings
+    status: verified
+  - bin: "1372144"
+    year: 1963
+    name: Parking Garage, 3201 Walnut Street (University of Pennsylvania)
+    source: "Penn Facilities and Real Estate Services, building page: 'Year Built: 1963'. No assessor's year."
+    url: https://www.facilities.upenn.edu/maps/locations/parking-garage-3201-walnut-street
+    status: verified
+  - bin: "1476200"
+    year: 1925
+    name: Fisher-Bennett Hall (University of Pennsylvania)
+    source: "Penn Libraries digital collections, caption: 'Bennett Hall (built 1925, Stewardson & Page, architects; now
+      Fisher-Bennett Hall)'. Penn Facilities gives 'Year Built: 1925'. No assessor's year."
+    url: https://digitalcollections.library.upenn.edu/items/564556c1-3a35-4efe-80ea-4c69b5122971
+    status: verified
+  - bin: "1443619"
+    year: 1890
+    name: Fisher Fine Arts Library (University of Pennsylvania)
+    source: "Penn Libraries digital collections, caption: 'University Library (built 1890, Furness, Evans & Co., architect;
+      now Anne and Jerome Fisher Fine Arts Library)'. Penn Facilities gives 'Year Built: 1890'. No assessor's year."
+    url: https://digitalcollections.library.upenn.edu/items/e6a64851-f8e2-4da6-b3da-2c7876ca64b4
+    status: verified
+  - bin: "1467893"
+    year: 1895
+    name: Hayden Hall (University of Pennsylvania; built as Dental Hall)
+    source: "Penn Facilities and Real Estate Services, building page: 'Year Built: 1895'. One Penn Libraries caption gives
+      1896 ('Dental Hall (built 1896, ...)'). No assessor's year."
+    url: https://www.facilities.upenn.edu/maps/locations/hayden-hall
+    status: verified
+  - bin: "1451778"
+    year: 1960
+    name: Hill College House (University of Pennsylvania)
+    source: "Penn Facilities and Real Estate Services: 'Designed by Eero Saarinen in 1958, and constructed in 1960, Hill
+      College House is an internationally recognized architectural landmark'. No assessor's year."
+    url: https://www.facilities.upenn.edu/maps/locations/hill-college-house
+    status: verified
+  - bin: "1466678"
+    year: 1904
+    rise_from: 1903
+    name: Weightman Hall (University of Pennsylvania)
+    source: "Penn Libraries digital collections, caption: 'Weightman Hall (built 1903-1904, Frank Miles Day & Bro.,
+      architect)'. No assessor's year."
+    url: https://digitalcollections.library.upenn.edu/items/ff4e855c-a5c5-400f-956e-9dd40713cbcd
+    status: verified
+  - bin: "1507368"
+    year: 1968
+    name: Penn Museum Parking Garage (University of Pennsylvania)
+    source: "Penn Facilities and Real Estate Services, building page: 'Year Built: 1968'. No assessor's year."
+    url: https://www.facilities.upenn.edu/maps/locations/parking-garage-penn-museum
+    status: verified
+  - bin: "1443880"
+    year: 1896
+    rise_from: 1894
+    name: Houston Hall (University of Pennsylvania)
+    source: "Penn University Life, timeline: '1896 Houston Hall The completion of Houston Hall solidifies it as America's
+      first student union building'. Start from the University Archives (https://archives.upenn.edu/buildings/houston-hall):
+      'Construction began in 1894.' Wings were added in 1936. No assessor's year."
+    url: https://universitylife.upenn.edu/?p=68990
+    status: verified
+  - bin: "1526463"
+    year: 1964
+    name: Blockley Hall (University of Pennsylvania; built as the Philadelphia General Hospital nurses' dormitory)
+    source: "Penn Facilities and Real Estate Services, building page: 'Year Built: 1964'. No assessor's year."
+    url: https://www.facilities.upenn.edu/maps/locations/blockley-hall
+    status: verified
+  - bin: "1531836"
+    year: 1970
+    name: McNeil Building (University of Pennsylvania)
+    source: "Penn Facilities and Real Estate Services, building page: 'Year Built: 1970'. No assessor's year."
+    url: https://www.facilities.upenn.edu/maps/locations/mcneil-building
+    status: verified
+  - bin: "1426447"
+    year: 1966
+    name: Stiteler Hall (University of Pennsylvania)
+    source: "Penn Facilities and Real Estate Services, building page: 'Year Built: 1966/1980', 1980 being an interior
+      redesign. No assessor's year."
+    url: https://www.facilities.upenn.edu/maps/locations/stiteler-hall
+    status: verified
+  - bin: "1385696"
+    year: 1873
+    name: Claudia Cohen Hall (University of Pennsylvania; built as Medical Hall)
+    source: "Penn Libraries digital collections, caption: 'Claudia Cohen Hall (built 1873, Thomas Webb Richards, architect;
+      was Medical Hall, then Logan Hall)'. No assessor's year."
+    url: https://digitalcollections.library.upenn.edu/items/5e88a28a-edfc-4a28-8297-7d94af6c77db
+    status: verified
+  - bin: "1496894"
+    year: 1928
+    name: The ARCH (University of Pennsylvania; built for the Christian Association)
+    source: "Penn Facilities and Real Estate Services, building page: 'Year Built: 1928'. A Penn Libraries caption gives
+      1927. No assessor's year."
+    url: https://www.facilities.upenn.edu/maps/locations/arch
+    status: verified
+  - bin: "1496396"
+    year: 1915
+    name: Kings Court English College House (University of Pennsylvania)
+    source: "Penn Facilities and Real Estate Services, building page: 'Year Built: 1915'. The house is two linked buildings;
+      the page gives one year. No assessor's year."
+    url: https://www.facilities.upenn.edu/maps/locations/kings-court-english-college-house
+    status: verified
+  - bin: "1426446"
+    year: 1962
+    name: Graduate School of Education Building (University of Pennsylvania)
+    source: "Penn Facilities and Real Estate Services, building page: 'Year Built: 1962/2001/2023' (2001 a renovation, 2023
+      an addition at the southwest corner). No assessor's year."
+    url: https://www.facilities.upenn.edu/maps/locations/graduate-school-education-building
+    status: verified
+  - bin: "1545208"
+    year: 1931
+    rise_from: 1929
+    name: Jefferson College Building and Curtis Clinic (Sidney Kimmel Medical College)
+    source: "Thomas Jefferson University Archives, 'A Modest Proposal': 'the College and Curtis Clinic buildings (1929-31)'.
+      The footprint may be either building or both. No assessor's year."
+    url: https://library.jefferson.edu/archives/collections/highlights/Modest_Proposal
+    status: verified
+  - bin: "1391010"
+    year: 1971
+    name: W. E. B. Du Bois College House (University of Pennsylvania)
+    source: "Penn Facilities and Real Estate Services, building page: 'Year Built: 1971'. No assessor's year."
+    url: https://www.facilities.upenn.edu/maps/locations/du-bois-college-house-web
+    status: verified
+  - bin: "1433449"
+    year: 1964
+    name: Mayer Hall, Stouffer College House (University of Pennsylvania)
+    source: "Penn Facilities and Real Estate Services, building page: 'Year Built: 1964'. No assessor's year."
+    url: https://www.facilities.upenn.edu/maps/locations/mayer-residence-hall-stouffer-college-house
+    status: verified
+  - bin: "1475403"
+    year: 1971
+    name: Van Pelt Manor, Gregory College House (University of Pennsylvania)
+    source: "Penn Facilities and Real Estate Services, building page: 'Year Built: 1971'. No assessor's year."
+    url: https://www.facilities.upenn.edu/maps/locations/van-pelt-manor-gregory-college-house
+    status: verified
+  - bin: "1435854"
+    year: 1926
+    name: Parent Infant Center (University of Pennsylvania; built for the Philadelphia Divinity School)
+    source: "Penn Facilities and Real Estate Services, building page: 'Year Built: 1926'. A Penn Libraries caption agrees
+      ('Divinity School, St. Andrew's Collegiate Chapel and St. Paul's House (built 1926, ...)'). No assessor's year."
+    url: https://www.facilities.upenn.edu/maps/locations/parent-infant-center
+    status: verified
+  - bin: "1521217"
+    year: 1928
+    rise_from: 1923
+    name: Tindley Temple United Methodist Church
+    source: "Wikipedia only: 'It was built between 1923 and 1928.' A school and office wing of 1962 to 1963 may be part of
+      the footprint. Needs the NRHP nomination (listed 2011) before use."
+    url: https://en.wikipedia.org/wiki/Tindley_Temple_United_Methodist_Church
+    status: needs_check
+  - bin: "1000797"
+    year: 1936
+    name: Sullivan Hall (Temple University; built as the university library)
+    source: "Wikipedia only ('Campus of Temple University'): 'Sullivan Hall (1936)'. The 1928 photo shows a building on this
+      outline, so the date or the footprint needs checking before use."
+    url: https://en.wikipedia.org/wiki/Campus_of_Temple_University
+    status: needs_check
+  - bin: "1530834"
+    year: 1917
+    rise_from: 1916
+    name: Saint Nicholas of Tolentine Church
+    source: "Parish history: 'In 1916, the original chapel was demolished and work began on a new building', and the new
+      church opened in one year. (The 1912 dedication the parish also records was of the earlier church.) No assessor's year."
+    url: https://stnicksphila.com/history
+    status: verified
+  - bin: "1471776"
+    year: 1960
+    name: Samuel Powel Public School
+    source: "Preservation Alliance for Greater Philadelphia, 'Preserving Our Historic Public Schools' (Aug 2025), Appendix B:
+      'Samuel Powel Public School / Samuel Powel Public School / 301 N. 36th St. / 1960' (its Philadelphia Register table
+      gives 1961). No assessor's year."
+    url: https://preservationalliance.com/wp-content/uploads/2025/08/School-District-Report-8-18-25.pdf
+    status: verified
+  - bin: "1014267"
+    year: 1956
+    name: Laura W. Waring School
+    source: "Preservation Alliance for Greater Philadelphia, 'Preserving Our Historic Public Schools' (Aug 2025), Philadelphia
+      Register table: 'Waring / Waring / 1801 Green St / 1956'. The 1928 photo shows an earlier building on nearly the same
+      outline. No assessor's year."
+    url: https://preservationalliance.com/wp-content/uploads/2025/08/School-District-Report-8-18-25.pdf
+    status: verified
+  - bin: "1067355"
+    year: 1928
+    rise_from: 1927
+    name: Congregation Rodeph Shalom (Philadelphia Museum of Jewish Art)
+    source: "Congregation Rodeph Shalom, history: 'The \"new\" synagogue was erected in 1927 - 28'. No assessor's year."
+    url: https://rodephshalom.org/history
+    status: verified
+  - bin: "1034833"
+    year: 1926
+    name: Parkway Center City High School (built as the Helen Fleischer Vocational School)
+    source: "Preservation Alliance for Greater Philadelphia, 'Preserving Our Historic Public Schools' (Aug 2025), Appendix B:
+      'Helen Fleischer Vocational School / Parkway Center City High School / 540 N. 13th Street / 1926'. No assessor's year."
+    url: https://preservationalliance.com/wp-content/uploads/2025/08/School-District-Report-8-18-25.pdf
+    status: verified
+  - bin: "1405685"
+    year: 1857
+    rise_from: 1855
+    name: Academy of Music
+    source: "National Historic Landmark nomination: 'The cornerstone for the new Academy building was laid July 25, 1855,
+      and the opening performance was given January 26, 1857.' No assessor's year."
+    url: https://npgallery.nps.gov/NRHP/GetAsset/NHLS/66000674_text
+    status: verified
+  - bin: "1501271"
+    year: 1909
+    name: College of Physicians of Philadelphia (Mutter Museum)
+    source: "Mutter Museum, overview: 'When The College of Physicians built its current home at 19 South 22nd Street in
+      1909'. No assessor's year."
+    url: https://muttermuseum.org/about/overview/
+    status: verified
+  - bin: "1509835"
+    year: 1872
+    rise_from: 1869
+    name: First Presbyterian Church in Philadelphia (built for Second Presbyterian)
+    source: "philart.net, First Presbyterian Church: '1869 - 1872', architect Henry Augustus Sims, southeast corner of 21st
+      and Walnut. No assessor's year."
+    url: https://philart.net/art/First_Presbyterian/137.html
+    status: verified
+  - bin: "1492272"
+    year: 1913
+    rise_from: 1910
+    name: Saint Patrick's Church
+    source: "Completion only from an organ database heading, 'St. Patrick's Roman Catholic Church (1910-13)'; the cornerstone
+      (2 Oct 1910) from the Catholic Historical Research Center (https://omeka.chrc-phila.org/items/show/6692). Needs a
+      dedication date before use."
+    url: https://pipeorgandatabase.org/locations/7860
+    status: needs_check
+  - bin: "1423545"
+    year: 1911
+    rise_from: 1909
+    name: George A. McCall School
+    source: "Preservation Alliance for Greater Philadelphia, 'Preserving Our Historic Public Schools' (Aug 2025), Philadelphia
+      Register table: 'McCall / McCall / 325 S 7th St / 1909' (the contract year); opening from Wikipedia, 'The official
+      opening of McCall occurred in February 1911; the construction of the building had been awarded on October 26, 1909.'
+      No assessor's year."
+    url: https://preservationalliance.com/wp-content/uploads/2025/08/School-District-Report-8-18-25.pdf
+    status: verified
+  - bin: "1517084"
+    year: 1824
+    rise_from: 1819
+    name: Second Bank of the United States
+    source: "NPS, Independence National Historical Park, 'Second Bank of the United States': 'Designed by architect William
+      Strickland and built between 1819 and 1824.' No assessor's year."
+    url: https://www.nps.gov/inde/learn/historyculture/places-secondbank.htm
+    status: verified
+  - bin: "1037604"
+    year: 1897
+    rise_from: 1895
+    name: Saint Peter the Apostle Church
+    source: "Philadelphia Register of Historic Places nomination, 1001-19 N. 5th St., dates of construction: '1895-97;
+      dedicated, 1901'. No assessor's year."
+    url: https://www.phila.gov/media/20191015105506/1001-19-N-5th-St-nomination.pdf
+    status: verified
+  - bin: "1022571"
+    year: 1966
+    rise_from: 1963
+    name: Ukrainian Catholic Cathedral of the Immaculate Conception
+    source: "Ukrainian Catholic Archeparchy of Philadelphia: 'On Sunday, October 16 1966, the new Ukrainian Catholic cathedral
+      of the Immaculate Conception was opened'; its timeline gives 1963-1966. No assessor's year."
+    url: https://ukrcatholic.org/news/ukrainian-catholic-cathedral-of-the-immaculate-conception-celebrates-important-jubilees
+    status: verified
+  - bin: "1022572"
+    year: 1925
+    name: Philadelphia Police Forensic Science Center (built as the Mary Channing Wister Public School)
+    source: "Preservation Alliance for Greater Philadelphia, 'Preserving Our Historic Public Schools' (Aug 2025), Appendix B:
+      'Mary Channing Wister Public School / Philadelphia Police Forensics Science Center / 843 N. 8th Street / 1925'. No
+      assessor's year."
+    url: https://preservationalliance.com/wp-content/uploads/2025/08/School-District-Report-8-18-25.pdf
+    status: verified
+  - bin: "1010629"
+    year: 1928
+    name: William H. Harrison Public School
+    source: "Preservation Alliance for Greater Philadelphia, 'Preserving Our Historic Public Schools' (Aug 2025), Appendix B:
+      'William H. Harrison Public School / William H. Harrison Public School / 1012 W. Thompson St. / 1928'. No assessor's
+      year."
+    url: https://preservationalliance.com/wp-content/uploads/2025/08/School-District-Report-8-18-25.pdf
+    status: verified
+  - bin: "1044411"
+    year: 1869
+    name: Saint Anne's Church
+    source: "Archdiocese of Philadelphia: 'The current church building opened in 1869.' No assessor's year."
+    url: https://archphila.org/archbishop-charles-j-chaput-o-f-m-cap-designates-the-upper-church-of-saint-anne-parish-as-an-archdiocesan-shrine/
+    status: verified
+  - bin: "1064251"
+    year: 1971
+    name: Lewis Elkin Elementary School
+    source: "Preservation Alliance for Greater Philadelphia, 'Preserving Our Historic Public Schools' (Aug 2025), Appendix C:
+      'Lewis Elkin Public School / Lewis Elkin Elementary School / 3199 D St. / 1971'. No assessor's year."
+    url: https://preservationalliance.com/wp-content/uploads/2025/08/School-District-Report-8-18-25.pdf
+    status: verified
+  - bin: "1035315"
+    year: 1968
+    name: Fairhill School
+    source: "Preservation Alliance for Greater Philadelphia, 'Preserving Our Historic Public Schools' (Aug 2025), Appendix C:
+      'Fairhill Elementary School / Fairhill School / 601 W. Somerset St. / 1968'. No assessor's year."
+    url: https://preservationalliance.com/wp-content/uploads/2025/08/School-District-Report-8-18-25.pdf
+    status: verified
+  - bin: "1081122"
+    year: 1957
+    name: M. Hall Stanton Public School
+    source: "Preservation Alliance for Greater Philadelphia, 'Preserving Our Historic Public Schools' (Aug 2025), Appendix C:
+      'M. Hall Stanton Public School / M. Hall Stanton Public School / 2539 N. 16th St. / 1957'. The City's footprint names
+      it 'Edwin M. Stanton Middle School', but it stands at 16th and Cumberland, M. Hall Stanton's address. No assessor's
+      year."
+    url: https://preservationalliance.com/wp-content/uploads/2025/08/School-District-Report-8-18-25.pdf
+    status: verified
+  - bin: "1069117"
+    year: 1954
+    name: Anna B. Pratt Public School
+    source: "Preservation Alliance for Greater Philadelphia, 'Preserving Our Historic Public Schools' (Aug 2025), Appendix C:
+      'Anna B. Pratt Public School / Anna B. Pratt Public School / 2200 N. 22nd St. / 1954'. No assessor's year."
+    url: https://preservationalliance.com/wp-content/uploads/2025/08/School-District-Report-8-18-25.pdf
+    status: verified
+  - bin: "1476017"
+    year: 1927
+    name: Belmont Public School (Belmont Charter School)
+    source: "Preservation Alliance for Greater Philadelphia, 'Preserving Our Historic Public Schools' (Aug 2025), Appendix B:
+      'Belmont Public School / Belmont Charter School / 4030-4060 Brown St. / 1927'. The footprint also covers a larger
+      south part that the 1959 photo shows as rowhouses and the 1975 photo as a new building, so the 1927 date does not
+      hold for the whole outline; the photo call (1959-1975) is used instead."
+    url: https://preservationalliance.com/wp-content/uploads/2025/08/School-District-Report-8-18-25.pdf
+    status: needs_check
+  - bin: "1495120"
+    year: 1955
+    rise_from: 1952
+    name: 40th Street subway-surface portal
+    source: "University of Pennsylvania, West Philadelphia Collaborative History, 'Putting the Market Street Elevated
+      Underground': 'A subway-tube extension, constructed between 1952 and 1955,'. Opening (15 Oct 1955) from Wikipedia,
+      '40th Street Portal'. No assessor's year."
+    url: https://collaborativehistory.gse.upenn.edu/stories/putting-market-street-elevated-underground-0
+    status: verified
+  - bin: "1089289"
+    year: 1894
+    name: Saint John the Baptist Church, Manayunk
+    source: "Parish history: 'dedicated on April 1, 1894'. The bell tower was finished in 1906. No assessor's year."
+    url: https://stjohnmanayunk.org/our-history-our-future
+    status: verified
+  - bin: "1093852"
+    year: 1952
+    name: Anna Blakiston Day Public School
+    source: "Preservation Alliance for Greater Philadelphia, 'Preserving Our Historic Public Schools' (Aug 2025), Appendix C:
+      'Anna Blakiston Day Public School / Anna Blakiston Day Public School / 6324 Crittenden St. / 1952'. No assessor's year."
+    url: https://preservationalliance.com/wp-content/uploads/2025/08/School-District-Report-8-18-25.pdf
+    status: verified
+  - bin: "1126556"
+    year: 1923
+    name: Germantown Town Hall (Germantown Municipal Building)
+    source: "WHYY: 'In 1923, architect John Penn Brock Sinkler built the site's current structure, Germantown Town Hall.'
+      No assessor's year."
+    url: https://whyy.org/articles/4222/
+    status: verified
+  - bin: "1090350"
+    year: 1965
+    name: Francis D. Pastorius Elementary School
+    source: "Preservation Alliance for Greater Philadelphia, 'Preserving Our Historic Public Schools' (Aug 2025), Appendix C:
+      'Francis D. Pastorius Elementary School / Francis D. Pastorius Charter School / 5650 Sprague St. / 1965'. The 1928
+      photo shows an earlier building on nearly the same outline. No assessor's year."
+    url: https://preservationalliance.com/wp-content/uploads/2025/08/School-District-Report-8-18-25.pdf
+    status: verified
+  - bin: "1225836"
+    year: 1966
+    name: Allen M. Stearne Public School
+    source: "Preservation Alliance for Greater Philadelphia, 'Preserving Our Historic Public Schools' (Aug 2025), Appendix C:
+      'Allen M. Stearne Public School / Allen M. Stearne Public School / 1655 Unity St. / 1966'. No assessor's year."
+    url: https://preservationalliance.com/wp-content/uploads/2025/08/School-District-Report-8-18-25.pdf
+    status: verified
+  - bin: "1020493"
+    year: 1909
+    rise_from: 1908
+    name: Saint Adalbert Church
+    source: "Parish history: 'In 1908, the cornerstone for today's church building was laid, and opened in August 1909.' No
+      assessor's year."
+    url: https://stadalbert.org/organizations/parish-history
+    status: verified
+  - bin: "1091868"
+    year: 1859
+    rise_from: 1849
+    name: Saint Vincent de Paul Church, Germantown
+    source: "Parish history: 'The completed St. Vincent de Paul Parish assumed its grand place over the skyline of Germantown
+      in 1859'; the cornerstone was laid on 2 September 1849 and the nave completed in 1851. No assessor's year."
+    url: https://saint-vincent-church.org/parish-history/
+    status: verified
+  - bin: "1070406"
+    year: 1959
+    name: Park Towne Place (South Tower)
+    source: "Heritage Consulting Group: 'was built in 1959 as mid-century modern market rate apartment complex'. The date is
+      the complex's, and the 1959 photo shows no tower on this outline; needs the tower's own date."
+    url: https://heritage-consulting.com/project/park-towne/
+    status: needs_check
+  # Fairmount Water Works (HAER PA-51). None of its buildings has an assessor's year, so they took their block's
+  # first year (1895) and the 1815 caption showed an empty riverbank. The footprints are matched to HAER's buildings by
+  # place, on the City's 2025 orthophoto: the Engine House at the south end, then the Mill House's row along the river
+  # with an end pavilion at the north (the City's footprint names it the Watering Committee Building), the two Entrance
+  # Houses with the 1871 Pavilion between them, and the gazebo at the end of the mound dam.
+  - bin: "1080696"
+    year: 1815
+    rise_from: 1813
+    name: Fairmount Water Works, Engine House
+    source: "HAER PA-51 data pages (OCR of the scan): 'The Engine House, begun in 1813, erected in 1814, and finally finished
+      in 1815'. The City's footprint names it the Caretaker's House; it is the large block at the south end, where HAER and
+      the 1990 forebay study put the Engine House ('the Engine House Forecourt to the south')."
+    url: https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa0800/pa0837/data/pa0837data.pdf
+    status: verified
+  - bin: "1080699"
+    year: 1822
+    rise_from: 1821
+    name: Fairmount Water Works, Mill House north pavilion (Watering Committee Building)
+    source: "HAER PA-51: 'Construction of the new Mill House started in the spring of 1821'; 'Wheel number 1 on July 1, 1822';
+      the Mill House has 'two pavilions, with Doric porticoes, which terminate the west front. One of these is used for the
+      office of the Committee'."
+    url: https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa0800/pa0837/data/pa0837data.pdf
+    status: verified
+  - bin: "1080698"
+    year: 1868
+    name: Fairmount Water Works, South Entrance House
+    source: "HAER PA-51: 'the work was done in three major phases corresponding with location: South Entrance House (1868),
+      Pavilion (1871), and North Entrance House (1871)'. The City's footprint names it after its portal statue, The
+      Schuylkill Freed."
+    url: https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa0800/pa0837/data/pa0837data.pdf
+    status: verified
+  - bin: "1080697"
+    year: 1871
+    name: Fairmount Water Works, central Pavilion
+    source: "HAER PA-51: 'South Entrance House (1868), Pavilion (1871), and North Entrance House (1871)'."
+    url: https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa0800/pa0837/data/pa0837data.pdf
+    status: verified
+  - bin: "1080700"
+    year: 1871
+    name: Fairmount Water Works, North Entrance House
+    source: "HAER PA-51: 'North Entrance House (1871)'. The City's footprint names it after its portal statue, The Schuylkill
+      Chained."
+    url: https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa0800/pa0837/data/pa0837data.pdf
+    status: verified
+  - bin: "1081161"
+    year: 1835
+    name: Fairmount Water Works, gazebo on the mound dam
+    source: "HAER PA-51: 'A gazebo (1835) was built at the end of the Mound Dam'. HAER adds that it 'was rebuilt after it was
+      damaged by a storm'."
+    url: https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa0800/pa0837/data/pa0837data.pdf
+    status: verified
+
+  # New outlines of the footprints refresh (2026-12-09) with no assessor year (reports/footprints_refresh_dates.md).
+  # Matched by the City's building name and the institution's map marker; the 1928, 1959, and 1975 photos agree.
+  - bin: "1503780"
+    year: 1986
+    name: Steinberg Conference Center (University of Pennsylvania)
+    source: "Penn Facilities and Real Estate Services, building page: 'Year Built: 1986', architect the Hillier Group. The
+      page's map marker is 19 m from the outline. Rowhouses stand on the site in 1959 and a parking lot in 1975. No
+      assessor's year (block year 1850)."
+    url: https://www.facilities.upenn.edu/maps/locations/steinberg-conference-center
+    status: verified
+  - bin: "1496919"
+    year: 1971
+    name: Annenberg Center for the Performing Arts (University of Pennsylvania)
+    source: "Penn Facilities and Real Estate Services, building page: '3680 Walnut Street', 'Year Built: 1971', architect
+      Vincent G. Kling. Penn Today, 'Annenberg Center: 50 years of experimentation': 'The Center opened its three theaters
+      on April 8, 1971'. The marker is 17 m from the outline; other buildings stand there in 1959, this one in 1975. No
+      assessor's year (block year 1850)."
+    url: https://facilities.upenn.edu/maps/locations/annenberg-center-performing-arts
+    status: verified
+  - bin: "1488376"
+    year: 1963
+    name: Franklin Building Annex (University of Pennsylvania)
+    source: "Penn Facilities and Real Estate Services, building page of the Annex: 'Year Built: 1945/1963', 3 floors. The
+      later year is used, since the City's photographs show the site open in 1959 and built in 1975. The City's name for
+      the outline is the Franklin Building's (1967), which stands beside it and is traced in added_buildings.geojson. No
+      assessor's year (block year 1830)."
+    url: https://facilities.upenn.edu/maps/locations/franklin-building-annex
+    status: verified
+  - bin: "1552212"
+    year: 1997
+    name: Vagelos Laboratories, Institute for Advanced Science and Technology (University of Pennsylvania)
+    source: "Penn Facilities and Real Estate Services, building page: 'Year Built: 1997'. The City names this outline
+      'Chemistry 1973 Wing', but the Vagelos marker lies inside it (13 m from its centroid) and the 1973 Wing's marker lies
+      in the older outline 1467894, which carries the assessor's 1973. The outline first appears in the City's 2004
+      footprints, not in 1996 (rule 6b), which agrees."
+    url: https://facilities.upenn.edu/maps/locations/vagelos-laboratories-iast-roy-and-diana
+    status: verified
+  - bin: "1108029"
+    year: 1973
+    name: Andorra Shopping Center building with the Free Library's Andorra branch, 701 Cathedral Road
+    source: "WHYY, 'Underground creek possible cause of flooding at Andorra Library', quoting Joe Benford of the Free
+      Library: 'since the building was built in 1973'; the article puts the branch in the Andorra Shopping Center. The
+      City names the outline 'Library Branch - Andorra'; at 4,279 m2 it may take in more of the shopping center than the
+      branch. No assessor's year (block year 1950)."
+    url: https://whyy.org/articles/underground-creek-possible-cause-of-flooding-at-andorra-library/
+    status: verified
+  - bin: "1500381"
+    year: 1918
+    name: Building 76, Naval Aircraft Factory (Philadelphia Navy Yard)
+    source: "William F. Trimble, Wings for the Navy: A History of the Naval Aircraft Factory, 1917-1956 (Naval Institute
+      Press, 1990), pp. 20-31, as cited by Wikipedia, 'Naval Aircraft Factory': 'Building 75, a three-story office
+      building, and Building 76, a six-story storehouse were added so that the NAF occupied 41 acres by September 1918.'
+      The City names the outline 'Building 76'; it is 75 ft tall. No assessor's year (block year 1970)."
+    url: https://en.wikipedia.org/wiki/Naval_Aircraft_Factory
+    status: verified
+  - bin: "1184884"
+    year: 1930
+    name: Olney Christian School (built as Brith Israel Synagogue, 425 E Roosevelt Boulevard)
+    source: "Preservation Alliance for Greater Philadelphia, Historic Religious Properties list, p. 3, column 'Year
+      Original Building Completed': 'Brith Israel Synagogue ... 425 E. Roosevelt Boulevard ... 1930 ... David Supowitz'.
+      The City names the outline at that address 'Olney Christian School Elementary School'. No assessor's year (block
+      year 1930)."
+    url: https://preservationalliance.com/wp-content/uploads/2023/01/Historic-Religious-Properties.pdf
+    status: verified
+  - bin: "1134877"
+    year: 1930
+    rise_from: 1928
+    name: De La Salle Community, Brothers' Residence (La Salle University)
+    source: "La Salle University Digital Commons, campus buildings record (read in the Wayback Machine copy of 20 Jun
+      2023): 'Alternate name: De La Salle Community Date constructed: Winter 1928 Date open to the public: February 22,
+      1930 Date dedicated: May 24, 1931'. The record gives about 26,990 sq ft on four floors, less than the outline's
+      1,435 m2 a floor, so the outline may take in an attached wing. No assessor's year (block year 1910)."
+    url: http://web.archive.org/web/20230620204947/https://digitalcommons.lasalle.edu/campusbuildings/3/
+    status: verified
+  - bin: "1188600"
+    year: 1904
+    name: St. Martin de Porres Church (built as St. Columba Church, 24th Street and Lehigh Avenue)
+    source: "Chris Gibbons, 'Honoring the doughboys of Philly's St. Columba parish', Philadelphia Inquirer, 6 Apr 2017:
+      'the beautiful Gothic church at 24th and Lehigh was constructed in 1904.' CatholicPhilly.com (Oct 2018) confirms St.
+      Martin de Porres uses 'the former St. Columba Church at 24th Street and Lehigh Avenue'. No assessor's year (block
+      year 1910)."
+    url: https://www.inquirer.com/philly/opinion/commentary/20170406_Honoring_the_doughboys_of_Philly_s_St__Columba_parish.html
+    status: verified
+  # the CTBUH list gives these two their conversion's year, and the third its neighbour's
+  - bin: "1424036"
+    year: 1929
+    name: The Drake
+    source: "Wikipedia, 'Drake Hotel (Philadelphia)': built in 1928-29, 'ready for occupancy on September 11, 1929';
+      renovated and converted to condominiums in 1998, the year the CTBUH list gives."
+    url: https://en.wikipedia.org/wiki/Drake_Hotel_(Philadelphia)
+    status: verified
+  - bin: "1485128"
+    year: 1980
+    name: Franklin Tower Residences (built as One Franklin Plaza)
+    source: "PMC Property Group, 'PMC Property Group Purchases One Franklin Plaza' (27 Aug 2015): 'originally built in
+      1980'; Friends of Matthias Baldwin Park, 'Franklin Town 2.0', timeline: '1980 -- One Franklin Plaza completed'
+      (https://www.baldwinparkphilly.org/franklin-town-2-0). The CTBUH list gives 2019, the conversion to apartments."
+    url: https://www.pmcpropertygroup.com/corporate/news/pmc-property-group-purchases-one-franklin-plaza
+    status: verified
+  - bin: "3000439"
+    year: 2017
+    rise_from: 2015
+    name: 500 Walnut
+    source: "CTBUH Skyscraper Center, Philadelphia list (data/raw/ctbuh_philadelphia.json): '500 Walnut', 500 Walnut
+      Street, started 2015, completed 2017, 116 m. The assessor's record gives 2017. The list's point for a Penn Mutual
+      tower (1930) lies within the match distance of this footprint and took it."
+    url: https://www.skyscrapercenter.com/building/500-walnut/16826
+    status: verified
+  - bin: "1408791"
+    year: 1996
+    name: Xfinity Mobile Arena (the Wells Fargo Center until 2025)
+    source: "Wikipedia, 'Xfinity Mobile Arena' (read 25 December 2026): opened 12 August 1996; the names it has had, and
+      'The name change was made official on August 14, 2025.' The assessor's record gives 2006, and the City's footprint
+      layer still names it Wells Fargo Center."
+    url: https://en.wikipedia.org/wiki/Xfinity_Mobile_Arena
+    status: verified
+  # present names of buildings the CTBUH list has under an earlier one; the years are that list's
+  - bin: "1375735"
+    year: 2000
+    name: Hilton Philadelphia at Penn's Landing
+    source: "Visit Philadelphia, 'Hilton Philadelphia at Penn's Landing' (read 25 December 2026), 201 S. Christopher Columbus
+      Boulevard. CTBUH's list: 'Hyatt Regency Philadelphia at Penn's Landing', 201 South Columbus Boulevard, completed 2000."
+    url: https://www.visitphilly.com/places-to-stay/hotels/hilton-philadelphia-at-penns-landing/
+    status: verified
+  - bin: "1546361"
+    year: 1925
+    name: The Warwick
+    source: "Wikipedia, 'The Warwick' (read 25 December 2026): built in 1925; now condominiums and an independent hotel,
+      which carried the Radisson name in the past. CTBUH's list: 'Radisson Plaza Warwick Hotel', completed 1925."
+    url: https://en.wikipedia.org/wiki/The_Warwick
+    status: verified
+  - bin: "1544363"
+    year: 2025
+    name: Morgan Center for Research and Innovation (Children's Hospital of Philadelphia)
+    source: "Children's Hospital of Philadelphia, on the ribbon cutting (read 25 December 2026): 17 stories, beside the
+      Roberts Center for Pediatric Research. CTBUH's list: 'CHOP Schuylkill Avenue Research Building (SARB)', 690
+      Schuylkill Avenue, 17 floors, completed 2025."
+    url: https://www.chop.edu/news/childrens-hospital-philadelphia-celebrates-ribbon-cutting-morgan-center-research-innovation
+    status: verified
+  - bin: "1543324"
+    year: 2009
+    name: Colket Translational Research Building (Children's Hospital of Philadelphia)
+    source: "Enclos, the curtain wall's contractor, 'Children's Hospital of Philadelphia: Colket Translational Research
+      Building' (read 27 December 2026): year 2009, the contractor's own; a photograph of 2009 on Wikimedia Commons
+      shows the building nearly complete. No assessor's year."
+    url: https://enclos.com/project/childrens-hospital-of-philadelphia-colket-translational-research-building
+    status: verified
+  - bin: "2001531"
+    year: 2022
+    name: Hub for Clinical Collaboration (Children's Hospital of Philadelphia)
+    source: "Perkins&Will, its architects, 'The Hub for Clinical Collaboration' (read 27 December 2026): 17 stories,
+      completion date 2022. No assessor's year."
+    url: https://perkinswill.com/project/the-hub-for-clinical-collaboration/
+    status: verified
+  - bin: "1549201"
+    year: 2022
+    name: Health Sciences Building (Drexel University)
+    source: "Drexel University, College of Nursing and Health Professions, 'Health Sciences Building' (read 27 December
+      2026): opened in September 2022 at 60 North 36th Street, 12 stories. No assessor's year."
+    url: https://drexel.edu/cnhp/about/about-the-college/health-sciences-building/
+    status: verified

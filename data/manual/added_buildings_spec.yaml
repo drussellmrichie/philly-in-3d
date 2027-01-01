@@ -1,0 +1,1352 @@
+# Buildings standing today that the City's footprint layer leaves out (DESIGN.md 6.1; pipeline/added.py).
+# tools/make_added_buildings.py traces each outline from the City's April 2025 LiDAR roof grid and writes
+# data/manual/added_buildings.geojson; this file holds what was read by hand: where each building is, and its date.
+#
+# The first nine come from the by-eye check of Center City parking lots lost between 2015 and 2025
+# (reports/parking_vanished_cc.md): each is a parking lot in the City's 2015 orthophoto and a building in its 2025
+# orthophoto and LiDAR. The rest come from a scan of the same grid for tall uncovered roofs near Center City and
+# University City; reports/missing_footprints.md lists what is still uncovered.
+#
+# Date rule: OPA's recorded year (the extant tier's rule, DESIGN.md 6.2) or the owner's page,
+# at confidence 2, when it is 2024 or earlier. With no year, or one of 2025 or later, a building starts at 2023.5, the
+# April 2025 LiDAR less the scene's 1.5-year fade-in, at confidence 0: the survey shows the roof whole, and a start of
+# 2025 or 2026 would draw it part way up in 2026. The recorded year is then kept in date_basis. A permit's issue is when
+# work began, so it is the record, not the date; its completion year is used where nothing else gives a year. The
+# records of the first nine were read on the City's Carto table on 11 Dec 2026, the rest on 23 Dec 2026.
+# A building that was still under construction in the survey needs a record that it is finished: a completed permit, or
+# units assessed or let.
+#
+# kind: the scene's kind (pipeline/kinds.py), from the use the permit describes; the assessor's record is often the lot's
+#   old use (a warehouse, a parking lot). A building of TOWER_MIN_HEIGHT_M or more is drawn as a tower whatever this says.
+# seed: a point on the roof (lon, lat); the tool takes the roof the seed lies on.
+# clip: optional [lon0, lat0, lon1, lat1] box the roof is cut to, where it runs into a structure that is not the building.
+# cut: optional box of the same form taken out of the roof (the strip beside 3201 Cuthbert that stands over 33rd St).
+# split: parcels (cut at parcel lines: a row of houses), height (the landmark splitter on the
+#   roof grid, DESIGN.md 6.5), fine (the same with smaller parts, for a slim tower with a podium or terrace), or none.
+buildings:
+  - id: 3001-chestnut
+    kind: industrial
+    name: 3001 Chestnut St
+    seed: [-75.18455, 39.95381]
+    split: height
+    opa: "883000126"
+    start_year: 2023.5
+    confidence: 0
+    status: verified
+    date_basis: >-
+      No building date on disk: starts at 2023.5, the April 2025 LiDAR less the 1.5-year fade. OPA still records the parcel as vacant land, with no year. Building permit CP-2022-004944 (new construction, six
+      storeys, a pharmaceutical manufacturing facility with laboratories and offices) issued 24 Feb 2023, completed
+      23 Oct 2026. The 2023 photo shows the excavation, the 2024 photo the roof whole, the 2025 photo it finished.
+    sources:
+      - title: "L&I building permit CP-2022-004944, 3001 Chestnut St (City of Philadelphia permits table)"
+        url: "https://phl.carto.com/api/v2/sql?q=SELECT+permitnumber,permitissuedate,permitcompleteddate,typeofwork,approvedscopeofwork,address+FROM+permits+WHERE+permitnumber='CP-2022-004944'"
+      - title: "OPA property record 883000126 (opa_properties_public)"
+        url: "https://phl.carto.com/api/v2/sql?q=SELECT+parcel_number,location,year_built,number_stories,category_code_description+FROM+opa_properties_public+WHERE+parcel_number='883000126'"
+      - title: "City of Philadelphia orthophotography 2024 (PASDA PhiladelphiaImagery2024)"
+        url: "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2024/MapServer"
+  - id: 230-n-23rd
+    kind: apartment
+    name: 230 N 23rd St
+    seed: [-75.17705, 39.95894]
+    split: height
+    opa: "881554500"
+    start_year: 2022
+    confidence: 2
+    status: verified
+    date_basis: >-
+      OPA records year built 2022. Building permit CP-2020-005469 (seven storeys, 180 dwelling units) issued
+      14 Dec 2020, completed 3 Nov 2023. The 2022 photo shows the frame going up, the 2023 photo the roof whole.
+    sources:
+      - title: "OPA property record 881554500 (opa_properties_public)"
+        url: "https://phl.carto.com/api/v2/sql?q=SELECT+parcel_number,location,year_built,number_stories,category_code_description+FROM+opa_properties_public+WHERE+parcel_number='881554500'"
+      - title: "L&I building permit CP-2020-005469, 230 N 23rd St (City of Philadelphia permits table)"
+        url: "https://phl.carto.com/api/v2/sql?q=SELECT+permitnumber,permitissuedate,permitcompleteddate,typeofwork,approvedscopeofwork,address+FROM+permits+WHERE+permitnumber='CP-2020-005469'"
+  - id: 48-n-3rd-row
+    kind: row
+    name: row of houses at 44-48 N 3rd St (rear of the lot)
+    seed: [-75.14582, 39.95152]
+    split: parcels
+    opa: "052141010"
+    start_year: 2018
+    confidence: 2
+    status: verified
+    date_basis: >-
+      OPA records year built 2018 for each house (parcels 052141010 to 052141050, three storeys). Building permits
+      for the attached houses at 44-46 N 3rd St issued 10 Jan 2017 (736983 to 736990 among them) and closed from
+      Oct 2019 to Sep 2021. The 2017 photo shows foundations, 2018 the frames, 2019 the roofs whole.
+    sources:
+      - title: "OPA property record 052141010 (opa_properties_public)"
+        url: "https://phl.carto.com/api/v2/sql?q=SELECT+parcel_number,location,year_built,number_stories,category_code_description+FROM+opa_properties_public+WHERE+parcel_number='052141010'"
+      - title: "OPA property record 052141050 (opa_properties_public)"
+        url: "https://phl.carto.com/api/v2/sql?q=SELECT+parcel_number,location,year_built,number_stories,category_code_description+FROM+opa_properties_public+WHERE+parcel_number='052141050'"
+      - title: "L&I building permit 736983, 44-46 N 3rd St (City of Philadelphia permits table)"
+        url: "https://phl.carto.com/api/v2/sql?q=SELECT+permitnumber,permitissuedate,permitcompleteddate,typeofwork,approvedscopeofwork,address+FROM+permits+WHERE+permitnumber='736983'"
+  - id: 417-25-callowhill
+    kind: apartment
+    name: 417-25 Callowhill St
+    seed: [-75.14663, 39.95809]
+    split: height
+    opa: "881000728"
+    start_year: 2023.5
+    confidence: 0
+    status: verified
+    date_basis: >-
+      Starts at 2023.5, the April 2025 LiDAR less the 1.5-year fade: the survey shows the roof.
+      OPA records year built 2025. Building permit CP-2021-005417 (seven storeys, 220 dwelling units) issued
+      15 Dec 2021, completed 14 Apr 2025; the warehouse on the lot was demolished under DP-2022-000660 (Oct 2022).
+      The 2023 photo shows the cleared site, the 2024 photo the roof, the 2025 photo it finished.
+    sources:
+      - title: "OPA property record 881000728 (opa_properties_public)"
+        url: "https://phl.carto.com/api/v2/sql?q=SELECT+parcel_number,location,year_built,number_stories,category_code_description+FROM+opa_properties_public+WHERE+parcel_number='881000728'"
+      - title: "L&I building permit CP-2021-005417, 417-25 Callowhill St (City of Philadelphia permits table)"
+        url: "https://phl.carto.com/api/v2/sql?q=SELECT+permitnumber,permitissuedate,permitcompleteddate,typeofwork,approvedscopeofwork,address+FROM+permits+WHERE+permitnumber='CP-2021-005417'"
+  - id: 2000-24-arch
+    kind: unknown
+    name: 2000-24 Arch St
+    seed: [-75.17342, 39.95539]
+    split: height
+    opa: "882339215"
+    start_year: 2023.5
+    confidence: 0
+    status: verified
+    date_basis: >-
+      No building date on disk: starts at 2023.5, the April 2025 LiDAR less the 1.5-year fade. OPA still records the parcel as vacant land, with no year. Building permit CP-2022-007126 (new construction,
+      shell only, a detached structure with a green roof) issued 19 Apr 2023, completed 17 Jun 2026. The 2023 photo
+      shows the excavation, the 2024 photo the frame rising with a crane, the 2025 photo the roof whole.
+    sources:
+      - title: "L&I building permit CP-2022-007126, 2000-24 Arch St (City of Philadelphia permits table)"
+        url: "https://phl.carto.com/api/v2/sql?q=SELECT+permitnumber,permitissuedate,permitcompleteddate,typeofwork,approvedscopeofwork,address+FROM+permits+WHERE+permitnumber='CP-2022-007126'"
+      - title: "OPA property record 882339215 (opa_properties_public)"
+        url: "https://phl.carto.com/api/v2/sql?q=SELECT+parcel_number,location,year_built,number_stories,category_code_description+FROM+opa_properties_public+WHERE+parcel_number='882339215'"
+      - title: "City of Philadelphia orthophotography 2025 (PASDA PhiladelphiaImagery2025)"
+        url: "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer"
+  - id: 401-race
+    kind: apartment
+    name: 401 Race St
+    seed: [-75.14665, 39.95458]
+    split: height
+    opa: "881007362"
+    start_year: 2019
+    confidence: 2
+    status: verified
+    date_basis: >-
+      OPA records year built 2019. Building permits 731580 and 746936 (new construction; 746936 for 216 units)
+      issued 12 Jan 2017, closed 19 Dec 2022 and 9 Jun 2020; the building on the lot's west part was demolished
+      under 616140 (Jan 2016). The 2018 photo shows the frame, the 2019 photo the roof whole.
+    sources:
+      - title: "OPA property record 881007362 (opa_properties_public)"
+        url: "https://phl.carto.com/api/v2/sql?q=SELECT+parcel_number,location,year_built,number_stories,category_code_description+FROM+opa_properties_public+WHERE+parcel_number='881007362'"
+      - title: "L&I building permit 746936, 401 Race St (City of Philadelphia permits table)"
+        url: "https://phl.carto.com/api/v2/sql?q=SELECT+permitnumber,permitissuedate,permitcompleteddate,typeofwork,approvedscopeofwork,address+FROM+permits+WHERE+permitnumber='746936'"
+  - id: 1904-40-sansom
+    kind: commercial
+    name: 1904-40 Sansom St
+    seed: [-75.17326, 39.95106]
+    split: height
+    start_year: 2023.5
+    confidence: 0
+    status: verified
+    date_basis: >-
+      No building date on disk: starts at 2023.5, the April 2025 LiDAR less the 1.5-year fade. Built with the tower at 1909-11 Walnut St: permit 913861 at 1904 Sansom St (part of the new 48-storey
+      residential high rise, with a low rise connected to the tower below grade) issued 7 May 2019, completed
+      19 Dec 2023, after the full demolition of 1904-40 Sansom St under 776487 (May 2017). The lot has no OPA record of
+      its own today. The 2020 photo shows the excavation, the
+      2022 photo the roof whole, the 2024 photo the rooftop pool.
+    sources:
+      - title: "L&I building permit 913861, 1904 Sansom St (City of Philadelphia permits table)"
+        url: "https://phl.carto.com/api/v2/sql?q=SELECT+permitnumber,permitissuedate,permitcompleteddate,typeofwork,approvedscopeofwork,address+FROM+permits+WHERE+permitnumber='913861'"
+      - title: "City of Philadelphia orthophotography 2022 (PASDA PhiladelphiaImagery2022)"
+        url: "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2022/MapServer"
+  - id: 2301-jfk
+    kind: apartment
+    name: 2301 John F Kennedy Blvd
+    seed: [-75.17877, 39.95568]
+    clip: [-75.17985, 39.95520, -75.17700, 39.95640]
+    split: height
+    opa: "881000636"
+    start_year: 2024
+    confidence: 2
+    status: verified
+    date_basis: >-
+      OPA records year built 2024 (23 storeys). Building permit CP-2020-004527 (new construction, 287 units in the
+      permit table) issued 20 Nov 2021, not yet closed. The 2023 photo shows the excavation, the 2024 photo the tower
+      rising, the 2025 photo it finished.
+    sources:
+      - title: "OPA property record 881000636 (opa_properties_public)"
+        url: "https://phl.carto.com/api/v2/sql?q=SELECT+parcel_number,location,year_built,number_stories,category_code_description+FROM+opa_properties_public+WHERE+parcel_number='881000636'"
+      - title: "L&I building permit CP-2020-004527, 2301 John F Kennedy Blvd (City of Philadelphia permits table)"
+        url: "https://phl.carto.com/api/v2/sql?q=SELECT+permitnumber,permitissuedate,permitcompleteddate,typeofwork,approvedscopeofwork,address+FROM+permits+WHERE+permitnumber='CP-2020-004527'"
+  - id: 225-n-13th
+    kind: apartment
+    name: 225 N 13th St
+    seed: [-75.16022, 39.95691]
+    split: height
+    opa: "881000392"
+    start_year: 2023.5
+    confidence: 0
+    status: verified
+    date_basis: >-
+      Starts at 2023.5, the April 2025 LiDAR less the 1.5-year fade: the survey shows the roof.
+      OPA records year built 2025 (seven storeys). Building permit CP-2023-005600 (new construction, 81 units)
+      issued 16 May 2024, not yet closed. The 2024 photo shows the excavation, the 2025 photo the roof whole.
+    sources:
+      - title: "OPA property record 881000392 (opa_properties_public)"
+        url: "https://phl.carto.com/api/v2/sql?q=SELECT+parcel_number,location,year_built,number_stories,category_code_description+FROM+opa_properties_public+WHERE+parcel_number='881000392'"
+      - title: "L&I building permit CP-2023-005600, 225 N 13th St (City of Philadelphia permits table)"
+        url: "https://phl.carto.com/api/v2/sql?q=SELECT+permitnumber,permitissuedate,permitcompleteddate,typeofwork,approvedscopeofwork,address+FROM+permits+WHERE+permitnumber='CP-2023-005600'"
+  - id: 3615-chestnut
+    kind: apartment
+    name: "The Mark, 3615 Chestnut St"
+    seed: [-75.19593, 39.95523]
+    split: fine
+    opa: "881000571"
+    start_year: 2024
+    confidence: 2
+    status: verified
+    date_basis: >-
+      OPA records year built 2024 and 34 storeys at 3615 Chestnut St. Building permit CP-2022-006785 (34 storeys, 363
+      units) issued 11 Oct 2023, completed 15 Oct 2026. The survey caught the tower with its crane still up and its
+      roof on; the permit's completion is the record that it is finished. The height published for it is 414 ft (126
+      m), to the top of what stands on the roof; the part heights here are the survey's.
+    sources:
+      - title: "OPA property record 881000571 (opa_properties_public)"
+        url: "https://phl.carto.com/api/v2/sql?q=SELECT+parcel_number,location,year_built,number_stories,category_code_description+FROM+opa_properties_public+WHERE+parcel_number='881000571'"
+      - title: "L&I building permit CP-2022-006785, 3615 Chestnut St (City of Philadelphia permits table)"
+        url: "https://phl.carto.com/api/v2/sql?q=SELECT+permitnumber,permitissuedate,permitcompleteddate,typeofwork,approvedscopeofwork,address+FROM+permits+WHERE+permitnumber='CP-2022-006785'"
+      - title: "The Mark at 3615 Chestnut Street (Philadelphia YIMBY, January 2025): 34 storeys, 414 ft"
+        url: "https://phillyyimby.com/2025/01/construction-underway-at-the-mark-at-3615-chestnut-street-in-university-city-west-philadelphia.html"
+  - id: 1-dock
+    kind: apartment
+    name: "The Ryland, 1 Dock St"
+    seed: [-75.14344, 39.94544]
+    clip: [-75.1445, 39.9454, -75.1425, 39.946]
+    split: fine
+    opa: "881000678"
+    start_year: 2024
+    confidence: 2
+    status: verified
+    date_basis: >-
+      OPA records year built 2024 and 31 storeys at 1 Dock St. Building permit CP-2020-002762 (31 storeys) issued 3
+      Jun 2021, completed 19 Jul 2024.
+    sources:
+      - title: "OPA property record 881000678 (opa_properties_public)"
+        url: "https://phl.carto.com/api/v2/sql?q=SELECT+parcel_number,location,year_built,number_stories,category_code_description+FROM+opa_properties_public+WHERE+parcel_number='881000678'"
+      - title: "L&I building permit CP-2020-002762, 1 Dock St (City of Philadelphia permits table)"
+        url: "https://phl.carto.com/api/v2/sql?q=SELECT+permitnumber,permitissuedate,permitcompleteddate,typeofwork,approvedscopeofwork,address+FROM+permits+WHERE+permitnumber='CP-2020-002762'"
+  - id: 1608-34-sansom
+    kind: apartment
+    name: "1608-34 Sansom St"
+    seed: [-75.16802, 39.95041]
+    split: fine
+    opa: "881000684"
+    start_year: 2024
+    confidence: 2
+    status: verified
+    date_basis: >-
+      OPA records year built 2024 and 27 storeys at 1608-34 Sansom St. Building permit CP-2020-004463 (27 storeys, 306
+      units) issued 14 Jun 2021, completed 29 Jan 2025.
+    sources:
+      - title: "OPA property record 881000684 (opa_properties_public)"
+        url: "https://phl.carto.com/api/v2/sql?q=SELECT+parcel_number,location,year_built,number_stories,category_code_description+FROM+opa_properties_public+WHERE+parcel_number='881000684'"
+      - title: "L&I building permit CP-2020-004463, 1608-34 Sansom St (City of Philadelphia permits table)"
+        url: "https://phl.carto.com/api/v2/sql?q=SELECT+permitnumber,permitissuedate,permitcompleteddate,typeofwork,approvedscopeofwork,address+FROM+permits+WHERE+permitnumber='CP-2020-004463'"
+  - id: 3600-civic-center
+    kind: institutional
+    name: "3600 Civic Center Blvd (Middleman Center)"
+    seed: [-75.19644, 39.94631]
+    split: fine
+    start_year: 2023.5
+    confidence: 0
+    status: verified
+    date_basis: >-
+      Starts at 2023.5, the April 2025 LiDAR less the 1.5-year fade: the survey shows the roof. Building permit
+      CP-2022-004794 (9 storeys) issued 5 Oct 2022, completed 2 Apr 2025. Penn's page gives 2018 for the first eight
+      storeys; seven more were added on top under this permit, and the tower is drawn whole from the data's date less
+      the fade.
+    sources:
+      - title: "3600 Civic Center Boulevard (University of Pennsylvania, Facilities and Real Estate Services)"
+        url: "https://facilities.upenn.edu/maps/locations/3600-civic-center-boulevard"
+      - title: "L&I building permit CP-2022-004794, 3600 Civic Center Blvd (City of Philadelphia permits table)"
+        url: "https://phl.carto.com/api/v2/sql?q=SELECT+permitnumber,permitissuedate,permitcompleteddate,typeofwork,approvedscopeofwork,address+FROM+permits+WHERE+permitnumber='CP-2022-004794'"
+  - id: 25-n-38th
+    kind: institutional
+    name: "One uCity Square, 25 N 38th St"
+    seed: [-75.19579, 39.95834]
+    split: fine
+    opa: "883000057"
+    start_year: 2024
+    confidence: 2
+    status: verified
+    date_basis: >-
+      OPA records year built 2024 and 13 storeys at 25 N 38Th St. Building permit CP-2020-002132 (14 storeys) issued 1
+      Oct 2020, completed 15 Feb 2023.
+    sources:
+      - title: "OPA property record 883000057 (opa_properties_public)"
+        url: "https://phl.carto.com/api/v2/sql?q=SELECT+parcel_number,location,year_built,number_stories,category_code_description+FROM+opa_properties_public+WHERE+parcel_number='883000057'"
+      - title: "L&I building permit CP-2020-002132, 225 N 38Th St (City of Philadelphia permits table)"
+        url: "https://phl.carto.com/api/v2/sql?q=SELECT+permitnumber,permitissuedate,permitcompleteddate,typeofwork,approvedscopeofwork,address+FROM+permits+WHERE+permitnumber='CP-2020-002132'"
+  - id: 3200-22-arch
+    kind: institutional
+    name: "Drexel Life Sciences Building, 3201 Cuthbert St"
+    seed: [-75.18856, 39.95718]
+    cut: [-75.18925, 39.95685, -75.18903, 39.95728]
+    split: fine
+    opa: "885498280"
+    start_year: 2023.5
+    confidence: 0
+    status: verified
+    date_basis: >-
+      Starts at 2023.5, the April 2025 LiDAR less the 1.5-year fade: the survey shows the roof. OPA records no year at
+      3200-22 Arch St. Building permit CP-2022-003830 (12 storeys) issued 6 Dec 2022, completed 29 Jun 2026. The
+      survey shows the roof whole; the owner's announcement of December 2025 gives the core and shell complete.
+    sources:
+      - title: "OPA property record 885498280 (opa_properties_public)"
+        url: "https://phl.carto.com/api/v2/sql?q=SELECT+parcel_number,location,year_built,number_stories,category_code_description+FROM+opa_properties_public+WHERE+parcel_number='885498280'"
+      - title: "L&I building permit CP-2022-003830, 3200-22 Arch St (City of Philadelphia permits table)"
+        url: "https://phl.carto.com/api/v2/sql?q=SELECT+permitnumber,permitissuedate,permitcompleteddate,typeofwork,approvedscopeofwork,address+FROM+permits+WHERE+permitnumber='CP-2022-003830'"
+      - title: "Drexel University, 17 December 2025: core and shell of 3201 Cuthbert Street complete"
+        url: "https://drexel.edu/news/archive/2025/december/college-of-medicine-gattuso-3201-cuthbert"
+  - id: 1101-chestnut-west
+    kind: institutional
+    name: "Honickman Center, 1101 Chestnut St"
+    seed: [-75.15947, 39.95056]
+    split: fine
+    opa: "883000054"
+    start_year: 2024
+    confidence: 2
+    status: verified
+    date_basis: >-
+      OPA records year built 2024 and 19 storeys at 1101 Chestnut St. Building permit CP-2021-000450 (19 storeys)
+      issued 27 May 2021, completed 20 Dec 2023.
+    sources:
+      - title: "OPA property record 883000054 (opa_properties_public)"
+        url: "https://phl.carto.com/api/v2/sql?q=SELECT+parcel_number,location,year_built,number_stories,category_code_description+FROM+opa_properties_public+WHERE+parcel_number='883000054'"
+      - title: "L&I building permit CP-2021-000450, 1101-53 Chestnut St (City of Philadelphia permits table)"
+        url: "https://phl.carto.com/api/v2/sql?q=SELECT+permitnumber,permitissuedate,permitcompleteddate,typeofwork,approvedscopeofwork,address+FROM+permits+WHERE+permitnumber='CP-2021-000450'"
+  - id: 833-chestnut-north
+    kind: commercial
+    name: "833 Chestnut St, north wing"
+    seed: [-75.15501, 39.95051]
+    clip: [-75.15558, 39.95009, -75.15474, 39.95104]
+    split: fine
+    opa: "883313600"
+    start_year: 1926
+    confidence: 2
+    status: verified
+    date_basis: >-
+      OPA records year built 1926 and 12 storeys at 819-41 Chestnut St.
+    sources:
+      - title: "OPA property record 883313600 (opa_properties_public)"
+        url: "https://phl.carto.com/api/v2/sql?q=SELECT+parcel_number,location,year_built,number_stories,category_code_description+FROM+opa_properties_public+WHERE+parcel_number='883313600'"
+  - id: 440-n-15th
+    kind: apartment
+    name: "1500 Hamilton St, east tower"
+    seed: [-75.16369, 39.96096]
+    split: fine
+    opa: "881000079"
+    start_year: 2021
+    confidence: 2
+    status: verified
+    date_basis: >-
+      OPA records year built 2021 and 16 storeys at 1500L Hamilton St. Building permit 1030693 (16 storeys, 297 units)
+      issued 2 Apr 2020, completed 27 Sep 2021.
+    sources:
+      - title: "OPA property record 881000079 (opa_properties_public)"
+        url: "https://phl.carto.com/api/v2/sql?q=SELECT+parcel_number,location,year_built,number_stories,category_code_description+FROM+opa_properties_public+WHERE+parcel_number='881000079'"
+      - title: "L&I building permit 1030693, 440L N 15Th St (City of Philadelphia permits table)"
+        url: "https://phl.carto.com/api/v2/sql?q=SELECT+permitnumber,permitissuedate,permitcompleteddate,typeofwork,approvedscopeofwork,address+FROM+permits+WHERE+permitnumber='1030693'"
+  - id: 1001-s-broad
+    kind: apartment
+    name: "One Thousand One, 1001 S Broad St"
+    seed: [-75.16589, 39.93842]
+    split: fine
+    opa: "881000037"
+    start_year: 2024
+    confidence: 2
+    status: verified
+    date_basis: >-
+      OPA records year built 2024 and 14 storeys at 1001 S Broad St. Building permit CP-2020-005468 (16 storeys, 1111
+      units) issued 13 Aug 2021, not yet closed (status: issued). The permit is not closed: it also covers a second
+      phase. The survey shows the first phase's wings standing with a crane in the court; the first phase has been let
+      since. The crane is not drawn.
+    sources:
+      - title: "OPA property record 881000037 (opa_properties_public)"
+        url: "https://phl.carto.com/api/v2/sql?q=SELECT+parcel_number,location,year_built,number_stories,category_code_description+FROM+opa_properties_public+WHERE+parcel_number='881000037'"
+      - title: "L&I building permit CP-2020-005468, 1001 S Broad St (City of Philadelphia permits table)"
+        url: "https://phl.carto.com/api/v2/sql?q=SELECT+permitnumber,permitissuedate,permitcompleteddate,typeofwork,approvedscopeofwork,address+FROM+permits+WHERE+permitnumber='CP-2020-005468'"
+      - title: "Bisnow Philadelphia deal sheet: One Thousand One, Post Brothers"
+        url: "https://www.bisnow.com/philadelphia/news/deal-sheet/one-thousand-one-post-brothers-completion-130027"
+  - id: 2300-market
+    kind: commercial
+    name: "2300 Market St"
+    seed: [-75.17866, 39.95398]
+    split: fine
+    opa: "883000032"
+    start_year: 2023.5
+    confidence: 0
+    status: verified
+    date_basis: >-
+      Starts at 2023.5, the April 2025 LiDAR less the 1.5-year fade: the survey shows the roof. OPA records year built
+      1916 and 3 storeys at 2300 Market St. Building permit CP-2022-006083 (10 storeys) issued 31 Jan 2023, completed
+      30 Jul 2025. The assessor's 1916 is the old base's year; the storeys added on top under this permit make most of
+      what stands.
+    sources:
+      - title: "OPA property record 883000032 (opa_properties_public)"
+        url: "https://phl.carto.com/api/v2/sql?q=SELECT+parcel_number,location,year_built,number_stories,category_code_description+FROM+opa_properties_public+WHERE+parcel_number='883000032'"
+      - title: "L&I building permit CP-2022-006083, 2300 Market St (City of Philadelphia permits table)"
+        url: "https://phl.carto.com/api/v2/sql?q=SELECT+permitnumber,permitissuedate,permitcompleteddate,typeofwork,approvedscopeofwork,address+FROM+permits+WHERE+permitnumber='CP-2022-006083'"
+  - id: witherspoon
+    kind: commercial
+    name: "Witherspoon Building, 1321 Walnut St"
+    seed: [-75.16323, 39.94964]
+    split: fine
+    start_year: 1896
+    confidence: 2
+    status: verified
+    date_basis: >-
+      Built 1896, eleven storeys, at 39.94944, -75.16333.
+    sources:
+      - title: "Witherspoon Building (Wikipedia)"
+        url: "https://en.wikipedia.org/wiki/Witherspoon_Building"
+      - title: "Adaptive Reuse of the Historic Witherspoon Building, Part 2 (STRUCTURE magazine): built between 1895 and 1897"
+        url: "https://www.structuremag.org/article/adaptive-reuse-of-the-historic-witherspoon-building-2/"
+  - id: 223-s-6th
+    kind: apartment
+    name: "223 S 6th St"
+    seed: [-75.1509, 39.94673]
+    split: fine
+    opa: "888001762"
+    start_year: 2023
+    confidence: 2
+    status: verified
+    date_basis: >-
+      OPA records year built 2023 at 223 S 6Th St. Building permit CP-2020-006281 (11 storeys, 10 units) issued 29 Oct
+      2021, not yet closed (status: amendment ready for issue). The permit is not closed; the assessor lists its
+      finished condominium units.
+    sources:
+      - title: "OPA property record 888001762 (opa_properties_public)"
+        url: "https://phl.carto.com/api/v2/sql?q=SELECT+parcel_number,location,year_built,number_stories,category_code_description+FROM+opa_properties_public+WHERE+parcel_number='888001762'"
+      - title: "L&I building permit CP-2020-006281, 223 S 6Th St (City of Philadelphia permits table)"
+        url: "https://phl.carto.com/api/v2/sql?q=SELECT+permitnumber,permitissuedate,permitcompleteddate,typeofwork,approvedscopeofwork,address+FROM+permits+WHERE+permitnumber='CP-2020-006281'"
+  - id: 416-38-spring-garden
+    kind: apartment
+    name: "416-38 Spring Garden St"
+    seed: [-75.14632, 39.96064]
+    split: fine
+    opa: "881000893"
+    start_year: 2023.5
+    confidence: 0
+    status: verified
+    date_basis: >-
+      Starts at 2023.5, the April 2025 LiDAR less the 1.5-year fade: the survey shows the roof. OPA records year built
+      2025 and 12 storeys at 416-38 Spring Garden St. Building permit CP-2021-005370 (12 storeys, 329 units) issued 7
+      Dec 2021, completed 25 Aug 2021.
+    sources:
+      - title: "OPA property record 881000893 (opa_properties_public)"
+        url: "https://phl.carto.com/api/v2/sql?q=SELECT+parcel_number,location,year_built,number_stories,category_code_description+FROM+opa_properties_public+WHERE+parcel_number='881000893'"
+      - title: "L&I building permit CP-2021-005370, 416-38 Spring Garden St (City of Philadelphia permits table)"
+        url: "https://phl.carto.com/api/v2/sql?q=SELECT+permitnumber,permitissuedate,permitcompleteddate,typeofwork,approvedscopeofwork,address+FROM+permits+WHERE+permitnumber='CP-2021-005370'"
+  - id: 501-spring-garden
+    kind: apartment
+    name: "501 Spring Garden St"
+    seed: [-75.14796, 39.96164]
+    split: fine
+    opa: "882000054"
+    start_year: 2023
+    confidence: 2
+    status: verified
+    date_basis: >-
+      OPA records year built 2023 at 555 Spring Garden St. Building permit CP-2020-003616 (12 storeys, 373 units)
+      issued 13 Feb 2021, completed 10 Jul 2023.
+    sources:
+      - title: "OPA property record 882000054 (opa_properties_public)"
+        url: "https://phl.carto.com/api/v2/sql?q=SELECT+parcel_number,location,year_built,number_stories,category_code_description+FROM+opa_properties_public+WHERE+parcel_number='882000054'"
+      - title: "L&I building permit CP-2020-003616, 501 Spring Garden St (City of Philadelphia permits table)"
+        url: "https://phl.carto.com/api/v2/sql?q=SELECT+permitnumber,permitissuedate,permitcompleteddate,typeofwork,approvedscopeofwork,address+FROM+permits+WHERE+permitnumber='CP-2020-003616'"
+  - id: franklin-building
+    kind: institutional
+    name: "Franklin Building, 3451 Walnut St"
+    seed: [-75.19386, 39.95329]
+    split: fine
+    start_year: 1967
+    confidence: 2
+    status: verified
+    date_basis: >-
+      The University of Pennsylvania's building page gives year built 1967. The City's outline that carries the
+      building's name is its annex.
+    sources:
+      - title: "Franklin Building (University of Pennsylvania, Facilities and Real Estate Services)"
+        url: "https://facilities.upenn.edu/maps/locations/franklin-building"
+  - id: scheie
+    kind: institutional
+    name: "Scheie Eye Institute"
+    seed: [-75.19964, 39.95841]
+    split: fine
+    start_year: 1972
+    confidence: 2
+    status: verified
+    date_basis: >-
+      The University of Pennsylvania's building page gives year built 1972.
+    sources:
+      - title: "Scheie Eye Institute (University of Pennsylvania, Facilities and Real Estate Services)"
+        url: "https://facilities.upenn.edu/maps/locations/scheie-eye-institute"
+  - id: perelman-pcpse
+    kind: institutional
+    name: "Perelman Center for Political Science and Economics, addition"
+    seed: [-75.19443, 39.95365]
+    split: fine
+    start_year: 2018
+    confidence: 2
+    status: verified
+    date_basis: >-
+      The University of Pennsylvania's building page gives year built 2018.
+    sources:
+      - title: "Ronald O. Perelman Center for Political Science and Economics (University of Pennsylvania, Facilities and Real Estate Services)"
+        url: "https://facilities.upenn.edu/maps/locations/perelman-center-political-science-and-economics"
+  - id: gutmann-hall
+    kind: institutional
+    name: "Amy Gutmann Hall"
+    seed: [-75.19121, 39.95448]
+    split: fine
+    start_year: 2024
+    confidence: 2
+    status: verified
+    date_basis: >-
+      The University of Pennsylvania's building page gives year built 2024. Building permit CP-2022-001562 (6 storeys)
+      issued 20 Jul 2022, completed 19 Nov 2024.
+    sources:
+      - title: "Amy Gutmann Hall (University of Pennsylvania, Facilities and Real Estate Services)"
+        url: "https://facilities.upenn.edu/maps/locations/amy-gutmann-hall"
+      - title: "L&I building permit CP-2022-001562, 3317-33 Chestnut St (City of Philadelphia permits table)"
+        url: "https://phl.carto.com/api/v2/sql?q=SELECT+permitnumber,permitissuedate,permitcompleteddate,typeofwork,approvedscopeofwork,address+FROM+permits+WHERE+permitnumber='CP-2022-001562'"
+  - id: 130-w-girard
+    kind: apartment
+    name: "130 W Girard Ave"
+    seed: [-75.13754, 39.96881]
+    split: fine
+    opa: "881000681"
+    start_year: 2023.5
+    confidence: 0
+    status: verified
+    date_basis: >-
+      Starts at 2023.5, the April 2025 LiDAR less the 1.5-year fade: the survey shows the roof. OPA records year built
+      2025 and 7 storeys at 130 W Girard Ave. Building permit CP-2023-005046 (7 storeys, 84 units) issued 15 Mar 2024,
+      completed 16 Feb 2024.
+    sources:
+      - title: "OPA property record 881000681 (opa_properties_public)"
+        url: "https://phl.carto.com/api/v2/sql?q=SELECT+parcel_number,location,year_built,number_stories,category_code_description+FROM+opa_properties_public+WHERE+parcel_number='881000681'"
+      - title: "L&I building permit CP-2023-005046, 130 W Girard Ave (City of Philadelphia permits table)"
+        url: "https://phl.carto.com/api/v2/sql?q=SELECT+permitnumber,permitissuedate,permitcompleteddate,typeofwork,approvedscopeofwork,address+FROM+permits+WHERE+permitnumber='CP-2023-005046'"
+  - id: 3800-powelton-garage
+    kind: commercial
+    name: "3800 Powelton Ave garage"
+    seed: [-75.20069, 39.95859]
+    split: fine
+    start_year: 2023
+    confidence: 2
+    status: verified
+    date_basis: >-
+      Building permit CP-2022-000324 (9 storeys) issued 4 Mar 2022, completed 17 Aug 2023. The year is the permit's
+      completion.
+    sources:
+      - title: "L&I building permit CP-2022-000324, 3800 Powelton Ave (City of Philadelphia permits table)"
+        url: "https://phl.carto.com/api/v2/sql?q=SELECT+permitnumber,permitissuedate,permitcompleteddate,typeofwork,approvedscopeofwork,address+FROM+permits+WHERE+permitnumber='CP-2022-000324'"
+  - id: wright-saunders
+    kind: institutional
+    name: "Penn Presbyterian Medical Center, Wright and Saunders buildings"
+    seed: [-75.19841, 39.9587]
+    split: fine
+    start_year: 1922
+    confidence: 0
+    status: verified
+    date_basis: >-
+      The University of Pennsylvania's building page gives year built 1922. The joined roofs also hold later wings,
+      whose years are not known, so the year is unsure for most of what is drawn.
+    sources:
+      - title: "Wright / Saunders Building (University of Pennsylvania, Facilities and Real Estate Services)"
+        url: "https://facilities.upenn.edu/maps/locations/wright-saunders-building"
+  - id: 1000-10-n-delaware
+    kind: apartment
+    name: "1000-10 N Delaware Ave"
+    seed: [-75.13405, 39.96523]
+    split: fine
+    start_year: 2023.5
+    confidence: 0
+    status: verified
+    date_basis: >-
+      Starts at 2023.5, the April 2025 LiDAR less the 1.5-year fade: the survey shows the roof. Building permit
+      CP-2023-002351 (7 storeys, 78 units) issued 24 Jul 2023, completed 23 Dec 2025.
+    sources:
+      - title: "L&I building permit CP-2023-002351, 1000-10 N Delaware Ave (City of Philadelphia permits table)"
+        url: "https://phl.carto.com/api/v2/sql?q=SELECT+permitnumber,permitissuedate,permitcompleteddate,typeofwork,approvedscopeofwork,address+FROM+permits+WHERE+permitnumber='CP-2023-002351'"
+  - id: 4301-29-chestnut
+    kind: apartment
+    name: "4301-29 Chestnut St"
+    seed: [-75.20904, 39.95676]
+    split: fine
+    opa: "881000414"
+    start_year: 2022
+    confidence: 2
+    status: verified
+    date_basis: >-
+      OPA records year built 2022 and 7 storeys at 4301L Chestnut St. Building permit CP-2021-005144 (7 storeys, 275
+      units) issued 22 Dec 2021, completed 1 Apr 2025.
+    sources:
+      - title: "OPA property record 881000414 (opa_properties_public)"
+        url: "https://phl.carto.com/api/v2/sql?q=SELECT+parcel_number,location,year_built,number_stories,category_code_description+FROM+opa_properties_public+WHERE+parcel_number='881000414'"
+      - title: "L&I building permit CP-2021-005144, 4301-29 Chestnut St (City of Philadelphia permits table)"
+        url: "https://phl.carto.com/api/v2/sql?q=SELECT+permitnumber,permitissuedate,permitcompleteddate,typeofwork,approvedscopeofwork,address+FROM+permits+WHERE+permitnumber='CP-2021-005144'"
+  - id: 4240-chestnut
+    kind: apartment
+    name: "4240 Chestnut St"
+    seed: [-75.20773, 39.95604]
+    split: fine
+    opa: "883000098"
+    start_year: 2024
+    confidence: 2
+    status: verified
+    date_basis: >-
+      OPA records year built 2024 and 2 storeys at 4240 Chestnut St. Building permit CP-2021-006769 (7 storeys, 128
+      units) issued 31 Dec 2021, not yet closed (status: issued).
+    sources:
+      - title: "OPA property record 883000098 (opa_properties_public)"
+        url: "https://phl.carto.com/api/v2/sql?q=SELECT+parcel_number,location,year_built,number_stories,category_code_description+FROM+opa_properties_public+WHERE+parcel_number='883000098'"
+      - title: "L&I building permit CP-2021-006769, 4240 Chestnut St (City of Philadelphia permits table)"
+        url: "https://phl.carto.com/api/v2/sql?q=SELECT+permitnumber,permitissuedate,permitcompleteddate,typeofwork,approvedscopeofwork,address+FROM+permits+WHERE+permitnumber='CP-2021-006769'"
+  - id: 940-n-delaware
+    kind: apartment
+    name: "940 N Delaware Ave"
+    seed: [-75.136, 39.96346]
+    split: fine
+    opa: "881000103"
+    start_year: 2023.5
+    confidence: 0
+    status: verified
+    date_basis: >-
+      Starts at 2023.5, the April 2025 LiDAR less the 1.5-year fade: the survey shows the roof. OPA records year built
+      2025 and 7 storeys at 940 N Delaware Ave. Building permit CP-2020-005725 (7 storeys, 108 units) issued 16 Feb
+      2021, completed 3 Jan 2025.
+    sources:
+      - title: "OPA property record 881000103 (opa_properties_public)"
+        url: "https://phl.carto.com/api/v2/sql?q=SELECT+parcel_number,location,year_built,number_stories,category_code_description+FROM+opa_properties_public+WHERE+parcel_number='881000103'"
+      - title: "L&I building permit CP-2020-005725, 940 N Delaware Ave (City of Philadelphia permits table)"
+        url: "https://phl.carto.com/api/v2/sql?q=SELECT+permitnumber,permitissuedate,permitcompleteddate,typeofwork,approvedscopeofwork,address+FROM+permits+WHERE+permitnumber='CP-2020-005725'"
+  - id: 1201-15-callowhill
+    kind: apartment
+    name: "1201-15 Callowhill St"
+    seed: [-75.15873, 39.95948]
+    split: fine
+    opa: "881000895"
+    start_year: 2023.5
+    confidence: 0
+    status: verified
+    date_basis: >-
+      Starts at 2023.5, the April 2025 LiDAR less the 1.5-year fade: the survey shows the roof. OPA records year built
+      2026 and 6 storeys at 1201-15 Callowhill St. Building permit CP-2020-004357 (6 storeys, 65 units) issued 5 Nov
+      2021, completed 23 Dec 2025.
+    sources:
+      - title: "OPA property record 881000895 (opa_properties_public)"
+        url: "https://phl.carto.com/api/v2/sql?q=SELECT+parcel_number,location,year_built,number_stories,category_code_description+FROM+opa_properties_public+WHERE+parcel_number='881000895'"
+      - title: "L&I building permit CP-2020-004357, 1201-15 Callowhill St (City of Philadelphia permits table)"
+        url: "https://phl.carto.com/api/v2/sql?q=SELECT+permitnumber,permitissuedate,permitcompleteddate,typeofwork,approvedscopeofwork,address+FROM+permits+WHERE+permitnumber='CP-2020-004357'"
+  - id: 922-38-n-broad
+    kind: apartment
+    name: "922-38 N Broad St"
+    seed: [-75.16, 39.9712]
+    split: fine
+    opa: "881000991"
+    start_year: 2023
+    confidence: 2
+    status: verified
+    date_basis: >-
+      OPA records year built 2023 and 7 storeys at 922-38 N Broad St. Building permit CP-2021-006406 (7 storeys, 196
+      units) issued 24 Nov 2021, completed 9 May 2025.
+    sources:
+      - title: "OPA property record 881000991 (opa_properties_public)"
+        url: "https://phl.carto.com/api/v2/sql?q=SELECT+parcel_number,location,year_built,number_stories,category_code_description+FROM+opa_properties_public+WHERE+parcel_number='881000991'"
+      - title: "L&I building permit CP-2021-006406, 922-38 N Broad St (City of Philadelphia permits table)"
+        url: "https://phl.carto.com/api/v2/sql?q=SELECT+permitnumber,permitissuedate,permitcompleteddate,typeofwork,approvedscopeofwork,address+FROM+permits+WHERE+permitnumber='CP-2021-006406'"
+  - id: 4701-29-pine-addition
+    kind: apartment
+    name: "4701-29 Pine St, addition"
+    seed: [-75.21757, 39.95289]
+    split: fine
+    start_year: 2023.5
+    confidence: 0
+    status: verified
+    date_basis: >-
+      Starts at 2023.5, the April 2025 LiDAR less the 1.5-year fade: the survey shows the roof. Building permit
+      CP-2020-005286 (6 storeys) issued 3 Mar 2021, completed 30 Dec 2024. The assessor's 1930 is the older tower's
+      year.
+    sources:
+      - title: "L&I building permit CP-2020-005286, 4701-29 Pine St (City of Philadelphia permits table)"
+        url: "https://phl.carto.com/api/v2/sql?q=SELECT+permitnumber,permitissuedate,permitcompleteddate,typeofwork,approvedscopeofwork,address+FROM+permits+WHERE+permitnumber='CP-2020-005286'"
+  - id: 1130-n-delaware
+    kind: apartment
+    name: "1130 N Delaware Ave"
+    seed: [-75.13065, 39.96663]
+    split: fine
+    opa: "881000458"
+    start_year: 2023
+    confidence: 2
+    status: verified
+    date_basis: >-
+      OPA records year built 2023 and 7 storeys at 1130 N Delaware Ave. Building permit CP-2022-003618 (7 storeys, 182
+      units) issued 30 Nov 2022, completed 15 May 2025.
+    sources:
+      - title: "OPA property record 881000458 (opa_properties_public)"
+        url: "https://phl.carto.com/api/v2/sql?q=SELECT+parcel_number,location,year_built,number_stories,category_code_description+FROM+opa_properties_public+WHERE+parcel_number='881000458'"
+      - title: "L&I building permit CP-2022-003618, 1130 N Delaware Ave (City of Philadelphia permits table)"
+        url: "https://phl.carto.com/api/v2/sql?q=SELECT+permitnumber,permitissuedate,permitcompleteddate,typeofwork,approvedscopeofwork,address+FROM+permits+WHERE+permitnumber='CP-2022-003618'"
+  - id: 933-canal
+    kind: apartment
+    name: "933 Canal St"
+    seed: [-75.13671, 39.96357]
+    split: fine
+    opa: "881000107"
+    start_year: 2024
+    confidence: 2
+    status: verified
+    date_basis: >-
+      OPA records year built 2024 and 2 storeys at 933 Canal St. Building permit CP-2020-005726 (7 storeys, 120 units)
+      issued 9 Mar 2021, completed 17 Dec 2025.
+    sources:
+      - title: "OPA property record 881000107 (opa_properties_public)"
+        url: "https://phl.carto.com/api/v2/sql?q=SELECT+parcel_number,location,year_built,number_stories,category_code_description+FROM+opa_properties_public+WHERE+parcel_number='881000107'"
+      - title: "L&I building permit CP-2020-005726, 933 Canal St (City of Philadelphia permits table)"
+        url: "https://phl.carto.com/api/v2/sql?q=SELECT+permitnumber,permitissuedate,permitcompleteddate,typeofwork,approvedscopeofwork,address+FROM+permits+WHERE+permitnumber='CP-2020-005726'"
+  - id: 933-n-penn
+    kind: apartment
+    name: "933 N Penn St"
+    seed: [-75.1342, 39.96285]
+    split: fine
+    opa: "881000418"
+    start_year: 2023.5
+    confidence: 0
+    status: verified
+    date_basis: >-
+      Starts at 2023.5, the April 2025 LiDAR less the 1.5-year fade: the survey shows the roof. OPA records year built
+      2026 and 7 storeys at 933 N Penn St. Building permit CP-2021-006675 (7 storeys, 195 units) issued 23 Dec 2021,
+      not yet closed (status: issued).
+    sources:
+      - title: "OPA property record 881000418 (opa_properties_public)"
+        url: "https://phl.carto.com/api/v2/sql?q=SELECT+parcel_number,location,year_built,number_stories,category_code_description+FROM+opa_properties_public+WHERE+parcel_number='881000418'"
+      - title: "L&I building permit CP-2021-006675, 933 N Penn St (City of Philadelphia permits table)"
+        url: "https://phl.carto.com/api/v2/sql?q=SELECT+permitnumber,permitissuedate,permitcompleteddate,typeofwork,approvedscopeofwork,address+FROM+permits+WHERE+permitnumber='CP-2021-006675'"
+  - id: 700-n-delaware-a
+    kind: apartment
+    name: "700 N Delaware Ave, east building"
+    seed: [-75.13724, 39.9615]
+    split: fine
+    opa: "881000362"
+    start_year: 2024
+    confidence: 2
+    status: verified
+    date_basis: >-
+      OPA records year built 2024 and 7 storeys at 700 N Delaware Ave. Building permit CP-2020-004616 (7 storeys, 279
+      units) issued 5 Jan 2021, completed 17 Dec 2025.
+    sources:
+      - title: "OPA property record 881000362 (opa_properties_public)"
+        url: "https://phl.carto.com/api/v2/sql?q=SELECT+parcel_number,location,year_built,number_stories,category_code_description+FROM+opa_properties_public+WHERE+parcel_number='881000362'"
+      - title: "L&I building permit CP-2020-004616, 700 N Delaware Ave (City of Philadelphia permits table)"
+        url: "https://phl.carto.com/api/v2/sql?q=SELECT+permitnumber,permitissuedate,permitcompleteddate,typeofwork,approvedscopeofwork,address+FROM+permits+WHERE+permitnumber='CP-2020-004616'"
+  - id: 700-n-delaware-b
+    kind: apartment
+    name: "700 N Delaware Ave, west building"
+    seed: [-75.13769, 39.96176]
+    split: fine
+    opa: "881000363"
+    start_year: 2024
+    confidence: 2
+    status: verified
+    date_basis: >-
+      OPA records year built 2024 and 7 storeys at 700 N Delaware Ave. Building permit CP-2020-004576 (7 storeys, 192
+      units) issued 7 Jan 2021, not yet closed (status: issued).
+    sources:
+      - title: "OPA property record 881000363 (opa_properties_public)"
+        url: "https://phl.carto.com/api/v2/sql?q=SELECT+parcel_number,location,year_built,number_stories,category_code_description+FROM+opa_properties_public+WHERE+parcel_number='881000363'"
+      - title: "L&I building permit CP-2020-004576, 700 N Delaware Ave (City of Philadelphia permits table)"
+        url: "https://phl.carto.com/api/v2/sql?q=SELECT+permitnumber,permitissuedate,permitcompleteddate,typeofwork,approvedscopeofwork,address+FROM+permits+WHERE+permitnumber='CP-2020-004576'"
+  - id: 1701-n-front
+    kind: apartment
+    name: "1701 N Front St"
+    seed: [-75.13407, 39.97512]
+    split: fine
+    opa: "881000045"
+    start_year: 2022
+    confidence: 2
+    status: verified
+    date_basis: >-
+      OPA records year built 2022 and 8 storeys at 1701 N Front St. Building permit CP-2021-003397 (8 storeys, 63
+      units) issued 3 Nov 2021, completed 29 Sep 2025.
+    sources:
+      - title: "OPA property record 881000045 (opa_properties_public)"
+        url: "https://phl.carto.com/api/v2/sql?q=SELECT+parcel_number,location,year_built,number_stories,category_code_description+FROM+opa_properties_public+WHERE+parcel_number='881000045'"
+      - title: "L&I building permit CP-2021-003397, 1701 N Front St (City of Philadelphia permits table)"
+        url: "https://phl.carto.com/api/v2/sql?q=SELECT+permitnumber,permitissuedate,permitcompleteddate,typeofwork,approvedscopeofwork,address+FROM+permits+WHERE+permitnumber='CP-2021-003397'"
+  - id: 1201-vine
+    kind: apartment
+    name: "1201 Vine St"
+    seed: [-75.15875, 39.9579]
+    split: fine
+    opa: "881000117"
+    start_year: 2024
+    confidence: 2
+    status: verified
+    date_basis: >-
+      OPA records year built 2024 and 8 storeys at 1201 Vine St. Building permit CP-2021-001508 (8 storeys, 120 units)
+      issued 21 Jul 2021, completed 13 Dec 2025.
+    sources:
+      - title: "OPA property record 881000117 (opa_properties_public)"
+        url: "https://phl.carto.com/api/v2/sql?q=SELECT+parcel_number,location,year_built,number_stories,category_code_description+FROM+opa_properties_public+WHERE+parcel_number='881000117'"
+      - title: "L&I building permit CP-2021-001508, 1201 Vine St (City of Philadelphia permits table)"
+        url: "https://phl.carto.com/api/v2/sql?q=SELECT+permitnumber,permitissuedate,permitcompleteddate,typeofwork,approvedscopeofwork,address+FROM+permits+WHERE+permitnumber='CP-2021-001508'"
+  - id: 915-23-n-broad
+    kind: apartment
+    name: "915-23 N Broad St"
+    seed: [-75.15912, 39.97072]
+    split: fine
+    opa: "881439502"
+    start_year: 2023.5
+    confidence: 0
+    status: verified
+    date_basis: >-
+      Starts at 2023.5, the April 2025 LiDAR less the 1.5-year fade: the survey shows the roof. OPA records year built
+      2025 and 7 storeys at 915-23 N Broad St. Building permit CP-2023-006062 (7 storeys, 70 units) issued 11 Dec
+      2023, completed 23 Jul 2026.
+    sources:
+      - title: "OPA property record 881439502 (opa_properties_public)"
+        url: "https://phl.carto.com/api/v2/sql?q=SELECT+parcel_number,location,year_built,number_stories,category_code_description+FROM+opa_properties_public+WHERE+parcel_number='881439502'"
+      - title: "L&I building permit CP-2023-006062, 915-23 N Broad St (City of Philadelphia permits table)"
+        url: "https://phl.carto.com/api/v2/sql?q=SELECT+permitnumber,permitissuedate,permitcompleteddate,typeofwork,approvedscopeofwork,address+FROM+permits+WHERE+permitnumber='CP-2023-006062'"
+  - id: 1100-28-n-delaware-2
+    kind: apartment
+    name: "1100-28 N Delaware Ave, building 2"
+    seed: [-75.13148, 39.96634]
+    split: fine
+    start_year: 2023.5
+    confidence: 0
+    status: verified
+    date_basis: >-
+      Starts at 2023.5, the April 2025 LiDAR less the 1.5-year fade: the survey shows the roof. Building permit 753098
+      issued 13 Feb 2017, completed 13 Feb 2017. No record gives this building's own year; the condominiums beside it
+      are recorded at 2019 and 2020.
+    sources:
+      - title: "L&I building permit 753098, 1100-28 N Delaware Ave (City of Philadelphia permits table)"
+        url: "https://phl.carto.com/api/v2/sql?q=SELECT+permitnumber,permitissuedate,permitcompleteddate,typeofwork,approvedscopeofwork,address+FROM+permits+WHERE+permitnumber='753098'"
+  - id: 4211-chestnut
+    kind: apartment
+    name: "4211 Chestnut St"
+    seed: [-75.20685, 39.95648]
+    split: fine
+    opa: "881000132"
+    start_year: 2022
+    confidence: 2
+    status: verified
+    date_basis: >-
+      OPA records year built 2022 and 7 storeys at 4211 Chestnut St. Building permit CP-2021-002182 (7 storeys, 100
+      units) issued 13 Dec 2021, completed 22 Nov 2024.
+    sources:
+      - title: "OPA property record 881000132 (opa_properties_public)"
+        url: "https://phl.carto.com/api/v2/sql?q=SELECT+parcel_number,location,year_built,number_stories,category_code_description+FROM+opa_properties_public+WHERE+parcel_number='881000132'"
+      - title: "L&I building permit CP-2021-002182, 4211 Chestnut St (City of Philadelphia permits table)"
+        url: "https://phl.carto.com/api/v2/sql?q=SELECT+permitnumber,permitissuedate,permitcompleteddate,typeofwork,approvedscopeofwork,address+FROM+permits+WHERE+permitnumber='CP-2021-002182'"
+  - id: wharton-arb
+    kind: institutional
+    name: "Wharton Academic Research Building"
+    seed: [-75.19679, 39.95133]
+    split: fine
+    start_year: 2020
+    confidence: 2
+    status: verified
+    date_basis: >-
+      The University of Pennsylvania's building page gives year built 2020.
+    sources:
+      - title: "Academic Research Building (University of Pennsylvania, Facilities and Real Estate Services)"
+        url: "https://facilities.upenn.edu/maps/locations/academic-research-building"
+  - id: 1314-32-spring-garden
+    kind: apartment
+    name: "1314-32 Spring Garden St"
+    seed: [-75.16026, 39.96183]
+    split: fine
+    opa: "881000796"
+    start_year: 2023.5
+    confidence: 0
+    status: verified
+    date_basis: >-
+      Starts at 2023.5, the April 2025 LiDAR less the 1.5-year fade: the survey shows the roof. OPA records year built
+      2025 and 7 storeys at 1314-32 Spring Garden St. Building permit CP-2023-002102 (7 storeys, 23 units) issued 20
+      Oct 2023, completed 30 Apr 2026.
+    sources:
+      - title: "OPA property record 881000796 (opa_properties_public)"
+        url: "https://phl.carto.com/api/v2/sql?q=SELECT+parcel_number,location,year_built,number_stories,category_code_description+FROM+opa_properties_public+WHERE+parcel_number='881000796'"
+      - title: "L&I building permit CP-2023-002102, 1314-32 Spring Garden St (City of Philadelphia permits table)"
+        url: "https://phl.carto.com/api/v2/sql?q=SELECT+permitnumber,permitissuedate,permitcompleteddate,typeofwork,approvedscopeofwork,address+FROM+permits+WHERE+permitnumber='CP-2023-002102'"
+  - id: 4233-chestnut-south
+    kind: apartment
+    name: "4233 Chestnut St, south strip"
+    seed: [-75.2081, 39.95651]
+    split: fine
+    opa: "881612425"
+    start_year: 2021
+    confidence: 2
+    status: verified
+    date_basis: >-
+      OPA records year built 2021 and 7 storeys at 4233 Chestnut St. Building permit 1057542 (5 storeys, 281 units)
+      issued 4 May 2020, completed 21 Sep 2021.
+    sources:
+      - title: "OPA property record 881612425 (opa_properties_public)"
+        url: "https://phl.carto.com/api/v2/sql?q=SELECT+parcel_number,location,year_built,number_stories,category_code_description+FROM+opa_properties_public+WHERE+parcel_number='881612425'"
+      - title: "L&I building permit 1057542, 4233 Chestnut St (City of Philadelphia permits table)"
+        url: "https://phl.carto.com/api/v2/sql?q=SELECT+permitnumber,permitissuedate,permitcompleteddate,typeofwork,approvedscopeofwork,address+FROM+permits+WHERE+permitnumber='1057542'"
+  - id: 1131-39-n-front
+    kind: apartment
+    name: "1131-39 N Front St"
+    seed: [-75.13617, 39.96814]
+    split: fine
+    opa: "881000918"
+    start_year: 2024
+    confidence: 2
+    status: verified
+    date_basis: >-
+      OPA records year built 2024 and 6 storeys at 1131-39 N Front St. Building permit CP-2021-004549 (6 storeys, 47
+      units) issued 19 Oct 2021, completed 29 Nov 2023.
+    sources:
+      - title: "OPA property record 881000918 (opa_properties_public)"
+        url: "https://phl.carto.com/api/v2/sql?q=SELECT+parcel_number,location,year_built,number_stories,category_code_description+FROM+opa_properties_public+WHERE+parcel_number='881000918'"
+      - title: "L&I building permit CP-2021-004549, 1131-39 N Front St (City of Philadelphia permits table)"
+        url: "https://phl.carto.com/api/v2/sql?q=SELECT+permitnumber,permitissuedate,permitcompleteddate,typeofwork,approvedscopeofwork,address+FROM+permits+WHERE+permitnumber='CP-2021-004549'"
+  - id: lrsm
+    kind: institutional
+    name: "Laboratory for Research on the Structure of Matter"
+    seed: [-75.18953, 39.95293]
+    split: fine
+    start_year: 1964
+    confidence: 2
+    status: verified
+    date_basis: >-
+      The University of Pennsylvania's building page gives year built 1964.
+    sources:
+      - title: "Laboratory for Research on the Structure of Matter (University of Pennsylvania, Facilities and Real Estate Services)"
+        url: "https://facilities.upenn.edu/maps/locations/laboratory-research-structure-matter"
+  - id: 12-s-43rd
+    kind: apartment
+    name: "12 S 43rd St"
+    seed: [-75.2085, 39.95728]
+    split: fine
+    opa: "881123402"
+    start_year: 2021
+    confidence: 2
+    status: verified
+    date_basis: >-
+      OPA records year built 2021 and 6 storeys at 12 S 43Rd St. Building permit 992079 issued 27 Aug 2019, completed
+      20 May 2024.
+    sources:
+      - title: "OPA property record 881123402 (opa_properties_public)"
+        url: "https://phl.carto.com/api/v2/sql?q=SELECT+parcel_number,location,year_built,number_stories,category_code_description+FROM+opa_properties_public+WHERE+parcel_number='881123402'"
+      - title: "L&I building permit 992079, 12 S 43Rd St (City of Philadelphia permits table)"
+        url: "https://phl.carto.com/api/v2/sql?q=SELECT+permitnumber,permitissuedate,permitcompleteddate,typeofwork,approvedscopeofwork,address+FROM+permits+WHERE+permitnumber='992079'"
+  - id: 619-29-n-broad
+    kind: apartment
+    name: "619-29 N Broad St"
+    seed: [-75.16059, 39.96422]
+    split: fine
+    opa: "881000896"
+    start_year: 2023.5
+    confidence: 0
+    status: verified
+    date_basis: >-
+      Starts at 2023.5, the April 2025 LiDAR less the 1.5-year fade: the survey shows the roof. OPA records year built
+      2025 and 6 storeys at 619-29 N Broad St. Building permit CP-2023-005029 (6 storeys, 119 units) issued 29 Nov
+      2023, completed 27 Mar 2026.
+    sources:
+      - title: "OPA property record 881000896 (opa_properties_public)"
+        url: "https://phl.carto.com/api/v2/sql?q=SELECT+parcel_number,location,year_built,number_stories,category_code_description+FROM+opa_properties_public+WHERE+parcel_number='881000896'"
+      - title: "L&I building permit CP-2023-005029, 619-29 N Broad St (City of Philadelphia permits table)"
+        url: "https://phl.carto.com/api/v2/sql?q=SELECT+permitnumber,permitissuedate,permitcompleteddate,typeofwork,approvedscopeofwork,address+FROM+permits+WHERE+permitnumber='CP-2023-005029'"
+  - id: 326-n-12th
+    kind: apartment
+    name: "326 N 12th St"
+    seed: [-75.15863, 39.9586]
+    split: fine
+    opa: "881000357"
+    start_year: 2023.5
+    confidence: 0
+    status: verified
+    date_basis: >-
+      Starts at 2023.5, the April 2025 LiDAR less the 1.5-year fade: the survey shows the roof. OPA records year built
+      2026 and 6 storeys at 326 N 12Th St. Building permit CP-2023-003836 (6 storeys, 31 units) issued 21 Sep 2023,
+      completed 10 Jul 2026.
+    sources:
+      - title: "OPA property record 881000357 (opa_properties_public)"
+        url: "https://phl.carto.com/api/v2/sql?q=SELECT+parcel_number,location,year_built,number_stories,category_code_description+FROM+opa_properties_public+WHERE+parcel_number='881000357'"
+      - title: "L&I building permit CP-2023-003836, 326 N 12Th St (City of Philadelphia permits table)"
+        url: "https://phl.carto.com/api/v2/sql?q=SELECT+permitnumber,permitissuedate,permitcompleteddate,typeofwork,approvedscopeofwork,address+FROM+permits+WHERE+permitnumber='CP-2023-003836'"
+  - id: 313-25-race
+    kind: apartment
+    name: "313-25 Race St"
+    seed: [-75.14551, 39.9544]
+    split: fine
+    opa: "881000911"
+    start_year: 2019
+    confidence: 2
+    status: verified
+    date_basis: >-
+      OPA records year built 2019 and 5 storeys at 313-25 Race St. Building permit 713932 (50 units) issued 21 Oct
+      2016, completed 28 Jan 2020.
+    sources:
+      - title: "OPA property record 881000911 (opa_properties_public)"
+        url: "https://phl.carto.com/api/v2/sql?q=SELECT+parcel_number,location,year_built,number_stories,category_code_description+FROM+opa_properties_public+WHERE+parcel_number='881000911'"
+      - title: "L&I building permit 713932, 313 Race St (City of Philadelphia permits table)"
+        url: "https://phl.carto.com/api/v2/sql?q=SELECT+permitnumber,permitissuedate,permitcompleteddate,typeofwork,approvedscopeofwork,address+FROM+permits+WHERE+permitnumber='713932'"
+  - id: 1635-n-5th
+    kind: apartment
+    name: "1635 N 5th St"
+    seed: [-75.14328, 39.97601]
+    split: fine
+    start_year: 2023.5
+    confidence: 0
+    status: verified
+    date_basis: >-
+      Starts at 2023.5, the April 2025 LiDAR less the 1.5-year fade: the survey shows the roof. Building permit
+      CP-2023-001889 (6 storeys, 200 units) issued 4 Oct 2023, completed 15 Dec 2025.
+    sources:
+      - title: "L&I building permit CP-2023-001889, 1635 N 5Th St (City of Philadelphia permits table)"
+        url: "https://phl.carto.com/api/v2/sql?q=SELECT+permitnumber,permitissuedate,permitcompleteddate,typeofwork,approvedscopeofwork,address+FROM+permits+WHERE+permitnumber='CP-2023-001889'"
+  - id: 416-24-vine
+    kind: apartment
+    name: "416-24 Vine St"
+    seed: [-75.14709, 39.95595]
+    split: fine
+    opa: "881000821"
+    start_year: 2023.5
+    confidence: 0
+    status: verified
+    date_basis: >-
+      Starts at 2023.5, the April 2025 LiDAR less the 1.5-year fade: the survey shows the roof. OPA records year built
+      2025 and 6 storeys at 416-24 Vine St. Building permit CP-2022-006499 (6 storeys, 75 units) issued 10 Nov 2023,
+      completed 15 Sep 2025.
+    sources:
+      - title: "OPA property record 881000821 (opa_properties_public)"
+        url: "https://phl.carto.com/api/v2/sql?q=SELECT+parcel_number,location,year_built,number_stories,category_code_description+FROM+opa_properties_public+WHERE+parcel_number='881000821'"
+      - title: "L&I building permit CP-2022-006499, 416-24 Vine St (City of Philadelphia permits table)"
+        url: "https://phl.carto.com/api/v2/sql?q=SELECT+permitnumber,permitissuedate,permitcompleteddate,typeofwork,approvedscopeofwork,address+FROM+permits+WHERE+permitnumber='CP-2022-006499'"
+  - id: 1501-25-n-american
+    kind: apartment
+    name: "1501-25 N American St"
+    seed: [-75.13956, 39.97423]
+    split: fine
+    opa: "881340001"
+    start_year: 2023
+    confidence: 2
+    status: verified
+    date_basis: >-
+      OPA records year built 2023 and 6 storeys at 1501-25 N American St. Building permit CP-2020-004980 (6 storeys,
+      110 units) issued 13 Nov 2020, completed 4 Aug 2023.
+    sources:
+      - title: "OPA property record 881340001 (opa_properties_public)"
+        url: "https://phl.carto.com/api/v2/sql?q=SELECT+parcel_number,location,year_built,number_stories,category_code_description+FROM+opa_properties_public+WHERE+parcel_number='881340001'"
+      - title: "L&I building permit CP-2020-004980, 1525 N American St (City of Philadelphia permits table)"
+        url: "https://phl.carto.com/api/v2/sql?q=SELECT+permitnumber,permitissuedate,permitcompleteddate,typeofwork,approvedscopeofwork,address+FROM+permits+WHERE+permitnumber='CP-2020-004980'"
+  - id: 824-n-2nd
+    kind: apartment
+    name: "824 N 2nd St"
+    seed: [-75.1411, 39.96362]
+    split: fine
+    opa: "881520352"
+    start_year: 2023.5
+    confidence: 0
+    status: verified
+    date_basis: >-
+      Starts at 2023.5, the April 2025 LiDAR less the 1.5-year fade: the survey shows the roof. OPA records year built
+      2025 and 6 storeys at 824 N 2Nd St. Building permit CP-2020-004894 (6 storeys, 78 units) issued 13 Apr 2021,
+      completed 8 Oct 2025.
+    sources:
+      - title: "OPA property record 881520352 (opa_properties_public)"
+        url: "https://phl.carto.com/api/v2/sql?q=SELECT+parcel_number,location,year_built,number_stories,category_code_description+FROM+opa_properties_public+WHERE+parcel_number='881520352'"
+      - title: "L&I building permit CP-2020-004894, 824 N 2Nd St (City of Philadelphia permits table)"
+        url: "https://phl.carto.com/api/v2/sql?q=SELECT+permitnumber,permitissuedate,permitcompleteddate,typeofwork,approvedscopeofwork,address+FROM+permits+WHERE+permitnumber='CP-2020-004894'"
+  - id: dinan-hall
+    kind: institutional
+    name: "Dinan Hall (Vance Hall)"
+    seed: [-75.19816, 39.95136]
+    split: fine
+    start_year: 1972
+    confidence: 2
+    status: verified
+    date_basis: >-
+      The University of Pennsylvania's building page gives year built 1972.
+    sources:
+      - title: "Dinan Hall (University of Pennsylvania, Facilities and Real Estate Services)"
+        url: "https://facilities.upenn.edu/maps/locations/dinan-hall"
+  - id: 2101-washington
+    kind: apartment
+    name: "2101 Washington Ave"
+    seed: [-75.179, 39.93968]
+    split: fine
+    opa: "881000835"
+    start_year: 2023.5
+    confidence: 0
+    status: verified
+    date_basis: >-
+      Starts at 2023.5, the April 2025 LiDAR less the 1.5-year fade: the survey shows the roof. OPA records year built
+      2025 and 6 storeys at 2101 Washington Ave. Building permit CP-2020-005384 (6 storeys, 247 units) issued 14 Sep
+      2021, completed 23 Mar 2026.
+    sources:
+      - title: "OPA property record 881000835 (opa_properties_public)"
+        url: "https://phl.carto.com/api/v2/sql?q=SELECT+parcel_number,location,year_built,number_stories,category_code_description+FROM+opa_properties_public+WHERE+parcel_number='881000835'"
+      - title: "L&I building permit CP-2020-005384, 2101 Washington Ave (City of Philadelphia permits table)"
+        url: "https://phl.carto.com/api/v2/sql?q=SELECT+permitnumber,permitissuedate,permitcompleteddate,typeofwork,approvedscopeofwork,address+FROM+permits+WHERE+permitnumber='CP-2020-005384'"
+  - id: 1901-19-e-york
+    kind: apartment
+    name: "1901-19 E York St"
+    seed: [-75.13035, 39.98525]
+    split: fine
+    opa: "881000901"
+    start_year: 2024
+    confidence: 2
+    status: verified
+    date_basis: >-
+      OPA records year built 2024 and 6 storeys at 1901-19 E York St. Building permit CP-2021-002781 (6 storeys, 127
+      units) issued 22 Jul 2021, completed 5 Dec 2024.
+    sources:
+      - title: "OPA property record 881000901 (opa_properties_public)"
+        url: "https://phl.carto.com/api/v2/sql?q=SELECT+parcel_number,location,year_built,number_stories,category_code_description+FROM+opa_properties_public+WHERE+parcel_number='881000901'"
+      - title: "L&I building permit CP-2021-002781, 1901-19 E York St (City of Philadelphia permits table)"
+        url: "https://phl.carto.com/api/v2/sql?q=SELECT+permitnumber,permitissuedate,permitcompleteddate,typeofwork,approvedscopeofwork,address+FROM+permits+WHERE+permitnumber='CP-2021-002781'"
+  - id: gallery-autopark
+    kind: commercial
+    name: "Gallery AutoPark"
+    seed: [-75.15565, 39.95274]
+    split: fine
+    opa: "781092200"
+    start_year: 1977
+    confidence: 2
+    status: verified
+    date_basis: >-
+      OPA records year built 1977 at 901-37 Filbert St.
+    sources:
+      - title: "OPA property record 781092200 (opa_properties_public)"
+        url: "https://phl.carto.com/api/v2/sql?q=SELECT+parcel_number,location,year_built,number_stories,category_code_description+FROM+opa_properties_public+WHERE+parcel_number='781092200'"
+  - id: murano-garage
+    kind: commercial
+    name: "The Murano's garage, 2101 Market St"
+    seed: [-75.17525, 39.95459]
+    split: fine
+    opa: "888094328"
+    start_year: 2008
+    confidence: 2
+    status: verified
+    date_basis: >-
+      OPA records year built 2008 at 2101 Market St.
+    sources:
+      - title: "OPA property record 888094328 (opa_properties_public)"
+        url: "https://phl.carto.com/api/v2/sql?q=SELECT+parcel_number,location,year_built,number_stories,category_code_description+FROM+opa_properties_public+WHERE+parcel_number='888094328'"
+  - id: 109-15-s-24th
+    kind: row
+    name: "109-15 S 24th St"
+    seed: [-75.17902, 39.95223]
+    split: parcels
+    opa: "082000011"
+    start_year: 2023
+    confidence: 2
+    status: verified
+    date_basis: >-
+      OPA records year built 2023 and 3 storeys at 111 S 24Th St.
+    sources:
+      - title: "OPA property record 082000011 (opa_properties_public)"
+        url: "https://phl.carto.com/api/v2/sql?q=SELECT+parcel_number,location,year_built,number_stories,category_code_description+FROM+opa_properties_public+WHERE+parcel_number='082000011'"
+  - id: 4125-31-chestnut
+    kind: apartment
+    name: "4125-31 Chestnut St"
+    seed: [-75.20552, 39.95645]
+    split: fine
+    opa: "881442703"
+    start_year: 2018
+    confidence: 2
+    status: verified
+    date_basis: >-
+      OPA records year built 2018 and 6 storeys at 4125-31 Chestnut St. Building permit 860921 (5 storeys, 130 units)
+      issued 2 May 2018, expired 16 Mar 2023.
+    sources:
+      - title: "OPA property record 881442703 (opa_properties_public)"
+        url: "https://phl.carto.com/api/v2/sql?q=SELECT+parcel_number,location,year_built,number_stories,category_code_description+FROM+opa_properties_public+WHERE+parcel_number='881442703'"
+      - title: "L&I building permit 860921, 4125-31 Chestnut St (City of Philadelphia permits table)"
+        url: "https://phl.carto.com/api/v2/sql?q=SELECT+permitnumber,permitissuedate,permitcompleteddate,typeofwork,approvedscopeofwork,address+FROM+permits+WHERE+permitnumber='860921'"
+  - id: 2043-51-n-front
+    kind: apartment
+    name: "2043-51 N Front St"
+    seed: [-75.13268, 39.98146]
+    split: fine
+    opa: "881000712"
+    start_year: 2024
+    confidence: 2
+    status: verified
+    date_basis: >-
+      OPA records year built 2024 and 6 storeys at 2000 Dreer St. Building permit CP-2021-004876 (6 storeys, 35 units)
+      issued 16 Oct 2021, completed 11 Dec 2024.
+    sources:
+      - title: "OPA property record 881000712 (opa_properties_public)"
+        url: "https://phl.carto.com/api/v2/sql?q=SELECT+parcel_number,location,year_built,number_stories,category_code_description+FROM+opa_properties_public+WHERE+parcel_number='881000712'"
+      - title: "L&I building permit CP-2021-004876, 2043-51 N Front St (City of Philadelphia permits table)"
+        url: "https://phl.carto.com/api/v2/sql?q=SELECT+permitnumber,permitissuedate,permitcompleteddate,typeofwork,approvedscopeofwork,address+FROM+permits+WHERE+permitnumber='CP-2021-004876'"
+  - id: 1833-hope
+    kind: apartment
+    name: "1833 N Hope St"
+    seed: [-75.13389, 39.97805]
+    split: fine
+    opa: "881069395"
+    start_year: 2022
+    confidence: 2
+    status: verified
+    date_basis: >-
+      OPA records year built 2022 and 6 storeys at 1833 Hope St. Building permit CP-2020-001325 (6 storeys, 70 units)
+      issued 31 Dec 2020, completed 12 May 2025.
+    sources:
+      - title: "OPA property record 881069395 (opa_properties_public)"
+        url: "https://phl.carto.com/api/v2/sql?q=SELECT+parcel_number,location,year_built,number_stories,category_code_description+FROM+opa_properties_public+WHERE+parcel_number='881069395'"
+      - title: "L&I building permit CP-2020-001325, 1833 Hope St (City of Philadelphia permits table)"
+        url: "https://phl.carto.com/api/v2/sql?q=SELECT+permitnumber,permitissuedate,permitcompleteddate,typeofwork,approvedscopeofwork,address+FROM+permits+WHERE+permitnumber='CP-2020-001325'"
+  - id: annenberg-school
+    kind: institutional
+    name: "Annenberg School for Communication"
+    seed: [-75.19576, 39.95285]
+    split: fine
+    start_year: 1962
+    confidence: 2
+    status: verified
+    date_basis: >-
+      The University of Pennsylvania's building page gives year built 1962. The page gives 1962, 1984, and 1999; the
+      first is used.
+    sources:
+      - title: "Annenberg School for Communication (University of Pennsylvania, Facilities and Real Estate Services)"
+        url: "https://facilities.upenn.edu/maps/locations/annenberg-school-communication"
+  - id: 1350-n-front
+    kind: apartment
+    name: "1350 N Front St"
+    seed: [-75.13573, 39.97172]
+    split: fine
+    opa: "881068400"
+    start_year: 2024
+    confidence: 2
+    status: verified
+    date_basis: >-
+      OPA records year built 2024 and 5 storeys at 1350 N Front St. Building permit CP-2021-003440 (5 storeys, 14
+      units) issued 19 Jul 2021, completed 23 May 2025.
+    sources:
+      - title: "OPA property record 881068400 (opa_properties_public)"
+        url: "https://phl.carto.com/api/v2/sql?q=SELECT+parcel_number,location,year_built,number_stories,category_code_description+FROM+opa_properties_public+WHERE+parcel_number='881068400'"
+      - title: "L&I building permit CP-2021-003440, 1350 N Front St (City of Philadelphia permits table)"
+        url: "https://phl.carto.com/api/v2/sql?q=SELECT+permitnumber,permitissuedate,permitcompleteddate,typeofwork,approvedscopeofwork,address+FROM+permits+WHERE+permitnumber='CP-2021-003440'"
+  - id: 4045-baltimore-addition
+    kind: apartment
+    name: "4045 Baltimore Ave, addition"
+    seed: [-75.20527, 39.95017]
+    split: fine
+    start_year: 2019
+    confidence: 2
+    status: verified
+    date_basis: >-
+      Building permit 873899 (49 units) issued 14 Jun 2018, completed 22 Aug 2019. The year is the permit's
+      completion; the assessor's 1926 is the older building's year.
+    sources:
+      - title: "L&I building permit 873899, 4045 Baltimore Ave (City of Philadelphia permits table)"
+        url: "https://phl.carto.com/api/v2/sql?q=SELECT+permitnumber,permitissuedate,permitcompleteddate,typeofwork,approvedscopeofwork,address+FROM+permits+WHERE+permitnumber='873899'"
+  - id: 1900-n-front
+    kind: apartment
+    name: "1900 N Front St"
+    seed: [-75.13365, 39.97901]
+    split: fine
+    opa: "881000386"
+    start_year: 2022
+    confidence: 2
+    status: verified
+    date_basis: >-
+      OPA records year built 2022 and 6 storeys at 1900 N Front St. Building permit CP-2020-004733 (6 storeys, 105
+      units) issued 30 Dec 2020, completed 16 Dec 2024.
+    sources:
+      - title: "OPA property record 881000386 (opa_properties_public)"
+        url: "https://phl.carto.com/api/v2/sql?q=SELECT+parcel_number,location,year_built,number_stories,category_code_description+FROM+opa_properties_public+WHERE+parcel_number='881000386'"
+      - title: "L&I building permit CP-2020-004733, 1900 N Front St (City of Philadelphia permits table)"
+        url: "https://phl.carto.com/api/v2/sql?q=SELECT+permitnumber,permitissuedate,permitcompleteddate,typeofwork,approvedscopeofwork,address+FROM+permits+WHERE+permitnumber='CP-2020-004733'"
+  - id: 1122-frankford
+    kind: apartment
+    name: "1122 Frankford Ave"
+    seed: [-75.1348, 39.96774]
+    split: fine
+    opa: "881000344"
+    start_year: 2024
+    confidence: 2
+    status: verified
+    date_basis: >-
+      OPA records year built 2024 and 5 storeys at 1122 Frankford Ave. Building permit CP-2022-004517 (5 storeys, 107
+      units) issued 8 Nov 2022, completed 18 Feb 2025.
+    sources:
+      - title: "OPA property record 881000344 (opa_properties_public)"
+        url: "https://phl.carto.com/api/v2/sql?q=SELECT+parcel_number,location,year_built,number_stories,category_code_description+FROM+opa_properties_public+WHERE+parcel_number='881000344'"
+      - title: "L&I building permit CP-2022-004517, 1122 Frankford Ave (City of Philadelphia permits table)"
+        url: "https://phl.carto.com/api/v2/sql?q=SELECT+permitnumber,permitissuedate,permitcompleteddate,typeofwork,approvedscopeofwork,address+FROM+permits+WHERE+permitnumber='CP-2022-004517'"
+  - id: 1700-n-front
+    kind: apartment
+    name: "1700 N Front St"
+    seed: [-75.13445, 39.97571]
+    split: fine
+    opa: "881000565"
+    start_year: 2024
+    confidence: 2
+    status: verified
+    date_basis: >-
+      OPA records year built 2024 and 5 storeys at 1700 N Front St. Building permit CP-2021-006945 (5 storeys, 204
+      units) issued 7 Dec 2021, completed 7 May 2025.
+    sources:
+      - title: "OPA property record 881000565 (opa_properties_public)"
+        url: "https://phl.carto.com/api/v2/sql?q=SELECT+parcel_number,location,year_built,number_stories,category_code_description+FROM+opa_properties_public+WHERE+parcel_number='881000565'"
+      - title: "L&I building permit CP-2021-006945, 1700 N Front St (City of Philadelphia permits table)"
+        url: "https://phl.carto.com/api/v2/sql?q=SELECT+permitnumber,permitissuedate,permitcompleteddate,typeofwork,approvedscopeofwork,address+FROM+permits+WHERE+permitnumber='CP-2021-006945'"
+  - id: 1775-n-american
+    kind: apartment
+    name: "1775 N American St"
+    seed: [-75.13856, 39.97774]
+    split: fine
+    opa: "881000121"
+    start_year: 2022
+    confidence: 2
+    status: verified
+    date_basis: >-
+      OPA records year built 2022 and 5 storeys at 1775 N American St. Building permit CP-2021-005559 (5 storeys, 110
+      units) issued 19 Nov 2021, completed 22 Nov 2024.
+    sources:
+      - title: "OPA property record 881000121 (opa_properties_public)"
+        url: "https://phl.carto.com/api/v2/sql?q=SELECT+parcel_number,location,year_built,number_stories,category_code_description+FROM+opa_properties_public+WHERE+parcel_number='881000121'"
+      - title: "L&I building permit CP-2021-005559, 1775 N American St (City of Philadelphia permits table)"
+        url: "https://phl.carto.com/api/v2/sql?q=SELECT+permitnumber,permitissuedate,permitcompleteddate,typeofwork,approvedscopeofwork,address+FROM+permits+WHERE+permitnumber='CP-2021-005559'"
+  - id: ott-center
+    kind: institutional
+    name: "Ott Center for Track and Field"
+    seed: [-75.18932, 39.94713]
+    split: fine
+    start_year: 2024
+    confidence: 2
+    status: verified
+    date_basis: >-
+      The University of Pennsylvania's building page gives year built 2024.
+    sources:
+      - title: "Ott Center for Track and Field (University of Pennsylvania, Facilities and Real Estate Services)"
+        url: "https://facilities.upenn.edu/maps/locations/indoor-training-facility"
+  - id: 1700-n-american-gym
+    kind: commercial
+    name: "1700 N American St"
+    seed: [-75.13965, 39.97724]
+    split: fine
+    opa: "882000389"
+    start_year: 2023.5
+    confidence: 0
+    status: verified
+    date_basis: >-
+      Starts at 2023.5, the April 2025 LiDAR less the 1.5-year fade: the survey shows the roof. OPA records year built
+      2025 at 1700 N American St. Building permit CP-2021-008773 issued 14 Jul 2022, completed 23 Dec 2025.
+    sources:
+      - title: "OPA property record 882000389 (opa_properties_public)"
+        url: "https://phl.carto.com/api/v2/sql?q=SELECT+parcel_number,location,year_built,number_stories,category_code_description+FROM+opa_properties_public+WHERE+parcel_number='882000389'"
+      - title: "L&I building permit CP-2021-008773, 1700 N American St (City of Philadelphia permits table)"
+        url: "https://phl.carto.com/api/v2/sql?q=SELECT+permitnumber,permitissuedate,permitcompleteddate,typeofwork,approvedscopeofwork,address+FROM+permits+WHERE+permitnumber='CP-2021-008773'"

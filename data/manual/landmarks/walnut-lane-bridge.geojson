@@ -1,0 +1,1520 @@
+{
+ "type": "FeatureCollection",
+ "_note": "Written by tools/make_bridge_landmarks.py parts (do not edit by hand); figures and sources in data/manual/landmarks/bridges.yaml; positions from the City's 2025 LiDAR",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "floor",
+    "form": "bridge_deck",
+    "start_year": 1908.956,
+    "end_year": 9999.0,
+    "level": 0,
+    "height_m": 45.21,
+    "height_source": "the drawn street's deck; its depth is a heuristic (config.BRIDGE_HEURISTICS deck_depth_m)",
+    "footprint_method": "the sourced length (585 ft) centred on the LiDAR's deck points, the sourced floor width (60 ft)",
+    "position_error_m": 2.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "HAER PA-504, Walnut Lane Bridge, data pages (Library of Congress)",
+      "url": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa3600/pa3675/data/pa3675data.pdf",
+      "note": "total_length: 585 ft; p. 3; 'for a total length of 585'-0\"'"
+     },
+     {
+      "title": "Webster and Quimby, 'Walnut Lane Bridge, Philadelphia', Transactions ASCE 65, Paper 1128 (1909): 423-61",
+      "url": "https://archive.org/download/transactionsofam65amer/transactionsofam65amer.pdf",
+      "note": "total_length: 585 ft; p. plate facing 428; 'Total length of bridge, 585 ft.'"
+     },
+     {
+      "title": "Webster and Quimby, 'Walnut Lane Bridge, Philadelphia', Transactions ASCE 65, Paper 1128 (1909): 423-61",
+      "url": "https://archive.org/download/transactionsofam65amer/transactionsofam65amer.pdf",
+      "note": "floor_width: 60 ft; p. 426; 'The width of the floor is 60 ft.'"
+     },
+     {
+      "title": "HAER PA-504, Walnut Lane Bridge, data pages (Library of Congress)",
+      "url": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa3600/pa3675/data/pa3675data.pdf",
+      "note": "material: concrete; p. 2; 'Rubble concrete, a mixture with large stones embedded'"
+     },
+     {
+      "title": "City of Philadelphia LiDAR, April 2025 (classified LAS, PASDA), measured by tools/make_bridge_landmarks.py measure",
+      "url": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7158",
+      "note": "deck points from -87.6 to 90.7 m along the axis"
+     }
+    ],
+    "width_m": 18.29,
+    "depth_m": 1.2,
+    "bridge_material": "concrete",
+    "material_note": "HAER: rubble concrete",
+    "bridge_axis": [
+     [
+      -75.2004137,
+      40.0315403
+     ],
+     [
+      -75.1990266,
+      40.032973
+     ]
+    ],
+    "deck_layer": 0,
+    "deck_near_m": 12.0
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -75.2003438,
+      40.0316125
+     ],
+     [
+      -75.1990965,
+      40.0329008
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "approach arch 1 rib south",
+    "form": "bridge_arch",
+    "start_year": 1908.956,
+    "end_year": 9999.0,
+    "level": 1,
+    "height_m": 43.98,
+    "height_source": "rise, rib depth, and spandrel columns by rule (config.BRIDGE_HEURISTICS): no source gives them",
+    "footprint_method": "sourced spans (53 ft clear) and rib width (18 ft); ribs at the main arch's spacing",
+    "position_error_m": 2.0,
+    "confidence": 0,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "Webster and Quimby, 'Walnut Lane Bridge, Philadelphia', Transactions ASCE 65, Paper 1128 (1909): 423-61",
+      "url": "https://archive.org/download/transactionsofam65amer/transactionsofam65amer.pdf",
+      "note": "approach_clear: 53 ft; p. 426; '60 ft. from center to center of the piers, or 53 ft. clear'"
+     },
+     {
+      "title": "Webster and Quimby, 'Walnut Lane Bridge, Philadelphia', Transactions ASCE 65, Paper 1128 (1909): 423-61",
+      "url": "https://archive.org/download/transactionsofam65amer/transactionsofam65amer.pdf",
+      "note": "approach_rib_w: 18 ft; p. 429; 'the width being 18 ft. throughout'"
+     }
+    ],
+    "spring": [
+     {
+      "ref": "frac",
+      "lo": {
+       "ref": "navd88",
+       "h": 14.97
+      },
+      "hi": {
+       "ref": "deck",
+       "h": 0.0
+      },
+      "f": 0.8371,
+      "h": 0.0
+     },
+     {
+      "ref": "frac",
+      "lo": {
+       "ref": "navd88",
+       "h": 14.97
+      },
+      "hi": {
+       "ref": "deck",
+       "h": 0.0
+      },
+      "f": 0.838,
+      "h": 0.0
+     }
+    ],
+    "crown": {
+     "ref": "deck",
+     "h": -2.3
+    },
+    "rib_w_m": 5.49,
+    "rib_d_m": 1.2,
+    "links": "columns",
+    "link_m": 3.66,
+    "link_w_m": 0.8,
+    "link_top": {
+     "ref": "deck",
+     "h": -1.2
+    },
+    "bridge_material": "concrete",
+    "material_note": "HAER: six open-spandrel concrete arches"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -75.2002951,
+      40.0315847
+     ],
+     [
+      -75.2001821,
+      40.0317014
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "approach arch 1 rib north",
+    "form": "bridge_arch",
+    "start_year": 1908.956,
+    "end_year": 9999.0,
+    "level": 1,
+    "height_m": 43.98,
+    "height_source": "rise, rib depth, and spandrel columns by rule (config.BRIDGE_HEURISTICS): no source gives them",
+    "footprint_method": "sourced spans (53 ft clear) and rib width (18 ft); ribs at the main arch's spacing",
+    "position_error_m": 2.0,
+    "confidence": 0,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "Webster and Quimby, 'Walnut Lane Bridge, Philadelphia', Transactions ASCE 65, Paper 1128 (1909): 423-61",
+      "url": "https://archive.org/download/transactionsofam65amer/transactionsofam65amer.pdf",
+      "note": "approach_clear: 53 ft; p. 426; '60 ft. from center to center of the piers, or 53 ft. clear'"
+     },
+     {
+      "title": "Webster and Quimby, 'Walnut Lane Bridge, Philadelphia', Transactions ASCE 65, Paper 1128 (1909): 423-61",
+      "url": "https://archive.org/download/transactionsofam65amer/transactionsofam65amer.pdf",
+      "note": "approach_rib_w: 18 ft; p. 429; 'the width being 18 ft. throughout'"
+     }
+    ],
+    "spring": [
+     {
+      "ref": "frac",
+      "lo": {
+       "ref": "navd88",
+       "h": 14.97
+      },
+      "hi": {
+       "ref": "deck",
+       "h": 0.0
+      },
+      "f": 0.8371,
+      "h": 0.0
+     },
+     {
+      "ref": "frac",
+      "lo": {
+       "ref": "navd88",
+       "h": 14.97
+      },
+      "hi": {
+       "ref": "deck",
+       "h": 0.0
+      },
+      "f": 0.838,
+      "h": 0.0
+     }
+    ],
+    "crown": {
+     "ref": "deck",
+     "h": -2.3
+    },
+    "rib_w_m": 5.49,
+    "rib_d_m": 1.2,
+    "links": "columns",
+    "link_m": 3.66,
+    "link_w_m": 0.8,
+    "link_top": {
+     "ref": "deck",
+     "h": -1.2
+    },
+    "bridge_material": "concrete",
+    "material_note": "HAER: six open-spandrel concrete arches"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -75.2003925,
+      40.0316404
+     ],
+     [
+      -75.2002795,
+      40.0317571
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "pier at 16 m",
+    "form": "bridge_block",
+    "start_year": 1908.956,
+    "end_year": 9999.0,
+    "level": 0,
+    "height_m": 44.13,
+    "height_source": "from the ground to the deck's underside",
+    "footprint_method": "along: 60 ft centres less 53 ft clear (sourced); across: the floor's width (heuristic: no source gives the piers' width)",
+    "position_error_m": 2.0,
+    "confidence": 1,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "Webster and Quimby, 'Walnut Lane Bridge, Philadelphia', Transactions ASCE 65, Paper 1128 (1909): 423-61",
+      "url": "https://archive.org/download/transactionsofam65amer/transactionsofam65amer.pdf",
+      "note": "approach_cc: 60 ft; p. 426; '60 ft. from center to center of the piers, or 53 ft. clear'"
+     },
+     {
+      "title": "HAER PA-504, Walnut Lane Bridge, data pages (Library of Congress)",
+      "url": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa3600/pa3675/data/pa3675data.pdf",
+      "note": "total_length: 585 ft; p. 3; 'for a total length of 585'-0\"'"
+     },
+     {
+      "title": "Webster and Quimby, 'Walnut Lane Bridge, Philadelphia', Transactions ASCE 65, Paper 1128 (1909): 423-61",
+      "url": "https://archive.org/download/transactionsofam65amer/transactionsofam65amer.pdf",
+      "note": "total_length: 585 ft; p. plate facing 428; 'Total length of bridge, 585 ft.'"
+     }
+    ],
+    "bottom": {
+     "ref": "ground",
+     "h": 0.0
+    },
+    "top": {
+     "ref": "deck",
+     "h": -1.2
+    },
+    "bridge_material": "concrete",
+    "material_note": "HAER: rubble concrete"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.2001448,
+       40.0316801
+      ],
+      [
+       -75.2001299,
+       40.0316955
+      ],
+      [
+       -75.2003018,
+       40.0317938
+      ],
+      [
+       -75.2003167,
+       40.0317784
+      ],
+      [
+       -75.2001448,
+       40.0316801
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "approach arch 2 rib south",
+    "form": "bridge_arch",
+    "start_year": 1908.956,
+    "end_year": 9999.0,
+    "level": 1,
+    "height_m": 44.27,
+    "height_source": "rise, rib depth, and spandrel columns by rule (config.BRIDGE_HEURISTICS): no source gives them",
+    "footprint_method": "sourced spans (53 ft clear) and rib width (18 ft); ribs at the main arch's spacing",
+    "position_error_m": 2.0,
+    "confidence": 0,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "Webster and Quimby, 'Walnut Lane Bridge, Philadelphia', Transactions ASCE 65, Paper 1128 (1909): 423-61",
+      "url": "https://archive.org/download/transactionsofam65amer/transactionsofam65amer.pdf",
+      "note": "approach_clear: 53 ft; p. 426; '60 ft. from center to center of the piers, or 53 ft. clear'"
+     },
+     {
+      "title": "Webster and Quimby, 'Walnut Lane Bridge, Philadelphia', Transactions ASCE 65, Paper 1128 (1909): 423-61",
+      "url": "https://archive.org/download/transactionsofam65amer/transactionsofam65amer.pdf",
+      "note": "approach_rib_w: 18 ft; p. 429; 'the width being 18 ft. throughout'"
+     }
+    ],
+    "spring": [
+     {
+      "ref": "frac",
+      "lo": {
+       "ref": "navd88",
+       "h": 14.97
+      },
+      "hi": {
+       "ref": "deck",
+       "h": 0.0
+      },
+      "f": 0.8381,
+      "h": 0.0
+     },
+     {
+      "ref": "frac",
+      "lo": {
+       "ref": "navd88",
+       "h": 14.97
+      },
+      "hi": {
+       "ref": "deck",
+       "h": 0.0
+      },
+      "f": 0.839,
+      "h": 0.0
+     }
+    ],
+    "crown": {
+     "ref": "deck",
+     "h": -2.3
+    },
+    "rib_w_m": 5.49,
+    "rib_d_m": 1.2,
+    "links": "columns",
+    "link_m": 3.66,
+    "link_w_m": 0.8,
+    "link_top": {
+     "ref": "deck",
+     "h": -1.2
+    },
+    "bridge_material": "concrete",
+    "material_note": "HAER: six open-spandrel concrete arches"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -75.2001672,
+      40.0317168
+     ],
+     [
+      -75.2000542,
+      40.0318335
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "approach arch 2 rib north",
+    "form": "bridge_arch",
+    "start_year": 1908.956,
+    "end_year": 9999.0,
+    "level": 1,
+    "height_m": 44.27,
+    "height_source": "rise, rib depth, and spandrel columns by rule (config.BRIDGE_HEURISTICS): no source gives them",
+    "footprint_method": "sourced spans (53 ft clear) and rib width (18 ft); ribs at the main arch's spacing",
+    "position_error_m": 2.0,
+    "confidence": 0,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "Webster and Quimby, 'Walnut Lane Bridge, Philadelphia', Transactions ASCE 65, Paper 1128 (1909): 423-61",
+      "url": "https://archive.org/download/transactionsofam65amer/transactionsofam65amer.pdf",
+      "note": "approach_clear: 53 ft; p. 426; '60 ft. from center to center of the piers, or 53 ft. clear'"
+     },
+     {
+      "title": "Webster and Quimby, 'Walnut Lane Bridge, Philadelphia', Transactions ASCE 65, Paper 1128 (1909): 423-61",
+      "url": "https://archive.org/download/transactionsofam65amer/transactionsofam65amer.pdf",
+      "note": "approach_rib_w: 18 ft; p. 429; 'the width being 18 ft. throughout'"
+     }
+    ],
+    "spring": [
+     {
+      "ref": "frac",
+      "lo": {
+       "ref": "navd88",
+       "h": 14.97
+      },
+      "hi": {
+       "ref": "deck",
+       "h": 0.0
+      },
+      "f": 0.8381,
+      "h": 0.0
+     },
+     {
+      "ref": "frac",
+      "lo": {
+       "ref": "navd88",
+       "h": 14.97
+      },
+      "hi": {
+       "ref": "deck",
+       "h": 0.0
+      },
+      "f": 0.839,
+      "h": 0.0
+     }
+    ],
+    "crown": {
+     "ref": "deck",
+     "h": -2.3
+    },
+    "rib_w_m": 5.49,
+    "rib_d_m": 1.2,
+    "links": "columns",
+    "link_m": 3.66,
+    "link_w_m": 0.8,
+    "link_top": {
+     "ref": "deck",
+     "h": -1.2
+    },
+    "bridge_material": "concrete",
+    "material_note": "HAER: six open-spandrel concrete arches"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -75.2002646,
+      40.0317725
+     ],
+     [
+      -75.2001516,
+      40.0318892
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "pier at 34 m",
+    "form": "bridge_block",
+    "start_year": 1908.956,
+    "end_year": 9999.0,
+    "level": 0,
+    "height_m": 44.41,
+    "height_source": "from the ground to the deck's underside",
+    "footprint_method": "along: 60 ft centres less 53 ft clear (sourced); across: the floor's width (heuristic: no source gives the piers' width)",
+    "position_error_m": 2.0,
+    "confidence": 1,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "Webster and Quimby, 'Walnut Lane Bridge, Philadelphia', Transactions ASCE 65, Paper 1128 (1909): 423-61",
+      "url": "https://archive.org/download/transactionsofam65amer/transactionsofam65amer.pdf",
+      "note": "approach_cc: 60 ft; p. 426; '60 ft. from center to center of the piers, or 53 ft. clear'"
+     },
+     {
+      "title": "HAER PA-504, Walnut Lane Bridge, data pages (Library of Congress)",
+      "url": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa3600/pa3675/data/pa3675data.pdf",
+      "note": "total_length: 585 ft; p. 3; 'for a total length of 585'-0\"'"
+     },
+     {
+      "title": "Webster and Quimby, 'Walnut Lane Bridge, Philadelphia', Transactions ASCE 65, Paper 1128 (1909): 423-61",
+      "url": "https://archive.org/download/transactionsofam65amer/transactionsofam65amer.pdf",
+      "note": "total_length: 585 ft; p. plate facing 428; 'Total length of bridge, 585 ft.'"
+     }
+    ],
+    "bottom": {
+     "ref": "ground",
+     "h": 0.0
+    },
+    "top": {
+     "ref": "deck",
+     "h": -1.2
+    },
+    "bridge_material": "concrete",
+    "material_note": "HAER: rubble concrete"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.2000169,
+       40.0318122
+      ],
+      [
+       -75.200002,
+       40.0318276
+      ],
+      [
+       -75.2001739,
+       40.0319259
+      ],
+      [
+       -75.2001888,
+       40.0319105
+      ],
+      [
+       -75.2000169,
+       40.0318122
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "approach arch 3 rib south",
+    "form": "bridge_arch",
+    "start_year": 1908.956,
+    "end_year": 9999.0,
+    "level": 1,
+    "height_m": 44.53,
+    "height_source": "rise, rib depth, and spandrel columns by rule (config.BRIDGE_HEURISTICS): no source gives them",
+    "footprint_method": "sourced spans (53 ft clear) and rib width (18 ft); ribs at the main arch's spacing",
+    "position_error_m": 2.0,
+    "confidence": 0,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "Webster and Quimby, 'Walnut Lane Bridge, Philadelphia', Transactions ASCE 65, Paper 1128 (1909): 423-61",
+      "url": "https://archive.org/download/transactionsofam65amer/transactionsofam65amer.pdf",
+      "note": "approach_clear: 53 ft; p. 426; '60 ft. from center to center of the piers, or 53 ft. clear'"
+     },
+     {
+      "title": "Webster and Quimby, 'Walnut Lane Bridge, Philadelphia', Transactions ASCE 65, Paper 1128 (1909): 423-61",
+      "url": "https://archive.org/download/transactionsofam65amer/transactionsofam65amer.pdf",
+      "note": "approach_rib_w: 18 ft; p. 429; 'the width being 18 ft. throughout'"
+     }
+    ],
+    "spring": [
+     {
+      "ref": "frac",
+      "lo": {
+       "ref": "navd88",
+       "h": 14.97
+      },
+      "hi": {
+       "ref": "deck",
+       "h": 0.0
+      },
+      "f": 0.8391,
+      "h": 0.0
+     },
+     {
+      "ref": "frac",
+      "lo": {
+       "ref": "navd88",
+       "h": 14.97
+      },
+      "hi": {
+       "ref": "deck",
+       "h": 0.0
+      },
+      "f": 0.84,
+      "h": 0.0
+     }
+    ],
+    "crown": {
+     "ref": "deck",
+     "h": -2.3
+    },
+    "rib_w_m": 5.49,
+    "rib_d_m": 1.2,
+    "links": "columns",
+    "link_m": 3.66,
+    "link_w_m": 0.8,
+    "link_top": {
+     "ref": "deck",
+     "h": -1.2
+    },
+    "bridge_material": "concrete",
+    "material_note": "HAER: six open-spandrel concrete arches"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -75.2000392,
+      40.0318489
+     ],
+     [
+      -75.1999262,
+      40.0319656
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "approach arch 3 rib north",
+    "form": "bridge_arch",
+    "start_year": 1908.956,
+    "end_year": 9999.0,
+    "level": 1,
+    "height_m": 44.53,
+    "height_source": "rise, rib depth, and spandrel columns by rule (config.BRIDGE_HEURISTICS): no source gives them",
+    "footprint_method": "sourced spans (53 ft clear) and rib width (18 ft); ribs at the main arch's spacing",
+    "position_error_m": 2.0,
+    "confidence": 0,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "Webster and Quimby, 'Walnut Lane Bridge, Philadelphia', Transactions ASCE 65, Paper 1128 (1909): 423-61",
+      "url": "https://archive.org/download/transactionsofam65amer/transactionsofam65amer.pdf",
+      "note": "approach_clear: 53 ft; p. 426; '60 ft. from center to center of the piers, or 53 ft. clear'"
+     },
+     {
+      "title": "Webster and Quimby, 'Walnut Lane Bridge, Philadelphia', Transactions ASCE 65, Paper 1128 (1909): 423-61",
+      "url": "https://archive.org/download/transactionsofam65amer/transactionsofam65amer.pdf",
+      "note": "approach_rib_w: 18 ft; p. 429; 'the width being 18 ft. throughout'"
+     }
+    ],
+    "spring": [
+     {
+      "ref": "frac",
+      "lo": {
+       "ref": "navd88",
+       "h": 14.97
+      },
+      "hi": {
+       "ref": "deck",
+       "h": 0.0
+      },
+      "f": 0.8391,
+      "h": 0.0
+     },
+     {
+      "ref": "frac",
+      "lo": {
+       "ref": "navd88",
+       "h": 14.97
+      },
+      "hi": {
+       "ref": "deck",
+       "h": 0.0
+      },
+      "f": 0.84,
+      "h": 0.0
+     }
+    ],
+    "crown": {
+     "ref": "deck",
+     "h": -2.3
+    },
+    "rib_w_m": 5.49,
+    "rib_d_m": 1.2,
+    "links": "columns",
+    "link_m": 3.66,
+    "link_w_m": 0.8,
+    "link_top": {
+     "ref": "deck",
+     "h": -1.2
+    },
+    "bridge_material": "concrete",
+    "material_note": "HAER: six open-spandrel concrete arches"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -75.2001366,
+      40.0319046
+     ],
+     [
+      -75.2000236,
+      40.0320214
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "main pier at 53 m",
+    "form": "bridge_block",
+    "start_year": 1908.956,
+    "end_year": 9999.0,
+    "level": 0,
+    "height_m": 44.74,
+    "height_source": "from the ground to the deck's underside",
+    "footprint_method": "along: derived from the sourced spans (bridges.yaml main_pier_along); across: the floor's width (heuristic: no source gives the piers' width)",
+    "position_error_m": 2.0,
+    "confidence": 1,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "Webster and Quimby, 'Walnut Lane Bridge, Philadelphia', Transactions ASCE 65, Paper 1128 (1909): 423-61",
+      "url": "https://archive.org/download/transactionsofam65amer/transactionsofam65amer.pdf",
+      "note": "approach_cc: 60 ft; p. 426; '60 ft. from center to center of the piers, or 53 ft. clear'"
+     },
+     {
+      "title": "HAER PA-504, Walnut Lane Bridge, data pages (Library of Congress)",
+      "url": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa3600/pa3675/data/pa3675data.pdf",
+      "note": "total_length: 585 ft; p. 3; 'for a total length of 585'-0\"'"
+     },
+     {
+      "title": "Webster and Quimby, 'Walnut Lane Bridge, Philadelphia', Transactions ASCE 65, Paper 1128 (1909): 423-61",
+      "url": "https://archive.org/download/transactionsofam65amer/transactionsofam65amer.pdf",
+      "note": "total_length: 585 ft; p. plate facing 428; 'Total length of bridge, 585 ft.'"
+     }
+    ],
+    "bottom": {
+     "ref": "ground",
+     "h": 0.0
+    },
+    "top": {
+     "ref": "deck",
+     "h": -1.2
+    },
+    "bridge_material": "concrete",
+    "material_note": "HAER: rubble concrete"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.199889,
+       40.0319443
+      ],
+      [
+       -75.1998186,
+       40.032017
+      ],
+      [
+       -75.1999905,
+       40.0321153
+      ],
+      [
+       -75.2000609,
+       40.0320427
+      ],
+      [
+       -75.199889,
+       40.0319443
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "main arch rib south",
+    "form": "bridge_arch",
+    "start_year": 1908.956,
+    "end_year": 9999.0,
+    "level": 0,
+    "height_m": 45.33,
+    "height_source": "sourced rise, crown depth, and ring, hung from the drawn deck",
+    "footprint_method": "the main span centred between the sourced approach spans; ribs at the sourced width and spacing",
+    "position_error_m": 2.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "Webster and Quimby, 'Walnut Lane Bridge, Philadelphia', Transactions ASCE 65, Paper 1128 (1909): 423-61",
+      "url": "https://archive.org/download/transactionsofam65amer/transactionsofam65amer.pdf",
+      "note": "main_bearing_span: 240 ft; p. 432; 'from center to center of bearings on the skewbacks, is 240 ft.'"
+     },
+     {
+      "title": "Webster and Quimby, 'Walnut Lane Bridge, Philadelphia', Transactions ASCE 65, Paper 1128 (1909): 423-61",
+      "url": "https://archive.org/download/transactionsofam65amer/transactionsofam65amer.pdf",
+      "note": "crown_depth: 14 ft; p. 424; 'the depth of the structure at the crown is 14 ft.'"
+     },
+     {
+      "title": "Webster and Quimby, 'Walnut Lane Bridge, Philadelphia', Transactions ASCE 65, Paper 1128 (1909): 423-61",
+      "url": "https://archive.org/download/transactionsofam65amer/transactionsofam65amer.pdf",
+      "note": "ring_crown: 5.5 ft; p. 429; '9 ft. 6 in. at the spring and 5 ft. 6 in. at the crown'"
+     },
+     {
+      "title": "HAER PA-504, Walnut Lane Bridge, data pages (Library of Congress)",
+      "url": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa3600/pa3675/data/pa3675data.pdf",
+      "note": "rib_w_spring: 21.5 ft; p. 3; 'taper from 21'-6\" wide by 9'-6\" deep at the springing line'"
+     },
+     {
+      "title": "Webster and Quimby, 'Walnut Lane Bridge, Philadelphia', Transactions ASCE 65, Paper 1128 (1909): 423-61",
+      "url": "https://archive.org/download/transactionsofam65amer/transactionsofam65amer.pdf",
+      "note": "rib_gap: 16 ft; p. 426; 'The space between the ribs is 16 ft.'"
+     },
+     {
+      "title": "HAER PA-504, Walnut Lane Bridge, data pages (Library of Congress)",
+      "url": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa3600/pa3675/data/pa3675data.pdf",
+      "note": "spandrel_post: 4 ft; p. 4; 'posts measuring 4'-0\" square and placed 24'-0\" on center'"
+     },
+     {
+      "title": "Webster and Quimby, 'Walnut Lane Bridge, Philadelphia', Transactions ASCE 65, Paper 1128 (1909): 423-61",
+      "url": "https://archive.org/download/transactionsofam65amer/transactionsofam65amer.pdf",
+      "note": "crown_blank: 60 ft; p. 427; 'four 20-ft. arches over each haunch, leaving 60 ft. blank over the crown'"
+     },
+     {
+      "title": "City of Philadelphia LiDAR, April 2025 (classified LAS, PASDA), measured by tools/make_bridge_landmarks.py measure",
+      "url": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7158",
+      "note": "the deck 60.3 m NAVD88 at the crown, 45.3 m over the creek"
+     }
+    ],
+    "spring": [
+     {
+      "ref": "frac",
+      "lo": {
+       "ref": "navd88",
+       "h": 14.97
+      },
+      "hi": {
+       "ref": "deck",
+       "h": 0.0
+      },
+      "f": 0.4438,
+      "h": 0.0
+     },
+     {
+      "ref": "frac",
+      "lo": {
+       "ref": "navd88",
+       "h": 14.97
+      },
+      "hi": {
+       "ref": "deck",
+       "h": 0.0
+      },
+      "f": 0.4551,
+      "h": 0.0
+     }
+    ],
+    "crown": {
+     "ref": "deck",
+     "h": -3.43
+    },
+    "rib_w_m": 5.49,
+    "rib_w_spring_m": 6.55,
+    "rib_d_m": 1.68,
+    "rib_d_spring_m": 2.9,
+    "links": "columns",
+    "link_stations": [
+     5.49,
+     12.8,
+     20.12,
+     27.43,
+     45.72,
+     53.04,
+     60.35,
+     67.67
+    ],
+    "link_w_m": 1.22,
+    "link_level": 0,
+    "link_top": {
+     "ref": "deck",
+     "h": -1.2
+    },
+    "bridge_material": "concrete",
+    "material_note": "HAER: rubble concrete, lightly reinforced"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -75.1998633,
+      40.0320306
+     ],
+     [
+      -75.1993516,
+      40.0325591
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "main arch rib north",
+    "form": "bridge_arch",
+    "start_year": 1908.956,
+    "end_year": 9999.0,
+    "level": 0,
+    "height_m": 45.33,
+    "height_source": "sourced rise, crown depth, and ring, hung from the drawn deck",
+    "footprint_method": "the main span centred between the sourced approach spans; ribs at the sourced width and spacing",
+    "position_error_m": 2.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "Webster and Quimby, 'Walnut Lane Bridge, Philadelphia', Transactions ASCE 65, Paper 1128 (1909): 423-61",
+      "url": "https://archive.org/download/transactionsofam65amer/transactionsofam65amer.pdf",
+      "note": "main_bearing_span: 240 ft; p. 432; 'from center to center of bearings on the skewbacks, is 240 ft.'"
+     },
+     {
+      "title": "Webster and Quimby, 'Walnut Lane Bridge, Philadelphia', Transactions ASCE 65, Paper 1128 (1909): 423-61",
+      "url": "https://archive.org/download/transactionsofam65amer/transactionsofam65amer.pdf",
+      "note": "crown_depth: 14 ft; p. 424; 'the depth of the structure at the crown is 14 ft.'"
+     },
+     {
+      "title": "Webster and Quimby, 'Walnut Lane Bridge, Philadelphia', Transactions ASCE 65, Paper 1128 (1909): 423-61",
+      "url": "https://archive.org/download/transactionsofam65amer/transactionsofam65amer.pdf",
+      "note": "ring_crown: 5.5 ft; p. 429; '9 ft. 6 in. at the spring and 5 ft. 6 in. at the crown'"
+     },
+     {
+      "title": "HAER PA-504, Walnut Lane Bridge, data pages (Library of Congress)",
+      "url": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa3600/pa3675/data/pa3675data.pdf",
+      "note": "rib_w_spring: 21.5 ft; p. 3; 'taper from 21'-6\" wide by 9'-6\" deep at the springing line'"
+     },
+     {
+      "title": "Webster and Quimby, 'Walnut Lane Bridge, Philadelphia', Transactions ASCE 65, Paper 1128 (1909): 423-61",
+      "url": "https://archive.org/download/transactionsofam65amer/transactionsofam65amer.pdf",
+      "note": "rib_gap: 16 ft; p. 426; 'The space between the ribs is 16 ft.'"
+     },
+     {
+      "title": "HAER PA-504, Walnut Lane Bridge, data pages (Library of Congress)",
+      "url": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa3600/pa3675/data/pa3675data.pdf",
+      "note": "spandrel_post: 4 ft; p. 4; 'posts measuring 4'-0\" square and placed 24'-0\" on center'"
+     },
+     {
+      "title": "Webster and Quimby, 'Walnut Lane Bridge, Philadelphia', Transactions ASCE 65, Paper 1128 (1909): 423-61",
+      "url": "https://archive.org/download/transactionsofam65amer/transactionsofam65amer.pdf",
+      "note": "crown_blank: 60 ft; p. 427; 'four 20-ft. arches over each haunch, leaving 60 ft. blank over the crown'"
+     },
+     {
+      "title": "City of Philadelphia LiDAR, April 2025 (classified LAS, PASDA), measured by tools/make_bridge_landmarks.py measure",
+      "url": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7158",
+      "note": "the deck 60.3 m NAVD88 at the crown, 45.3 m over the creek"
+     }
+    ],
+    "spring": [
+     {
+      "ref": "frac",
+      "lo": {
+       "ref": "navd88",
+       "h": 14.97
+      },
+      "hi": {
+       "ref": "deck",
+       "h": 0.0
+      },
+      "f": 0.4438,
+      "h": 0.0
+     },
+     {
+      "ref": "frac",
+      "lo": {
+       "ref": "navd88",
+       "h": 14.97
+      },
+      "hi": {
+       "ref": "deck",
+       "h": 0.0
+      },
+      "f": 0.4551,
+      "h": 0.0
+     }
+    ],
+    "crown": {
+     "ref": "deck",
+     "h": -3.43
+    },
+    "rib_w_m": 5.49,
+    "rib_w_spring_m": 6.55,
+    "rib_d_m": 1.68,
+    "rib_d_spring_m": 2.9,
+    "links": "columns",
+    "link_stations": [
+     5.49,
+     12.8,
+     20.12,
+     27.43,
+     45.72,
+     53.04,
+     60.35,
+     67.67
+    ],
+    "link_w_m": 1.22,
+    "link_level": 0,
+    "link_top": {
+     "ref": "deck",
+     "h": -1.2
+    },
+    "bridge_material": "concrete",
+    "material_note": "HAER: rubble concrete, lightly reinforced"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -75.1999607,
+      40.0320863
+     ],
+     [
+      -75.199449,
+      40.0326148
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "main pier at 134 m",
+    "form": "bridge_block",
+    "start_year": 1908.956,
+    "end_year": 9999.0,
+    "level": 0,
+    "height_m": 45.76,
+    "height_source": "from the ground to the deck's underside",
+    "footprint_method": "along: derived from the sourced spans (bridges.yaml main_pier_along); across: the floor's width (heuristic: no source gives the piers' width)",
+    "position_error_m": 2.0,
+    "confidence": 1,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "Webster and Quimby, 'Walnut Lane Bridge, Philadelphia', Transactions ASCE 65, Paper 1128 (1909): 423-61",
+      "url": "https://archive.org/download/transactionsofam65amer/transactionsofam65amer.pdf",
+      "note": "approach_cc: 60 ft; p. 426; '60 ft. from center to center of the piers, or 53 ft. clear'"
+     },
+     {
+      "title": "HAER PA-504, Walnut Lane Bridge, data pages (Library of Congress)",
+      "url": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa3600/pa3675/data/pa3675data.pdf",
+      "note": "total_length: 585 ft; p. 3; 'for a total length of 585'-0\"'"
+     },
+     {
+      "title": "Webster and Quimby, 'Walnut Lane Bridge, Philadelphia', Transactions ASCE 65, Paper 1128 (1909): 423-61",
+      "url": "https://archive.org/download/transactionsofam65amer/transactionsofam65amer.pdf",
+      "note": "total_length: 585 ft; p. plate facing 428; 'Total length of bridge, 585 ft.'"
+     }
+    ],
+    "bottom": {
+     "ref": "ground",
+     "h": 0.0
+    },
+    "top": {
+     "ref": "deck",
+     "h": -1.2
+    },
+    "bridge_material": "concrete",
+    "material_note": "HAER: rubble concrete"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.1993219,
+       40.0325301
+      ],
+      [
+       -75.1992515,
+       40.0326028
+      ],
+      [
+       -75.1994234,
+       40.0327011
+      ],
+      [
+       -75.1994937,
+       40.0326284
+      ],
+      [
+       -75.1993219,
+       40.0325301
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "approach arch 4 rib south",
+    "form": "bridge_arch",
+    "start_year": 1908.956,
+    "end_year": 9999.0,
+    "level": 1,
+    "height_m": 45.88,
+    "height_source": "rise, rib depth, and spandrel columns by rule (config.BRIDGE_HEURISTICS): no source gives them",
+    "footprint_method": "sourced spans (53 ft clear) and rib width (18 ft); ribs at the main arch's spacing",
+    "position_error_m": 2.0,
+    "confidence": 0,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "Webster and Quimby, 'Walnut Lane Bridge, Philadelphia', Transactions ASCE 65, Paper 1128 (1909): 423-61",
+      "url": "https://archive.org/download/transactionsofam65amer/transactionsofam65amer.pdf",
+      "note": "approach_clear: 53 ft; p. 426; '60 ft. from center to center of the piers, or 53 ft. clear'"
+     },
+     {
+      "title": "Webster and Quimby, 'Walnut Lane Bridge, Philadelphia', Transactions ASCE 65, Paper 1128 (1909): 423-61",
+      "url": "https://archive.org/download/transactionsofam65amer/transactionsofam65amer.pdf",
+      "note": "approach_rib_w: 18 ft; p. 429; 'the width being 18 ft. throughout'"
+     }
+    ],
+    "spring": [
+     {
+      "ref": "frac",
+      "lo": {
+       "ref": "navd88",
+       "h": 14.97
+      },
+      "hi": {
+       "ref": "deck",
+       "h": 0.0
+      },
+      "f": 0.844,
+      "h": 0.0
+     },
+     {
+      "ref": "frac",
+      "lo": {
+       "ref": "navd88",
+       "h": 14.97
+      },
+      "hi": {
+       "ref": "deck",
+       "h": 0.0
+      },
+      "f": 0.8445,
+      "h": 0.0
+     }
+    ],
+    "crown": {
+     "ref": "deck",
+     "h": -2.3
+    },
+    "rib_w_m": 5.49,
+    "rib_d_m": 1.2,
+    "links": "columns",
+    "link_m": 3.66,
+    "link_w_m": 0.8,
+    "link_top": {
+     "ref": "deck",
+     "h": -1.2
+    },
+    "bridge_material": "concrete",
+    "material_note": "HAER: six open-spandrel concrete arches"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -75.1992887,
+      40.0326241
+     ],
+     [
+      -75.1991757,
+      40.0327408
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "approach arch 4 rib north",
+    "form": "bridge_arch",
+    "start_year": 1908.956,
+    "end_year": 9999.0,
+    "level": 1,
+    "height_m": 45.88,
+    "height_source": "rise, rib depth, and spandrel columns by rule (config.BRIDGE_HEURISTICS): no source gives them",
+    "footprint_method": "sourced spans (53 ft clear) and rib width (18 ft); ribs at the main arch's spacing",
+    "position_error_m": 2.0,
+    "confidence": 0,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "Webster and Quimby, 'Walnut Lane Bridge, Philadelphia', Transactions ASCE 65, Paper 1128 (1909): 423-61",
+      "url": "https://archive.org/download/transactionsofam65amer/transactionsofam65amer.pdf",
+      "note": "approach_clear: 53 ft; p. 426; '60 ft. from center to center of the piers, or 53 ft. clear'"
+     },
+     {
+      "title": "Webster and Quimby, 'Walnut Lane Bridge, Philadelphia', Transactions ASCE 65, Paper 1128 (1909): 423-61",
+      "url": "https://archive.org/download/transactionsofam65amer/transactionsofam65amer.pdf",
+      "note": "approach_rib_w: 18 ft; p. 429; 'the width being 18 ft. throughout'"
+     }
+    ],
+    "spring": [
+     {
+      "ref": "frac",
+      "lo": {
+       "ref": "navd88",
+       "h": 14.97
+      },
+      "hi": {
+       "ref": "deck",
+       "h": 0.0
+      },
+      "f": 0.844,
+      "h": 0.0
+     },
+     {
+      "ref": "frac",
+      "lo": {
+       "ref": "navd88",
+       "h": 14.97
+      },
+      "hi": {
+       "ref": "deck",
+       "h": 0.0
+      },
+      "f": 0.8445,
+      "h": 0.0
+     }
+    ],
+    "crown": {
+     "ref": "deck",
+     "h": -2.3
+    },
+    "rib_w_m": 5.49,
+    "rib_d_m": 1.2,
+    "links": "columns",
+    "link_m": 3.66,
+    "link_w_m": 0.8,
+    "link_top": {
+     "ref": "deck",
+     "h": -1.2
+    },
+    "bridge_material": "concrete",
+    "material_note": "HAER: six open-spandrel concrete arches"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -75.1993861,
+      40.0326798
+     ],
+     [
+      -75.1992731,
+      40.0327965
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "pier at 160 m",
+    "form": "bridge_block",
+    "start_year": 1908.956,
+    "end_year": 9999.0,
+    "level": 0,
+    "height_m": 45.98,
+    "height_source": "from the ground to the deck's underside",
+    "footprint_method": "along: 60 ft centres less 53 ft clear (sourced); across: the floor's width (heuristic: no source gives the piers' width)",
+    "position_error_m": 2.0,
+    "confidence": 1,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "Webster and Quimby, 'Walnut Lane Bridge, Philadelphia', Transactions ASCE 65, Paper 1128 (1909): 423-61",
+      "url": "https://archive.org/download/transactionsofam65amer/transactionsofam65amer.pdf",
+      "note": "approach_cc: 60 ft; p. 426; '60 ft. from center to center of the piers, or 53 ft. clear'"
+     },
+     {
+      "title": "HAER PA-504, Walnut Lane Bridge, data pages (Library of Congress)",
+      "url": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa3600/pa3675/data/pa3675data.pdf",
+      "note": "total_length: 585 ft; p. 3; 'for a total length of 585'-0\"'"
+     },
+     {
+      "title": "Webster and Quimby, 'Walnut Lane Bridge, Philadelphia', Transactions ASCE 65, Paper 1128 (1909): 423-61",
+      "url": "https://archive.org/download/transactionsofam65amer/transactionsofam65amer.pdf",
+      "note": "total_length: 585 ft; p. plate facing 428; 'Total length of bridge, 585 ft.'"
+     }
+    ],
+    "bottom": {
+     "ref": "ground",
+     "h": 0.0
+    },
+    "top": {
+     "ref": "deck",
+     "h": -1.2
+    },
+    "bridge_material": "concrete",
+    "material_note": "HAER: rubble concrete"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.1991385,
+       40.0327195
+      ],
+      [
+       -75.1991236,
+       40.0327349
+      ],
+      [
+       -75.1992955,
+       40.0328332
+      ],
+      [
+       -75.1993104,
+       40.0328178
+      ],
+      [
+       -75.1991385,
+       40.0327195
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "approach arch 5 rib south",
+    "form": "bridge_arch",
+    "start_year": 1908.956,
+    "end_year": 9999.0,
+    "level": 1,
+    "height_m": 46.08,
+    "height_source": "rise, rib depth, and spandrel columns by rule (config.BRIDGE_HEURISTICS): no source gives them",
+    "footprint_method": "sourced spans (53 ft clear) and rib width (18 ft); ribs at the main arch's spacing",
+    "position_error_m": 2.0,
+    "confidence": 0,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "Webster and Quimby, 'Walnut Lane Bridge, Philadelphia', Transactions ASCE 65, Paper 1128 (1909): 423-61",
+      "url": "https://archive.org/download/transactionsofam65amer/transactionsofam65amer.pdf",
+      "note": "approach_clear: 53 ft; p. 426; '60 ft. from center to center of the piers, or 53 ft. clear'"
+     },
+     {
+      "title": "Webster and Quimby, 'Walnut Lane Bridge, Philadelphia', Transactions ASCE 65, Paper 1128 (1909): 423-61",
+      "url": "https://archive.org/download/transactionsofam65amer/transactionsofam65amer.pdf",
+      "note": "approach_rib_w: 18 ft; p. 429; 'the width being 18 ft. throughout'"
+     }
+    ],
+    "spring": [
+     {
+      "ref": "frac",
+      "lo": {
+       "ref": "navd88",
+       "h": 14.97
+      },
+      "hi": {
+       "ref": "deck",
+       "h": 0.0
+      },
+      "f": 0.8446,
+      "h": 0.0
+     },
+     {
+      "ref": "frac",
+      "lo": {
+       "ref": "navd88",
+       "h": 14.97
+      },
+      "hi": {
+       "ref": "deck",
+       "h": 0.0
+      },
+      "f": 0.845,
+      "h": 0.0
+     }
+    ],
+    "crown": {
+     "ref": "deck",
+     "h": -2.3
+    },
+    "rib_w_m": 5.49,
+    "rib_d_m": 1.2,
+    "links": "columns",
+    "link_m": 3.66,
+    "link_w_m": 0.8,
+    "link_top": {
+     "ref": "deck",
+     "h": -1.2
+    },
+    "bridge_material": "concrete",
+    "material_note": "HAER: six open-spandrel concrete arches"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -75.1991608,
+      40.0327562
+     ],
+     [
+      -75.1990478,
+      40.0328729
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "approach arch 5 rib north",
+    "form": "bridge_arch",
+    "start_year": 1908.956,
+    "end_year": 9999.0,
+    "level": 1,
+    "height_m": 46.08,
+    "height_source": "rise, rib depth, and spandrel columns by rule (config.BRIDGE_HEURISTICS): no source gives them",
+    "footprint_method": "sourced spans (53 ft clear) and rib width (18 ft); ribs at the main arch's spacing",
+    "position_error_m": 2.0,
+    "confidence": 0,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "Webster and Quimby, 'Walnut Lane Bridge, Philadelphia', Transactions ASCE 65, Paper 1128 (1909): 423-61",
+      "url": "https://archive.org/download/transactionsofam65amer/transactionsofam65amer.pdf",
+      "note": "approach_clear: 53 ft; p. 426; '60 ft. from center to center of the piers, or 53 ft. clear'"
+     },
+     {
+      "title": "Webster and Quimby, 'Walnut Lane Bridge, Philadelphia', Transactions ASCE 65, Paper 1128 (1909): 423-61",
+      "url": "https://archive.org/download/transactionsofam65amer/transactionsofam65amer.pdf",
+      "note": "approach_rib_w: 18 ft; p. 429; 'the width being 18 ft. throughout'"
+     }
+    ],
+    "spring": [
+     {
+      "ref": "frac",
+      "lo": {
+       "ref": "navd88",
+       "h": 14.97
+      },
+      "hi": {
+       "ref": "deck",
+       "h": 0.0
+      },
+      "f": 0.8446,
+      "h": 0.0
+     },
+     {
+      "ref": "frac",
+      "lo": {
+       "ref": "navd88",
+       "h": 14.97
+      },
+      "hi": {
+       "ref": "deck",
+       "h": 0.0
+      },
+      "f": 0.845,
+      "h": 0.0
+     }
+    ],
+    "crown": {
+     "ref": "deck",
+     "h": -2.3
+    },
+    "rib_w_m": 5.49,
+    "rib_d_m": 1.2,
+    "links": "columns",
+    "link_m": 3.66,
+    "link_w_m": 0.8,
+    "link_top": {
+     "ref": "deck",
+     "h": -1.2
+    },
+    "bridge_material": "concrete",
+    "material_note": "HAER: six open-spandrel concrete arches"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -75.1992582,
+      40.0328119
+     ],
+     [
+      -75.1991452,
+      40.0329286
+     ]
+    ]
+   }
+  }
+ ]
+}

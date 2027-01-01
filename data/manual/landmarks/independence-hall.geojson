@@ -1,0 +1,1052 @@
+{
+ "type": "FeatureCollection",
+ "name": "independence-hall",
+ "landmark": "Independence Hall",
+ "features": [
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.15021712,
+       39.94887168
+      ],
+      [
+       -75.14984947,
+       39.94882745
+      ],
+      [
+       -75.14982562,
+       39.94894491
+      ],
+      [
+       -75.15019327,
+       39.94898914
+      ],
+      [
+       -75.15021712,
+       39.94887168
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "part": "main block",
+    "start_year": 1732.0,
+    "end_year": 9999.0,
+    "height_m": 16.0,
+    "height_source": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+    "footprint_method": "rectangle over OpenStreetMap building:part way 335689527",
+    "position_error_m": 1,
+    "confidence": 1,
+    "status": "needs_url",
+    "sources": [
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "OpenStreetMap contributors, building:part way 335689527 (ODbL)",
+      "url": "https://www.openstreetmap.org/way/335689527"
+     },
+     {
+      "title": "NPS, Independence Hall",
+      "url": ""
+     },
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     }
+    ],
+    "notes": "Slopes front and back from 13.1 m to a flat deck at 16.0 m (2025 LiDAR roof grid).",
+    "material": "brick",
+    "material_source": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa0900/pa0939/sheet/00001a.tif",
+    "material_note": "THE WALLS ARE CONSTRUCTED OF RED BRICK LAID IN FLEMISH BOND",
+    "roof_material": "metal_grey_green",
+    "roof_material_source": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer",
+    "roof_material_note": "2025 aerial photo: a grey-green roof with standing seams; the National Park Service's work there replaces its metal roofing (https://www.nps.gov/inde/learn/news/independencehalltemporaryclosure.htm)",
+    "form": "loft",
+    "eave_m": 13.1,
+    "top": [
+     [
+      -75.1502117,
+      39.94889838,
+      16.0
+     ],
+     [
+      -75.14984405,
+      39.94885415,
+      16.0
+     ],
+     [
+      -75.14983321,
+      39.94890754,
+      16.0
+     ],
+     [
+      -75.15020086,
+      39.94895177,
+      16.0
+     ]
+    ],
+    "windows": {
+     "bay_m": 3.5,
+     "rows": 2,
+     "width_m": 1.2,
+     "height_m": 2.5,
+     "basis": "a rule for the building's age and height, not its own windows (# heuristic)"
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.15050793,
+       39.94893857
+      ],
+      [
+       -75.15033104,
+       39.94891729
+      ],
+      [
+       -75.15031315,
+       39.94900538
+      ],
+      [
+       -75.15049004,
+       39.94902666
+      ],
+      [
+       -75.15050793,
+       39.94893857
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "part": "west wing",
+    "start_year": 1732.0,
+    "end_year": 9999.0,
+    "height_m": 9.3,
+    "height_source": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+    "footprint_method": "OpenStreetMap building:part way 335689533 (roof:shape hipped)",
+    "position_error_m": 1,
+    "confidence": 0,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "OpenStreetMap contributors, building:part way 335689533 (ODbL)",
+      "url": "https://www.openstreetmap.org/way/335689533"
+     },
+     {
+      "title": "NPS, 'Independence Hall: Change over Time'",
+      "url": "https://home.nps.gov/inde/learn/historyculture/places-independencehall-architecture-changeovertime.htm"
+     },
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     }
+    ],
+    "notes": "A hipped roof from 6.2 m to a ridge at 9.3 m (2025 LiDAR roof grid).",
+    "material": "brick",
+    "material_source": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa0900/pa0939/sheet/00004a.tif",
+    "material_note": "MATERIALS: (WINGS AND ARCADES) ... WALLS: BRICK WITH MARBLE TRIM",
+    "roof_material": "shingle_brown",
+    "roof_material_source": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer",
+    "roof_material_note": "2025 aerial photo: grey-brown shingled hips",
+    "form": "hip",
+    "eave_m": 6.2,
+    "hip_in_m": 5.0,
+    "windows": {
+     "bay_m": 3.0,
+     "rows": 2,
+     "width_m": 1.1,
+     "height_m": 1.6,
+     "basis": "a rule for the building's age and height, not its own windows (# heuristic)"
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.14971987,
+       39.94884741
+      ],
+      [
+       -75.14954761,
+       39.94882669
+      ],
+      [
+       -75.14953008,
+       39.948913
+      ],
+      [
+       -75.14970234,
+       39.94893373
+      ],
+      [
+       -75.14971987,
+       39.94884741
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "part": "east wing",
+    "start_year": 1732.0,
+    "end_year": 9999.0,
+    "height_m": 9.3,
+    "height_source": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+    "footprint_method": "OpenStreetMap building:part way 335689531 (roof:shape hipped)",
+    "position_error_m": 1,
+    "confidence": 0,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "OpenStreetMap contributors, building:part way 335689531 (ODbL)",
+      "url": "https://www.openstreetmap.org/way/335689531"
+     },
+     {
+      "title": "NPS, 'Independence Hall: Change over Time'",
+      "url": "https://home.nps.gov/inde/learn/historyculture/places-independencehall-architecture-changeovertime.htm"
+     },
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     }
+    ],
+    "notes": "A hipped roof from 6.2 m to a ridge at 9.3 m (2025 LiDAR roof grid).",
+    "material": "brick",
+    "material_source": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa0900/pa0939/sheet/00004a.tif",
+    "material_note": "MATERIALS: (WINGS AND ARCADES) ... WALLS: BRICK WITH MARBLE TRIM",
+    "roof_material": "shingle_brown",
+    "roof_material_source": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer",
+    "roof_material_note": "2025 aerial photo: grey-brown shingled hips",
+    "form": "hip",
+    "eave_m": 6.2,
+    "hip_in_m": 5.0,
+    "windows": {
+     "bay_m": 3.0,
+     "rows": 2,
+     "width_m": 1.1,
+     "height_m": 1.6,
+     "basis": "a rule for the building's age and height, not its own windows (# heuristic)"
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.150324,
+       39.9489546
+      ],
+      [
+       -75.1503167,
+       39.9489876
+      ],
+      [
+       -75.1501968,
+       39.9489721
+      ],
+      [
+       -75.1502017,
+       39.9489494
+      ],
+      [
+       -75.1502039,
+       39.948939
+      ],
+      [
+       -75.150324,
+       39.9489546
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "part": "west arcade",
+    "start_year": 1732.0,
+    "end_year": 9999.0,
+    "height_m": 5.2,
+    "height_source": "OpenStreetMap height=5.2 on way 335689534; not checked against a measured source",
+    "footprint_method": "OpenStreetMap building:part way 335689534 (roof:shape hipped)",
+    "position_error_m": 1,
+    "confidence": 0,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "OpenStreetMap contributors, building:part way 335689534 (ODbL)",
+      "url": "https://www.openstreetmap.org/way/335689534"
+     },
+     {
+      "title": "NPS, 'Independence Hall: Change over Time'",
+      "url": "https://home.nps.gov/inde/learn/historyculture/places-independencehall-architecture-changeovertime.htm"
+     }
+    ],
+    "notes": "Today's reconstructed form, drawn for every year. NPS: in 1812 the wings were replaced by office buildings, which were replaced again between 1896 and 1898 by wings and arcades resembling the 18th-century ones. The wings' first construction year and the 1812 buildings' massing are not sourced.",
+    "material": "brick",
+    "material_source": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa0900/pa0939/sheet/00004a.tif",
+    "material_note": "MATERIALS: (WINGS AND ARCADES) ... WALLS: BRICK WITH MARBLE TRIM",
+    "roof_material": "shingle_brown",
+    "roof_material_source": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer",
+    "roof_material_note": "2025 aerial photo: grey-brown shingled hips"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.1498275,
+       39.9489316
+      ],
+      [
+       -75.1498338,
+       39.9489021
+      ],
+      [
+       -75.1498354,
+       39.9488944
+      ],
+      [
+       -75.1497129,
+       39.9488801
+      ],
+      [
+       -75.1497046,
+       39.9489172
+      ],
+      [
+       -75.1498275,
+       39.9489316
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "part": "east arcade",
+    "start_year": 1732.0,
+    "end_year": 9999.0,
+    "height_m": 5.2,
+    "height_source": "OpenStreetMap height=5.2 on way 335689535; not checked against a measured source",
+    "footprint_method": "OpenStreetMap building:part way 335689535 (roof:shape hipped)",
+    "position_error_m": 1,
+    "confidence": 0,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "OpenStreetMap contributors, building:part way 335689535 (ODbL)",
+      "url": "https://www.openstreetmap.org/way/335689535"
+     },
+     {
+      "title": "NPS, 'Independence Hall: Change over Time'",
+      "url": "https://home.nps.gov/inde/learn/historyculture/places-independencehall-architecture-changeovertime.htm"
+     }
+    ],
+    "notes": "Today's reconstructed form, drawn for every year. NPS: in 1812 the wings were replaced by office buildings, which were replaced again between 1896 and 1898 by wings and arcades resembling the 18th-century ones. The wings' first construction year and the 1812 buildings' massing are not sourced.",
+    "material": "brick",
+    "material_source": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa0900/pa0939/sheet/00004a.tif",
+    "material_note": "MATERIALS: (WINGS AND ARCADES) ... WALLS: BRICK WITH MARBLE TRIM",
+    "roof_material": "shingle_brown",
+    "roof_material_source": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer",
+    "roof_material_note": "2025 aerial photo: grey-brown shingled hips"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.150104,
+       39.9488598
+      ],
+      [
+       -75.150107,
+       39.9488458
+      ],
+      [
+       -75.1501223,
+       39.9487724
+      ],
+      [
+       -75.1500591,
+       39.9487652
+      ],
+      [
+       -75.1499987,
+       39.9487583
+      ],
+      [
+       -75.149982,
+       39.9488307
+      ],
+      [
+       -75.1499792,
+       39.948844
+      ],
+      [
+       -75.1500141,
+       39.9488481
+      ],
+      [
+       -75.1500368,
+       39.948851
+      ],
+      [
+       -75.1500643,
+       39.9488544
+      ],
+      [
+       -75.150104,
+       39.9488598
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "part": "tower, brick",
+    "start_year": 1750.0,
+    "end_year": 9999.0,
+    "height_m": 20.95,
+    "height_source": "HABS PA-1430 sheet 22: Level 4 (tower roof deck) 69'-11\" on the sheet's datum, less 1'-2 1/4\" ground",
+    "footprint_method": "OpenStreetMap building:part way 335689528 (104.5 m2); HABS sheet 9 prints 34'-2 1/8\" by 30'-11 3/4\" (98.5 m2)",
+    "position_error_m": 1,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "HABS PA-1430, Independence Hall, measured drawings (1986-90), sheet 1",
+      "url": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa0900/pa0939/sheet/00001a.tif"
+     },
+     {
+      "title": "HABS PA-1430, Independence Hall, measured drawings (1986-90), sheet 9",
+      "url": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa0900/pa0939/sheet/00009a.tif"
+     },
+     {
+      "title": "HABS PA-1430, Independence Hall, measured drawings (1986-90), sheet 22",
+      "url": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa0900/pa0939/sheet/00022a.tif"
+     },
+     {
+      "title": "OpenStreetMap contributors, building:part way 335689528 (ODbL)",
+      "url": "https://www.openstreetmap.org/way/335689528"
+     }
+    ],
+    "notes": "Sheet 1: 'Edmund Woolley began construction of the tower in 1750.' From 1781 to 1828 the tower stood alone under a hipped roof (NPS).",
+    "material": "brick",
+    "material_source": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa0900/pa0939/sheet/00022a.tif",
+    "material_note": "TOWER WALLS: ... LEVEL 3 - BRICK; LEVEL 2 - ... WITH BRICK VENEER",
+    "windows": {
+     "bay_m": 3.6,
+     "rows": 3,
+     "width_m": 1.2,
+     "height_m": 2.4,
+     "basis": "a rule for the building's age and height, not its own windows (# heuristic)"
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.15010223454227,
+       39.9487751575195
+      ],
+      [
+       -75.15001396213181,
+       39.94876478032777
+      ],
+      [
+       -75.15000052066041,
+       39.948832929096646
+      ],
+      [
+       -75.15008879307088,
+       39.948843306288374
+      ],
+      [
+       -75.15010223454227,
+       39.9487751575195
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "part": "steeple of 1753: wooden stages",
+    "start_year": 1753.0,
+    "end_year": 1781.0,
+    "height_m": 30.48,
+    "height_source": "NPS: the original steeple 'described as 120 feet'; the split between stage and spire is an estimate (# heuristic)",
+    "footprint_method": "centred on the tower axis; plan an estimate (# heuristic)",
+    "position_error_m": 2,
+    "confidence": 0,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "NPS, 'Steeple of Independence Hall'",
+      "url": "https://www.nps.gov/places/steeple-of-independence-hall.htm"
+     },
+     {
+      "title": "NPS, 'Independence Hall: Change over Time'",
+      "url": "https://home.nps.gov/inde/learn/historyculture/places-independencehall-architecture-changeovertime.htm"
+     }
+    ],
+    "notes": "Built 1750-1753, pulled down 1781 (NPS; HABS sheet 1). Only the total height is known."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.15004011679532,
+       39.948806185422384
+      ],
+      [
+       -75.15004537698923,
+       39.94881170535551
+      ],
+      [
+       -75.15005415226032,
+       39.948812736965166
+      ],
+      [
+       -75.15006130217382,
+       39.9488086759484
+      ],
+      [
+       -75.15006263840736,
+       39.94880190119376
+      ],
+      [
+       -75.15005737821346,
+       39.948796381260635
+      ],
+      [
+       -75.15004860294236,
+       39.94879534965098
+      ],
+      [
+       -75.15004145302886,
+       39.948799410667746
+      ],
+      [
+       -75.15004011679532,
+       39.948806185422384
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "part": "steeple of 1753: spire",
+    "start_year": 1753.0,
+    "end_year": 1781.0,
+    "height_m": 36.58,
+    "height_source": "NPS: the original steeple 'described as 120 feet'; the split between stage and spire is an estimate (# heuristic)",
+    "footprint_method": "centred on the tower axis; plan an estimate (# heuristic)",
+    "position_error_m": 2,
+    "confidence": 0,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "NPS, 'Steeple of Independence Hall'",
+      "url": "https://www.nps.gov/places/steeple-of-independence-hall.htm"
+     },
+     {
+      "title": "NPS, 'Independence Hall: Change over Time'",
+      "url": "https://home.nps.gov/inde/learn/historyculture/places-independencehall-architecture-changeovertime.htm"
+     }
+    ],
+    "notes": "Built 1750-1753, pulled down 1781 (NPS; HABS sheet 1). Only the total height is known."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.15010258763192,
+       39.94877519902826
+      ],
+      [
+       -75.15001360904216,
+       39.94876473881901
+      ],
+      [
+       -75.15000016757077,
+       39.94883288758788
+      ],
+      [
+       -75.15008914616052,
+       39.94884334779714
+      ],
+      [
+       -75.15010258763192,
+       39.94877519902826
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "part": "steeple of 1828: clock stage",
+    "start_year": 1828.0,
+    "end_year": 9999.0,
+    "height_m": 28.66,
+    "confidence": 2,
+    "status": "verified",
+    "position_error_m": 1,
+    "height_source": "HABS PA-1430 sheet 22 datum, less 1'-2 1/4\" ground; printed: Level 5 25'-2 1/4\" by 25'-0 3/8\"; top Level 6 95'-2 1/2\"",
+    "footprint_method": "centred on the tower axis (OpenStreetMap parts 335689530 and 335689536), turned to the main block",
+    "sources": [
+     {
+      "title": "HABS PA-1430, Independence Hall, measured drawings (1986-90), sheet 13",
+      "url": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa0900/pa0939/sheet/00013a.tif"
+     },
+     {
+      "title": "HABS PA-1430, Independence Hall, measured drawings (1986-90), sheet 22",
+      "url": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa0900/pa0939/sheet/00022a.tif"
+     },
+     {
+      "title": "NPS, 'Steeple of Independence Hall': '168 foot (and 7 1/4\") tall'",
+      "url": "https://www.nps.gov/places/steeple-of-independence-hall.htm"
+     }
+    ],
+    "notes": "William Strickland's steeple, 1828 (HABS sheet 1).",
+    "material": "painted_wood_white",
+    "material_source": "https://commons.wikimedia.org/wiki/File:2015_Independence_Hall_-_Philadelphia_01.JPG",
+    "material_note": "White on the photograph of 14 October 2015; the steeple is the wooden part (https://www.nps.gov/places/steeple-of-independence-hall.htm)"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.15008819802658,
+       39.948783129997146
+      ],
+      [
+       -75.1500242888014,
+       39.94877561691034
+      ],
+      [
+       -75.1500145571761,
+       39.948824956619
+      ],
+      [
+       -75.15007846640128,
+       39.948832469705806
+      ],
+      [
+       -75.15008819802658,
+       39.948783129997146
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "part": "steeple of 1828: belfry",
+    "start_year": 1828.0,
+    "end_year": 9999.0,
+    "height_m": 36.52,
+    "confidence": 1,
+    "status": "verified",
+    "position_error_m": 1,
+    "height_source": "HABS PA-1430 sheet 22 datum, less 1'-2 1/4\" ground; printed: Level 7 18'-1 1/4\" by 18'-1 1/2\"; top scaled about 121 ft",
+    "footprint_method": "centred on the tower axis (OpenStreetMap parts 335689530 and 335689536), turned to the main block",
+    "sources": [
+     {
+      "title": "HABS PA-1430, Independence Hall, measured drawings (1986-90), sheet 13",
+      "url": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa0900/pa0939/sheet/00013a.tif"
+     },
+     {
+      "title": "HABS PA-1430, Independence Hall, measured drawings (1986-90), sheet 22",
+      "url": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa0900/pa0939/sheet/00022a.tif"
+     },
+     {
+      "title": "NPS, 'Steeple of Independence Hall': '168 foot (and 7 1/4\") tall'",
+      "url": "https://www.nps.gov/places/steeple-of-independence-hall.htm"
+     }
+    ],
+    "notes": "William Strickland's steeple, 1828 (HABS sheet 1).",
+    "material": "painted_wood_white",
+    "material_source": "https://commons.wikimedia.org/wiki/File:2015_Independence_Hall_-_Philadelphia_01.JPG",
+    "material_note": "White on the photograph of 14 October 2015; the steeple is the wooden part (https://www.nps.gov/places/steeple-of-independence-hall.htm)"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.15001721982307,
+       39.94881054105482
+      ],
+      [
+       -75.15003317574458,
+       39.94882728485197
+      ],
+      [
+       -75.15005979406693,
+       39.94883041406791
+      ],
+      [
+       -75.15008148213788,
+       39.948818095650395
+      ],
+      [
+       -75.15008553537962,
+       39.94879754556133
+      ],
+      [
+       -75.1500695794581,
+       39.94878080176417
+      ],
+      [
+       -75.15004296113575,
+       39.94877767254823
+      ],
+      [
+       -75.15002127306481,
+       39.94878999096575
+      ],
+      [
+       -75.15001721982307,
+       39.94881054105482
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "part": "steeple of 1828: dome",
+    "start_year": 1828.0,
+    "end_year": 9999.0,
+    "height_m": 39.19,
+    "base_m": 36.52,
+    "base_source": "The top of the belfry below it: HABS PA-1430 sheet 22, scaled about 121 ft on the sheet's datum",
+    "confidence": 2,
+    "status": "verified",
+    "position_error_m": 1,
+    "height_source": "HABS PA-1430 sheet 22 datum, less 1'-2 1/4\" ground; printed: eaves 18'-3 1/4\" by 18'-1 3/4\"; top Level 9 129'-9 1/8\"",
+    "footprint_method": "centred on the tower axis (OpenStreetMap parts 335689530 and 335689536), turned to the main block",
+    "sources": [
+     {
+      "title": "HABS PA-1430, Independence Hall, measured drawings (1986-90), sheet 13",
+      "url": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa0900/pa0939/sheet/00013a.tif"
+     },
+     {
+      "title": "HABS PA-1430, Independence Hall, measured drawings (1986-90), sheet 22",
+      "url": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa0900/pa0939/sheet/00022a.tif"
+     },
+     {
+      "title": "NPS, 'Steeple of Independence Hall': '168 foot (and 7 1/4\") tall'",
+      "url": "https://www.nps.gov/places/steeple-of-independence-hall.htm"
+     }
+    ],
+    "notes": "William Strickland's steeple, 1828 (HABS sheet 1).",
+    "material": "painted_wood_other",
+    "material_source": "https://commons.wikimedia.org/wiki/File:2015_Independence_Hall_-_Philadelphia_01.JPG",
+    "material_note": "The low dome over the belfry is covered in weathered shingles on the photograph of 14 October 2015; the nearest class to grey-brown wood",
+    "roof_material": "shingle_brown",
+    "roof_material_source": "https://commons.wikimedia.org/wiki/File:2015_Independence_Hall_-_Philadelphia_01.JPG",
+    "roof_material_note": "The low dome over the belfry is covered in weathered shingles on the photograph of 14 October 2015"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.15003636319331,
+       39.948806899460486
+      ],
+      [
+       -75.15004337678519,
+       39.948814259371325
+      ],
+      [
+       -75.15005507714666,
+       39.94881563485086
+      ],
+      [
+       -75.15006461036465,
+       39.94881022016184
+      ],
+      [
+       -75.15006639200938,
+       39.94880118715566
+      ],
+      [
+       -75.1500593784175,
+       39.94879382724482
+      ],
+      [
+       -75.15004767805603,
+       39.948792451765286
+      ],
+      [
+       -75.15003814483804,
+       39.948797866454306
+      ],
+      [
+       -75.15003636319331,
+       39.948806899460486
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "part": "steeple of 1828: lantern",
+    "start_year": 1828.0,
+    "end_year": 9999.0,
+    "height_m": 42.61,
+    "confidence": 1,
+    "status": "verified",
+    "position_error_m": 1,
+    "height_source": "HABS PA-1430 sheet 22 datum, less 1'-2 1/4\" ground; plan not printed (# heuristic); cap scaled about 141 ft",
+    "footprint_method": "centred on the tower axis (OpenStreetMap parts 335689530 and 335689536), turned to the main block",
+    "sources": [
+     {
+      "title": "HABS PA-1430, Independence Hall, measured drawings (1986-90), sheet 22",
+      "url": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa0900/pa0939/sheet/00022a.tif"
+     },
+     {
+      "title": "NPS, 'Steeple of Independence Hall': '168 foot (and 7 1/4\") tall'",
+      "url": "https://www.nps.gov/places/steeple-of-independence-hall.htm"
+     }
+    ],
+    "notes": "William Strickland's steeple, 1828 (HABS sheet 1).",
+    "material": "painted_wood_white",
+    "material_source": "https://commons.wikimedia.org/wiki/File:2015_Independence_Hall_-_Philadelphia_01.JPG",
+    "material_note": "White on the photograph of 14 October 2015; the steeple is the wooden part (https://www.nps.gov/places/steeple-of-independence-hall.htm)"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.15004574719833,
+       39.94880511436523
+      ],
+      [
+       -75.15004837729528,
+       39.94880787433179
+      ],
+      [
+       -75.15005276493083,
+       39.94880839013662
+      ],
+      [
+       -75.15005633988758,
+       39.948806359628236
+      ],
+      [
+       -75.15005700800435,
+       39.94880297225092
+      ],
+      [
+       -75.15005437790741,
+       39.948800212284354
+      ],
+      [
+       -75.15004999027185,
+       39.948799696479526
+      ],
+      [
+       -75.1500464153151,
+       39.94880172698791
+      ],
+      [
+       -75.15004574719833,
+       39.94880511436523
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "part": "steeple of 1828: spire",
+    "start_year": 1828.0,
+    "end_year": 9999.0,
+    "height_m": 51.03,
+    "confidence": 1,
+    "status": "verified",
+    "position_error_m": 1,
+    "height_source": "HABS PA-1430 sheet 22 datum, less 1'-2 1/4\" ground; plan not printed (# heuristic); 'TOP OF SPIRE 168'-7 1/4\"' printed",
+    "footprint_method": "centred on the tower axis (OpenStreetMap parts 335689530 and 335689536), turned to the main block",
+    "sources": [
+     {
+      "title": "HABS PA-1430, Independence Hall, measured drawings (1986-90), sheet 22",
+      "url": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa0900/pa0939/sheet/00022a.tif"
+     },
+     {
+      "title": "NPS, 'Steeple of Independence Hall': '168 foot (and 7 1/4\") tall'",
+      "url": "https://www.nps.gov/places/steeple-of-independence-hall.htm"
+     }
+    ],
+    "notes": "William Strickland's steeple, 1828 (HABS sheet 1).",
+    "material": "painted_wood_white",
+    "material_source": "https://commons.wikimedia.org/wiki/File:2015_Independence_Hall_-_Philadelphia_01.JPG",
+    "material_note": "White on the photograph of 14 October 2015; the steeple is the wooden part (https://www.nps.gov/places/steeple-of-independence-hall.htm)"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.15021188,
+       39.94889749
+      ],
+      [
+       -75.15019338,
+       39.94889526
+      ],
+      [
+       -75.15018218,
+       39.94895043
+      ],
+      [
+       -75.15020068,
+       39.94895266
+      ],
+      [
+       -75.15021188,
+       39.94889749
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "part": "end chimneys, west",
+    "height_m": 18.6,
+    "height_source": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+    "position_error_m": 1,
+    "footprint_method": "rectangle read from the 2025 LiDAR roof grid (tools/make_landmark_details.py)",
+    "start_year": 1732.0,
+    "end_year": 9999.0,
+    "confidence": 1,
+    "status": "needs_url",
+    "sources": [
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "OpenStreetMap contributors, building:part way 335689527 (ODbL)",
+      "url": "https://www.openstreetmap.org/way/335689527"
+     },
+     {
+      "title": "NPS, Independence Hall",
+      "url": ""
+     },
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     }
+    ],
+    "material": "brick",
+    "material_source": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa0900/pa0939/sheet/00001a.tif",
+    "material_note": "THE WALLS ARE CONSTRUCTED OF RED BRICK LAID IN FLEMISH BOND",
+    "notes": "The raised end wall with its chimneys, drawn as one block."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.14986042,
+       39.94885521
+      ],
+      [
+       -75.14984423,
+       39.94885326
+      ],
+      [
+       -75.14983302,
+       39.94890843
+      ],
+      [
+       -75.14984921,
+       39.94891038
+      ],
+      [
+       -75.14986042,
+       39.94885521
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "part": "end chimneys, east",
+    "height_m": 18.6,
+    "height_source": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+    "position_error_m": 1,
+    "footprint_method": "rectangle read from the 2025 LiDAR roof grid (tools/make_landmark_details.py)",
+    "start_year": 1732.0,
+    "end_year": 9999.0,
+    "confidence": 1,
+    "status": "needs_url",
+    "sources": [
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "OpenStreetMap contributors, building:part way 335689527 (ODbL)",
+      "url": "https://www.openstreetmap.org/way/335689527"
+     },
+     {
+      "title": "NPS, Independence Hall",
+      "url": ""
+     },
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     }
+    ],
+    "material": "brick",
+    "material_source": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa0900/pa0939/sheet/00001a.tif",
+    "material_note": "THE WALLS ARE CONSTRUCTED OF RED BRICK LAID IN FLEMISH BOND",
+    "notes": "The raised end wall with its chimneys, drawn as one block."
+   }
+  }
+ ]
+}

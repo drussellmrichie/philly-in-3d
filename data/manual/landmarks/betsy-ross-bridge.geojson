@@ -1,0 +1,600 @@
+{
+ "type": "FeatureCollection",
+ "_note": "Written by tools/make_bridge_landmarks.py parts (do not edit by hand); figures and sources in data/manual/landmarks/bridges.yaml; positions from the City's 2025 LiDAR",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "truss south",
+    "form": "bridge_truss",
+    "start_year": 1976.329,
+    "end_year": 9999.0,
+    "level": 0,
+    "height_m": 65.0,
+    "height_source": "the top chord's height over the deck measured along the truss (the survey's points); the bottom chord at the drawn deck",
+    "footprint_method": "from the first pier to the last that the survey sees under the truss; each truss line on its outer face as the survey sees it",
+    "position_error_m": 2.0,
+    "confidence": 1,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "DRPA, Betsy Ross Bridge (owner's page, read 2026-12-09)",
+      "url": "https://www.drpa.org/bridges/betsy-ross-bridge.asp",
+      "note": "type: continuous steel truss; 'a continuous steel truss bridge across the Delaware River'"
+     },
+     {
+      "title": "PennDOT open data, Pennsylvania bridges (National Bridge Inventory fields), queried 2026-12-09",
+      "url": "https://gis.penndot.pa.gov/gis/rest/services/opendata/pennsylvaniabridges/MapServer/0",
+      "note": "main_span: 729 ft; 'BRKEY 39199 MAXSPAN: 729.0'"
+     },
+     {
+      "title": "City of Philadelphia LiDAR, April 2025 (classified LAS, PASDA), measured by tools/make_bridge_landmarks.py measure",
+      "url": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7158",
+      "note": "truss points from -1011 to -537 m along the deck, outer faces at -19.0 and 14.5 m"
+     }
+    ],
+    "bottom": {
+     "ref": "deck",
+     "h": 0.0
+    },
+    "depth_profile": [
+     [
+      0.0,
+      7.65
+     ],
+     [
+      0.042,
+      11.68
+     ],
+     [
+      0.083,
+      12.5
+     ],
+     [
+      0.125,
+      13.33
+     ],
+     [
+      0.167,
+      14.26
+     ],
+     [
+      0.208,
+      14.99
+     ],
+     [
+      0.25,
+      15.65
+     ],
+     [
+      0.292,
+      16.18
+     ],
+     [
+      0.333,
+      16.52
+     ],
+     [
+      0.375,
+      16.78
+     ],
+     [
+      0.417,
+      16.86
+     ],
+     [
+      0.458,
+      16.86
+     ],
+     [
+      0.5,
+      16.71
+     ],
+     [
+      0.542,
+      16.46
+     ],
+     [
+      0.583,
+      16.35
+     ],
+     [
+      0.625,
+      16.13
+     ],
+     [
+      0.667,
+      16.13
+     ],
+     [
+      0.708,
+      15.86
+     ],
+     [
+      0.75,
+      15.09
+     ],
+     [
+      0.792,
+      14.57
+     ],
+     [
+      0.833,
+      14.01
+     ],
+     [
+      0.875,
+      13.3
+     ],
+     [
+      0.917,
+      12.54
+     ],
+     [
+      0.958,
+      11.69
+     ],
+     [
+      1.0,
+      7.63
+     ]
+    ],
+    "panels": 41,
+    "pattern": "warren_verticals",
+    "chord_m": 1.2,
+    "web_m": 0.8,
+    "web_level": 1,
+    "bridge_material": "steel",
+    "material_note": "the members' sections and the web by rule: panels of about 12 m (config.BRIDGE_HEURISTICS river_truss_panel_m), Warren with verticals, chords river_truss_chord_m, webs river_truss_web_m; no source gives them",
+    "suppress": true,
+    "suppress_m": 20.74,
+    "bridge_axis": [
+     [
+      -75.0692681,
+      39.9862023
+     ],
+     [
+      -75.0636048,
+      39.9837802
+     ]
+    ],
+    "deck_layer": 2,
+    "deck_near_m": 30.0
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -75.069053,
+      39.985944
+     ],
+     [
+      -75.0640036,
+      39.9837845
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "truss north",
+    "form": "bridge_truss",
+    "start_year": 1976.329,
+    "end_year": 9999.0,
+    "level": 0,
+    "height_m": 65.0,
+    "height_source": "the top chord's height over the deck measured along the truss (the survey's points); the bottom chord at the drawn deck",
+    "footprint_method": "from the first pier to the last that the survey sees under the truss; each truss line on its outer face as the survey sees it",
+    "position_error_m": 2.0,
+    "confidence": 1,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "DRPA, Betsy Ross Bridge (owner's page, read 2026-12-09)",
+      "url": "https://www.drpa.org/bridges/betsy-ross-bridge.asp",
+      "note": "type: continuous steel truss; 'a continuous steel truss bridge across the Delaware River'"
+     },
+     {
+      "title": "PennDOT open data, Pennsylvania bridges (National Bridge Inventory fields), queried 2026-12-09",
+      "url": "https://gis.penndot.pa.gov/gis/rest/services/opendata/pennsylvaniabridges/MapServer/0",
+      "note": "main_span: 729 ft; 'BRKEY 39199 MAXSPAN: 729.0'"
+     },
+     {
+      "title": "City of Philadelphia LiDAR, April 2025 (classified LAS, PASDA), measured by tools/make_bridge_landmarks.py measure",
+      "url": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7158",
+      "note": "truss points from -1011 to -537 m along the deck, outer faces at -19.0 and 14.5 m"
+     }
+    ],
+    "bottom": {
+     "ref": "deck",
+     "h": 0.0
+    },
+    "depth_profile": [
+     [
+      0.0,
+      7.65
+     ],
+     [
+      0.042,
+      11.68
+     ],
+     [
+      0.083,
+      12.5
+     ],
+     [
+      0.125,
+      13.33
+     ],
+     [
+      0.167,
+      14.26
+     ],
+     [
+      0.208,
+      14.99
+     ],
+     [
+      0.25,
+      15.65
+     ],
+     [
+      0.292,
+      16.18
+     ],
+     [
+      0.333,
+      16.52
+     ],
+     [
+      0.375,
+      16.78
+     ],
+     [
+      0.417,
+      16.86
+     ],
+     [
+      0.458,
+      16.86
+     ],
+     [
+      0.5,
+      16.71
+     ],
+     [
+      0.542,
+      16.46
+     ],
+     [
+      0.583,
+      16.35
+     ],
+     [
+      0.625,
+      16.13
+     ],
+     [
+      0.667,
+      16.13
+     ],
+     [
+      0.708,
+      15.86
+     ],
+     [
+      0.75,
+      15.09
+     ],
+     [
+      0.792,
+      14.57
+     ],
+     [
+      0.833,
+      14.01
+     ],
+     [
+      0.875,
+      13.3
+     ],
+     [
+      0.917,
+      12.54
+     ],
+     [
+      0.958,
+      11.69
+     ],
+     [
+      1.0,
+      7.63
+     ]
+    ],
+    "panels": 41,
+    "pattern": "warren_verticals",
+    "chord_m": 1.2,
+    "web_m": 0.8,
+    "web_level": 1,
+    "bridge_material": "steel",
+    "material_note": "the members' sections and the web by rule: panels of about 12 m (config.BRIDGE_HEURISTICS river_truss_panel_m), Warren with verticals, chords river_truss_chord_m, webs river_truss_web_m; no source gives them",
+    "suppress": true,
+    "suppress_m": 20.74
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -75.0688693,
+      39.9861981
+     ],
+     [
+      -75.0638199,
+      39.9840386
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "pier 1",
+    "form": "bridge_block",
+    "start_year": 1976.329,
+    "end_year": 9999.0,
+    "level": 0,
+    "height_m": 46.36,
+    "height_source": "from the river bed to the drawn deck's underside",
+    "footprint_method": "along the bridge, the pier's faces as the survey sees them under the deck; across it, the truss lines' outer faces and BRIDGE_HEURISTICS pier_side_m",
+    "position_error_m": 2.0,
+    "confidence": 1,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "PennDOT open data, Pennsylvania bridges (National Bridge Inventory fields), queried 2026-12-09",
+      "url": "https://gis.penndot.pa.gov/gis/rest/services/opendata/pennsylvaniabridges/MapServer/0",
+      "note": "main_spans: 3; 'BRKEY 39199 MAINSPANS: 3'"
+     },
+     {
+      "title": "City of Philadelphia LiDAR, April 2025 (classified LAS, PASDA), measured by tools/make_bridge_landmarks.py measure",
+      "url": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7158",
+      "note": "187 points of the pier between -1023.3 and -1017.7 m along the deck"
+     }
+    ],
+    "bottom": {
+     "ref": "ground",
+     "h": 0.0
+    },
+    "top": {
+     "ref": "deck",
+     "h": -1.2
+    },
+    "bridge_material": "concrete",
+    "material_note": "drawn in the concrete tone: the piers' material is not sourced"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.0690936,
+       39.9859397
+      ],
+      [
+       -75.0690363,
+       39.9859152
+      ],
+      [
+       -75.0688287,
+       39.9862024
+      ],
+      [
+       -75.068886,
+       39.9862269
+      ],
+      [
+       -75.0690936,
+       39.9859397
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "pier 2",
+    "form": "bridge_block",
+    "start_year": 1976.329,
+    "end_year": 9999.0,
+    "level": 0,
+    "height_m": 48.73,
+    "height_source": "from the river bed to the drawn deck's underside",
+    "footprint_method": "along the bridge, the pier's faces as the survey sees them under the deck; across it, the truss lines' outer faces and BRIDGE_HEURISTICS pier_side_m",
+    "position_error_m": 2.0,
+    "confidence": 1,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "PennDOT open data, Pennsylvania bridges (National Bridge Inventory fields), queried 2026-12-09",
+      "url": "https://gis.penndot.pa.gov/gis/rest/services/opendata/pennsylvaniabridges/MapServer/0",
+      "note": "main_spans: 3; 'BRKEY 39199 MAINSPANS: 3'"
+     },
+     {
+      "title": "City of Philadelphia LiDAR, April 2025 (classified LAS, PASDA), measured by tools/make_bridge_landmarks.py measure",
+      "url": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7158",
+      "note": "2977 points of the pier between -887.6 and -870.6 m along the deck"
+     }
+    ],
+    "bottom": {
+     "ref": "ground",
+     "h": 0.0
+    },
+    "top": {
+     "ref": "deck",
+     "h": -1.2
+    },
+    "bridge_material": "concrete",
+    "material_note": "drawn in the concrete tone: the piers' material is not sourced"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.0677049,
+       39.9853458
+      ],
+      [
+       -75.067531,
+       39.9852714
+      ],
+      [
+       -75.0673234,
+       39.9855587
+      ],
+      [
+       -75.0674974,
+       39.9856331
+      ],
+      [
+       -75.0677049,
+       39.9853458
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "pier 3",
+    "form": "bridge_block",
+    "start_year": 1976.329,
+    "end_year": 9999.0,
+    "level": 0,
+    "height_m": 49.35,
+    "height_source": "from the river bed to the drawn deck's underside",
+    "footprint_method": "along the bridge, the pier's faces as the survey sees them under the deck; across it, the truss lines' outer faces and BRIDGE_HEURISTICS pier_side_m",
+    "position_error_m": 2.0,
+    "confidence": 1,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "PennDOT open data, Pennsylvania bridges (National Bridge Inventory fields), queried 2026-12-09",
+      "url": "https://gis.penndot.pa.gov/gis/rest/services/opendata/pennsylvaniabridges/MapServer/0",
+      "note": "main_spans: 3; 'BRKEY 39199 MAINSPANS: 3'"
+     },
+     {
+      "title": "City of Philadelphia LiDAR, April 2025 (classified LAS, PASDA), measured by tools/make_bridge_landmarks.py measure",
+      "url": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7158",
+      "note": "1141 points of the pier between -665.9 and -659.7 m along the deck"
+     }
+    ],
+    "bottom": {
+     "ref": "ground",
+     "h": 0.0
+    },
+    "top": {
+     "ref": "deck",
+     "h": -1.2
+    },
+    "bridge_material": "concrete",
+    "material_note": "drawn in the concrete tone: the piers' material is not sourced"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.0654363,
+       39.9843756
+      ],
+      [
+       -75.0653729,
+       39.9843485
+      ],
+      [
+       -75.0651653,
+       39.9846357
+      ],
+      [
+       -75.0652287,
+       39.9846628
+      ],
+      [
+       -75.0654363,
+       39.9843756
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "pier 4",
+    "form": "bridge_block",
+    "start_year": 1976.329,
+    "end_year": 9999.0,
+    "level": 0,
+    "height_m": 46.39,
+    "height_source": "from the river bed to the drawn deck's underside",
+    "footprint_method": "along the bridge, the pier's faces as the survey sees them under the deck; across it, the truss lines' outer faces and BRIDGE_HEURISTICS pier_side_m",
+    "position_error_m": 2.0,
+    "confidence": 1,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "PennDOT open data, Pennsylvania bridges (National Bridge Inventory fields), queried 2026-12-09",
+      "url": "https://gis.penndot.pa.gov/gis/rest/services/opendata/pennsylvaniabridges/MapServer/0",
+      "note": "main_spans: 3; 'BRKEY 39199 MAINSPANS: 3'"
+     },
+     {
+      "title": "City of Philadelphia LiDAR, April 2025 (classified LAS, PASDA), measured by tools/make_bridge_landmarks.py measure",
+      "url": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7158",
+      "note": "168 points of the pier between -529.5 and -524.6 m along the deck"
+     }
+    ],
+    "bottom": {
+     "ref": "ground",
+     "h": 0.0
+    },
+    "top": {
+     "ref": "deck",
+     "h": -1.2
+    },
+    "bridge_material": "concrete",
+    "material_note": "drawn in the concrete tone: the piers' material is not sourced"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.0640406,
+       39.9837786
+      ],
+      [
+       -75.0639905,
+       39.9837572
+      ],
+      [
+       -75.0637829,
+       39.9840444
+      ],
+      [
+       -75.063833,
+       39.9840659
+      ],
+      [
+       -75.0640406,
+       39.9837786
+      ]
+     ]
+    ]
+   }
+  }
+ ]
+}

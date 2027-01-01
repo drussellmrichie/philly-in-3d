@@ -1,0 +1,192 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Open Philly: Philadelphia in 3D</title>
+  <!-- What a shared link shows. The address and the description are in vite.config.ts, filled in by the build: link previews need
+       whole addresses. The picture is made by render/share_picture.mjs. -->
+  <meta name="description" content="%DESCRIPTION%" />
+  <link rel="canonical" href="%SITE_URL%/" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Open Philly" />
+  <meta property="og:title" content="Open Philly: Philadelphia in 3D" />
+  <meta property="og:description" content="%DESCRIPTION%" />
+  <meta property="og:url" content="%SITE_URL%/" />
+  <meta property="og:image" content="%SITE_URL%/share.jpg" />
+  <meta property="og:image:type" content="image/jpeg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="A 3D model of Philadelphia, drawn from public records" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+  <link rel="apple-touch-icon" href="/touch_icon.png" />
+  <!-- The way out for a device that cannot hold the map (docs/deploy.md, "When a phone cannot hold the map"): a page that
+       dies leaves its mark behind, since closing or leaving a page clears it. After that, or on a phone that reports 2 GB of
+       memory or less, the visitor gets the short flight (public/flyover.html) before anything heavy is asked for. Storage
+       is this browser's own and nothing is sent. A scripted browser is left alone unless it asks with ?flyover=1. -->
+  <script>
+    (function () {
+      var q = new URLSearchParams(location.search), ask = q.get('flyover');
+      if (ask === '0' || q.get('render') === '1' || (navigator.webdriver && ask !== '1')) return;
+      try {
+        var L = localStorage, S = sessionStorage, now = Date.now(), touch = matchMedia('(pointer: coarse)').matches;
+        var id = S.getItem('p3d-tab') || String(now) + Math.random(), run = JSON.parse(L.getItem('p3d-run') || 'null');
+        S.setItem('p3d-tab', id);
+        // the same tab came back without a goodbye, or another one stopped beating in view within its first minute (an app's
+        // own browser can be closed without a goodbye, so a longer stay that ended in silence is not held against the map)
+        if (run && (run.id === id || (now - run.at > 15000 && run.at - run.from < 60000))) { L.setItem('p3d-died', String(1 + Number(L.getItem('p3d-died') || 0))); L.removeItem('p3d-run'); }
+        var died = Number(L.getItem('p3d-died') || 0) >= (touch ? 1 : 2), small = touch && navigator.deviceMemory <= 2 && !S.getItem('p3d-asked');
+        if (died || small) {
+          location.replace('flyover.html?why=' + (died ? 'died' : 'memory') + (location.search ? '&to=' + encodeURIComponent(location.search) : ''));
+          document.write('<plaintext hidden>');   // the rest of this page, its scripts too, is read as text and never runs
+          return;
+        }
+        var since = now, beat = function () { if (!document.hidden) L.setItem('p3d-run', JSON.stringify({ id: id, from: since, at: Date.now() })); };
+        var bye = function () { var r = JSON.parse(L.getItem('p3d-run') || 'null'); if (r && r.id === id) L.removeItem('p3d-run'); if (Date.now() - since > 60000) L.removeItem('p3d-died'); };
+        beat(); setInterval(beat, 2000);
+        addEventListener('pagehide', bye); addEventListener('pageshow', beat);
+        document.addEventListener('visibilitychange', function () { if (document.hidden) bye(); else beat(); });
+      } catch (e) { /* no storage (a private window): the map opens as it always did */ }
+    })();
+  </script>
+  <link rel="preload" as="image" href="/title_card.webp" />
+  <!-- The title card (src/title_card.ts): painted from this file alone, before any script or scene data arrives. A
+       render (?render=1), a scripted browser (navigator.webdriver) unless it asks with ?card=1, and ?card=0 never
+       show it, so stills, smoke, the review, and the probes see the page as before. -->
+  <script>
+    (function () {
+      var q = new URLSearchParams(location.search), ask = q.get('card');
+      if (q.get('render') === '1' || ask === '0' || (navigator.webdriver && ask !== '1')) document.documentElement.classList.add('tc-off');
+    })();
+  </script>
+  <style>
+    /* sized to the screen, not the layout viewport: on a phone the page's HUD can widen the layout past the screen */
+    #title-card { position: fixed; left: 0; top: 0; width: 100vw; height: 100vh; height: 100dvh; z-index: 50; display: flex; align-items: flex-end; justify-content: center;
+      background: #14181c url(/title_card.webp) center / cover no-repeat; color: #f4f1ea;
+      font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; transition: opacity .5s; }
+    #title-card::before { content: ''; position: absolute; inset: 0;
+      background: linear-gradient(180deg, rgba(10,14,18,.15) 0%, rgba(10,14,18,.35) 45%, rgba(10,14,18,.8) 100%); }
+    .tc-off #title-card { display: none; }
+    #title-card.tc-gone { opacity: 0; pointer-events: none; }
+    .tc-panel { position: relative; box-sizing: border-box; width: min(620px, calc(100vw - 40px)); max-height: 94vh; max-height: 94dvh; overflow-y: auto; margin-bottom: 6vh; padding: 26px 30px 24px;
+      background: rgba(10,14,18,.72); border-radius: 8px; box-shadow: 0 6px 30px rgba(0,0,0,.35); }
+    .tc-title { margin: 0; font: 400 36px/1.1 Georgia, "Times New Roman", serif; letter-spacing: .01em; }
+    .tc-what { margin: 8px 0 8px; font-size: 15px; line-height: 1.45; opacity: .9; }
+    .tc-help { margin: 0 0 16px; font-size: 13px; line-height: 1.45; opacity: .75; }
+    .tc-help b { font-weight: 600; }
+    .tc-touch, .tc-lite { display: none; }
+    .tc-lite { margin: 8px 0 0; font-size: 14px; line-height: 1.45; } .tc-lite a { color: inherit; }
+    @media (pointer: coarse) { .tc-lite { display: block; } }
+    @media (pointer: coarse) { .tc-touch { display: inline; } .tc-mouse { display: none; } }
+    #map canvas:focus, #map canvas.by-pointer:focus-visible { outline: none !important; }
+    #map canvas:not(.by-pointer):focus-visible { outline: 3px solid rgba(246, 196, 106, .9) !important; outline-offset: -3px; }
+    .tc-bar { position: relative; height: 4px; background: rgba(255,255,255,.16); border-radius: 2px; overflow: hidden; }
+    .tc-fill { position: absolute; inset: 0; background: #ece8dc; transform-origin: 0 50%; transform: scaleX(0);
+      transition: transform .5s ease-out; }
+    .tc-bar.tc-wait::after { content: ''; position: absolute; top: 0; bottom: 0; width: 60px;
+      background: linear-gradient(90deg, rgba(255,255,255,0), rgba(255,255,255,.5), rgba(255,255,255,0));
+      animation: tc-run 1.4s linear infinite; }
+    @keyframes tc-run { from { transform: translateX(-60px); } to { transform: translateX(560px); } }
+    .tc-status { margin-top: 6px; font-size: 12px; opacity: .7; min-height: 1.3em; }
+    .tc-story { margin: 18px 0 0; min-height: 6.2em; transition: opacity .4s; }
+    .tc-story.tc-fade { opacity: 0; }
+    .tc-place { font-size: 11px; letter-spacing: .08em; text-transform: uppercase; opacity: .65; }
+    .tc-caption { margin-top: 3px; font: italic 19px/1.3 Georgia, "Times New Roman", serif; }
+    .tc-text { margin-top: 5px; font-size: 13.5px; line-height: 1.45; opacity: .85; }
+    .tc-source { margin-top: 4px; font-size: 11px; opacity: .55; }
+    .tc-source a { color: inherit; }
+    .tc-foot { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-top: 18px; }
+    .tc-next { background: none; border: 0; padding: 4px 0; color: inherit; font: inherit; font-size: 12px; opacity: .65;
+      cursor: pointer; text-decoration: underline; }
+    .tc-next[hidden] { display: none; }
+    .tc-go { min-width: 140px; padding: 10px 22px; border: 0; border-radius: 5px; background: #ece8dc; color: #14181c;
+      font: 600 15px/1 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; cursor: pointer; }
+    .tc-tour { margin-left: auto; padding: 9px 18px; border: 1px solid rgba(236,232,220,.55); border-radius: 5px; background: none; color: inherit;
+      font: inherit; font-size: 15px; cursor: pointer; }
+    .tc-tour:hover { background: rgba(236,232,220,.12); }
+    .tc-tour[hidden] { display: none; }
+    .tc-go:disabled { background: rgba(236,232,220,.25); color: rgba(244,241,234,.75); cursor: default; }
+    .tc-go:focus-visible, .tc-next:focus-visible, .tc-tour:focus-visible { outline: 2px solid #ece8dc; outline-offset: 3px; }
+    /* a phone: the picture fills the top of the screen, the panel the bottom; the story keeps its caption and the first
+       lines of its text, and the way in spans the panel, within reach of a thumb */
+    @media (max-width: 600px), (max-height: 520px) {
+      #title-card { background-position: 58% 32%; }
+      .tc-panel { width: 100%; max-height: 100vh; max-height: 100dvh; margin: 0; padding: 18px 18px calc(18px + env(safe-area-inset-bottom)); border-radius: 12px 12px 0 0; }
+      .tc-title { font-size: 28px; }
+      .tc-what { font-size: 14px; margin-bottom: 6px; }
+      .tc-help { font-size: 12.5px; margin-bottom: 12px; }
+      .tc-story { min-height: 5.6em; margin-top: 14px; }
+      .tc-caption { font-size: 17px; }
+      .tc-text { font-size: 13px; display: -webkit-box; -webkit-line-clamp: 4; -webkit-box-orient: vertical; overflow: hidden; }
+      .tc-foot { flex-direction: column-reverse; align-items: stretch; gap: 8px; }
+      .tc-go { width: 100%; padding: 13px; }
+      .tc-tour { width: 100%; margin: 0; padding: 12px; }
+      .tc-next { align-self: flex-start; }
+    }
+    /* a phone on its side: the buttons share a row that stays in reach, and the shortest screens go without the story */
+    @media (max-height: 520px) and (min-width: 480px) {
+      .tc-panel { padding-bottom: 0; }
+      .tc-foot { flex-direction: row; align-items: center; position: sticky; bottom: 0; margin: 10px -18px 0; background: #14191d;
+        padding: 10px 18px calc(12px + env(safe-area-inset-bottom)); }
+      .tc-next { align-self: center; }
+      .tc-go, .tc-tour { width: auto; padding: 11px 22px; }
+      .tc-tour { margin-left: auto; }
+    }
+    /* the smallest phones: less of the story, so both buttons are on the screen */
+    @media (max-width: 479px) and (max-height: 600px) {
+      .tc-text { -webkit-line-clamp: 2; }
+      .tc-source { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+      .tc-story { min-height: 0; }
+    }
+    @media (max-height: 380px) and (min-width: 480px) { .tc-story, .tc-next { display: none; } }
+    @media (prefers-reduced-motion: reduce) { .tc-story, #title-card, .tc-fill { transition: none; } .tc-bar.tc-wait::after { animation: none; } }
+  </style>
+  <link rel="stylesheet" href="./src/style.css" />
+</head>
+<body>
+  <div id="title-card" role="dialog" aria-modal="true" aria-labelledby="tc-title">
+    <div class="tc-panel">
+      <h1 class="tc-title" id="tc-title">Open Philly</h1>
+      <p class="tc-what">Philadelphia in 3D, as it stands in 2026: its buildings, streets, trees, and parks,
+        drawn from public records.</p>
+      <p class="tc-help"><span class="tc-mouse"><b>Drag</b> to move, <b>right-drag</b> to turn and tilt, <b>scroll</b> to
+        zoom. Or use <b>W A S D</b> to move and the <b>arrow keys</b> to turn and tilt.</span><span class="tc-touch"><b>Drag</b> to move, <b>pinch</b> to zoom, <b>twist</b> or <b>drag two fingers</b> to turn and tilt.</span> <b>Click or tap a building</b> to see when it was built. The <b>?</b> by the map's name has more.</p>
+      <div class="tc-bar tc-wait" role="progressbar" aria-label="loading the scene" aria-valuemin="0" aria-valuemax="100">
+        <div class="tc-fill"></div></div>
+      <div class="tc-status" aria-live="polite">Loading the city</div>
+      <p class="tc-lite"><b>Best viewed on a computer.</b> On a phone, you can also <a href="flyover.html">watch a short flight over the city</a>.</p>
+      <noscript><p class="tc-what">This map is drawn by a script, and scripts are turned off in this browser. Turn them on for this site to see the city.</p></noscript>
+      <figure class="tc-story" hidden></figure>
+      <div class="tc-foot">
+        <button type="button" class="tc-next" hidden>Another place</button>
+        <button type="button" class="tc-tour" hidden>Take the tour</button>
+        <button type="button" class="tc-go" disabled>Loading</button>
+      </div>
+    </div>
+  </div>
+  <!-- The page's own script did not come (a connection that dropped, or stopped): nothing else is left to say so. -->
+  <script>
+    (function () {
+      var card = document.getElementById('title-card'), go = card.querySelector('.tc-go'), said = false;
+      var reload = function (e) { e.stopImmediatePropagation(); location.reload(); };
+      var say = function (text) {
+        said = true;
+        card.querySelector('.tc-status').textContent = text;
+        go.disabled = false; go.textContent = 'Try again'; go.addEventListener('click', reload, true);
+      };
+      var failed = function (e) { if (e.target.tagName === 'SCRIPT') { clearTimeout(late); say('The map did not load. The connection may have dropped.'); } };
+      var late = setTimeout(function () { say('Still loading. The connection is slow, or has stopped. You can wait, or try again.'); }, 30000);
+      addEventListener('error', failed, true);
+      document.addEventListener('timelapse-script', function () {
+        clearTimeout(late); removeEventListener('error', failed, true);
+        if (said) { go.removeEventListener('click', reload, true); go.disabled = true; go.textContent = 'Loading'; }
+      });
+    })();
+  </script>
+  <div id="map"></div>
+  <div id="hud"></div>
+  <script type="module" src="./src/title_card.ts"></script>
+  <script type="module" src="./src/main.ts"></script>
+</body>
+</html>

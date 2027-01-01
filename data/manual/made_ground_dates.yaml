@@ -1,0 +1,1169 @@
+# Made-ground dates: when a cut or embankment along a rail line was made, where that is not the line's own
+# start_year (docs/terrain.md section 3). The terrain step draws a made-ground cell
+# at the surrounding grade until the entry's start_year, in place of the line's date.
+#
+# Schema (one entry per cut or fill, or per stretch of a line whose earthworks share a date):
+#   id:          kebab-case, stable.
+#   name:        the cut or fill, in plain words.
+#   line:        the railroad that made it, and the line's name today (OSM `name`).
+#   where:       list of {bbox: [west, south, east, north] in lon/lat, ohm_ids: [OpenHistoricalMap way ids]}. A
+#                stretch of made ground (one row of docs/terrain_cuts_to_date.md) takes this entry when its centre lies
+#                in a bbox AND its OHM ids share at least one id with that bbox's ohm_ids. The ids keep a bbox from
+#                catching another line's cut beside it; the bbox keeps a long OHM way from carrying the date past
+#                the stretch it belongs to.
+#                Or {polygon: [[lon, lat], ...]}: an area, for made ground of no line (a hilltop's works). Every land
+#                cell inside takes the entry, whatever the terrain step detected there; before start_year it is drawn
+#                as today's ground smoothed over config.TERRAIN_AREA_SMOOTH_M (the hill kept, its terraces and walls
+#                rounded off). Where areas overlap, the later entry in this file wins. The polygon is drawn round the
+#                works as 3DEP shows them today.
+#   rows:        the matching rows of docs/terrain_cuts_to_date.md as of commit a09f610, for reading only (the rc ids
+#                change from run to run; never key on them).
+#   kind:        cut | fill | both
+#   start_year:  the year the cut or fill was finished; before it the cell is drawn at the grade. Decimal where the
+#                day is known.
+#   work:        [first year, last year] of the work, where a source gives it.
+#   sources:     list of {cite: URL, or a full citation with page; says: what it says, in short}. Opened, not
+#                remembered.
+#   confidence:  2  a record of the work itself (engineers' paper, railroad or city report) dates it;
+#                1  a secondary source dates it, or the line's sourced construction date is taken for earthworks
+#                   that the source does not mention separately;
+#                0  no source; start_year is the line's OHM date, kept only so the entry has one.
+#   status:      verified | needs_url | needs_check (as in content/timeline.yaml). needs_check entries carry no URL
+#                and confidence 0, and the terrain step should treat them like a rail cut with no entry.
+#   note:        optional.
+#
+# The stretches come from docs/terrain_cuts_to_date.md. OHM names few rail lines, so each stretch's line was identified from the nearest
+# OpenStreetMap railway way (its `name` and `old_railway_operator`, via Overpass, 2026-12-07) and the streets the
+# list names. Entries are grouped by railroad, largest made-ground area first; stretches inside the city first.
+
+entries:
+
+  # ------------------------------------------------------------------------------------------------- Reading
+  - id: reading-city-branch-subway
+    name: City Branch open cut (Pennsylvania Avenue Subway), Broad Street to Hamilton Street and Taney Street to 30th Street
+    line: Philadelphia and Reading Railroad, City Branch (abandoned; the Rail Park's "Cut")
+    where:
+      - {bbox: [-75.1750, 39.9600, -75.1640, 39.9630], ohm_ids: [201910752, 201910753]}   # Broad to 21st, along Callowhill, Noble and Hamilton
+      - {bbox: [-75.1840, 39.9685, -75.1810, 39.9710], ohm_ids: [201910752, 201910753]}   # Taney St toward 30th St, Pennsylvania Ave
+    rows: [rc046, rc113, rc220, rc060]
+    area_m2: 25000   # cut 22,300, fill 2,700
+    kind: cut
+    start_year: 1899.73
+    work: [1896, 1899]
+    sources:
+      - cite: >-
+          George S. Webster and Samuel Tobias Wagner, "The Pennsylvania Avenue Subway and Tunnel, Philadelphia, Pa.",
+          Transactions of the American Society of Civil Engineers 48 (1902), paper 930, pp. 471 ff.,
+          https://archive.org/details/transactionsofam48amer
+        says: >-
+          Summary of construction dates: sewers 1894-95; "No construction work was then done until August, 1896";
+          first passenger train through the subway 1 July 1899; regular traffic began 25 September 1899; work
+          practically complete by November 1900. Open subway from near Broad St to Hamilton St, tunnel to near
+          Taney St, open subway to near 30th St. Tunnel and subway contract (No. 33) let January 1897; tunnel arch
+          keyed 17 December 1898.
+      - cite: >-
+          George S. Webster and Samuel Tobias Wagner, "History of the Pennsylvania Avenue Subway, Philadelphia, and
+          Sewer Construction Connected Therewith", Transactions of the American Society of Civil Engineers 44
+          (1900), paper 878, pp. 1-33, https://archive.org/details/transactionsofam44amer
+        says: >-
+          In 1893 the line crossed Broad St and Pennsylvania Ave at grade; ordinance of 17 March 1894 for "the
+          depression of the tracks and yards" between Broad and Thirtieth Sts (open subway 6,330 ft, tunnel
+          2,711 ft); agreement with the railroad 31 August 1894.
+      - cite: Ron Hoess, "The Reading Railroad's Turn of the Century Big Dig", parts 1 and 2, PhillyHistory blog, 7 May and 10 June 2009, https://blog.phillyhistory.org/?p=95 and https://blog.phillyhistory.org/?p=98
+        says: Secondary, citing the 1900 paper; trackage at street level in 1893; work began 1897; line fully functional by 1900.
+    confidence: 2
+    status: verified
+    note: >-
+      The line's OHM date (1834) would show the cut 65 years early. The tunnel between Hamilton and Taney Streets
+      is not made ground in the bare earth (the avenue was rebuilt over it) and needs no entry.
+
+  - id: reading-ninth-street-elevation-green-to-berks
+    name: Ninth Street line fill between concrete walls, Green Street to Berks Street (with the viaduct over Fairmount Avenue)
+    line: Philadelphia, Germantown and Norristown Railroad (Reading); the Reading Viaduct's north end and SEPTA Main Line today
+    where:
+      - {bbox: [-75.1541, 39.9621, -75.1511, 39.9644], ohm_ids: [205282547]}   # rc111, 4,925 m2, N Percy St, Mount Vernon St, Wallace St
+      - {bbox: [-75.1515, 39.9786, -75.1481, 39.9812], ohm_ids: [205263200]}   # rc110, 4,975 m2, N 10Th St, N 9Th St, W Montgomery Ave
+    rows: [rc111, rc110]
+    area_m2: 9900   # cut 1,425, fill 8,475
+    kind: fill
+    start_year: 1911.0
+    work: [1909, 1911]
+    sources:
+      - cite: >-
+          Samuel Tobias Wagner, "The Elevation of the Tracks of the Philadelphia, Germantown and Norristown Railroad",
+          Transactions of the American Society of Civil Engineers 76 (1913), paper 1275, pp. 1819-1910 ("Principal
+          Construction Dates", p. 1897), https://archive.org/details/transactionsofam76amer
+        says: >-
+          Before the work the tracks descended from the terminal viaduct "to the street level at Fairmount Avenue"
+          (p. 1820); from Green to Brown Street the four tracks "are carried on fill between concrete retaining walls"
+          (p. 1823). Green to Berks: foundations begun 2 June 1909; 1 January 1911 two tracks in service at the high
+          level, "All grade crossings gone"; full service on all tracks 17 December 1911. Ordinance of 13 October 1906.
+    confidence: 2
+    status: verified
+    note: start_year is when the line first ran on the high level; the last tracks were in service by the end of 1911.
+
+  - id: reading-main-line-elevation-berks-to-broad
+    name: Main line fill and walls, Berks Street to Broad Street (North Philadelphia)
+    line: Philadelphia, Germantown and Norristown Railroad (Reading); SEPTA Main Line today
+    where:
+      - {bbox: [-75.1542, 39.9903, -75.1523, 39.9917], ohm_ids: [205263200]}   # rc250, 2,250 m2, N 13Th St, W Firth St, W Cumberland St
+    rows: [rc250]
+    area_m2: 2250   # cut 375, fill 1,875
+    kind: fill
+    start_year: 1911.01
+    work: [1908, 1911]
+    sources:
+      - cite: Wagner, Trans. ASCE 76 (1913), paper 1275, p. 1897, https://archive.org/details/transactionsofam76amer
+        says: >-
+          Berks to Broad: retaining walls begun 15 January 1908; two permanent tracks in service at the high level
+          27 November 1909; "January 4th, 1911. Schedule trains on all four tracks."
+    confidence: 2
+    status: verified
+
+  - id: reading-main-line-elevation-indiana-to-tioga
+    name: Main line fill, 17th and Indiana to the Richmond Branch at Tioga
+    line: Philadelphia, Germantown and Norristown Railroad (Reading); SEPTA Main Line today
+    where:
+      - {bbox: [-75.1595, 39.9992, -75.1569, 40.0009], ohm_ids: [205263200, 205263262, 205263263, 205263264, 205263265]}   # rc120, 4,700 m2, N 17Th St, W Toronto St, W Indiana Ave
+      - {bbox: [-75.1631, 40.0133, -75.1607, 40.0151], ohm_ids: [205263200, 205263444]}   # rc179, 3,300 m2, Ruffner St, Blaine St, Archer St
+    rows: [rc120, rc179]
+    area_m2: 8000   # cut 950, fill 7,050
+    kind: fill
+    start_year: 1911.42
+    work: [1909, 1911]
+    sources:
+      - cite: Wagner, Trans. ASCE 76 (1913), paper 1275, pp. 1824 and 1897, https://archive.org/details/transactionsofam76amer
+        says: >-
+          17th and Indiana to the Richmond Branch: walls begun 4 October 1909; temporary tracks on the high level
+          22 October 1910; "June 4th, 1911. Full schedule travel over whole section." Between Broad Street and 17th
+          and Indiana "no work was required".
+    confidence: 2
+    status: verified
+    note: rc120's nearest OSM way is the Chestnut Hill West line, but its OHM ids are the Reading's (205263200 and 2052632xx).
+
+  - id: reading-chestnut-hill-branch-germantown-elevation
+    name: Germantown branch embankment, south of Wister Street to north of Haines Street
+    line: Philadelphia, Germantown and Norristown Railroad, Germantown branch (Reading); SEPTA Chestnut Hill East Line today
+    where:
+      - {bbox: [-75.1624, 40.0349, -75.1592, 40.0373], ohm_ids: [205263200]}   # rc132, 4,400 m2, Collom St, Rufe St, Belfield Ave
+      - {bbox: [-75.1664, 40.0353, -75.1633, 40.0377], ohm_ids: [205263200, 205263266, 205263267]}   # rc122, 4,650 m2, E Penn St, Rufe St, Belfield Ave
+    rows: [rc132, rc122]
+    area_m2: 9050   # cut 650, fill 8,400
+    kind: fill
+    start_year: 1932.58
+    work: [1931, 1932]
+    sources:
+      - cite: Railway Age 95, no. 20 (11 November 1933), pp. 687-691, https://archive.org/details/sim_railway-age_1933-11-11_95_20
+        says: >-
+          Tracks raised for about 1.8 miles, from about 1,200 ft south of Wister Street to about 200 ft north of Haines
+          Street, up to 18 to 20.5 ft at Chelten Avenue and Baynton Street; traffic moved to the high level on 1 August
+          1932, "237 days after the work was begun"; work practically completed 2 December 1932.
+    confidence: 2
+    status: verified
+    note: >-
+      Wister and Haines Street crossings from the City's street centerlines (40.0359 and 40.0456 N). The disused fill
+      at Baynton Street and Church Lane (rc049) is left out: it may be the old alignment's embankment, which bridges
+      of 1854 and later already crossed. rc222 lies just beyond the south end and is left out.
+
+  - id: reading-pgn-manayunk-elevation
+    name: Manayunk track elevation, Shurs Lane to beyond Leverington Avenue (embankment, Cresson Street viaduct, side-hill cut)
+    line: Philadelphia, Germantown and Norristown Railroad (Reading); SEPTA Manayunk/Norristown Line today
+    where:
+      - {bbox: [-75.2201, 40.0206, -75.2151, 40.0245], ohm_ids: [205263269]}   # rc029, 13,100 m2, Shurs Ln, Cresson St, Kingsley St
+      - {bbox: [-75.2307, 40.0269, -75.2270, 40.0298], ohm_ids: [201843938, 201844439, 201844440, 205263270]}   # rc063, 7,875 m2, Main St, High St, N Schuylkill River Trl
+      - {bbox: [-75.2357, 40.0326, -75.2338, 40.0341], ohm_ids: [205263270]}   # rc237, 2,350 m2, N Schuylkill River Trl, Umbria St, Lemonte St
+    rows: [rc029, rc063, rc237]
+    area_m2: 23325   # cut 3,375, fill 19,950
+    kind: both
+    start_year: 1930.7
+    work: [1929, 1930]
+    sources:
+      - cite: Railway Age 90, no. 5 (31 January 1931), pp. 276 ff., https://archive.org/details/sim_railway-age_1931-01-31_90_5
+        says: >-
+          The Manayunk work, "completed last September" (1930), extends 7,200 ft: an arch over Shurs Lane at the south
+          end; south of the Cresson Street viaduct the tracks rise "on an earth embankment retained on both sides by
+          concrete retaining walls"; north of it they were "moved east to a new location through a side-hill cut",
+          past Leverington Avenue, joining the old line about 2,000 ft further north.
+    confidence: 2
+    status: verified
+    note: >-
+      Crossings placed from the City's street centerlines: Shurs Lane 40.0226 N, Green Lane 40.0274 N, Leverington
+      Avenue 40.0292 N. rc237 (40.0334 N) is within the 2,000 ft run-out north of Leverington; rc128 (40.0354 N) is
+      taken as beyond it and is left out. The start of the work is not given; Railway Age of 4 January 1930 reports
+      it in progress.
+
+  - id: reading-pgn-wissahickon-ridge-avenue
+    name: Railroad at the Ridge Avenue crossing, Wissahickon
+    line: Philadelphia, Germantown and Norristown Railroad (Reading); SEPTA Manayunk/Norristown Line today
+    where:
+      - {bbox: [-75.2130, 40.0164, -75.2105, 40.0183], ohm_ids: [205263269]}   # rc129, 4,450 m2, Cresson St, Ridge Ave, Osborn St
+    rows: [rc129]
+    area_m2: 4450   # cut 3,600, fill 850
+    kind: cut
+    start_year: 1928.99
+    work: [1927, 1928]
+    sources:
+      - cite: Railway Age 90, no. 5 (31 January 1931), p. 277, https://archive.org/details/sim_railway-age_1931-01-31_90_5
+        says: >-
+          "During 1927 and 1928" the grade crossing at Wissahickon was eliminated: Ridge Avenue "was changed in
+          alinement and carried over the railroad".
+    confidence: 1
+    status: verified
+    note: The source does not say whether the track was lowered; the cut here may be the raised avenue's approaches around it. Either way the ground took this form in 1927-28.
+
+  - id: reading-main-line-ashland-heights-ledge
+    name: Ashland Heights ledge cut and straightened line, Flat Rock tunnel to above Pencoyd (west bank of the Schuylkill)
+    line: Philadelphia and Reading Railroad main line; Norfolk Southern Harrisburg Line today
+    where:
+      - {bbox: [-75.2238, 40.0203, -75.2193, 40.0237], ohm_ids: [201844492, 201844493, 201844495, 201844502]}   # rc057, 8,275 m2, N Schuylkill River Trl, Lock St, Main St
+      - {bbox: [-75.2258, 40.0224, -75.2231, 40.0245], ohm_ids: [201844493]}   # rc136, 4,250 m2, Cotton St, N Schuylkill River Trl
+      - {bbox: [-75.2216, 40.0172, -75.2150, 40.0222], ohm_ids: [201844495, 201844501, 201844502, 205201294]}   # rc014, 18,500 m2, Main St
+    rows: [rc057, rc136, rc014]
+    area_m2: 31025   # cut 30,000, fill 1,025
+    kind: cut
+    start_year: 1895.0
+    work: [1889, 1895]
+    sources:
+      - cite: Bridgeport Chronicle-Union (Bridgeport, California), 24 November 1894, reprinting the Philadelphia Record, https://archive.org/details/cammlsmh_000578
+        says: >-
+          Removal of the ledge jutting from Ashland Heights, over 650 ft long and 150 ft high: "The work was begun on
+          June 16, 1889"; in November 1894 the last of it "is expected to disappear within two months", after which
+          the tracks would be laid straight from the mouth of the Flat Rock tunnel to the curve above the Pencoyd
+          iron works.
+    confidence: 1
+    status: verified
+    note: >-
+      start_year is the expected finish (early 1895), not a recorded one. OHM's 1889 and 1891 ways are in these
+      stretches (rc057, rc136; rc014 carries the 1889 way 201844501 beside the 1839 one), which is why they are
+      taken to be this work.
+
+  - id: reading-main-line-schuylkill-1839
+    name: Main line cuts along the Schuylkill's west bank, Falls of Schuylkill to Conshohocken, with the Flat Rock tunnel
+    line: Philadelphia and Reading Railroad main line; Norfolk Southern Harrisburg Line today
+    where:
+      - {bbox: [-75.1965, 40.0044, -75.1922, 40.0077], ohm_ids: [205201294, 205263451, 205263452]}   # rc027, 13,200 m2, Schuylkill Expy Ramp D, Schuylkill Expy Ramp A, Schuylkill Expy Ramp B
+      - {bbox: [-75.1997, 40.0066, -75.1977, 40.0081], ohm_ids: [205201294]}   # rc257, 2,175 m2, Falls Rd, Wb Schuylkill Expy, Schuylkill Expy Ramp A
+      - {bbox: [-75.2028, 40.0076, -75.2004, 40.0094], ohm_ids: [205201294]}   # rc182, 3,250 m2, Schuylkill Expy Ramp E, Wb Schuylkill Expy, Eb Schuylkill Expy
+      - {bbox: [-75.2150, 40.0122, -75.2100, 40.0160], ohm_ids: [205201294]}   # rc040, 10,175 m2
+      - {bbox: [-75.2335, 40.0258, -75.2307, 40.0280], ohm_ids: [205201204]}   # rc105, 5,200 m2, Riverside Way , N Schuylkill River Trl, Main St
+      - {bbox: [-75.2359, 40.0274, -75.2328, 40.0298], ohm_ids: [205201204]}   # rc086, 6,475 m2, Flat Rock Rd, N Schuylkill River Trl
+      - {bbox: [-75.2397, 40.0305, -75.2378, 40.0320], ohm_ids: [205201204]}   # rc256, 2,175 m2, N Schuylkill River Trl
+      - {bbox: [-75.2429, 40.0329, -75.2410, 40.0344], ohm_ids: [205201204, 205201206]}   # rc205, 2,775 m2, N Schuylkill River Trl
+      - {bbox: [-75.2487, 40.0337, -75.2417, 40.0391], ohm_ids: [205201206, 205201284]}   # rc019, 16,550 m2, N Schuylkill River Trl
+      - {bbox: [-75.2503, 40.0383, -75.2469, 40.0409], ohm_ids: [205201284]}   # rc078, 6,900 m2, N Schuylkill River Trl
+      - {bbox: [-75.2565, 40.0424, -75.2524, 40.0456], ohm_ids: [205201285, 205201286]}   # rc051, 8,675 m2, Nixon St, N Schuylkill River Trl
+      - {bbox: [-75.2651, 40.0451, -75.2559, 40.0522], ohm_ids: [205201205]}   # rc010, 20,175 m2, River Rd, N Schuylkill River Trl
+      - {bbox: [-75.2657, 40.0519, -75.2638, 40.0534], ohm_ids: [205201205]}   # rc260, 2,125 m2, River Rd, N Schuylkill River Trl
+      - {bbox: [-75.2709, 40.0565, -75.2684, 40.0585], ohm_ids: [205201205]}   # rc137, 4,250 m2
+      - {bbox: [-75.3057, 40.0651, -75.2964, 40.0722], ohm_ids: [205201205]}   # rc011, 19,975 m2
+      - {bbox: [-75.3101, 40.0677, -75.3072, 40.0700], ohm_ids: [205201205]}   # rc133, 4,350 m2
+      - {bbox: [-75.2813, 40.0687, -75.2781, 40.0711], ohm_ids: [205201205]}   # rc112, 4,925 m2
+      - {bbox: [-75.2974, 40.0667, -75.2872, 40.0745], ohm_ids: [205201205]}   # rc006, 22,075 m2
+      - {bbox: [-75.2829, 40.0706, -75.2807, 40.0724], ohm_ids: [205201205]}   # rc177, 3,375 m2
+      - {bbox: [-75.3158, 40.0704, -75.3119, 40.0734], ohm_ids: [205201205]}   # rc048, 8,950 m2
+      - {bbox: [-75.2109, 40.0079, -75.2027, 40.0142], ohm_ids: [205201294]}   # rc017, 18,100 m2, City Ave, Schuylkill Expy Ramp A, Schuylkill Expy Ramp F
+      - {bbox: [-75.1969, 39.9987, -75.1921, 40.0024], ohm_ids: [205201294]}   # rc127, 4,525 m2, Wb Schuylkill Expy, Eb Schuylkill Expy, Martin Luther King Dr
+    rows: [rc027, rc257, rc182, rc040, rc105, rc086, rc256, rc205, rc019, rc078, rc051, rc010, rc260, rc137, rc011, rc133, rc112, rc006, rc177, rc048, rc017, rc127]
+    area_m2: 190375   # cut 164,850, fill 25,525
+    kind: cut
+    start_year: 1839.94
+    work: [1836, 1839]
+    sources:
+      - cite: >-
+          James D. Harris, report on the railroads, in Communication from the Canal Commissioners to the Pennsylvania
+          legislature, read 21 February 1839, https://archive.org/details/communicationfro00penn_27
+        says: >-
+          "The grading of the Reading road is far advanced towards completion"; "The tunnel in progress at Flat rock,
+          will require more time to complete than any other part of the work."
+    confidence: 1
+    status: verified
+    note: >-
+      The source shows the grading and the Flat Rock tunnel under way early in 1839, which agrees with OHM's opening
+      date (1839.94), kept as start_year. `work` starts at 1836 only as a bound; the start of construction was not
+      looked for. No later re-cutting was found outside the Ashland Heights ledge.
+
+  - id: reading-richmond-branch-cut
+    name: Richmond Branch cut through North Philadelphia and Kensington, Wissahickon Avenue to Kensington
+    line: Philadelphia and Reading Railroad, Richmond Branch (1842); Richmond Industrial Track and CSX/Conrail today
+    where:
+      - {bbox: [-75.1440, 39.9981, -75.1375, 40.0031], ohm_ids: [198719577, 205263444, 205263450]}   # rc015, 18,350 m2, W Tusculum St, N 6Th St, N Marshall St
+      - {bbox: [-75.1328, 39.9939, -75.1292, 39.9967], ohm_ids: [205263444]}   # rc064, 7,875 m2, W Gurney St, N Howard St, W Tusculum St
+      - {bbox: [-75.1371, 39.9968, -75.1346, 39.9988], ohm_ids: [205263444, 205287564]}   # rc143, 4,075 m2, W Gurney St, N 3Rd St, N Orianna St
+      - {bbox: [-75.1531, 40.0148, -75.1507, 40.0167], ohm_ids: [205263444]}   # rc169, 3,550 m2, Nice St, N 16Th St, W Lycoming St
+      - {bbox: [-75.1542, 40.0154, -75.1521, 40.0170], ohm_ids: [205263444]}   # rc209, 2,725 m2, W Hunting Park Ave, Nice St, Germantown Ave
+      - {bbox: [-75.1516, 40.0135, -75.1485, 40.0159], ohm_ids: [205263444]}   # rc080, 6,850 m2, N Broad St, Dell St, Kerbaugh St
+      - {bbox: [-75.1758, 40.0069, -75.1720, 40.0098], ohm_ids: [205263444]}   # rc069, 7,275 m2, Fox St, W Hunting Park Ave, W Westmoreland St
+      - {bbox: [-75.1465, 40.0078, -75.1445, 40.0093], ohm_ids: [205263444]}   # rc221, 2,575 m2, W Erie Ave, N 11Th St, W Pacific St
+      - {bbox: [-75.1895, 40.0062, -75.1875, 40.0077], ohm_ids: [205263444]}   # rc252, 2,225 m2, Ridge Ave, Scotts Ln, W Allegheny Ave
+      - {bbox: [-75.1710, 40.0093, -75.1692, 40.0106], ohm_ids: [201859242, 201859243, 205263444, 205263445, 205263446, 205263447, 205263448]}   # rc210, 2,700 m2, W Hunting Park Ave, Crowell St, Wissahickon Ave
+    rows: [rc015, rc064, rc143, rc169, rc209, rc080, rc069, rc221, rc252, rc210]
+    area_m2: 58200   # cut 51,950, fill 6,250
+    kind: cut
+    start_year: 1842
+    sources: []
+    confidence: 0
+    status: needs_check
+    note: >-
+      When the branch was put in a cut was not found. Leads: an ordinance approved 23 June 1893 (Ordinances of the
+      City of Philadelphia 1893, archive.org ordinancesofcity1893phil) revised street grades "between Broad street and
+      the Delaware river, so as to abolish all grade-crossings on the line of the Richmond branch"; city bridges over
+      the branch followed (Front Street 1892-93, Sixth Street and Allegheny Avenue begun spring 1895 "24 ft. above the
+      top of the tracks", Railroad Gazette 5 April 1895), so the cut may be the 1840s line with streets bridged over it,
+      or partly dug in the 1890s. The eastern end (Somerset to Richmond Street, beyond these stretches) was elevated
+      on fill under the ordinance of 13 October 1906, City contract 112, 1911 to 1914. The Bureau of Surveys' annual
+      reports for 1893-1900 are the next place to look. start_year is the line's OHM date.
+
+  - id: reading-schuylkill-east-bank-fairmount-to-columbia-bridge
+    name: Reading cuts and fills along the Schuylkill's east bank, Girard Avenue to the Columbia Bridge
+    line: Reading (the line from 30th Street north to the Columbia Bridge); CSX Philadelphia and Trenton Subdivisions today
+    where:
+      - {bbox: [-75.1877, 39.9729, -75.1853, 39.9747], ohm_ids: [201910754]}   # rc186, 3,125 m2, Cambridge St, Poplar St, Poplar Dr
+      - {bbox: [-75.1933, 39.9768, -75.1907, 39.9788], ohm_ids: [201910754, 201910755, 201910756]}   # rc118, 4,725 m2, Kelly Dr, N Schuylkill River Trl, Martin Luther King Dr
+      - {bbox: [-75.1972, 39.9781, -75.1939, 39.9807], ohm_ids: [201910754]}   # rc081, 6,800 m2, Kelly Dr, N Schuylkill River Trl, Fountain Green Dr
+      - {bbox: [-75.2038, 39.9828, -75.2008, 39.9851], ohm_ids: [201910754, 201910758]}   # rc121, 4,700 m2, Kelly Dr, N Schuylkill River Trl, Martin Luther King Dr
+      - {bbox: [-75.2068, 39.9864, -75.2044, 39.9883], ohm_ids: [201839175, 201910758, 205201294]}   # rc104, 5,200 m2, Montgomery Dr, Martin Luther King Dr, Schuylkill Expy Ramp C
+      - {bbox: [-75.1987, 39.9804, -75.1968, 39.9818], ohm_ids: [201910754]}   # rc245, 2,275 m2, Fountain Green Dr, Kelly Dr, N Schuylkill River Trl
+      - {bbox: [-75.1881, 39.9743, -75.1861, 39.9758], ohm_ids: [201910754]}   # rc217, 2,625 m2, W Girard Ave, N 31St St, Poplar Dr
+    rows: [rc186, rc118, rc081, rc121, rc104, rc245, rc217]
+    area_m2: 29450   # cut 18,700, fill 10,750
+    kind: both
+    start_year: 1834
+    sources: []
+    confidence: 0
+    status: needs_check
+    note: >-
+      Not found. West of 30th Street these are not part of the 1896-99 subway (Webster and Wagner, Trans. ASCE 44,
+      p. 6, end the open subway "near Thirtieth St."), and a cut under the Girard Avenue bridge over Pennsylvania
+      Avenue predates 1891 (Trans. ASCE 48, p. 516). The Columbia Bridge was rebuilt in 1917-21 with the tracks over it
+      raised about 3 ft and the approach grades revised (S. T. Wagner, "The Reconstruction of the Columbia Bridge",
+      Transactions of the Wagner Free Institute of Science 10, 1923), a small fill at the bridge's end. start_year is
+      the line's OHM date.
+
+  - id: reading-broad-lehigh-raised-streets
+    name: The line below Broad Street and Lehigh Avenue after the streets were raised over it (15th and Glenwood)
+    line: Philadelphia, Germantown and Norristown Railroad (Reading); SEPTA Main Line today
+    where:
+      - {bbox: [-75.1586, 39.9945, -75.1542, 39.9979], ohm_ids: [205263200, 205263206, 205263262, 205263263]}   # rc044, 9,575 m2, W Glenwood Ave, N 15Th St, W Somerset St
+    rows: [rc044]
+    area_m2: 9575   # cut 7,925, fill 1,650
+    kind: cut
+    start_year: 1832
+    sources: []
+    confidence: 0
+    status: needs_check
+    note: >-
+      Under the ordinance of 26 December 1890 Broad Street and Lehigh Avenue were raised "and the highways carried
+      over the railroad", "Previous to 1900" (Wagner, Trans. ASCE 76, 1913, p. 1820; Webster's discussion, p. 1902).
+      The made ground here may be the raised streets around an unchanged track. The finish year was not found; the
+      ordinance of 1890 and the Bureau of Surveys' reports of the 1890s are the place to look. start_year is the
+      line's OHM date.
+
+  # ------------------------------------------------------------------------------------------- Baltimore and Ohio
+  - id: bo-southwest-main-line
+    name: B&O main line cuts and fills, Southwest Philadelphia and Delaware County (Cobbs Creek to Collingdale and Ridley)
+    line: Baltimore and Philadelphia Railroad (B&O); CSX Philadelphia Subdivision today
+    where:
+      - {bbox: [-75.2397, 39.9249, -75.2323, 39.9306], ohm_ids: [201903806, 201904728]}   # rc008, 20,525 m2, Upland St, S Simpson St, S Avondale St
+      - {bbox: [-75.2427, 39.9238, -75.2392, 39.9265], ohm_ids: [201903806, 201904728]}   # rc074, 7,100 m2, S 68Th St, Kingsessing Ave, Regent St
+      - {bbox: [-75.2479, 39.9212, -75.2452, 39.9232], ohm_ids: [201903806, 201904728]}   # rc109, 5,025 m2, Cobbs Creek Pkwy, Allman St, S 70Th St
+      - {bbox: [-75.2315, 39.9287, -75.2289, 39.9307], ohm_ids: [201903806, 201904728]}   # rc154, 3,775 m2, S 61St St, Yocum St, Greenway Ave
+      - {bbox: [-75.2169, 39.9322, -75.2145, 39.9341], ohm_ids: [201903808, 201904727, 201904731]}   # rc163, 3,650 m2, Lindbergh Blvd, Harley St, 54Th Dr
+      - {bbox: [-75.2287, 39.9295, -75.2264, 39.9312], ohm_ids: [201903806, 201904728]}   # rc184, 3,175 m2, Woodland Ave, S 60Th St, Yocum St
+      - {bbox: [-75.2228, 39.9309, -75.2207, 39.9325], ohm_ids: [199657002, 201903806, 201903809, 201904728, 201904730]}   # rc208, 2,750 m2, Grays Ave, S 57Th St, S 58Th St
+      - {bbox: [-75.2506, 39.9197, -75.2470, 39.9224], ohm_ids: [201903806, 201904728]}   # rc084, 6,675 m2
+      - {bbox: [-75.2648, 39.9139, -75.2623, 39.9158], ohm_ids: [201903806, 201903807]}   # rc148, 3,900 m2
+      - {bbox: [-75.2619, 39.9150, -75.2599, 39.9166], ohm_ids: [201903806]}   # rc225, 2,575 m2
+      - {bbox: [-75.2969, 39.9000, -75.2939, 39.9023], ohm_ids: [201903800]}   # rc090, 5,800 m2
+      - {bbox: [-75.3154, 39.8918, -75.3131, 39.8936], ohm_ids: [201903800]}   # rc158, 3,700 m2
+      - {bbox: [-75.3388, 39.8740, -75.3349, 39.8770], ohm_ids: [201903800]}   # rc047, 8,975 m2
+      - {bbox: [-75.3328, 39.8795, -75.3292, 39.8823], ohm_ids: [201903800]}   # rc058, 8,225 m2
+      - {bbox: [-75.3455, 39.8677, -75.3434, 39.8693], ohm_ids: [201903804, 201903805]}   # rc190, 3,050 m2
+      - {bbox: [-75.3463, 39.8669, -75.3443, 39.8685], ohm_ids: [201903801, 201903802, 201903803, 201903804, 202460667]}   # rc200, 2,900 m2
+    rows: [rc008, rc074, rc109, rc154, rc163, rc184, rc208, rc084, rc148, rc225, rc090, rc158, rc047, rc058, rc190, rc200]
+    area_m2: 91800   # cut 54,200, fill 37,600
+    kind: both
+    start_year: 1886.72
+    work: [1884, 1886]
+    sources:
+      - cite: Baltimore and Ohio Railroad, Sixtieth Annual Report, year ended 30 September 1886, p. 12 and General Manager's report pp. 42-43, https://archive.org/details/annualreportofpr1886balt
+        says: The line between Baltimore and Philadelphia "was opened for passenger and freight traffic on the 19th" of September 1886; freight schedule from 11 July 1886.
+      - cite: Baltimore and Ohio Railroad, Annual Report for the year ended 30 September 1887, p. 42, https://archive.org/details/annualreportofpr1887balt
+        says: Retaining walls built on the approach to the overhead bridge at Collingdale (work after opening; a small change).
+    confidence: 1
+    status: verified
+    note: >-
+      The earthworks are taken as made when the line was built: the reports give the opening, not the earthwork's own
+      dates, and no later regrading was found. `work` starts at 1884 only as the year before the reports' first
+      mention; the start of construction was not found. rc184 and rc208 lie where the PW&B's 1872 line runs close by;
+      their nearest OSM way and OHM ids are the B&O's.
+
+  - id: bo-schuylkill-east-side-tunnel-cut
+    name: B&O open cut ("open tunnel") and tunnel along the Schuylkill's east bank, Gray's Ferry to the Reading at Pennsylvania Avenue
+    line: Schuylkill River East Side Railroad (B&O); CSX Philadelphia Subdivision today
+    where:
+      - {bbox: [-75.1818, 39.9600, -75.1774, 39.9635], ohm_ids: [201904724]}   # rc059, 8,150 m2, N Schuylkill River Trl, N 24Th St, Park Towne Pl
+      - {bbox: [-75.1982, 39.9395, -75.1955, 39.9416], ohm_ids: [201904724, 201904737, 201904902]}   # rc085, 6,650 m2, Eb Schuylkill Expy, S 34Th St, S Schuylkill River Trl
+      - {bbox: [-75.1801, 39.9546, -75.1781, 39.9561], ohm_ids: [201904724]}   # rc243, 2,275 m2, John F Kennedy Blvd, N Schuylkill River Trl, Market St
+    rows: [rc059, rc085, rc243]
+    area_m2: 17075   # cut 16,625, fill 450
+    kind: cut
+    start_year: 1886.93
+    work: [1885, 1886]
+    sources:
+      - cite: >-
+          W. W. Thayer, "The Philadelphia Tunnel of the Baltimore and Ohio Railroad, its Construction and Cost",
+          Transactions of the American Society of Civil Engineers 26 (May 1892), pp. 529-533,
+          https://archive.org/details/transactionsofam26amer
+        says: >-
+          "In November, 1885, the work was started"; "Within one year from the starting of the work the rails were
+          laid in the tunnel" (p. 533); 2,295 ft covered and 1,860 ft of "open tunnel" (walled cut) to the Reading's
+          tracks; 205,833 cu yd excavated.
+      - cite: Baltimore and Ohio Railroad, Sixtieth Annual Report (1886), p. 13, https://archive.org/details/annualreportofpr1886balt
+        says: The East Side line expected to be finished in December 1886.
+      - cite: >-
+          Webster and Wagner, "The Pennsylvania Avenue Subway and Tunnel, Philadelphia, Pa.", Trans. ASCE 48 (1902),
+          p. 499, https://archive.org/details/transactionsofam48amer
+        says: >-
+          During the Reading's subway work (1897-99) "the old retaining wall on the north side of the cut of the
+          Baltimore and Ohio Railroad was removed" and the cut taken to subgrade as far as the Reading tunnel's west
+          portal: the B&O cut near the Reading junction was widened then.
+    confidence: 2
+    status: verified
+    note: The OHM date (1886.93) agrees with the sources and stays; the widening of 1897-99 near Pennsylvania Avenue is not drawn as a separate change.
+
+  - id: bo-grays-ferry-approaches
+    name: Cuts at the B&O's Gray's Ferry crossing, both banks (S 34th and Wharton; S 53rd and Harley)
+    line: B&O (CSX Philadelphia Subdivision); the PW&B of 1838 (later the Reading's Chester branch) runs alongside
+    where:
+      - {bbox: [-75.2155, 39.9322, -75.2117, 39.9351], ohm_ids: [201904727, 201904729, 201904731, 201904732]}   # rc077, 6,900 m2, S 53Rd St, Harley St, Peach Ter
+      - {bbox: [-75.2005, 39.9379, -75.1978, 39.9400], ohm_ids: [201888056, 201904733, 201904734, 201904737]}   # rc096, 5,550 m2, S 34Th St, Wharton St, Warfield St
+    rows: [rc077, rc096]
+    area_m2: 12450   # cut 11,975, fill 475
+    kind: cut
+    start_year: 1886.72
+    work: [1885, 1886]
+    sources:
+      - cite: Baltimore and Ohio Railroad, Sixtieth Annual Report (1886), p. 12, https://archive.org/details/annualreportofpr1886balt
+        says: Line opened 19 September 1886 (as for bo-southwest-main-line).
+    confidence: 1
+    status: verified
+    note: >-
+      Both stretches carry the corridor year 1838 today, because the 1838 PW&B line overlaps them; their nearest OSM
+      way is the B&O's. Which railroad's cut they are was judged from OSM only. If a source shows them to be the
+      1838 line's, this entry should go.
+
+  - id: bo-east-side-yard-fill
+    name: Fill at the B&O's East Side Yard, Grays Ferry Avenue to the Schuylkill (South Philadelphia track elevation)
+    line: B&O (CSX); South Philadelphia grade-crossing elimination
+    where:
+      - {bbox: [-75.2013, 39.9246, -75.1982, 39.9270], ohm_ids: [201904738]}   # rc108, 5,050 m2
+      - {bbox: [-75.1965, 39.9245, -75.1945, 39.9260], ohm_ids: [201904581]}   # rc235, 2,425 m2, Vare Ave, Eb Schuylkill Expy, Wb Schuylkill Expy
+    rows: [rc108, rc235]
+    area_m2: 7475   # cut 50, fill 7,425
+    kind: fill
+    start_year: 1886.52
+    sources: []
+    confidence: 0
+    status: needs_check
+    note: >-
+      Probably the South Philadelphia track elevation, not the 1886 line. Found so far: Pennsylvania Public Service
+      Commission, Bureau of Engineering, First Annual Report (year to 30 June 1914), p. 218 (archive.org
+      annualreport00penn_17): tracks from "the East Side Yard easterly to 30th and Wolf Streets" are to be elevated
+      on earthen embankment under the 1913 agreement; Railway Age, 4 February 1933, lists the B&O's "elevation of
+      tracks through South Philadelphia" 89 per cent complete, work suspended. Completion year not found.
+      start_year is the line's OHM date until it is.
+
+  # ------------------------------------------------------------------------------------- Philadelphia and Western
+  - id: pw-norristown-branch
+    name: Norristown branch cuts and fills, Villanova to Bridgeport (the Gulph rock shelf and fills)
+    line: Philadelphia and Western Railroad; SEPTA Norristown High Speed Line today
+    where:
+      - {bbox: [-75.3450, 40.0624, -75.3385, 40.0674], ohm_ids: [201844046, 205286967]}   # rc021, 15,450 m2
+      - {bbox: [-75.3451, 40.0512, -75.3397, 40.0554], ohm_ids: [201844046, 205286967]}   # rc025, 13,925 m2
+      - {bbox: [-75.3422, 40.0583, -75.3369, 40.0624], ohm_ids: [201844046, 205286967]}   # rc032, 12,125 m2
+      - {bbox: [-75.3436, 40.0672, -75.3399, 40.0701], ohm_ids: [201844046, 205286967]}   # rc075, 7,050 m2
+      - {bbox: [-75.3455, 40.0722, -75.3421, 40.0747], ohm_ids: [201844046, 205286967]}   # rc082, 6,800 m2
+      - {bbox: [-75.3413, 40.0553, -75.3378, 40.0580], ohm_ids: [201844046, 205286967]}   # rc083, 6,800 m2
+      - {bbox: [-75.3492, 40.0787, -75.3465, 40.0809], ohm_ids: [201844046, 205286967]}   # rc093, 5,675 m2
+      - {bbox: [-75.3468, 40.0508, -75.3443, 40.0527], ohm_ids: [201844046, 205286967]}   # rc100, 5,350 m2
+      - {bbox: [-75.3474, 40.0763, -75.3447, 40.0784], ohm_ids: [201844046, 205286967]}   # rc103, 5,225 m2
+      - {bbox: [-75.3507, 40.0457, -75.3481, 40.0477], ohm_ids: [201844046, 205286967]}   # rc114, 4,925 m2
+      - {bbox: [-75.3483, 40.0494, -75.3464, 40.0509], ohm_ids: [201844046, 205286967]}   # rc218, 2,600 m2
+      - {bbox: [-75.3506, 40.1018, -75.3488, 40.1032], ohm_ids: [201844046, 205286967]}   # rc247, 2,275 m2
+      - {bbox: [-75.3497, 40.0804, -75.3478, 40.0817], ohm_ids: [201844046, 205286967]}   # rc254, 2,225 m2
+    rows: [rc021, rc025, rc032, rc075, rc082, rc083, rc093, rc100, rc103, rc114, rc218, rc247, rc254]
+    area_m2: 90425   # cut 46,150, fill 44,275
+    kind: both
+    start_year: 1912.65
+    work: [1911, 1912]
+    sources:
+      - cite: >-
+          W. V. Polleys, "The Norristown Branch of the Philadelphia & Western Railroad", Stone & Webster Public Service
+          Journal 11 (July-December 1912), pp. 402-407, https://archive.org/details/stonewebsterpub02unkngoog
+        says: >-
+          Construction began "about the first of June, 1911"; "the road was completed Aug. 22, 1912"; regular operation
+          from 26 August 1912; about 400,000 yd of earth and 200,000 yd of rock excavated, a shelf cut from solid rock
+          through the Gulph.
+      - cite: Electric Railway Journal 40 (26 October 1912), pp. 906-908, https://archive.org/details/transit-journal-1932_1912-10-26_40_16
+        says: Opened Monday, 26 August 1912; longest cut 2,100 ft, deepest 50 ft, highest fill 54 ft.
+    confidence: 2
+    status: verified
+    note: The OHM date (1912.65) agrees and stays.
+
+  # ----------------------------------------------------------------------------- Red Arrow (Philadelphia and West Chester Traction)
+  - id: red-arrow-sharon-hill-line
+    name: Sharon Hill line cuts and fills near Drexel Hill and Garrettford
+    line: Philadelphia and Garrettford Street Railway (Philadelphia and West Chester Traction); SEPTA Sharon Hill Line (route 102) today
+    where:
+      - {bbox: [-75.2965, 39.9312, -75.2925, 39.9343], ohm_ids: [200419912, 200419914, 200419915]}   # rc061, 8,025 m2
+      - {bbox: [-75.2967, 39.9363, -75.2943, 39.9381], ohm_ids: [200415784, 200419895]}   # rc168, 3,575 m2
+    rows: [rc061, rc168]
+    area_m2: 11600   # cut 6,175, fill 5,425
+    kind: both
+    start_year: 1906.2
+    work: [1905, 1906]
+    sources:
+      - cite: Commercial and Financial Chronicle, 26 August 1905, "Philadelphia & Garrettford Street Railway"
+        says: >-
+          Work on the line from 63rd and Market Streets "through Garrettford to Clifton Heights, is well under way,
+          and is expected to be completed about Jan. 1" (1906).
+      - cite: Wikipedia, "SEPTA Route 102", citing chicagorailfan.net (secondary)
+        says: Opened 15 March 1906.
+    confidence: 1
+    status: needs_url
+    note: >-
+      OHM's 1895 is wrong for these stretches. The opening day needs a primary source: Ronald DeGraw, The Red Arrow
+      (1972), Internet Archive borrow-only copy (redarrowhistoryo0000degr), gives the stage openings. The extension
+      south of Parker Avenue, Collingdale, was begun in 1916 (Electric Railway Journal 48, 16 September 1916) and has
+      no stretch in the list.
+
+  - id: red-arrow-media-extension
+    name: Media line extension cuts, Garrettford through Springfield to Media
+    line: Philadelphia and West Chester Traction Company; SEPTA Media Line (route 101) today
+    where:
+      - {bbox: [-75.3495, 39.9177, -75.3413, 39.9240], ohm_ids: [200419500]}   # six stretches under 2,000 m2, Springfield
+      - {bbox: [-75.3276, 39.9392, -75.3127, 39.9481], ohm_ids: [200419491, 200419492, 200415761, 200415765]}   # three stretches under 2,000 m2
+    rows: []   # all below the list's 2,000 m2 floor (data/raw/terrain_3dep/rail_cuts.csv)
+    area_m2: 11050   # cut about 10,000, from the prototype's patches (shared notes, 2026-12-07)
+    kind: cut
+    start_year: 1913.24
+    work: [1912, 1913]
+    sources:
+      - cite: Electric Railway Journal 41 (29 March 1913), https://archive.org/details/transit-journal-1932_1913-03-29_41_13
+        says: >-
+          The company "has just completed an extension of the Philadelphia and Garrettford lines to the borough of
+          Media", to open for passenger service in April 1913, on private right-of-way where a 3 per cent ruling grade
+          "necessitated heavy cuts and fills".
+      - cite: Electric Railway Journal 39 (17 February 1912)
+        says: Surveys being made for the extension from Garrettford to Media.
+    confidence: 2
+    status: verified
+    note: OHM's 1895 would show these cuts 18 years early.
+
+  # ------------------------------------------------------------- PW&B / Reading Chester branch (SEPTA Airport Line)
+  - id: pwb-1838-chester-branch
+    name: Cuts on the 1838 PW&B line through Kingsessing and Eastwick (later the Reading's Chester branch)
+    line: Philadelphia, Wilmington and Baltimore Railroad (1838); leased to the Reading 1873; SEPTA Airport Line and Chester Secondary today
+    where:
+      - {bbox: [-75.2208, 39.9218, -75.2183, 39.9238], ohm_ids: [201844619]}   # rc130, 4,450 m2, S 61St St, Eastwick Ave, S Dewey St
+      - {bbox: [-75.2235, 39.9189, -75.2187, 39.9225], ohm_ids: [201844619]}   # rc054, 8,500 m2, Eastwick Ave, S Felton St, S 62Nd St
+      - {bbox: [-75.2142, 39.9318, -75.2111, 39.9342], ohm_ids: [201844619]}   # rc095, 5,575 m2, S 53Rd St, John Bartram Dr, S Schuylkill River Trl
+      - {bbox: [-75.2198, 39.9235, -75.2171, 39.9255], ohm_ids: [201844619]}   # rc116, 4,800 m2, Eastwick Ave, S 61St St
+    rows: [rc130, rc054, rc095, rc116]
+    area_m2: 23325   # cut 22,225, fill 1,100
+    kind: cut
+    start_year: 1838
+    sources:
+      - cite: John M. Broomall, History of Delaware County for the Past Century (Media, 1876), p. 14, https://archive.org/details/historyofdelawar00broo
+        says: >-
+          "in 1838 the road was in operation"; after the Darby Improvement of 1872 the old road went to the Reading
+          by sale or long lease.
+      - cite: Philadelphia and Reading Railroad, Report of the President and Managers (1882), schedule of leased lines, https://archive.org/details/reportofpresiden1882phil
+        says: The Philadelphia and Chester branch, "extending from Gray's Ferry ... to Ridley Junction", leased for 999 years from 1 July 1873.
+    confidence: 1
+    status: verified
+    note: The OHM date (1838) agrees; that the cuts were dug in 1838 and not in later work on this low ground is assumed.
+
+  - id: airport-line-1918-stretch
+    name: Cuts near S 60th Street and Eastwick Avenue that OHM dates 1918
+    line: unidentified (SEPTA Airport Line today)
+    where:
+      - {bbox: [-75.2242, 39.9246, -75.2197, 39.9281], ohm_ids: [205160655, 205160657]}   # rc042, 9,750 m2, S 60Th St, Theodore St, S Edgewood St
+      - {bbox: [-75.2203, 39.9244, -75.2186, 39.9258], ohm_ids: [205160657]}   # rc246, 2,275 m2, Eastwick Ave, S 60Th St, Lindbergh Blvd
+    rows: [rc042, rc246]
+    area_m2: 12025   # cut 11,175, fill 850
+    kind: cut
+    start_year: 1918.63
+    sources: []
+    confidence: 0
+    status: needs_check
+    note: >-
+      No source for a line or relocation of 1918 here. A guess to check, not a finding: a branch to the Hog Island
+      shipyard (built 1917-18). start_year is OHM's.
+
+  # ------------------------------------------------------------- Pennsylvania Railroad
+  # Two histories carry most of these dates. Page numbers are read from the OCR running heads of the archive.org copies.
+  #   Wilson: William Bender Wilson, History of the Pennsylvania Railroad Company, vol. I (Philadelphia, 1899),
+  #     https://archive.org/details/historypennsylv00wilsgoog
+  #   Schotter: H. W. Schotter, The Growth and Development of the Pennsylvania Railroad Company 1846-1926
+  #     (Philadelphia, 1927), https://archive.org/details/growthdevelopmen0000hwsc
+
+  - id: prr-schuylkill-valley-1884
+    name: Cuts and fills of the PRR's Schuylkill Valley line (Philadelphia, Norristown and Phoenixville) from 52nd Street to the city line
+    line: Pennsylvania Railroad Schuylkill Valley line (1884); Cynwyd Heritage Trail and SEPTA Cynwyd Line in part today
+    where:
+      - {bbox: [-75.2438, 40.0345, -75.2366, 40.0401], ohm_ids: [201843936, 201843941]}   # rc004, 32,125 m2, N Schuylkill River Trl, Umbria St, Domino Ln
+      - {bbox: [-75.2464, 40.0393, -75.2428, 40.0420], ohm_ids: [201843936, 201843941]}   # rc045, 9,475 m2, N Schuylkill River Trl, Umbria St
+      - {bbox: [-75.2510, 40.0441, -75.2490, 40.0457], ohm_ids: [201843936, 201843941]}   # rc174, 3,400 m2, Shawmont Ave, N Schuylkill River Trl, Nixon St
+      - {bbox: [-75.2537, 40.0449, -75.2500, 40.0477], ohm_ids: [201843936, 201843941]}   # rc050, 8,800 m2, N Schuylkill River Trl, Nixon St
+      - {bbox: [-75.2564, 40.0480, -75.2544, 40.0496], ohm_ids: [201843936, 201843941]}   # rc193, 3,025 m2, N Schuylkill River Trl, River Rd, Port Royal Ave
+      - {bbox: [-75.2640, 40.0488, -75.2558, 40.0551], ohm_ids: [201843936, 201843941]}   # rc002, 39,575 m2, N Schuylkill River Trl, River Rd
+      - {bbox: [-75.2647, 40.0547, -75.2621, 40.0567], ohm_ids: [201843936, 201843941]}   # rc138, 4,200 m2, City Boundary, Schuylkill River Trl, N Schuylkill River Trl
+      - {bbox: [-75.2649, 40.0571, -75.2629, 40.0586], ohm_ids: [201843936, 201843941]}   # rc234, 2,425 m2
+      - {bbox: [-75.2673, 40.0588, -75.2645, 40.0610], ohm_ids: [201843936, 201843941]}   # rc076, 7,025 m2
+      - {bbox: [-75.2705, 40.0617, -75.2688, 40.0630], ohm_ids: [201843936, 201843941]}   # rc261, 2,125 m2
+      - {bbox: [-75.2798, 40.0632, -75.2699, 40.0708], ohm_ids: [201843936, 201843941]}   # rc003, 34,100 m2
+      - {bbox: [-75.2787, 40.0705, -75.2768, 40.0720], ohm_ids: [201843936, 201843941]}   # rc229, 2,475 m2
+      - {bbox: [-75.2803, 40.0712, -75.2775, 40.0734], ohm_ids: [201843936, 201843941]}   # rc092, 5,675 m2
+      - {bbox: [-75.2988, 40.0717, -75.2966, 40.0735], ohm_ids: [201858693]}   # rc202, 2,875 m2
+      - {bbox: [-75.3228, 40.0907, -75.3179, 40.0944], ohm_ids: [201858693]}   # rc034, 11,450 m2
+      - {bbox: [-75.3237, 40.0940, -75.3162, 40.0997], ohm_ids: [201858693]}   # rc020, 16,200 m2
+      - {bbox: [-75.2324, 40.0120, -75.2304, 40.0136], ohm_ids: [201844424, 201844425]}   # rc211, 2,700 m2
+      - {bbox: [-75.2304, 40.0138, -75.2270, 40.0163], ohm_ids: [201844424, 201844425]}   # rc052, 8,575 m2
+      - {bbox: [-75.2269, 40.0164, -75.2240, 40.0186], ohm_ids: [201844424, 201844425]}   # rc071, 7,200 m2
+    rows: [rc004, rc045, rc174, rc050, rc193, rc002, rc138, rc234, rc076, rc261, rc003, rc229, rc092, rc202, rc034, rc020, rc211, rc052, rc071]
+    area_m2: 203425   # cut 161,175, fill 42,250
+    kind: both
+    start_year: 1884.48
+    work: [1882, 1884]
+    sources:
+      - cite: Schotter (1927), pp. 205-206 (OCR page), https://archive.org/details/growthdevelopmen0000hwsc
+        says: >-
+          The line between 52nd Street and Reading was completed during 1884, opened "from 52nd Street to Bala on
+          April 1st; to Manayunk on May 12th; to Norristown on June 23rd".
+      - cite: Wilson (1899), vol. I, p. 192 (OCR page), https://archive.org/details/historypennsylv00wilsgoog
+        says: The Philadelphia, Norristown and Phoenixville "was begun in the summer of 1882"; opened to Bala 1 April 1884 and to Manayunk 12 May.
+    confidence: 1
+    status: verified
+    note: >-
+      start_year is the opening to Norristown (23 June 1884), the last opening that covers the whole city stretch.
+      The earthworks were dug from 1882; that they are the line's original grading is assumed. The rows were matched
+      to this line by the nearest OSM railway way; rc002, rc003, rc020, and rc034 share some cells with the Reading.
+
+  - id: prr-cynwyd-line-1884
+    name: Cut of the Schuylkill Valley line through West Park, Parkside Avenue to the Schuylkill
+    line: Pennsylvania Railroad Schuylkill Valley line (1884); SEPTA Cynwyd Line today
+    where:
+      - {bbox: [-75.2315, 39.9812, -75.2230, 39.9877], ohm_ids: [201843864, 201843866]}   # rc013, 19,500 m2, Parkside Ave, N 52Nd St, W Montgomery Ave
+      - {bbox: [-75.2297, 39.9800, -75.2278, 39.9814], ohm_ids: [201843860, 201843861, 201843862, 201843863, 201843864, 201843865, 201843866, 201843867, 201843869]}   # rc183, 3,225 m2, Jefferson St, N 53Rd St, N 54Th St
+    rows: [rc013, rc183]
+    area_m2: 22725   # cut 18,800, fill 3,925
+    kind: cut
+    start_year: 1884.25
+    work: [1882, 1884]
+    sources:
+      - cite: Schotter (1927), pp. 205-206 (OCR page), https://archive.org/details/growthdevelopmen0000hwsc
+        says: Opened "from 52nd Street to Bala on April 1st" 1884.
+    confidence: 1
+    status: verified
+    note: The cut is between 52nd Street and Bala, so it takes the first opening date. Dug from 1882 (Wilson p. 192).
+
+  - id: prr-manayunk-bridge-approaches
+    name: Approaches to the PRR's Manayunk bridge over the Schuylkill
+    line: Pennsylvania Railroad Schuylkill Valley line; Cynwyd Heritage Trail and Manayunk Bridge Trail today
+    where:
+      - {bbox: [-75.2307, 40.0194, -75.2218, 40.0262], ohm_ids: [201844424, 201844425, 201844439, 201844491, 201844492, 201844494, 205201292, 205201294]}   # rc001, 48,900 m2, N Schuylkill River Trl
+      - {bbox: [-75.2274, 40.0235, -75.2252, 40.0252], ohm_ids: [201844439, 201844440, 201844493]}   # rc152, 3,800 m2, N Schuylkill River Trl, Main St
+    rows: [rc001, rc152]
+    area_m2: 52700   # cut 41,125, fill 11,575
+    kind: both
+    start_year: 1884.36
+    sources: []
+    confidence: 0
+    status: needs_check
+    note: >-
+      The line reached Manayunk on 12 May 1884 (Schotter pp. 205-206), which bounds the first approaches from below.
+      The bridge was rebuilt on a new alignment in 1915-18: Engineering News, 24 May 1917 (archive.org
+      sim_enr_1917-05-24_78_8) says the new bridge is on a "new alignment. The old bridge, built in 1884", and the
+      Commercial and Financial Chronicle of 4 March 1916 (sim_commercial-and-financial-chronicle_1916-03-04_102_2645)
+      reports the work. Railway Age, 31 January 1931, says the PRR built a new approach span over the Reading's 1930
+      relocation. Which of these made the present earthworks is not settled; rc001 also holds about 13,000 m2 on the
+      Reading's side of the river.
+
+  - id: prr-chestnut-hill-1884
+    name: Cuts and fills of the Philadelphia, Germantown and Chestnut Hill Railroad (Chestnut Hill West)
+    line: Philadelphia, Germantown and Chestnut Hill Railroad (PRR, 1884); SEPTA Chestnut Hill West Line today
+    where:
+      - {bbox: [-75.1768, 40.0153, -75.1747, 40.0169], ohm_ids: [201859242, 201859243]}   # rc159, 3,700 m2, W Roosevelt Blvd, W Abbottsford Ave, W Roosevelt Blvd Ramp J
+      - {bbox: [-75.1796, 40.0189, -75.1770, 40.0209], ohm_ids: [201859242, 201859243]}   # rc135, 4,275 m2, W Queen Ln, Wissahickon Ave, Fox St
+      - {bbox: [-75.1802, 40.0202, -75.1763, 40.0233], ohm_ids: [201859242, 201859243]}   # rc062, 8,000 m2, W Queen Ln, Wissahickon Ave, Hansberry St
+      - {bbox: [-75.1858, 40.0319, -75.1837, 40.0335], ohm_ids: [201860454, 201860456]}   # rc167, 3,575 m2, Harvey St, Pulaski Ave, W Walnut Ln
+      - {bbox: [-75.1869, 40.0330, -75.1847, 40.0346], ohm_ids: [201860454, 201860456]}   # rc172, 3,475 m2, W Walnut Ln, Four Freedoms Home, Morris St
+      - {bbox: [-75.1890, 40.0358, -75.1870, 40.0373], ohm_ids: [201860454, 201860456]}   # rc232, 2,450 m2, Wayne Ave, W Washington Ln, W Pomona St
+      - {bbox: [-75.1905, 40.0382, -75.1880, 40.0401], ohm_ids: [201860454, 201860456]}   # rc139, 4,150 m2, W Johnson St, Sherman St, Wayne Ave
+      - {bbox: [-75.1928, 40.0507, -75.1907, 40.0524], ohm_ids: [201860461, 201860462]}   # rc228, 2,500 m2, Carpenter Ln, Quincy St, Rosemary Ln
+      - {bbox: [-75.1953, 40.0560, -75.1934, 40.0575], ohm_ids: [201860461, 201860462]}   # rc248, 2,275 m2, W Mount Airy Ave, Charlton St, Nippon St
+      - {bbox: [-75.1990, 40.0574, -75.1937, 40.0615], ohm_ids: [201860461, 201860462]}   # rc033, 11,850 m2, Rural Ln, Cresheim Rd, W Allens Ln
+      - {bbox: [-75.1994, 40.0614, -75.1974, 40.0630], ohm_ids: [201860461, 201860462]}   # rc178, 3,300 m2, Cresheim Valley Dr
+      - {bbox: [-75.2005, 40.0622, -75.1985, 40.0638], ohm_ids: [201860461, 201860462, 201860490, 201860491]}   # rc170, 3,525 m2, Cresheim Valley Dr, Lincoln Dr, Cresheim Rd
+    rows: [rc159, rc135, rc062, rc167, rc172, rc232, rc139, rc228, rc248, rc033, rc178, rc170]
+    area_m2: 53075   # cut 37,375, fill 15,700
+    kind: both
+    start_year: 1884.44
+    sources:
+      - cite: Schotter (1927), p. 210 (OCR page), https://archive.org/details/growthdevelopmen0000hwsc
+        says: >-
+          "On June 11th, 1884, the Philadelphia, Germantown & Chestnut Hill Railroad was opened for traffic", from
+          Germantown Junction (now North Philadelphia) to Chestnut Hill.
+    confidence: 1
+    status: verified
+    note: >-
+      The opening date is assumed for the earthworks. The cuts at Chelten Avenue and Highland were lowered after 1915
+      and have their own entry (prr-chestnut-hill-highland-chelten-lowering).
+
+  - id: prr-chestnut-hill-highland-chelten-lowering
+    name: Lowered PRR tracks at Chelten Avenue and Highland stations on Chestnut Hill West
+    line: Philadelphia, Germantown and Chestnut Hill Railroad (PRR); SEPTA Chestnut Hill West Line today
+    where:
+      - {bbox: [-75.1826, 40.0254, -75.1754, 40.0309], ohm_ids: [201859242, 201859243]}   # rc007, 21,600 m2, W School House Ln, Morris St, Winona St
+      - {bbox: [-75.2141, 40.0701, -75.2086, 40.0743], ohm_ids: [201860488, 201860489]}   # rc026, 13,275 m2, Navajo St, W Evergreen Ave, W Highland Ave
+    rows: [rc007, rc026]
+    area_m2: 34875   # cut 31,200, fill 3,675
+    kind: cut
+    start_year: 1915.4
+    sources: []
+    confidence: 0
+    status: needs_check
+    note: >-
+      Ordinance approved 27 May 1915 (Ordinances of the City of Philadelphia 1915, pp. 204-207, archive.org
+      ordinancesofcity1915phil): the PRR is to "lower the grade of their tracks from a point about 1,100 feet south of
+      to a point about 1,600 feet north of Highland Station", and from about 900 feet southeast to about 1,300 feet
+      northwest of Chelten Avenue Station. start_year is the ordinance date, a lower bound; completion not found.
+      Before then the 1884 line ran here (prr-chestnut-hill-1884).
+
+  - id: prr-connecting-railway-1867
+    name: Cuts and fills of the Connecting Railway, Mantua to Frankford Junction
+    line: Connecting Railway (PRR, 1867); Amtrak Northeast Corridor today
+    where:
+      - {bbox: [-75.1899, 39.9789, -75.1880, 39.9804], ohm_ids: [205263205]}   # rc236, 2,400 m2, N 33Rd St, N Natrona St, Reservoir Dr
+      - {bbox: [-75.1869, 39.9808, -75.1837, 39.9832], ohm_ids: [205263205]}   # rc087, 6,175 m2, Cecil B Moore Ave, N 31St St, W Hollingsworth St
+      - {bbox: [-75.1825, 39.9837, -75.1801, 39.9855], ohm_ids: [205263205]}   # rc153, 3,775 m2, N 29Th St, W Glenwood Ave, W Sedgley Ave
+      - {bbox: [-75.1808, 39.9848, -75.1787, 39.9864], ohm_ids: [205263205]}   # rc187, 3,125 m2, Ridge Ave, N Newkirk St, W Berks St
+      - {bbox: [-75.1789, 39.9860, -75.1766, 39.9878], ohm_ids: [205263205]}   # rc171, 3,525 m2, N Etting St, Page St, N Marston St
+      - {bbox: [-75.1775, 39.9867, -75.1754, 39.9883], ohm_ids: [205263205]}   # rc233, 2,425 m2, Diamond St, W Glenwood Ave, Page St
+      - {bbox: [-75.1447, 40.0007, -75.1428, 40.0021], ohm_ids: [205263449]}   # rc263, 2,100 m2, W Allegheny Ave, W Glenwood Ave, W Sedgley Ave
+    rows: [rc236, rc087, rc153, rc187, rc171, rc233, rc263]
+    area_m2: 23525   # cut 21,800, fill 1,725
+    kind: both
+    start_year: 1867.42
+    sources:
+      - cite: Schotter (1927), p. 75 (OCR page), https://archive.org/details/growthdevelopmen0000hwsc
+        says: >-
+          "In June, 1867, the Connecting Railway was completed", from the Pennsylvania Railroad at Mantua to a junction
+          with the Philadelphia and Trenton.
+    confidence: 1
+    status: verified
+    note: >-
+      The completion date is assumed for the earthworks. Streets in North Philadelphia were carried under the line
+      one by one in the 1890s and later (city ordinances of 1891-98 authorise many), so a cut at a street may be
+      later than 1867.
+
+  - id: prr-junction-railroad-north-1863
+    name: Cuts of the Junction Railroad between the Reading and the PRR, Belmont to 35th Street
+    line: Junction Railroad (1863); CSX and Amtrak connections through West Park today
+    where:
+      - {bbox: [-75.1998, 39.9704, -75.1972, 39.9724], ohm_ids: [199657004, 201876690]}   # rc145, 3,950 m2, Zoological St, Pennsgrove St, N 38Th St
+      - {bbox: [-75.1995, 39.9725, -75.1976, 39.9740], ohm_ids: [201876690]}   # rc244, 2,275 m2, N 38Th St, Poplar St, Zoological St
+      - {bbox: [-75.2000, 39.9735, -75.1975, 39.9755], ohm_ids: [201876690]}   # rc150, 3,850 m2, W Girard Ave, Schuylkill Expy Ramp 3, Schuylkill Expy Ramp 2
+      - {bbox: [-75.2064, 39.9766, -75.1995, 39.9819], ohm_ids: [201876690]}   # rc012, 19,725 m2, Schuylkill Expy Ramp 3, Martin Luther King Dr, Wb Schuylkill Expy
+      - {bbox: [-75.2087, 39.9857, -75.2056, 39.9880], ohm_ids: [201876690]}   # rc107, 5,075 m2, Montgomery Dr, Schuylkill Expy Ramp C, Schuylkill Expy Ramp D
+    rows: [rc145, rc244, rc150, rc012, rc107]
+    area_m2: 34875   # cut 17,275, fill 17,600
+    kind: both
+    start_year: 1863.89
+    sources:
+      - cite: Wilson (1899), vol. I, p. 189 (OCR page), https://archive.org/details/historypennsylv00wilsgoog
+        says: >-
+          "Track was laid upon the part of the location lying between the Reading and Pennsylvania Railroads during
+          1863, and put into use November 23, 1863."
+    confidence: 1
+    status: verified
+    note: The opening date is assumed for the earthworks.
+
+  - id: prr-junction-railroad-south-1866
+    name: Cuts and fills of the Junction Railroad south of the PRR, to the PW&B at Gray's Ferry
+    line: Junction Railroad (1866); Amtrak and CSX in University City and Grays Ferry today
+    where:
+      - {bbox: [-75.1891, 39.9516, -75.1860, 39.9539], ohm_ids: [201876721]}   # rc123, 4,625 m2, S 32Nd St, Walnut St, Chancellor St
+      - {bbox: [-75.1892, 39.9500, -75.1868, 39.9519], ohm_ids: [201876721]}   # rc181, 3,250 m2, S 32Nd St, Upenn Dwy, Chancellor St
+      - {bbox: [-75.2061, 39.9419, -75.2002, 39.9465], ohm_ids: [201845797, 201888630]}   # rc030, 12,825 m2, S Schuylkill River Trl
+    rows: [rc123, rc181, rc030]
+    area_m2: 20700   # cut 9,950, fill 10,750
+    kind: both
+    start_year: 1866.5
+    sources:
+      - cite: Wilson (1899), vol. I, pp. 189-190 (OCR page), https://archive.org/details/historypennsylv00wilsgoog
+        says: >-
+          Between the Pennsylvania and the Philadelphia, Wilmington and Baltimore railroads it was "not until July 1,
+          1866, that the road was completed and opened for use."
+    confidence: 1
+    status: verified
+    note: The opening date is assumed for the earthworks.
+
+  - id: prr-west-philadelphia-railroad-1850
+    name: Cuts and fills of the West Philadelphia Railroad, which replaced the Belmont plane
+    line: West Philadelphia Railroad (1850); PRR main line (Amtrak Keystone, SEPTA Paoli/Thorndale) today
+    where:
+      - {bbox: [-75.2059, 39.9699, -75.2033, 39.9719], ohm_ids: [201839176]}   # rc173, 3,425 m2, Westminster Ave, N Preston St, Mantua Ave
+      - {bbox: [-75.2090, 39.9701, -75.2050, 39.9732], ohm_ids: [201839176]}   # rc079, 6,900 m2, Mantua Ave, N Holly St, Pennsgrove St
+      - {bbox: [-75.2136, 39.9720, -75.2108, 39.9741], ohm_ids: [201839176]}   # rc147, 3,900 m2, Belmont Ave, W Girard Ave, Mantua Ave
+      - {bbox: [-75.2400, 39.9817, -75.2379, 39.9833], ohm_ids: [201839176]}   # rc194, 2,975 m2, N 59Th St, Lancaster Ave, W Columbia Ave
+      - {bbox: [-75.2693, 40.0014, -75.2625, 40.0067], ohm_ids: [201839176]}   # rc022, 14,900 m2
+      - {bbox: [-75.2600, 40.0040, -75.2581, 40.0055], ohm_ids: [201839176]}   # rc249, 2,250 m2
+      - {bbox: [-75.2274, 39.9771, -75.2253, 39.9788], ohm_ids: [201839176, 201843859, 201843861, 201843862]}   # rc134, 4,325 m2, N 52Nd St, Merion Ave, Lansdowne Ave
+    rows: [rc173, rc079, rc147, rc194, rc022, rc249, rc134]
+    area_m2: 38675   # cut 17,900, fill 20,775
+    kind: both
+    start_year: 1850.79
+    sources:
+      - cite: Wilson (1899), vol. I, p. 14 (OCR page), https://archive.org/details/historypennsylv00wilsgoog
+        says: >-
+          "One track of the Belmont plane was avoided on October 15, 1850, and the other completed and ready for use
+          December 16, 1850, by the construction of the West Philadelphia Railroad" from near the present Ardmore
+          Station.
+    confidence: 1
+    status: verified
+    note: start_year is the first track (15 October 1850); the opening date is assumed for the earthworks.
+
+  - id: prr-main-line-ardmore-relocation
+    name: Main-line cuts and fills near Ardmore that OHM dates 1832
+    line: Pennsylvania Railroad main line (Amtrak Keystone, SEPTA Paoli/Thorndale) today
+    where:
+      - {bbox: [-75.3133, 40.0195, -75.3113, 40.0210], ohm_ids: [201839174]}   # rc224, 2,575 m2
+      - {bbox: [-75.3254, 40.0244, -75.3224, 40.0267], ohm_ids: [201839174]}   # rc094, 5,600 m2
+      - {bbox: [-75.3472, 40.0387, -75.3435, 40.0415], ohm_ids: [201839174]}   # rc066, 7,625 m2
+    rows: [rc224, rc094, rc066]
+    area_m2: 15800   # cut 9,775, fill 6,025
+    kind: both
+    start_year: 1850.79
+    sources: []
+    confidence: 0
+    status: needs_check
+    note: >-
+      OHM keys this way to the 1832 State Works line, but the main line here follows the West Philadelphia Railroad
+      of 1850 (prr-west-philadelphia-railroad-1850), whose date start_year takes as a guess. Wilson (1899), vol. I, p.
+      76, lists "Ardmore to Rosemont" among the PRR's changes of line; its year was not found.
+
+  - id: prr-darby-improvement-1872
+    name: Embankments and cuts of the Darby Improvement (the PW&B's new main line, Gray's Ferry to Chester)
+    line: Philadelphia, Wilmington and Baltimore Railroad (1872); Amtrak Northeast Corridor and SEPTA Wilmington/Newark today
+    where:
+      - {bbox: [-75.3365, 39.8638, -75.3339, 39.8658], ohm_ids: [199656994]}   # rc144, 4,025 m2
+      - {bbox: [-75.3345, 39.8669, -75.3322, 39.8687], ohm_ids: [199656994]}   # rc204, 2,800 m2
+      - {bbox: [-75.3320, 39.8712, -75.3292, 39.8734], ohm_ids: [199656996]}   # rc131, 4,450 m2
+      - {bbox: [-75.3267, 39.8772, -75.3217, 39.8810], ohm_ids: [199656996]}   # rc031, 12,475 m2
+      - {bbox: [-75.3182, 39.8826, -75.3160, 39.8843], ohm_ids: [199656996]}   # rc151, 3,825 m2
+      - {bbox: [-75.2974, 39.8927, -75.2944, 39.8949], ohm_ids: [199656998, 199657001]}   # rc102, 5,300 m2
+      - {bbox: [-75.2882, 39.8966, -75.2862, 39.8982], ohm_ids: [199657000]}   # rc215, 2,675 m2
+      - {bbox: [-75.2627, 39.9091, -75.2580, 39.9128], ohm_ids: [199657000, 199657002, 199657003]}   # rc038, 10,500 m2
+      - {bbox: [-75.2488, 39.9135, -75.2470, 39.9149], ohm_ids: [199657002]}   # rc258, 2,150 m2, Glenmore Ave
+      - {bbox: [-75.2468, 39.9141, -75.2445, 39.9159], ohm_ids: [199657002]}   # rc156, 3,775 m2, Glenmore Ave, Island Ave, Paschall Ave
+      - {bbox: [-75.2418, 39.9172, -75.2400, 39.9186], ohm_ids: [199657002]}   # rc239, 2,325 m2, S 71St St, Grays Ave, Paschall Ave
+      - {bbox: [-75.2358, 39.9215, -75.2337, 39.9230], ohm_ids: [199657002]}   # rc188, 3,125 m2, S 67Th St, Linmore Ave, Paschall Ave
+      - {bbox: [-75.2331, 39.9232, -75.2267, 39.9281], ohm_ids: [199657002]}   # rc018, 17,825 m2, Glenmore Ave, S 63Rd St, Linmore Ave
+      - {bbox: [-75.2257, 39.9286, -75.2239, 39.9300], ohm_ids: [199657002]}   # rc242, 2,300 m2, Grays Ave, S Edgewood St, Woodland Ave
+      - {bbox: [-75.2246, 39.9290, -75.2226, 39.9305], ohm_ids: [199657002, 205160655]}   # rc265, 2,075 m2, S 58Th St, Grays Ave, Elmwood Ave
+      - {bbox: [-75.2214, 39.9314, -75.2198, 39.9327], ohm_ids: [199657002, 201903808, 201903809, 201904730, 201904731]}   # rc253, 2,225 m2, Grays Ave, S Frazier St, S Ithan St
+    rows: [rc144, rc204, rc131, rc031, rc151, rc102, rc215, rc038, rc258, rc156, rc239, rc188, rc018, rc242, rc265, rc253]
+    area_m2: 81850   # cut 44,475, fill 37,375
+    kind: both
+    start_year: 1872.88
+    work: [1871, 1872]
+    sources:
+      - cite: Wilson (1899), vol. I, pp. 311-312 (OCR page), https://archive.org/details/historypennsylv00wilsgoog
+        says: >-
+          After floods breached the dykes, the board concluded "that a new line on higher ground should be built", gave
+          notice of it on 10 December 1870, and the "improvement was completed and trains run over it November 18,
+          1872."
+    confidence: 2
+    status: verified
+    note: >-
+      The source says the line was built on new, higher ground, so the earthworks are the 1871-72 construction. The
+      work start is taken as 1871, after the December 1870 decision.
+
+  - id: prr-west-chester-1854
+    name: Cuts and fills of the West Chester and Philadelphia Railroad (Media line)
+    line: West Chester and Philadelphia Railroad (1854); SEPTA Media/Wawa Line today
+    where:
+      - {bbox: [-75.2854, 39.9303, -75.2830, 39.9321], ohm_ids: [201888630]}   # rc124, 4,575 m2
+      - {bbox: [-75.2837, 39.9315, -75.2820, 39.9329], ohm_ids: [201888630]}   # rc266, 2,025 m2
+      - {bbox: [-75.2793, 39.9348, -75.2771, 39.9365], ohm_ids: [201888630]}   # rc161, 3,675 m2
+      - {bbox: [-75.2450, 39.9413, -75.2431, 39.9428], ohm_ids: [201888630]}   # rc230, 2,475 m2, Angora Ter, Cedarhurst St, S 61St St
+      - {bbox: [-75.2433, 39.9422, -75.2413, 39.9437], ohm_ids: [201888630]}   # rc192, 3,025 m2, Angora Ter, S 60Th St, Cedarhurst St
+      - {bbox: [-75.2167, 39.9424, -75.2142, 39.9443], ohm_ids: [201888630]}   # rc160, 3,675 m2, S 49Th St, Kingsessing Ave, Regent St
+      - {bbox: [-75.2293, 39.9455, -75.2273, 39.9470], ohm_ids: [201888630]}   # rc251, 2,250 m2, Whitby Ave, S 53Rd St, Malcolm St
+    rows: [rc124, rc266, rc161, rc230, rc192, rc160, rc251]
+    area_m2: 21700   # cut 6,375, fill 15,325
+    kind: both
+    start_year: 1854
+    sources:
+      - cite: Wilson (1899), vol. I, https://archive.org/details/historypennsylv00wilsgoog
+        says: The West Chester and Philadelphia Railroad "was opened as far as Media in 1854".
+    confidence: 1
+    status: verified
+    note: The opening year is assumed for the earthworks; no month given.
+
+  - id: prr-ny-division-raise-1880
+    name: Raised New York Division tracks west of Frankford Junction, near Kensington Avenue
+    line: Philadelphia and Trenton / PRR New York Division; Amtrak Northeast Corridor today
+    where:
+      - {bbox: [-75.1107, 39.9899, -75.1083, 39.9917], ohm_ids: [198719586]}   # rc142, 4,075 m2, Martha St, E Wishart St, E Lippincott St
+    rows: [rc142]
+    area_m2: 4075   # cut 250, fill 3,825
+    kind: fill
+    start_year: 1880
+    sources:
+      - cite: Railroad Gazette, 12 August 1892, https://archive.org/details/sim_railway-age_1892-08-12_25_7
+        says: >-
+          "In 1880 the grade of the New York Division was raised from a point about 1,000 ft. west of [Harrowgate]
+          Station to Frankford Junction, a distance of about two miles", removing grade crossings of Kensington and
+          Frankford avenues.
+    confidence: 1
+    status: verified
+    note: >-
+      The OCR column is jumbled; the station name is read from a fragment beside it. That rc142 lies on the raised
+      stretch is inferred from its position (Martha and Wishart streets, west of Frankford Junction). OHM's 1834
+      would show the raised bank 46 years early.
+
+  - id: prr-frankford-streets-under-tracks-1891
+    name: Cut and fill where Orthodox, Margaret, Frankford, and Bridge streets were carried under the New York Division
+    line: PRR New York Division; Amtrak Northeast Corridor today
+    where:
+      - {bbox: [-75.0718, 40.0096, -75.0695, 40.0114], ohm_ids: [198719585]}   # rc176, 3,375 m2, Aramingo Ave, Eadom St, Pratt St
+    rows: [rc176]
+    area_m2: 3375   # cut 1,275, fill 2,100
+    kind: both
+    start_year: 1891.9
+    work: [1891, 1891]
+    sources:
+      - cite: Ordinances of the City of Philadelphia 1891, p. 158, https://archive.org/details/ordinancesofcity1891phil
+        says: Index entry, "Orthodox, Margaret, Frankford and Bridge streets, to abolish grade crossing on the line of Philadelphia and Trenton Railroad", p. 158.
+      - cite: Railroad Gazette, 12 August 1892, https://archive.org/details/sim_railway-age_1892-08-12_25_7
+        says: '"Last year four streets in Frankford were graded under the tracks, namely, Orthodox, Margaretta, Frankford and Bridge streets".'
+    confidence: 2
+    status: verified
+    note: start_year is the end of 1891 ("last year" in August 1892); the month was not found.
+
+  - id: prr-delair-bridge-nj-approach-1896
+    name: New Jersey approach to the Delair bridge
+    line: Pennsylvania Railroad Delair bridge (1896); Conrail Shared Assets today
+    where:
+      - {bbox: [-75.0666, 39.9766, -75.0612, 39.9807], ohm_ids: [201857329, 201886869, 201886870, 201886875, 201886876, 201887994, 201888004]}   # rc009, 20,500 m2
+      - {bbox: [-75.0628, 39.9772, -75.0610, 39.9786], ohm_ids: [201857329, 201886873, 201886877, 201887995]}   # rc259, 2,125 m2
+      - {bbox: [-75.0391, 39.9500, -75.0372, 39.9514], ohm_ids: [201887996, 201887998]}   # rc255, 2,200 m2
+    rows: [rc009, rc259, rc255]
+    area_m2: 24825   # cut 2,400, fill 22,425
+    kind: fill
+    start_year: 1896.3
+    work: [1895, 1896]
+    sources:
+      - cite: Wilson (1899), vol. I, p. 228 (OCR page), https://archive.org/details/historypennsylv00wilsgoog
+        says: >-
+          "The bridge was opened for traffic April 19, 1896"; while it was built "the necessary land approaches were
+          being prepared"; on the New Jersey side it is approached by an iron trestle 320 feet long.
+    confidence: 1
+    status: verified
+    note: The land approaches beyond the trestle are assumed to be the 1895-96 work.
+
+  - id: prr-delair-bridge-pa-approach
+    name: Pennsylvania approach to the Delair bridge, Bridesburg and Frankford Junction
+    line: Pennsylvania Railroad Delair bridge; Conrail Shared Assets today
+    where:
+      - {bbox: [-75.0812, 39.9866, -75.0743, 39.9918], ohm_ids: [201886869, 201886870, 201886871, 201886872]}   # rc016, 18,250 m2, Lewis St, Betsy Ross Bridge Ramp Rs, Betsy Ross Brg
+      - {bbox: [-75.0920, 39.9974, -75.0866, 40.0015], ohm_ids: [201887917, 201887919]}   # rc024, 14,075 m2, Wheatsheaf Ln, Aramingo Ave
+      - {bbox: [-75.0877, 39.9962, -75.0838, 39.9991], ohm_ids: [201859145, 201886871, 201886872, 201887917, 201887918, 201887919, 201887920]}   # rc037, 10,800 m2, Delaware Expy Ramp Jj, Delaware Expy Ramp D, Aramingo Ave
+      - {bbox: [-75.0773, 40.0040, -75.0753, 40.0055], ohm_ids: [201859145]}   # rc238, 2,325 m2, Sb Delaware Expy, Nb Delaware Expy, Delaware Expy Ramp D
+    rows: [rc016, rc024, rc037, rc238]
+    area_m2: 45450   # cut 4,925, fill 40,525
+    kind: fill
+    start_year: 1896.3
+    sources: []
+    confidence: 0
+    status: needs_check
+    note: >-
+      Wilson (1899), vol. I, p. 228: in 1896 the bridge was approached on the Pennsylvania side "by an iron trestle
+      2200 feet long". An embankment here may be a later replacement of that trestle; its year was not found. start_year
+      is the bridge's opening, a lower bound.
+
+  - id: prr-trenton-cutoff-1891
+    name: Cuts and fills of the Trenton Cut-off (Morrisville Line) in and near the city
+    line: Pennsylvania Railroad Trenton Cut-off (1891-92); Norfolk Southern Morrisville Line today
+    where:
+      - {bbox: [-75.2528, 40.1049, -75.2428, 40.1125], ohm_ids: [201840092, 201864861]}   # rc005, 24,575 m2
+      - {bbox: [-75.2572, 40.1063, -75.2519, 40.1104], ohm_ids: [201840092, 201864861]}   # rc036, 11,225 m2
+      - {bbox: [-75.2431, 40.1082, -75.2410, 40.1098], ohm_ids: [201840092, 201864861]}   # rc227, 2,550 m2
+      - {bbox: [-75.2418, 40.1081, -75.2383, 40.1108], ohm_ids: [201840092, 201864861]}   # rc070, 7,225 m2
+      - {bbox: [-75.2348, 40.1115, -75.2317, 40.1138], ohm_ids: [201840092, 201864861]}   # rc068, 7,275 m2
+      - {bbox: [-75.2207, 40.1200, -75.2182, 40.1219], ohm_ids: [201840092, 201864861, 205286793, 205286794]}   # rc101, 5,325 m2
+      - {bbox: [-75.2168, 40.1224, -75.2148, 40.1239], ohm_ids: [201843347, 201864969]}   # rc191, 3,025 m2
+      - {bbox: [-75.2153, 40.1231, -75.2120, 40.1257], ohm_ids: [201843347, 201864969]}   # rc089, 5,825 m2
+      - {bbox: [-75.1960, 40.1301, -75.1924, 40.1328], ohm_ids: [201843347, 201864969]}   # rc088, 5,950 m2
+      - {bbox: [-75.2899, 40.1059, -75.2881, 40.1073], ohm_ids: [201860782, 201864139]}   # rc262, 2,100 m2
+      - {bbox: [-75.2884, 40.1056, -75.2855, 40.1079], ohm_ids: [201860782, 201864139]}   # rc117, 4,775 m2
+      - {bbox: [-75.2813, 40.1060, -75.2787, 40.1080], ohm_ids: [201840092]}   # rc180, 3,275 m2
+      - {bbox: [-75.2790, 40.1050, -75.2731, 40.1095], ohm_ids: [201840092, 201864858]}   # rc028, 13,150 m2
+      - {bbox: [-75.2279, 40.1155, -75.2245, 40.1182], ohm_ids: [201840092, 201864861]}   # rc055, 8,425 m2
+      - {bbox: [-75.2049, 40.1287, -75.2031, 40.1301], ohm_ids: [201843347, 201864969]}   # rc223, 2,575 m2
+      - {bbox: [-75.2039, 40.1291, -75.2019, 40.1306], ohm_ids: [201843347, 201864969]}   # rc196, 2,925 m2
+      - {bbox: [-75.2008, 40.1296, -75.1976, 40.1320], ohm_ids: [201843347, 201864969]}   # rc099, 5,425 m2
+      - {bbox: [-75.1911, 40.1307, -75.1878, 40.1332], ohm_ids: [201843347, 201864969]}   # rc098, 5,500 m2
+      - {bbox: [-75.1879, 40.1311, -75.1847, 40.1336], ohm_ids: [201843347, 201864969]}   # rc091, 5,725 m2
+      - {bbox: [-75.3422, 40.0954, -75.3384, 40.0982], ohm_ids: [201844049, 201860863]}   # rc043, 9,700 m2
+      - {bbox: [-75.3131, 40.1027, -75.3106, 40.1046], ohm_ids: [201869812]}   # rc149, 3,850 m2
+      - {bbox: [-75.3283, 40.1013, -75.3260, 40.1031], ohm_ids: [201840091, 201844049, 201860869, 201860870]}   # rc146, 3,925 m2
+    rows: [rc005, rc036, rc227, rc070, rc068, rc101, rc191, rc089, rc088, rc262, rc117, rc180, rc028, rc055, rc223, rc196, rc099, rc098, rc091, rc043, rc149, rc146]
+    area_m2: 144325   # cut 74,125, fill 70,200
+    kind: both
+    start_year: 1891.47
+    work: [1889, 1891]
+    sources:
+      - cite: Schotter (1927), p. 226 (OCR page), https://archive.org/details/growthdevelopmen0000hwsc
+        says: >-
+          Construction "commenced in 1889"; the line "between Morrisville and Earnest (near Norristown) ... was
+          completed and opened for traffic on June 22nd, 1891"; the whole line placed in service January 11th, 1892.
+      - cite: Wilson (1899), vol. I, p. 75 (OCR page), https://archive.org/details/historypennsylv00wilsgoog
+        says: '"The construction was commenced in 1889", Morrisville to Earnest opened "on the 22d of June, 1891".'
+    confidence: 1
+    status: verified
+    note: >-
+      The opening is assumed for the earthworks. The grades were later reduced (Railroad Gazette 6 March 1903 and
+      3 March 1905, archive.org sim_railway-age_1903-03-06_35_10 and sim_railway-age_1905-03-03_38_9, give 15.8 ft
+      per mile from Glen Loch to Morrisville), which may have deepened some cuts after 1903. rc146 is at Earnest.
+
+  - id: prr-cresheim-branch-1893
+    name: Cuts and fills of the Cresheim Branch (Chestnut Hill West north of Allen Lane)
+    line: Philadelphia, Germantown and Chestnut Hill Railroad Cresheim Branch (PRR, 1893)
+    where:
+      - {bbox: [-75.1994, 40.0628, -75.1970, 40.0646], ohm_ids: [201860506]}   # rc165, 3,600 m2, Cresheim Valley Dr
+      - {bbox: [-75.1980, 40.0644, -75.1955, 40.0663], ohm_ids: [201860506, 201860507]}   # rc126, 4,525 m2, Germantown Ave, Cresheim Valley Dr, Navajo St
+      - {bbox: [-75.1816, 40.0820, -75.1788, 40.0841], ohm_ids: [201860510]}   # rc119, 4,725 m2, Ivy Hill Rd, Provident St, Michener Ave
+      - {bbox: [-75.1812, 40.0968, -75.1774, 40.0998], ohm_ids: [201860505]}   # rc053, 8,500 m2
+      - {bbox: [-75.1952, 40.0671, -75.1928, 40.0690], ohm_ids: [201860510]}   # rc140, 4,100 m2, Cresheim Valley Dr, Woodbrook Ln, Roumfort Rd
+    rows: [rc165, rc126, rc119, rc053, rc140]
+    area_m2: 25450   # cut 16,625, fill 8,825
+    kind: both
+    start_year: 1893.58
+    sources:
+      - cite: Schotter (1927), pp. 236-237 (OCR page), https://archive.org/details/growthdevelopmen0000hwsc
+        says: '"On July 30th, 1893, the Cresheim Branch of the Philadelphia, Germantown & Chestnut Hill Railroad" was opened.'
+    confidence: 1
+    status: verified
+    note: The opening date is assumed for the earthworks.
+
+  - id: prr-south-philadelphia-running-track-fill
+    name: Fill under the PRR's running tracks at the South Philadelphia yard, near Penrose Avenue and S 26th Street
+    line: Pennsylvania Railroad (joint PRR and B&O South Philadelphia elevation)
+    where:
+      - {bbox: [-75.1940, 39.9037, -75.1911, 39.9059], ohm_ids: [205290086, 205290087]}   # rc125, 4,550 m2, Gateway Dr, S 26Th St, Penrose Ave
+      - {bbox: [-75.1919, 39.9139, -75.1899, 39.9154], ohm_ids: [201904342, 205287595]}   # rc213, 2,675 m2, S 26Th St, Eb Schuylkill Expy, Wb Schuylkill Expy
+    rows: [rc125, rc213]
+    area_m2: 7225   # cut 50, fill 7,175
+    kind: fill
+    start_year: 1930
+    sources: []
+    confidence: 0
+    status: needs_check
+    note: >-
+      Probably the joint four-track elevated line "from Passyunk Ave to Magazine Ave" on earthen embankment, agreed in
+      1913 (Pennsylvania Public Service Commission, First Annual Report, year to 30 June 1914, pp. 218-219,
+      archive.org annualreport00penn_17). Completion year not found; start_year is OHM's.
+
+  - id: prr-bo-south-philadelphia-elevation-expressway
+    name: Fill along the Schuylkill Expressway near S 26th Street and Passyunk Avenue
+    line: PRR and B&O South Philadelphia lines (joint elevation)
+    where:
+      - {bbox: [-75.1911, 39.9155, -75.1891, 39.9171], ohm_ids: [201904343, 201904344]}   # rc201, 2,875 m2, Wb Schuylkill Expy, Eb Schuylkill Expy, S 26Th St
+      - {bbox: [-75.1914, 39.9170, -75.1877, 39.9198], ohm_ids: [201904343, 201904344]}   # rc073, 7,125 m2, Wb Schuylkill Expy, Eb Schuylkill Expy, Schuylkill Expy Ramp P
+      - {bbox: [-75.1903, 39.9204, -75.1878, 39.9223], ohm_ids: [201904343]}   # rc162, 3,675 m2, Wb Schuylkill Expy, Vare Ave, W Passyunk Ave
+      - {bbox: [-75.1927, 39.9153, -75.1909, 39.9167], ohm_ids: [205287595, 205287596]}   # rc219, 2,600 m2, S 26Th St, Eb Schuylkill Expy, Wb Schuylkill Expy
+    rows: [rc201, rc073, rc162, rc219]
+    area_m2: 16275   # cut 2,275, fill 14,000
+    kind: fill
+    start_year: 1862
+    sources: []
+    confidence: 0
+    status: needs_check
+    note: >-
+      Probably the same joint elevated line as prr-south-philadelphia-running-track-fill (Pennsylvania Public Service
+      Commission, First Annual Report, 1914, pp. 218-219). Some of this fill may be the expressway's (1950s), not the
+      railroad's. start_year is OHM's.
+
+  # ------------------------------------------------------------------------------------------------- Fairmount hilltop
+  # Areas (made ground of no line). The reservoir's basins were built on the crest of Faire Mount (Morris Hill) from
+  # 1812, and the Museum of Art was built on their site from 1919; today's flat-topped hill is the reservoir's
+  # levelled crest under the museum's terrace. One date per cell: the crest takes the reservoir's, and the museum's
+  # east terrace and steps, on the slope toward the Parkway, take the museum's.
+  - id: fairmount-reservoir-hilltop
+    name: The Fairmount reservoir's basins on the crest of Faire Mount (today under the Museum of Art's terrace)
+    line: Watering Committee of the City of Philadelphia, Fairmount Water Works
+    where:
+      - polygon: [[-75.1842, 39.9658], [-75.1838, 39.9672], [-75.1822, 39.9677], [-75.1802, 39.9673], [-75.1796, 39.9662],
+                  [-75.1806, 39.9650], [-75.1815, 39.9641], [-75.1830, 39.9640]]
+    area_m2: 120000   # the polygon, roughly
+    kind: both
+    start_year: 1815
+    work: [1812, 1836]
+    sources:
+      - cite: >-
+          Historic American Engineering Record, Fairmount Water Works, HAER PA-51, data pages (Library of Congress),
+          https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa0800/pa0837/data/pa0837data.pdf
+        says: >-
+          Construction began on 1 August 1812; the reservoir's surrounding wall, of stone quarried from the hill, was
+          complete by September 1813; the reservoir planned for Fair Mount was complete in 1815. Capacity increased
+          in 1818; a new reservoir (No. 2) built in 1821 at the crest of the hill; No. 3 ready by 1826-27; a further
+          reservoir in three sections in the two years after 1834. One wheel supplied the reservoir for one large
+          user until 1909; the site given for an art museum by ordinance of 10 April 1911.
+      - cite: >-
+          Jane Mork Gibson, "The Fairmount Waterworks," Bulletin of the Philadelphia Museum of Art 84, nos. 360-361
+          (Summer 1988), https://waterhistoryphl.org/wp-content/uploads/Fairmount-water-works-Gibson-PMA-1988.pdf
+        says: >-
+          "Construction started August 1, 1812"; the engine began regular operation on 7 September 1815; five
+          reservoirs on the hill in all (HAER counts four).
+    confidence: 2
+    status: verified
+    note: >-
+      start_year is the first reservoir's completion; the crest took its later basins by about 1836, which one date
+      per cell cannot show. The hill's form before 1812 is not recorded; it is drawn as today's ground smoothed
+      (config.TERRAIN_AREA_SMOOTH_M). The year the basins were drained is not found; the museum was built on their
+      site from 1919 (fairmount-museum-east-terrace).
+
+  - id: fairmount-museum-east-terrace
+    name: The Philadelphia Museum of Art's east terrace and steps, on the hill's slope toward the Parkway
+    line: City of Philadelphia, Philadelphia Museum of Art
+    where:
+      - polygon: [[-75.1806, 39.9670], [-75.1792, 39.9665], [-75.1787, 39.9652], [-75.1795, 39.9639], [-75.1814, 39.9634],
+                  [-75.1816, 39.9643], [-75.1804, 39.9652]]
+    area_m2: 40000   # the polygon, roughly
+    kind: both
+    start_year: 1928.23
+    work: [1919, 1928]
+    sources:
+      - cite: >-
+          Jane Mork Gibson, "The Fairmount Waterworks," Bulletin of the Philadelphia Museum of Art 84, nos. 360-361
+          (Summer 1988), https://waterhistoryphl.org/wp-content/uploads/Fairmount-water-works-Gibson-PMA-1988.pdf
+        says: "The construction of the Museum was begun in 1919 on the site of the reservoirs."
+      - cite: >-
+          Philadelphia Museum of Art, press release on the reopening of the North Entrance,
+          https://press.philamuseum.org/in-new-milestone-for-facilities-master-plan-philadelphia-museum-of-art-reopens-its-historic-north-entrance-to-reactivate-public-space/
+        says: The museum opened to the public on 26 March 1928.
+      - cite: https://whyy.org/articles/from-above-building-the-parkway-and-art-museum-1920-and-1921
+        says: Aerial photographs of 1920 and 1921 show extensive site clearance and, by 1921, the foundation taking shape.
+      - cite: https://whyy.org/articles/from-above-philadelphia-museum-of-art-1927/
+        says: An aerial photograph of 1927 shows the museum steps.
+    confidence: 1
+    status: verified
+    note: >-
+      The terrace and steps have no construction year of their own in the sources found (the museum's archives hold a
+      plan of steps and cascades for terrace drainage dated 18 July 1923; the steps stand in the 1927 aerial), so the
+      building's opening is taken. The polygon's extent is today's terrace and steps in 3DEP, not a record of the
+      1920s regrading.

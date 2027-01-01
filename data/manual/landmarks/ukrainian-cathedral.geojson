@@ -1,0 +1,3694 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "lower ring",
+    "height_m": 11.2,
+    "start_year": 1966.79,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     "https://ukrcatholic.org/news/ukrainian-catholic-cathedral-of-the-immaculate-conception-celebrates-important-jubilees",
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     }
+    ],
+    "roof_material": "membrane_grey",
+    "roof_material_source": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer",
+    "roof_material_note": "2025 aerial photo: a pale to mid grey roof; its covering is not known",
+    "footprint_method": "rectangle or ring read from the 2025 LiDAR roof grid (tools/make_landmark_roofs.py)",
+    "height_source": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+    "notes": "Read from the roof grid."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.15063388,
+       39.96631714
+      ],
+      [
+       -75.15053108,
+       39.96620591
+      ],
+      [
+       -75.15035617,
+       39.96618321
+      ],
+      [
+       -75.15021163,
+       39.96626231
+      ],
+      [
+       -75.15018211,
+       39.96639689
+      ],
+      [
+       -75.15028492,
+       39.96650811
+      ],
+      [
+       -75.15045982,
+       39.96653082
+      ],
+      [
+       -75.15060437,
+       39.96645172
+      ],
+      [
+       -75.15063388,
+       39.96631714
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "body",
+    "height_m": 20.8,
+    "start_year": 1966.79,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     "https://ukrcatholic.org/news/ukrainian-catholic-cathedral-of-the-immaculate-conception-celebrates-important-jubilees",
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     }
+    ],
+    "roof_material": "membrane_white",
+    "roof_material_source": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer",
+    "roof_material_note": "2025 aerial photo: a white roof; its covering is not known",
+    "windows": {
+     "bay_m": 4.5,
+     "rows": 1,
+     "width_m": 1.0,
+     "height_m": 5.0,
+     "basis": "a rule for the building's age and height, not its own windows (# heuristic)"
+    },
+    "footprint_method": "rectangle or ring read from the 2025 LiDAR roof grid (tools/make_landmark_roofs.py)",
+    "height_source": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+    "notes": "Read from the roof grid."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.15061335,
+       39.96632076
+      ],
+      [
+       -75.15051989,
+       39.96621965
+      ],
+      [
+       -75.15036088,
+       39.96619901
+      ],
+      [
+       -75.15022948,
+       39.96627092
+      ],
+      [
+       -75.15020265,
+       39.96639327
+      ],
+      [
+       -75.15029611,
+       39.96649438
+      ],
+      [
+       -75.15045511,
+       39.96651502
+      ],
+      [
+       -75.15058652,
+       39.96644311
+      ],
+      [
+       -75.15061335,
+       39.96632076
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "drum",
+    "height_m": 24.4,
+    "start_year": 1966.79,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     "https://ukrcatholic.org/news/ukrainian-catholic-cathedral-of-the-immaculate-conception-celebrates-important-jubilees",
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     }
+    ],
+    "roof_material": "membrane_white",
+    "roof_material_source": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer",
+    "roof_material_note": "2025 aerial photo: a white roof; its covering is not known",
+    "base_m": 20.8,
+    "base_source": "the roof it stands on, from the roof grid",
+    "footprint_method": "rectangle or ring read from the 2025 LiDAR roof grid (tools/make_landmark_roofs.py)",
+    "height_source": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+    "notes": "Read from the roof grid."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.15059047,
+       39.96636211
+      ],
+      [
+       -75.15058597,
+       39.96632559
+      ],
+      [
+       -75.15056934,
+       39.96629122
+      ],
+      [
+       -75.15054171,
+       39.96626133
+      ],
+      [
+       -75.15050497,
+       39.96623797
+      ],
+      [
+       -75.15046162,
+       39.96622271
+      ],
+      [
+       -75.15041462,
+       39.96621661
+      ],
+      [
+       -75.15036716,
+       39.96622007
+      ],
+      [
+       -75.15032249,
+       39.96623287
+      ],
+      [
+       -75.15028365,
+       39.96625413
+      ],
+      [
+       -75.15025328,
+       39.9662824
+      ],
+      [
+       -75.15023345,
+       39.96631575
+      ],
+      [
+       -75.15022552,
+       39.96635192
+      ],
+      [
+       -75.15023003,
+       39.96638843
+      ],
+      [
+       -75.15024666,
+       39.96642281
+      ],
+      [
+       -75.15027429,
+       39.96645269
+      ],
+      [
+       -75.15031103,
+       39.96647606
+      ],
+      [
+       -75.15035437,
+       39.96649132
+      ],
+      [
+       -75.15040138,
+       39.96649742
+      ],
+      [
+       -75.15044883,
+       39.96649395
+      ],
+      [
+       -75.1504935,
+       39.96648116
+      ],
+      [
+       -75.15053234,
+       39.9664599
+      ],
+      [
+       -75.15056271,
+       39.96643163
+      ],
+      [
+       -75.15058254,
+       39.96639827
+      ],
+      [
+       -75.15059047,
+       39.96636211
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "dome 1",
+    "height_m": 27.9,
+    "start_year": 1966.79,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     "https://ukrcatholic.org/news/ukrainian-catholic-cathedral-of-the-immaculate-conception-celebrates-important-jubilees",
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     }
+    ],
+    "form": "loft",
+    "eave_m": 24.45,
+    "top": [
+     [
+      -75.15055538,
+      39.96636113,
+      27.9
+     ],
+     [
+      -75.15055174,
+      39.96633164,
+      27.9
+     ],
+     [
+      -75.15053831,
+      39.96630387,
+      27.9
+     ],
+     [
+      -75.15051599,
+      39.96627973,
+      27.9
+     ],
+     [
+      -75.15048632,
+      39.96626086,
+      27.9
+     ],
+     [
+      -75.15045131,
+      39.96624854,
+      27.9
+     ],
+     [
+      -75.15041334,
+      39.96624361,
+      27.9
+     ],
+     [
+      -75.15037502,
+      39.96624641,
+      27.9
+     ],
+     [
+      -75.15033894,
+      39.96625675,
+      27.9
+     ],
+     [
+      -75.15030756,
+      39.96627392,
+      27.9
+     ],
+     [
+      -75.15028303,
+      39.96629675,
+      27.9
+     ],
+     [
+      -75.15026702,
+      39.96632369,
+      27.9
+     ],
+     [
+      -75.15026061,
+      39.9663529,
+      27.9
+     ],
+     [
+      -75.15026425,
+      39.96638239,
+      27.9
+     ],
+     [
+      -75.15027769,
+      39.96641015,
+      27.9
+     ],
+     [
+      -75.1503,
+      39.96643429,
+      27.9
+     ],
+     [
+      -75.15032967,
+      39.96645317,
+      27.9
+     ],
+     [
+      -75.15036469,
+      39.96646549,
+      27.9
+     ],
+     [
+      -75.15040265,
+      39.96647042,
+      27.9
+     ],
+     [
+      -75.15044098,
+      39.96646762,
+      27.9
+     ],
+     [
+      -75.15047706,
+      39.96645728,
+      27.9
+     ],
+     [
+      -75.15050843,
+      39.96644011,
+      27.9
+     ],
+     [
+      -75.15053296,
+      39.96641728,
+      27.9
+     ],
+     [
+      -75.15054897,
+      39.96639034,
+      27.9
+     ]
+    ],
+    "roof_material": "gold_tile",
+    "roof_material_source": "https://ukrcatholic.org/news/ukrainian-catholic-cathedral-of-the-immaculate-conception-celebrates-important-jubilees",
+    "roof_material_note": "22-karat gold fused into hundreds of thousands of one-inch-square Venetian glass tiles",
+    "base_m": 24.349999999999998,
+    "base_source": "the roof it stands on, from the roof grid",
+    "footprint_method": "rectangle or ring read from the 2025 LiDAR roof grid (tools/make_landmark_roofs.py)",
+    "height_source": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+    "notes": "Read from the roof grid."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.15058579,
+       39.96636198
+      ],
+      [
+       -75.1505814,
+       39.9663264
+      ],
+      [
+       -75.1505652,
+       39.96629291
+      ],
+      [
+       -75.15053828,
+       39.96626379
+      ],
+      [
+       -75.15050248,
+       39.96624102
+      ],
+      [
+       -75.15046025,
+       39.96622615
+      ],
+      [
+       -75.15041445,
+       39.96622021
+      ],
+      [
+       -75.15036821,
+       39.96622358
+      ],
+      [
+       -75.15032469,
+       39.96623605
+      ],
+      [
+       -75.15028684,
+       39.96625677
+      ],
+      [
+       -75.15025725,
+       39.96628431
+      ],
+      [
+       -75.15023793,
+       39.96631681
+      ],
+      [
+       -75.1502302,
+       39.96635205
+      ],
+      [
+       -75.15023459,
+       39.96638763
+      ],
+      [
+       -75.1502508,
+       39.96642112
+      ],
+      [
+       -75.15027772,
+       39.96645024
+      ],
+      [
+       -75.15031351,
+       39.96647301
+      ],
+      [
+       -75.15035575,
+       39.96648787
+      ],
+      [
+       -75.15040155,
+       39.96649382
+      ],
+      [
+       -75.15044778,
+       39.96649044
+      ],
+      [
+       -75.15049131,
+       39.96647797
+      ],
+      [
+       -75.15052916,
+       39.96645726
+      ],
+      [
+       -75.15055875,
+       39.96642972
+      ],
+      [
+       -75.15057807,
+       39.96639722
+      ],
+      [
+       -75.15058579,
+       39.96636198
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "dome 2",
+    "height_m": 31.0,
+    "start_year": 1966.79,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     "https://ukrcatholic.org/news/ukrainian-catholic-cathedral-of-the-immaculate-conception-celebrates-important-jubilees",
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     }
+    ],
+    "form": "loft",
+    "eave_m": 27.95,
+    "top": [
+     [
+      -75.15051795,
+      39.96636008,
+      31.0
+     ],
+     [
+      -75.15051524,
+      39.96633808,
+      31.0
+     ],
+     [
+      -75.15050521,
+      39.96631737,
+      31.0
+     ],
+     [
+      -75.15048857,
+      39.96629936,
+      31.0
+     ],
+     [
+      -75.15046643,
+      39.96628528,
+      31.0
+     ],
+     [
+      -75.15044031,
+      39.96627609,
+      31.0
+     ],
+     [
+      -75.15041199,
+      39.96627241,
+      31.0
+     ],
+     [
+      -75.15038339,
+      39.9662745,
+      31.0
+     ],
+     [
+      -75.15035648,
+      39.96628221,
+      31.0
+     ],
+     [
+      -75.15033307,
+      39.96629502,
+      31.0
+     ],
+     [
+      -75.15031477,
+      39.96631205,
+      31.0
+     ],
+     [
+      -75.15030282,
+      39.96633215,
+      31.0
+     ],
+     [
+      -75.15029804,
+      39.96635394,
+      31.0
+     ],
+     [
+      -75.15030076,
+      39.96637595,
+      31.0
+     ],
+     [
+      -75.15031078,
+      39.96639666,
+      31.0
+     ],
+     [
+      -75.15032743,
+      39.96641467,
+      31.0
+     ],
+     [
+      -75.15034957,
+      39.96642875,
+      31.0
+     ],
+     [
+      -75.15037569,
+      39.96643794,
+      31.0
+     ],
+     [
+      -75.15040401,
+      39.96644162,
+      31.0
+     ],
+     [
+      -75.1504326,
+      39.96643953,
+      31.0
+     ],
+     [
+      -75.15045952,
+      39.96643182,
+      31.0
+     ],
+     [
+      -75.15048292,
+      39.96641901,
+      31.0
+     ],
+     [
+      -75.15050122,
+      39.96640197,
+      31.0
+     ],
+     [
+      -75.15051317,
+      39.96638188,
+      31.0
+     ]
+    ],
+    "roof_material": "gold_tile",
+    "roof_material_source": "https://ukrcatholic.org/news/ukrainian-catholic-cathedral-of-the-immaculate-conception-celebrates-important-jubilees",
+    "roof_material_note": "22-karat gold fused into hundreds of thousands of one-inch-square Venetian glass tiles",
+    "base_m": 27.849999999999998,
+    "base_source": "the roof it stands on, from the roof grid",
+    "footprint_method": "rectangle or ring read from the 2025 LiDAR roof grid (tools/make_landmark_roofs.py)",
+    "height_source": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+    "notes": "Read from the roof grid."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.15055538,
+       39.96636113
+      ],
+      [
+       -75.15055174,
+       39.96633164
+      ],
+      [
+       -75.15053831,
+       39.96630387
+      ],
+      [
+       -75.15051599,
+       39.96627973
+      ],
+      [
+       -75.15048632,
+       39.96626086
+      ],
+      [
+       -75.15045131,
+       39.96624854
+      ],
+      [
+       -75.15041334,
+       39.96624361
+      ],
+      [
+       -75.15037502,
+       39.96624641
+      ],
+      [
+       -75.15033894,
+       39.96625675
+      ],
+      [
+       -75.15030756,
+       39.96627392
+      ],
+      [
+       -75.15028303,
+       39.96629675
+      ],
+      [
+       -75.15026702,
+       39.96632369
+      ],
+      [
+       -75.15026061,
+       39.9663529
+      ],
+      [
+       -75.15026425,
+       39.96638239
+      ],
+      [
+       -75.15027769,
+       39.96641015
+      ],
+      [
+       -75.1503,
+       39.96643429
+      ],
+      [
+       -75.15032967,
+       39.96645317
+      ],
+      [
+       -75.15036469,
+       39.96646549
+      ],
+      [
+       -75.15040265,
+       39.96647042
+      ],
+      [
+       -75.15044098,
+       39.96646762
+      ],
+      [
+       -75.15047706,
+       39.96645728
+      ],
+      [
+       -75.15050843,
+       39.96644011
+      ],
+      [
+       -75.15053296,
+       39.96641728
+      ],
+      [
+       -75.15054897,
+       39.96639034
+      ],
+      [
+       -75.15055538,
+       39.96636113
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "dome 3",
+    "height_m": 33.5,
+    "start_year": 1966.79,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     "https://ukrcatholic.org/news/ukrainian-catholic-cathedral-of-the-immaculate-conception-celebrates-important-jubilees",
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     }
+    ],
+    "form": "loft",
+    "eave_m": 31.05,
+    "top": [
+     [
+      -75.15047116,
+      39.96635878,
+      33.5
+     ],
+     [
+      -75.1504696,
+      39.96634614,
+      33.5
+     ],
+     [
+      -75.15046385,
+      39.96633424,
+      33.5
+     ],
+     [
+      -75.15045428,
+      39.96632389,
+      33.5
+     ],
+     [
+      -75.15044156,
+      39.96631581,
+      33.5
+     ],
+     [
+      -75.15042656,
+      39.96631052,
+      33.5
+     ],
+     [
+      -75.15041029,
+      39.96630841,
+      33.5
+     ],
+     [
+      -75.15039386,
+      39.96630961,
+      33.5
+     ],
+     [
+      -75.1503784,
+      39.96631404,
+      33.5
+     ],
+     [
+      -75.15036495,
+      39.9663214,
+      33.5
+     ],
+     [
+      -75.15035444,
+      39.96633119,
+      33.5
+     ],
+     [
+      -75.15034758,
+      39.96634273,
+      33.5
+     ],
+     [
+      -75.15034483,
+      39.96635525,
+      33.5
+     ],
+     [
+      -75.15034639,
+      39.96636789,
+      33.5
+     ],
+     [
+      -75.15035215,
+      39.96637979,
+      33.5
+     ],
+     [
+      -75.15036171,
+      39.96639013,
+      33.5
+     ],
+     [
+      -75.15037443,
+      39.96639822,
+      33.5
+     ],
+     [
+      -75.15038944,
+      39.9664035,
+      33.5
+     ],
+     [
+      -75.15040571,
+      39.96640562,
+      33.5
+     ],
+     [
+      -75.15042213,
+      39.96640442,
+      33.5
+     ],
+     [
+      -75.15043759,
+      39.96639999,
+      33.5
+     ],
+     [
+      -75.15045104,
+      39.96639263,
+      33.5
+     ],
+     [
+      -75.15046155,
+      39.96638284,
+      33.5
+     ],
+     [
+      -75.15046842,
+      39.9663713,
+      33.5
+     ]
+    ],
+    "roof_material": "gold_tile",
+    "roof_material_source": "https://ukrcatholic.org/news/ukrainian-catholic-cathedral-of-the-immaculate-conception-celebrates-important-jubilees",
+    "roof_material_note": "22-karat gold fused into hundreds of thousands of one-inch-square Venetian glass tiles",
+    "base_m": 30.95,
+    "base_source": "the roof it stands on, from the roof grid",
+    "footprint_method": "rectangle or ring read from the 2025 LiDAR roof grid (tools/make_landmark_roofs.py)",
+    "height_source": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+    "notes": "Read from the roof grid."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.15051795,
+       39.96636008
+      ],
+      [
+       -75.15051524,
+       39.96633808
+      ],
+      [
+       -75.15050521,
+       39.96631737
+      ],
+      [
+       -75.15048857,
+       39.96629936
+      ],
+      [
+       -75.15046643,
+       39.96628528
+      ],
+      [
+       -75.15044031,
+       39.96627609
+      ],
+      [
+       -75.15041199,
+       39.96627241
+      ],
+      [
+       -75.15038339,
+       39.9662745
+      ],
+      [
+       -75.15035648,
+       39.96628221
+      ],
+      [
+       -75.15033307,
+       39.96629502
+      ],
+      [
+       -75.15031477,
+       39.96631205
+      ],
+      [
+       -75.15030282,
+       39.96633215
+      ],
+      [
+       -75.15029804,
+       39.96635394
+      ],
+      [
+       -75.15030076,
+       39.96637595
+      ],
+      [
+       -75.15031078,
+       39.96639666
+      ],
+      [
+       -75.15032743,
+       39.96641467
+      ],
+      [
+       -75.15034957,
+       39.96642875
+      ],
+      [
+       -75.15037569,
+       39.96643794
+      ],
+      [
+       -75.15040401,
+       39.96644162
+      ],
+      [
+       -75.1504326,
+       39.96643953
+      ],
+      [
+       -75.15045952,
+       39.96643182
+      ],
+      [
+       -75.15048292,
+       39.96641901
+      ],
+      [
+       -75.15050122,
+       39.96640197
+      ],
+      [
+       -75.15051317,
+       39.96638188
+      ],
+      [
+       -75.15051795,
+       39.96636008
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "dome 4",
+    "height_m": 34.7,
+    "start_year": 1966.79,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     "https://ukrcatholic.org/news/ukrainian-catholic-cathedral-of-the-immaculate-conception-celebrates-important-jubilees",
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     }
+    ],
+    "form": "loft",
+    "eave_m": 33.55,
+    "top": [
+     [
+      -75.15041151,
+      39.96635711,
+      34.7
+     ],
+     [
+      -75.15041142,
+      39.96635641,
+      34.7
+     ],
+     [
+      -75.1504111,
+      39.96635575,
+      34.7
+     ],
+     [
+      -75.15041057,
+      39.96635517,
+      34.7
+     ],
+     [
+      -75.15040986,
+      39.96635472,
+      34.7
+     ],
+     [
+      -75.15040903,
+      39.96635443,
+      34.7
+     ],
+     [
+      -75.15040812,
+      39.96635431,
+      34.7
+     ],
+     [
+      -75.15040721,
+      39.96635438,
+      34.7
+     ],
+     [
+      -75.15040635,
+      39.96635463,
+      34.7
+     ],
+     [
+      -75.15040561,
+      39.96635504,
+      34.7
+     ],
+     [
+      -75.15040502,
+      39.96635558,
+      34.7
+     ],
+     [
+      -75.15040464,
+      39.96635622,
+      34.7
+     ],
+     [
+      -75.15040449,
+      39.96635692,
+      34.7
+     ],
+     [
+      -75.15040457,
+      39.96635762,
+      34.7
+     ],
+     [
+      -75.15040489,
+      39.96635828,
+      34.7
+     ],
+     [
+      -75.15040543,
+      39.96635885,
+      34.7
+     ],
+     [
+      -75.15040613,
+      39.9663593,
+      34.7
+     ],
+     [
+      -75.15040697,
+      39.9663596,
+      34.7
+     ],
+     [
+      -75.15040787,
+      39.96635971,
+      34.7
+     ],
+     [
+      -75.15040878,
+      39.96635965,
+      34.7
+     ],
+     [
+      -75.15040964,
+      39.9663594,
+      34.7
+     ],
+     [
+      -75.15041039,
+      39.96635899,
+      34.7
+     ],
+     [
+      -75.15041097,
+      39.96635845,
+      34.7
+     ],
+     [
+      -75.15041135,
+      39.96635781,
+      34.7
+     ]
+    ],
+    "roof_material": "gold_tile",
+    "roof_material_source": "https://ukrcatholic.org/news/ukrainian-catholic-cathedral-of-the-immaculate-conception-celebrates-important-jubilees",
+    "roof_material_note": "22-karat gold fused into hundreds of thousands of one-inch-square Venetian glass tiles",
+    "base_m": 33.45,
+    "base_source": "the roof it stands on, from the roof grid",
+    "footprint_method": "rectangle or ring read from the 2025 LiDAR roof grid (tools/make_landmark_roofs.py)",
+    "height_source": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+    "notes": "Read from the roof grid."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.15047116,
+       39.96635878
+      ],
+      [
+       -75.1504696,
+       39.96634614
+      ],
+      [
+       -75.15046385,
+       39.96633424
+      ],
+      [
+       -75.15045428,
+       39.96632389
+      ],
+      [
+       -75.15044156,
+       39.96631581
+      ],
+      [
+       -75.15042656,
+       39.96631052
+      ],
+      [
+       -75.15041029,
+       39.96630841
+      ],
+      [
+       -75.15039386,
+       39.96630961
+      ],
+      [
+       -75.1503784,
+       39.96631404
+      ],
+      [
+       -75.15036495,
+       39.9663214
+      ],
+      [
+       -75.15035444,
+       39.96633119
+      ],
+      [
+       -75.15034758,
+       39.96634273
+      ],
+      [
+       -75.15034483,
+       39.96635525
+      ],
+      [
+       -75.15034639,
+       39.96636789
+      ],
+      [
+       -75.15035215,
+       39.96637979
+      ],
+      [
+       -75.15036171,
+       39.96639013
+      ],
+      [
+       -75.15037443,
+       39.96639822
+      ],
+      [
+       -75.15038944,
+       39.9664035
+      ],
+      [
+       -75.15040571,
+       39.96640562
+      ],
+      [
+       -75.15042213,
+       39.96640442
+      ],
+      [
+       -75.15043759,
+       39.96639999
+      ],
+      [
+       -75.15045104,
+       39.96639263
+      ],
+      [
+       -75.15046155,
+       39.96638284
+      ],
+      [
+       -75.15046842,
+       39.9663713
+      ],
+      [
+       -75.15047116,
+       39.96635878
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "dome cross",
+    "height_m": 40.3,
+    "start_year": 1966.79,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     "https://ukrcatholic.org/news/ukrainian-catholic-cathedral-of-the-immaculate-conception-celebrates-important-jubilees",
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     }
+    ],
+    "form": "loft",
+    "eave_m": 36.0,
+    "top": [
+     [
+      -75.15040914,
+      39.96635681,
+      40.3
+     ],
+     [
+      -75.15040862,
+      39.96635625,
+      40.3
+     ],
+     [
+      -75.15040774,
+      39.96635614,
+      40.3
+     ],
+     [
+      -75.15040701,
+      39.96635654,
+      40.3
+     ],
+     [
+      -75.15040686,
+      39.96635722,
+      40.3
+     ],
+     [
+      -75.15040738,
+      39.96635778,
+      40.3
+     ],
+     [
+      -75.15040826,
+      39.96635789,
+      40.3
+     ],
+     [
+      -75.15040899,
+      39.96635749,
+      40.3
+     ]
+    ],
+    "roof_material": "gold_tile",
+    "roof_material_source": "https://ukrcatholic.org/news/ukrainian-catholic-cathedral-of-the-immaculate-conception-celebrates-important-jubilees",
+    "roof_material_note": "22-karat gold fused into hundreds of thousands of one-inch-square Venetian glass tiles",
+    "base_m": 34.0,
+    "base_source": "the roof it stands on, from the roof grid",
+    "footprint_method": "rectangle or ring read from the 2025 LiDAR roof grid (tools/make_landmark_roofs.py)",
+    "height_source": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+    "notes": "The top is the roof grid's; its shape is a rule."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.15041826,
+       39.9663552
+      ],
+      [
+       -75.15041359,
+       39.96635015
+      ],
+      [
+       -75.15040564,
+       39.96634911
+      ],
+      [
+       -75.15039907,
+       39.96635271
+      ],
+      [
+       -75.15039773,
+       39.96635883
+      ],
+      [
+       -75.1504024,
+       39.96636388
+      ],
+      [
+       -75.15041035,
+       39.96636491
+      ],
+      [
+       -75.15041692,
+       39.96636132
+      ],
+      [
+       -75.15041826,
+       39.9663552
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "west hall",
+    "height_m": 19.2,
+    "start_year": 1966.79,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     "https://ukrcatholic.org/news/ukrainian-catholic-cathedral-of-the-immaculate-conception-celebrates-important-jubilees",
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     }
+    ],
+    "form": "loft",
+    "eave_m": 14.7,
+    "top": [
+     [
+      -75.15069329,
+      39.96645799,
+      14.8
+     ],
+     [
+      -75.15069738,
+      39.96643934,
+      17.4
+     ],
+     [
+      -75.15070342,
+      39.96641181,
+      19.1
+     ],
+     [
+      -75.15070985,
+      39.9663825,
+      19.2
+     ],
+     [
+      -75.15071588,
+      39.96635497,
+      17.9
+     ],
+     [
+      -75.15072056,
+      39.96633366,
+      15.4
+     ],
+     [
+      -75.15058898,
+      39.96631658,
+      15.4
+     ],
+     [
+      -75.15058431,
+      39.96633789,
+      17.9
+     ],
+     [
+      -75.15057827,
+      39.96636542,
+      19.2
+     ],
+     [
+      -75.15057185,
+      39.96639473,
+      19.1
+     ],
+     [
+      -75.15056581,
+      39.96642226,
+      17.4
+     ],
+     [
+      -75.15056172,
+      39.96644091,
+      14.8
+     ]
+    ],
+    "top_faces": [
+     [
+      0,
+      1,
+      10
+     ],
+     [
+      0,
+      10,
+      11
+     ],
+     [
+      1,
+      2,
+      9
+     ],
+     [
+      1,
+      9,
+      10
+     ],
+     [
+      2,
+      3,
+      8
+     ],
+     [
+      2,
+      8,
+      9
+     ],
+     [
+      3,
+      4,
+      7
+     ],
+     [
+      3,
+      7,
+      8
+     ],
+     [
+      4,
+      5,
+      6
+     ],
+     [
+      4,
+      6,
+      7
+     ]
+    ],
+    "roof_material": "membrane_white",
+    "roof_material_source": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer",
+    "roof_material_note": "2025 aerial photo: a white roof; its covering is not known",
+    "footprint_method": "rectangle or ring read from the 2025 LiDAR roof grid (tools/make_landmark_roofs.py)",
+    "height_source": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+    "notes": "The roof's section is read from the roof grid."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.15069329,
+       39.96645799
+      ],
+      [
+       -75.15069738,
+       39.96643934
+      ],
+      [
+       -75.15070342,
+       39.96641181
+      ],
+      [
+       -75.15070985,
+       39.9663825
+      ],
+      [
+       -75.15071588,
+       39.96635497
+      ],
+      [
+       -75.15072056,
+       39.96633366
+      ],
+      [
+       -75.15058898,
+       39.96631658
+      ],
+      [
+       -75.15058431,
+       39.96633789
+      ],
+      [
+       -75.15057827,
+       39.96636542
+      ],
+      [
+       -75.15057185,
+       39.96639473
+      ],
+      [
+       -75.15056581,
+       39.96642226
+      ],
+      [
+       -75.15056172,
+       39.96644091
+      ],
+      [
+       -75.15069329,
+       39.96645799
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "east hall",
+    "height_m": 19.2,
+    "start_year": 1966.79,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     "https://ukrcatholic.org/news/ukrainian-catholic-cathedral-of-the-immaculate-conception-celebrates-important-jubilees",
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     }
+    ],
+    "form": "loft",
+    "eave_m": 14.7,
+    "top": [
+     [
+      -75.15022701,
+      39.96639745,
+      14.8
+     ],
+     [
+      -75.1502311,
+      39.9663788,
+      17.4
+     ],
+     [
+      -75.15023714,
+      39.96635127,
+      19.1
+     ],
+     [
+      -75.15024357,
+      39.96632196,
+      19.2
+     ],
+     [
+      -75.1502496,
+      39.96629443,
+      17.9
+     ],
+     [
+      -75.15025428,
+      39.96627312,
+      15.4
+     ],
+     [
+      -75.15011347,
+      39.96625484,
+      15.4
+     ],
+     [
+      -75.1501088,
+      39.96627615,
+      17.9
+     ],
+     [
+      -75.15010276,
+      39.96630368,
+      19.2
+     ],
+     [
+      -75.15009633,
+      39.96633299,
+      19.1
+     ],
+     [
+      -75.15009029,
+      39.96636052,
+      17.4
+     ],
+     [
+      -75.1500862,
+      39.96637917,
+      14.8
+     ]
+    ],
+    "top_faces": [
+     [
+      0,
+      1,
+      10
+     ],
+     [
+      0,
+      10,
+      11
+     ],
+     [
+      1,
+      2,
+      9
+     ],
+     [
+      1,
+      9,
+      10
+     ],
+     [
+      2,
+      3,
+      8
+     ],
+     [
+      2,
+      8,
+      9
+     ],
+     [
+      3,
+      4,
+      7
+     ],
+     [
+      3,
+      7,
+      8
+     ],
+     [
+      4,
+      5,
+      6
+     ],
+     [
+      4,
+      6,
+      7
+     ]
+    ],
+    "roof_material": "membrane_white",
+    "roof_material_source": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer",
+    "roof_material_note": "2025 aerial photo: a white roof; its covering is not known",
+    "footprint_method": "rectangle or ring read from the 2025 LiDAR roof grid (tools/make_landmark_roofs.py)",
+    "height_source": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+    "notes": "The roof's section is read from the roof grid."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.15022701,
+       39.96639745
+      ],
+      [
+       -75.1502311,
+       39.9663788
+      ],
+      [
+       -75.15023714,
+       39.96635127
+      ],
+      [
+       -75.15024357,
+       39.96632196
+      ],
+      [
+       -75.1502496,
+       39.96629443
+      ],
+      [
+       -75.15025428,
+       39.96627312
+      ],
+      [
+       -75.15011347,
+       39.96625484
+      ],
+      [
+       -75.1501088,
+       39.96627615
+      ],
+      [
+       -75.15010276,
+       39.96630368
+      ],
+      [
+       -75.15009633,
+       39.96633299
+      ],
+      [
+       -75.15009029,
+       39.96636052
+      ],
+      [
+       -75.1500862,
+       39.96637917
+      ],
+      [
+       -75.15022701,
+       39.96639745
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "south apse",
+    "height_m": 11.8,
+    "start_year": 1966.79,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     "https://ukrcatholic.org/news/ukrainian-catholic-cathedral-of-the-immaculate-conception-celebrates-important-jubilees",
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     }
+    ],
+    "form": "loft",
+    "eave_m": 6.6,
+    "top": [
+     [
+      -75.15043838,
+      39.96621847,
+      11.8
+     ],
+     [
+      -75.15043838,
+      39.96621847,
+      11.8
+     ],
+     [
+      -75.15043838,
+      39.96621847,
+      11.8
+     ],
+     [
+      -75.15043838,
+      39.96621847,
+      11.8
+     ],
+     [
+      -75.15043838,
+      39.96621847,
+      11.8
+     ],
+     [
+      -75.15043838,
+      39.96621847,
+      11.8
+     ],
+     [
+      -75.15043838,
+      39.96621847,
+      11.8
+     ],
+     [
+      -75.15043838,
+      39.96621847,
+      11.8
+     ],
+     [
+      -75.15043838,
+      39.96621847,
+      11.8
+     ]
+    ],
+    "roof_material": "membrane_white",
+    "roof_material_source": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer",
+    "roof_material_note": "2025 aerial photo: a white roof; its covering is not known",
+    "footprint_method": "rectangle or ring read from the 2025 LiDAR roof grid (tools/make_landmark_roofs.py)",
+    "height_source": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+    "notes": "The roof's edge and top are read from the roof grid."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.15054918,
+       39.96623286
+      ],
+      [
+       -75.15054447,
+       39.96621477
+      ],
+      [
+       -75.15052361,
+       39.96619725
+      ],
+      [
+       -75.15048978,
+       39.96618296
+      ],
+      [
+       -75.15044812,
+       39.96617407
+      ],
+      [
+       -75.15040497,
+       39.96617194
+      ],
+      [
+       -75.15036692,
+       39.9661769
+      ],
+      [
+       -75.15033974,
+       39.96618819
+      ],
+      [
+       -75.15032758,
+       39.96620409
+      ],
+      [
+       -75.15054918,
+       39.96623286
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "north apse",
+    "height_m": 11.8,
+    "start_year": 1966.79,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     "https://ukrcatholic.org/news/ukrainian-catholic-cathedral-of-the-immaculate-conception-celebrates-important-jubilees",
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     }
+    ],
+    "form": "loft",
+    "eave_m": 6.6,
+    "top": [
+     [
+      -75.15037762,
+      39.96649555,
+      11.8
+     ],
+     [
+      -75.15037762,
+      39.96649555,
+      11.8
+     ],
+     [
+      -75.15037762,
+      39.96649555,
+      11.8
+     ],
+     [
+      -75.15037762,
+      39.96649555,
+      11.8
+     ],
+     [
+      -75.15037762,
+      39.96649555,
+      11.8
+     ],
+     [
+      -75.15037762,
+      39.96649555,
+      11.8
+     ],
+     [
+      -75.15037762,
+      39.96649555,
+      11.8
+     ],
+     [
+      -75.15037762,
+      39.96649555,
+      11.8
+     ],
+     [
+      -75.15037762,
+      39.96649555,
+      11.8
+     ]
+    ],
+    "roof_material": "membrane_white",
+    "roof_material_source": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer",
+    "roof_material_note": "2025 aerial photo: a white roof; its covering is not known",
+    "footprint_method": "rectangle or ring read from the 2025 LiDAR roof grid (tools/make_landmark_roofs.py)",
+    "height_source": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+    "notes": "The roof's edge and top are read from the roof grid."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.15048842,
+       39.96650994
+      ],
+      [
+       -75.15047625,
+       39.96652584
+      ],
+      [
+       -75.15044908,
+       39.96653712
+      ],
+      [
+       -75.15041102,
+       39.96654208
+      ],
+      [
+       -75.15036788,
+       39.96653996
+      ],
+      [
+       -75.15032622,
+       39.96653107
+      ],
+      [
+       -75.15029238,
+       39.96651678
+      ],
+      [
+       -75.15027152,
+       39.96649926
+      ],
+      [
+       -75.15026682,
+       39.96648117
+      ],
+      [
+       -75.15048842,
+       39.96650994
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "south tower",
+    "height_m": 12.2,
+    "start_year": 1966.79,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     "https://ukrcatholic.org/news/ukrainian-catholic-cathedral-of-the-immaculate-conception-celebrates-important-jubilees",
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     }
+    ],
+    "roof_material": "membrane_white",
+    "roof_material_source": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer",
+    "roof_material_note": "2025 aerial photo: a white roof; its covering is not known",
+    "footprint_method": "rectangle or ring read from the 2025 LiDAR roof grid (tools/make_landmark_roofs.py)",
+    "height_source": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+    "notes": "The height is read from the roof grid."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.15012465,
+       39.96624716
+      ],
+      [
+       -75.1501939,
+       39.96625615
+      ],
+      [
+       -75.1502052,
+       39.96620464
+      ],
+      [
+       -75.15013595,
+       39.96619565
+      ],
+      [
+       -75.15012465,
+       39.96624716
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "south tower dome 1",
+    "height_m": 14.0,
+    "start_year": 1966.79,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     "https://ukrcatholic.org/news/ukrainian-catholic-cathedral-of-the-immaculate-conception-celebrates-important-jubilees",
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     }
+    ],
+    "form": "loft",
+    "eave_m": 12.25,
+    "top": [
+     [
+      -75.15018704,
+      39.96622475,
+      14.0
+     ],
+     [
+      -75.15018345,
+      39.96621732,
+      14.0
+     ],
+     [
+      -75.15017551,
+      39.96621227,
+      14.0
+     ],
+     [
+      -75.15016535,
+      39.96621095,
+      14.0
+     ],
+     [
+      -75.1501557,
+      39.96621372,
+      14.0
+     ],
+     [
+      -75.15014914,
+      39.96621983,
+      14.0
+     ],
+     [
+      -75.15014742,
+      39.96622764,
+      14.0
+     ],
+     [
+      -75.15015102,
+      39.96623507,
+      14.0
+     ],
+     [
+      -75.15015895,
+      39.96624012,
+      14.0
+     ],
+     [
+      -75.15016911,
+      39.96624144,
+      14.0
+     ],
+     [
+      -75.15017876,
+      39.96623867,
+      14.0
+     ],
+     [
+      -75.15018533,
+      39.96623256,
+      14.0
+     ]
+    ],
+    "roof_material": "gold_tile",
+    "roof_material_source": "https://ukrcatholic.org/news/ukrainian-catholic-cathedral-of-the-immaculate-conception-celebrates-important-jubilees",
+    "roof_material_note": "22-karat gold fused into hundreds of thousands of one-inch-square Venetian glass tiles",
+    "base_m": 12.149999999999999,
+    "base_source": "the roof it stands on, from the roof grid",
+    "footprint_method": "rectangle or ring read from the 2025 LiDAR roof grid (tools/make_landmark_roofs.py)",
+    "height_source": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+    "notes": "Place and top are read from the roof grid; gold in the 2025 aerial photo."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.15019403,
+       39.96622424
+      ],
+      [
+       -75.15018917,
+       39.96621419
+      ],
+      [
+       -75.15017843,
+       39.96620736
+      ],
+      [
+       -75.15016469,
+       39.96620557
+      ],
+      [
+       -75.15015163,
+       39.96620932
+      ],
+      [
+       -75.15014275,
+       39.96621758
+      ],
+      [
+       -75.15014043,
+       39.96622815
+      ],
+      [
+       -75.15014529,
+       39.9662382
+      ],
+      [
+       -75.15015603,
+       39.96624503
+      ],
+      [
+       -75.15016977,
+       39.96624682
+      ],
+      [
+       -75.15018283,
+       39.96624308
+      ],
+      [
+       -75.15019171,
+       39.96623481
+      ],
+      [
+       -75.15019403,
+       39.96622424
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "south tower dome 2",
+    "height_m": 15.6,
+    "start_year": 1966.79,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     "https://ukrcatholic.org/news/ukrainian-catholic-cathedral-of-the-immaculate-conception-celebrates-important-jubilees",
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     }
+    ],
+    "form": "loft",
+    "eave_m": 14.05,
+    "top": [
+     [
+      -75.1501684,
+      39.96622611,
+      15.6
+     ],
+     [
+      -75.15016819,
+      39.96622567,
+      15.6
+     ],
+     [
+      -75.15016772,
+      39.96622538,
+      15.6
+     ],
+     [
+      -75.15016712,
+      39.9662253,
+      15.6
+     ],
+     [
+      -75.15016655,
+      39.96622546,
+      15.6
+     ],
+     [
+      -75.15016617,
+      39.96622582,
+      15.6
+     ],
+     [
+      -75.15016607,
+      39.96622628,
+      15.6
+     ],
+     [
+      -75.15016628,
+      39.96622672,
+      15.6
+     ],
+     [
+      -75.15016674,
+      39.96622702,
+      15.6
+     ],
+     [
+      -75.15016734,
+      39.96622709,
+      15.6
+     ],
+     [
+      -75.15016791,
+      39.96622693,
+      15.6
+     ],
+     [
+      -75.1501683,
+      39.96622657,
+      15.6
+     ]
+    ],
+    "roof_material": "gold_tile",
+    "roof_material_source": "https://ukrcatholic.org/news/ukrainian-catholic-cathedral-of-the-immaculate-conception-celebrates-important-jubilees",
+    "roof_material_note": "22-karat gold fused into hundreds of thousands of one-inch-square Venetian glass tiles",
+    "base_m": 13.95,
+    "base_source": "the roof it stands on, from the roof grid",
+    "footprint_method": "rectangle or ring read from the 2025 LiDAR roof grid (tools/make_landmark_roofs.py)",
+    "height_source": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+    "notes": "Place and top are read from the roof grid; gold in the 2025 aerial photo."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.15018704,
+       39.96622475
+      ],
+      [
+       -75.15018345,
+       39.96621732
+      ],
+      [
+       -75.15017551,
+       39.96621227
+      ],
+      [
+       -75.15016535,
+       39.96621095
+      ],
+      [
+       -75.1501557,
+       39.96621372
+      ],
+      [
+       -75.15014914,
+       39.96621983
+      ],
+      [
+       -75.15014742,
+       39.96622764
+      ],
+      [
+       -75.15015102,
+       39.96623507
+      ],
+      [
+       -75.15015895,
+       39.96624012
+      ],
+      [
+       -75.15016911,
+       39.96624144
+      ],
+      [
+       -75.15017876,
+       39.96623867
+      ],
+      [
+       -75.15018533,
+       39.96623256
+      ],
+      [
+       -75.15018704,
+       39.96622475
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "north tower",
+    "height_m": 12.2,
+    "start_year": 1966.79,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     "https://ukrcatholic.org/news/ukrainian-catholic-cathedral-of-the-immaculate-conception-celebrates-important-jubilees",
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     }
+    ],
+    "roof_material": "membrane_white",
+    "roof_material_source": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer",
+    "roof_material_note": "2025 aerial photo: a white roof; its covering is not known",
+    "footprint_method": "rectangle or ring read from the 2025 LiDAR roof grid (tools/make_landmark_roofs.py)",
+    "height_source": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+    "notes": "The height is read from the roof grid."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.15008453,
+       39.9664301
+      ],
+      [
+       -75.15015378,
+       39.96643909
+      ],
+      [
+       -75.15016508,
+       39.96638758
+      ],
+      [
+       -75.15009583,
+       39.96637859
+      ],
+      [
+       -75.15008453,
+       39.9664301
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "north tower dome 1",
+    "height_m": 14.0,
+    "start_year": 1966.79,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     "https://ukrcatholic.org/news/ukrainian-catholic-cathedral-of-the-immaculate-conception-celebrates-important-jubilees",
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     }
+    ],
+    "form": "loft",
+    "eave_m": 12.25,
+    "top": [
+     [
+      -75.15014692,
+      39.96640769,
+      14.0
+     ],
+     [
+      -75.15014333,
+      39.96640027,
+      14.0
+     ],
+     [
+      -75.15013539,
+      39.96639522,
+      14.0
+     ],
+     [
+      -75.15012523,
+      39.9663939,
+      14.0
+     ],
+     [
+      -75.15011558,
+      39.96639666,
+      14.0
+     ],
+     [
+      -75.15010902,
+      39.96640277,
+      14.0
+     ],
+     [
+      -75.1501073,
+      39.96641059,
+      14.0
+     ],
+     [
+      -75.1501109,
+      39.96641801,
+      14.0
+     ],
+     [
+      -75.15011883,
+      39.96642306,
+      14.0
+     ],
+     [
+      -75.15012899,
+      39.96642438,
+      14.0
+     ],
+     [
+      -75.15013864,
+      39.96642162,
+      14.0
+     ],
+     [
+      -75.15014521,
+      39.96641551,
+      14.0
+     ]
+    ],
+    "roof_material": "gold_tile",
+    "roof_material_source": "https://ukrcatholic.org/news/ukrainian-catholic-cathedral-of-the-immaculate-conception-celebrates-important-jubilees",
+    "roof_material_note": "22-karat gold fused into hundreds of thousands of one-inch-square Venetian glass tiles",
+    "base_m": 12.149999999999999,
+    "base_source": "the roof it stands on, from the roof grid",
+    "footprint_method": "rectangle or ring read from the 2025 LiDAR roof grid (tools/make_landmark_roofs.py)",
+    "height_source": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+    "notes": "Place and top are read from the roof grid; gold in the 2025 aerial photo."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.15015391,
+       39.96640718
+      ],
+      [
+       -75.15014905,
+       39.96639713
+      ],
+      [
+       -75.15013831,
+       39.9663903
+      ],
+      [
+       -75.15012457,
+       39.96638852
+      ],
+      [
+       -75.15011151,
+       39.96639226
+      ],
+      [
+       -75.15010263,
+       39.96640052
+      ],
+      [
+       -75.15010031,
+       39.9664111
+      ],
+      [
+       -75.15010517,
+       39.96642115
+      ],
+      [
+       -75.15011591,
+       39.96642798
+      ],
+      [
+       -75.15012965,
+       39.96642976
+      ],
+      [
+       -75.15014271,
+       39.96642602
+      ],
+      [
+       -75.15015159,
+       39.96641776
+      ],
+      [
+       -75.15015391,
+       39.96640718
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "north tower dome 2",
+    "height_m": 15.6,
+    "start_year": 1966.79,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     "https://ukrcatholic.org/news/ukrainian-catholic-cathedral-of-the-immaculate-conception-celebrates-important-jubilees",
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     }
+    ],
+    "form": "loft",
+    "eave_m": 14.05,
+    "top": [
+     [
+      -75.15012828,
+      39.96640905,
+      15.6
+     ],
+     [
+      -75.15012806,
+      39.96640862,
+      15.6
+     ],
+     [
+      -75.1501276,
+      39.96640832,
+      15.6
+     ],
+     [
+      -75.150127,
+      39.96640824,
+      15.6
+     ],
+     [
+      -75.15012643,
+      39.96640841,
+      15.6
+     ],
+     [
+      -75.15012605,
+      39.96640877,
+      15.6
+     ],
+     [
+      -75.15012595,
+      39.96640923,
+      15.6
+     ],
+     [
+      -75.15012616,
+      39.96640966,
+      15.6
+     ],
+     [
+      -75.15012662,
+      39.96640996,
+      15.6
+     ],
+     [
+      -75.15012722,
+      39.96641004,
+      15.6
+     ],
+     [
+      -75.15012779,
+      39.96640987,
+      15.6
+     ],
+     [
+      -75.15012818,
+      39.96640951,
+      15.6
+     ]
+    ],
+    "roof_material": "gold_tile",
+    "roof_material_source": "https://ukrcatholic.org/news/ukrainian-catholic-cathedral-of-the-immaculate-conception-celebrates-important-jubilees",
+    "roof_material_note": "22-karat gold fused into hundreds of thousands of one-inch-square Venetian glass tiles",
+    "base_m": 13.95,
+    "base_source": "the roof it stands on, from the roof grid",
+    "footprint_method": "rectangle or ring read from the 2025 LiDAR roof grid (tools/make_landmark_roofs.py)",
+    "height_source": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+    "notes": "Place and top are read from the roof grid; gold in the 2025 aerial photo."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.15014692,
+       39.96640769
+      ],
+      [
+       -75.15014333,
+       39.96640027
+      ],
+      [
+       -75.15013539,
+       39.96639522
+      ],
+      [
+       -75.15012523,
+       39.9663939
+      ],
+      [
+       -75.15011558,
+       39.96639666
+      ],
+      [
+       -75.15010902,
+       39.96640277
+      ],
+      [
+       -75.1501073,
+       39.96641059
+      ],
+      [
+       -75.1501109,
+       39.96641801
+      ],
+      [
+       -75.15011883,
+       39.96642306
+      ],
+      [
+       -75.15012899,
+       39.96642438
+      ],
+      [
+       -75.15013864,
+       39.96642162
+      ],
+      [
+       -75.15014521,
+       39.96641551
+      ],
+      [
+       -75.15014692,
+       39.96640769
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "low parts 1",
+    "height_m": 5.4,
+    "start_year": 1966.79,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     "https://ukrcatholic.org/news/ukrainian-catholic-cathedral-of-the-immaculate-conception-celebrates-important-jubilees",
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     }
+    ],
+    "footprint_method": "City of Philadelphia building footprint less the parts beside it (tools/make_landmark_roofs.py)",
+    "roof_material": "membrane_grey",
+    "roof_material_source": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer",
+    "roof_material_note": "2025 aerial photo: a pale to mid grey roof; its covering is not known",
+    "height_source": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+    "notes": "The rest of the City's outline, at the median of the roof grid's cells in it."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.15003700092159,
+       39.966368943439605
+      ],
+      [
+       -75.15003761782931,
+       39.96636613292563
+      ],
+      [
+       -75.1500610113745,
+       39.9662594558179
+      ],
+      [
+       -75.1500647642298,
+       39.966259942685895
+      ],
+      [
+       -75.15011045805862,
+       39.96626587575708
+      ],
+      [
+       -75.15010822297174,
+       39.966276074834546
+      ],
+      [
+       -75.15010218292518,
+       39.966303605045944
+      ],
+      [
+       -75.15009575292623,
+       39.966332915039985
+      ],
+      [
+       -75.15008971294108,
+       39.96636044497124
+      ],
+      [
+       -75.15008644146793,
+       39.96637536256909
+      ],
+      [
+       -75.15003700092159,
+       39.966368943439605
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "low parts 2",
+    "height_m": 5.4,
+    "start_year": 1966.79,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     "https://ukrcatholic.org/news/ukrainian-catholic-cathedral-of-the-immaculate-conception-celebrates-important-jubilees",
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     }
+    ],
+    "footprint_method": "City of Philadelphia building footprint less the parts beside it (tools/make_landmark_roofs.py)",
+    "roof_material": "membrane_grey",
+    "roof_material_source": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer",
+    "roof_material_note": "2025 aerial photo: a pale to mid grey roof; its covering is not known",
+    "height_source": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+    "notes": "The rest of the City's outline, at the median of the roof grid's cells in it."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.15023699718023,
+       39.96624787515891
+      ],
+      [
+       -75.15021129080638,
+       39.966261943031434
+      ],
+      [
+       -75.15021124569463,
+       39.96626197037968
+      ],
+      [
+       -75.15021120428375,
+       39.966262000998476
+      ],
+      [
+       -75.15021116697251,
+       39.96626203459299
+      ],
+      [
+       -75.15021113412025,
+       39.96626207083966
+      ],
+      [
+       -75.15021110604334,
+       39.96626210938944
+      ],
+      [
+       -75.15021108301214,
+       39.966262149871135
+      ],
+      [
+       -75.15021106524844,
+       39.96626219189487
+      ],
+      [
+       -75.15021105292334,
+       39.96626223505597
+      ],
+      [
+       -75.15021002567558,
+       39.96626691822896
+      ],
+      [
+       -75.15012463757836,
+       39.966255833105315
+      ],
+      [
+       -75.1501263899467,
+       39.966247842559454
+      ],
+      [
+       -75.15019380263732,
+       39.966256594040296
+      ],
+      [
+       -75.15019385966714,
+       39.966256599245064
+      ],
+      [
+       -75.15019391708536,
+       39.96625660012378
+      ],
+      [
+       -75.15019397433906,
+       39.966256596668025
+      ],
+      [
+       -75.15019403087689,
+       39.96625658891108
+      ],
+      [
+       -75.15019408615444,
+       39.966256576927606
+      ],
+      [
+       -75.15019413963941,
+       39.966256560832996
+      ],
+      [
+       -75.15019419081678,
+       39.96625654078228
+      ],
+      [
+       -75.15019423919371,
+       39.96625651696849
+      ],
+      [
+       -75.15019428430433,
+       39.96625648962098
+      ],
+      [
+       -75.15019432571432,
+       39.96625645900307
+      ],
+      [
+       -75.15019436302485,
+       39.966256425409604
+      ],
+      [
+       -75.15019439587667,
+       39.96625638916407
+      ],
+      [
+       -75.15019442395342,
+       39.96625635061548
+      ],
+      [
+       -75.15019444698473,
+       39.96625631013507
+      ],
+      [
+       -75.15019446474885,
+       39.96625626811264
+      ],
+      [
+       -75.15019447707468,
+       39.966256224952815
+      ],
+      [
+       -75.15020368972534,
+       39.96621422994522
+      ],
+      [
+       -75.1502099795708,
+       39.9662273139951
+      ],
+      [
+       -75.1502268037494,
+       39.966229499047316
+      ],
+      [
+       -75.1502240434212,
+       39.96624208322271
+      ],
+      [
+       -75.15023699718023,
+       39.96624787515891
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "low parts 3",
+    "height_m": 5.4,
+    "start_year": 1966.79,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     "https://ukrcatholic.org/news/ukrainian-catholic-cathedral-of-the-immaculate-conception-celebrates-important-jubilees",
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     }
+    ],
+    "footprint_method": "City of Philadelphia building footprint less the parts beside it (tools/make_landmark_roofs.py)",
+    "roof_material": "membrane_grey",
+    "roof_material_source": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer",
+    "roof_material_note": "2025 aerial photo: a pale to mid grey roof; its covering is not known",
+    "height_source": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+    "notes": "The rest of the City's outline, at the median of the roof grid's cells in it."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.15030344971204,
+       39.96652196820801
+      ],
+      [
+       -75.15029744380833,
+       39.96652503759246
+      ],
+      [
+       -75.1502945211726,
+       39.966526531080206
+      ],
+      [
+       -75.1502851322403,
+       39.96652653008821
+      ],
+      [
+       -75.1502737342373,
+       39.96652241997289
+      ],
+      [
+       -75.150265686916,
+       39.96651419693318
+      ],
+      [
+       -75.15026508983735,
+       39.966509390044834
+      ],
+      [
+       -75.1502643458263,
+       39.96650340386039
+      ],
+      [
+       -75.150184355047,
+       39.966415822387496
+      ],
+      [
+       -75.15016016683666,
+       39.96641268170861
+      ],
+      [
+       -75.15016516928135,
+       39.96638987852023
+      ],
+      [
+       -75.15018255925136,
+       39.96639213608901
+      ],
+      [
+       -75.15018153292223,
+       39.966396815055816
+      ],
+      [
+       -75.15018152615397,
+       39.966396858942936
+      ],
+      [
+       -75.15018152500926,
+       39.966396903129194
+      ],
+      [
+       -75.15018152949914,
+       39.96639694718901
+      ],
+      [
+       -75.15018153958034,
+       39.966396990697966
+      ],
+      [
+       -75.1501815551558,
+       39.96639703323701
+      ],
+      [
+       -75.15018157607545,
+       39.96639707439642
+      ],
+      [
+       -75.15018160213785,
+       39.96639711377973
+      ],
+      [
+       -75.15018163309192,
+       39.9663971510076
+      ],
+      [
+       -75.15026893020703,
+       39.96649158917729
+      ],
+      [
+       -75.15027094611501,
+       39.96649934827747
+      ],
+      [
+       -75.15027095886958,
+       39.96649938792165
+      ],
+      [
+       -75.15027097623967,
+       39.966499426513614
+      ],
+      [
+       -75.15027099808236,
+       39.966499463735936
+      ],
+      [
+       -75.15027102421806,
+       39.96649949928246
+      ],
+      [
+       -75.15027105443171,
+       39.9664995328608
+      ],
+      [
+       -75.15027108847485,
+       39.96649956419475
+      ],
+      [
+       -75.15029194847483,
+       39.966517084194855
+      ],
+      [
+       -75.1502919940728,
+       39.966517118530675
+      ],
+      [
+       -75.15029204425723,
+       39.96651714884333
+      ],
+      [
+       -75.15029209843173,
+       39.96651717477254
+      ],
+      [
+       -75.15030344971204,
+       39.96652196820801
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "low parts 4",
+    "height_m": 5.4,
+    "start_year": 1966.79,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     "https://ukrcatholic.org/news/ukrainian-catholic-cathedral-of-the-immaculate-conception-celebrates-important-jubilees",
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     }
+    ],
+    "footprint_method": "City of Philadelphia building footprint less the parts beside it (tools/make_landmark_roofs.py)",
+    "roof_material": "membrane_grey",
+    "roof_material_source": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer",
+    "roof_material_note": "2025 aerial photo: a pale to mid grey roof; its covering is not known",
+    "height_source": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+    "notes": "The rest of the City's outline, at the median of the roof grid's cells in it."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.1506679228755,
+       39.966544345279424
+      ],
+      [
+       -75.1505360655672,
+       39.96652722645302
+      ],
+      [
+       -75.1505155088788,
+       39.9665391614677
+      ],
+      [
+       -75.1504834682637,
+       39.9665350017712
+      ],
+      [
+       -75.1504795931772,
+       39.9665414355609
+      ],
+      [
+       -75.15047355868836,
+       39.96654760231456
+      ],
+      [
+       -75.1504641706963,
+       39.966550172034395
+      ],
+      [
+       -75.1504527708798,
+       39.966547088158215
+      ],
+      [
+       -75.15044572170187,
+       39.96654348680466
+      ],
+      [
+       -75.15043719238375,
+       39.966539125930886
+      ],
+      [
+       -75.15044917772917,
+       39.966537563992674
+      ],
+      [
+       -75.15044923992285,
+       39.966537553176806
+      ],
+      [
+       -75.15044930021821,
+       39.966537537219025
+      ],
+      [
+       -75.15044935789952,
+       39.96653751630874
+      ],
+      [
+       -75.15047652789964,
+       39.96652623630868
+      ],
+      [
+       -75.15047657337225,
+       39.96652621533028
+      ],
+      [
+       -75.15047661619083,
+       39.966526191271434
+      ],
+      [
+       -75.15047665600393,
+       39.966526164329544
+      ],
+      [
+       -75.15047669248482,
+       39.96652613472578
+      ],
+      [
+       -75.15047672533404,
+       39.966526102703064
+      ],
+      [
+       -75.15047675428204,
+       39.96652606852427
+      ],
+      [
+       -75.15048197323104,
+       39.96651925001342
+      ],
+      [
+       -75.15060470918064,
+       39.966452086976176
+      ],
+      [
+       -75.15060475429823,
+       39.966452059625816
+      ],
+      [
+       -75.15060479571422,
+       39.96645202900414
+      ],
+      [
+       -75.15060483302969,
+       39.96645199540611
+      ],
+      [
+       -75.1506048658852,
+       39.96645195915535
+      ],
+      [
+       -75.15060489396431,
+       39.966451920600974
+      ],
+      [
+       -75.15060491699651,
+       39.96645188011443
+      ],
+      [
+       -75.15060493476,
+       39.966451838085646
+      ],
+      [
+       -75.15060494708366,
+       39.96645179491943
+      ],
+      [
+       -75.1506059740165,
+       39.96644711161348
+      ],
+      [
+       -75.1506869403632,
+       39.966457622393555
+      ],
+      [
+       -75.1506679228755,
+       39.966544345279424
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "low parts 5",
+    "height_m": 5.4,
+    "start_year": 1966.79,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     "https://ukrcatholic.org/news/ukrainian-catholic-cathedral-of-the-immaculate-conception-celebrates-important-jubilees",
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     }
+    ],
+    "footprint_method": "City of Philadelphia building footprint less the parts beside it (tools/make_landmark_roofs.py)",
+    "roof_material": "membrane_grey",
+    "roof_material_source": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer",
+    "roof_material_note": "2025 aerial photo: a pale to mid grey roof; its covering is not known",
+    "height_source": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+    "notes": "The rest of the City's outline, at the median of the roof grid's cells in it."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.15058350580973,
+       39.96621790262475
+      ],
+      [
+       -75.1506005964587,
+       39.96623726607699
+      ],
+      [
+       -75.1507316025888,
+       39.966254275457295
+      ],
+      [
+       -75.15071446777196,
+       39.96633241251129
+      ],
+      [
+       -75.15063343120838,
+       39.96632189341543
+      ],
+      [
+       -75.15063445708256,
+       39.96631721491931
+      ],
+      [
+       -75.15063446384691,
+       39.96631717103983
+      ],
+      [
+       -75.15063446498972,
+       39.96631712686154
+      ],
+      [
+       -75.15063446049999,
+       39.96631708280974
+      ],
+      [
+       -75.15063445042095,
+       39.96631703930858
+      ],
+      [
+       -75.15063443484965,
+       39.966316996776946
+      ],
+      [
+       -75.150634413936,
+       39.96631695562429
+      ],
+      [
+       -75.1506343878814,
+       39.96631691624691
+      ],
+      [
+       -75.15063435693668,
+       39.96631687902391
+      ],
+      [
+       -75.15054705937419,
+       39.966222422751585
+      ],
+      [
+       -75.15054504383554,
+       39.96621468154165
+      ],
+      [
+       -75.1505450310712,
+       39.96621464193078
+      ],
+      [
+       -75.15054501369876,
+       39.96621460337181
+      ],
+      [
+       -75.15054499186087,
+       39.966214566181335
+      ],
+      [
+       -75.15054496573688,
+       39.96621453066482
+      ],
+      [
+       -75.15054493554139,
+       39.966214497114
+      ],
+      [
+       -75.15054490152237,
+       39.96621446580443
+      ],
+      [
+       -75.1505228383732,
+       39.966195935297264
+      ],
+      [
+       -75.1505285449683,
+       39.9661940219068
+      ],
+      [
+       -75.150541956203,
+       39.96619402210381
+      ],
+      [
+       -75.15055067198867,
+       39.96619864619451
+      ],
+      [
+       -75.15055536766765,
+       39.966204301278864
+      ],
+      [
+       -75.1505553674649,
+       39.96621424930089
+      ],
+      [
+       -75.15056477858303,
+       39.966215470739
+      ],
+      [
+       -75.15058350580973,
+       39.96621790262475
+      ]
+     ]
+    ]
+   }
+  }
+ ]
+}

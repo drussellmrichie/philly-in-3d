@@ -1,0 +1,121 @@
+# Buildings that stand over a street, so that their outline covers its roadway (pipeline/over_street.py). The part over the
+# street is drawn from `underside_m` above the road; the rest stands on the ground. The stations of the Market-Frankford El
+# are found by rule (config.OVER_STREET) and are not listed.
+#
+# bin: the City's building number. streets: the names in the City's street centerline. underside_m: the height of the
+# underside over the road, with `underside_source`; without one the height is the rule's (config.OVER_STREET clear_m,
+# # heuristic). sources: what shows that the building stands over the street.
+photo: &photo City of Philadelphia, 2025 orthophotos (docs/sources.md), looked at 2026-12-28
+buildings:
+  - bin: "1047381"
+    name: Community College of Philadelphia, over 17th Street south of Spring Garden Street
+    streets: [17TH]
+    sources: [*photo]
+    note: The roof is one surface over the street, and the roadway comes out from under it on the south side.
+  - bin: "1552051"
+    name: Fashion District, over 9th Street between Market and Filbert Streets
+    streets: [9TH]
+    underside_m: 5.0
+    underside_source: City of Philadelphia, LiDAR 2025, tile 26954E235752N - the lowest ledge of the wall over the street, 5.1 m above the road
+    sources: [*photo]
+  - bin: "1528106"
+    name: The Friendship Gate, over 10th Street north of Arch Street
+    streets: [10TH]
+    plain: true
+    sources: [*photo]
+    note: The City's outline is the gate from post to post, all but the posts of it over the roadway.
+  - bin: "1537854"
+    name: Toll plaza canopy, Walt Whitman Bridge
+    streets: [SCHUYLKILL]
+    whole: true
+    sources: [*photo]
+# Over a railway (`tracks`): the outline is cut along the drawn rails, 2.6 m each side of a track's middle (config.OVER_STREET
+# track_m), and the part over them starts the rule's height above the ground. Names: OpenStreetMap's station there.
+  - bin: "1221891"
+    name: Queen Lane station, its covered footbridge
+    tracks: true
+    sources: [*photo]
+    note: The roof of the footbridge runs over both tracks, from the station house to the far platform's shelter.
+  - bin: "1221209"
+    name: Allen Lane station, its covered footbridge
+    tracks: true
+    sources: [*photo]
+    note: As at Queen Lane.
+  - bin: "1097646"
+    name: Fern Rock Transportation Center, the way over the tracks
+    tracks: true
+    sources: [*photo]
+  - bin: "1222428"
+    name: Wayne Junction, the building on the street and its covered bridge to the platforms
+    tracks: true
+    sources: [*photo]
+  - bin: "1222778"
+    name: Wayne Junction, a bridge from the street to the platforms
+    tracks: true
+    whole: true
+    underside_m: 0.0
+    underside_source: "from bank to bank, so its deck is at the banks' height, which the rule adds"
+    sources: [*photo]
+  - bin: "1081007"
+    name: A covered footbridge over the tracks east of North Philadelphia station
+    tracks: true
+    whole: true
+    underside_m: 0.0
+    underside_source: "from bank to bank, so its deck is at the banks' height, which the rule adds"
+    sources: [*photo]
+    note: It lies beside a road bridge over the same cut, bank to bank.
+# Looked at on the 2025 photo and left as they are. `at`: the middle (lon, lat) of each outline, so that the standing check
+# (pipeline/ground_checks.py) reports only a building that is not here.
+left:
+  - reason: "The airport's terminal, over its own service road"
+    bins: ["1378639", "1441109"]
+    at: [[-75.24394, 39.87690], [-75.24413, 39.87723]]
+  - reason: "Garages and towers over the lower level of 30th Street, whose own height is not drawn"
+    bins: ["1513112", "1545179", "1436706", "1436707"]
+    at: [[-75.18329, 39.95396], [-75.18266, 39.95372], [-75.18347, 39.95400], [-75.18343, 39.95264], [-75.18345, 39.95306],
+         [-75.18347, 39.95298], [-75.18372, 39.95198], [-75.18368, 39.95206], [-75.18370, 39.95190], [-75.18365, 39.95215],
+         [-75.18377, 39.95187], [-75.18365, 39.95213]]
+  - reason: "The building does stand over a street, a drive, or an archway, but nothing on disk gives the opening's width or height"
+    bins: ["1357534", "1490823", "1542963", "1207535", "1359253", "1542941", "1530942"]
+    at: [[-75.03775, 40.09408], [-75.14607, 39.94001], [-75.16630, 39.95878], [-75.16621, 39.95919], [-75.12542, 40.00693],
+         [-75.12527, 40.00717], [-75.12525, 40.00681], [-75.12535, 40.00668], [-75.06643, 40.00639], [-75.16824, 39.96254],
+         [-75.16817, 39.96223], [-75.15592, 39.94874]]
+  - reason: "The drawn street runs along the building's wall and just inside its outline; the photo shows the street open beside it"
+    bins: ["1404749", "1454524", "1551945", "1381355", "1481319", "1440680", "1478466", "1447568", "1542157", "1367908", "1385631", "1545236", "1409038", "1544354", "1426791", "1009850", "1544363", "1525231", "1153759", "1545096", "1544935", "2001341", "1488375", "added:833-chestnut-north:1"]
+    at: [[-75.16242, 39.95108], [-75.16273, 39.95107], [-75.16276, 39.95091], [-75.16246, 39.95080], [-75.16226, 39.95173],
+         [-75.16767, 39.95012], [-75.16445, 39.94648], [-75.16429, 39.94637], [-75.16449, 39.94675], [-75.15785, 39.94202],
+         [-75.16429, 39.94582], [-75.15261, 39.94882], [-75.16582, 39.95082], [-75.15339, 39.94891], [-75.15636, 39.95099],
+         [-75.17250, 39.95236], [-75.17361, 39.95078], [-75.17346, 39.95078], [-75.16806, 39.94238], [-75.15269, 39.93542],
+         [-75.18039, 39.94396], [-75.14229, 39.96706], [-75.18549, 39.94596], [-75.16366, 39.94908], [-75.22466, 40.02630],
+         [-75.14568, 39.94926], [-75.14516, 39.95127], [-75.18824, 39.95197], [-75.18815, 39.95189], [-75.18804, 39.95204],
+         [-75.19277, 39.95320], [-75.15501, 39.95053]]
+  - reason: "The building stands on what was a street, or a back alley's end, in the City's street centerline; the photo shows no way through"
+    bins: ["3000688", "2000023", "1343340", "1359772", "1551586", "1551575", "1551598", "1551664", "1544135", "1544129", "1079986", "1536507", "1426611", "1426621", "1427184", "1426613", "1426624", "1425499", "1551402", "1359976"]
+    at: [[-75.16734, 39.89197], [-75.19989, 40.01090], [-75.06368, 40.00711], [-75.06749, 40.00616], [-75.15295, 39.93020],
+         [-75.15267, 39.93015], [-75.15243, 39.93012], [-75.15318, 39.93022], [-75.15214, 39.93004], [-75.15193, 39.93001],
+         [-75.14031, 39.96236], [-75.15058, 39.94330], [-75.21242, 39.95237], [-75.21259, 39.95273], [-75.21291, 39.95277],
+         [-75.21237, 39.95261], [-75.21298, 39.95248], [-75.21264, 39.95244], [-75.12091, 39.98636], [-75.06416, 40.00884]]
+  - reason: "A gatehouse, a kiosk, or a station platform's shelter beside or over the end of a drive, too small to open"
+    bins: ["1450066", "1466957", "1119081"]
+    at: [[-75.18616, 39.94471], [-75.19035, 39.95132], [-75.22530, 40.02684]]
+# The same for a building on a running track.
+left_tracks:
+  - reason: "The terminal, a post office with a garage, a tower, and flats over or beside tracks below the street, whose own depth is not drawn there"
+    bins: ["1378639", "1513112", "1436706", "1525593"]
+    at: [[-75.24394, 39.87689], [-75.18330, 39.95303], [-75.18265, 39.95387], [-75.15007, 39.98030],
+         [-75.24941, 39.87522], [-75.18307, 39.95299], [-75.18291, 39.95303], [-75.18200, 39.95380], [-75.14981, 39.98034]]
+  - reason: "A platform with a roof over it, between the tracks: the drawn line runs down the middle of the platform"
+    bins: ["1081080", "1081012", "1081664"]
+    at: [[-75.14064, 39.95979], [-75.14053, 39.96014], [-75.15526, 39.99718]]
+  - reason: "The drawn line lies a few metres off the track in the photo and touches the building beside it"
+    bins: ["1222463", "1025338"]
+    at: [[-75.15112, 39.98737], [-75.18685, 40.03517]]
+  - reason: "The drawn line runs where the photo shows no track"
+    bins: ["1374650"]
+    at: [[-75.19774, 39.93988]]
+  - reason: "The survey finds something 2.5 to 3 m high on most of the outline, and the photo shows a line with a train on it and nothing over it: not settled"
+    bins: ["1490723"]
+    at: [[-75.19062, 39.94266]]
+  - reason: "A tower of a railway bridge, with the track running through it"
+    bins: ["1082804"]
+    at: [[-75.06993, 39.98321]]

@@ -1,0 +1,862 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "nave",
+    "height_m": 24.0,
+    "start_year": 1897.0,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     "https://en.wikipedia.org/wiki/National_Shrine_of_Saint_John_Neumann",
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     }
+    ],
+    "material": "stone_dark",
+    "material_source": "https://en.wikipedia.org/wiki/National_Shrine_of_Saint_John_Neumann",
+    "material_note": "Port Deposit granite",
+    "form": "gable",
+    "eave_m": 17.0,
+    "roof_material": "membrane_grey",
+    "roof_material_source": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer",
+    "roof_material_note": "2025 aerial photo: a light grey pitched roof; its covering is not known",
+    "windows": {
+     "bay_m": 5.2,
+     "rows": 1,
+     "width_m": 1.6,
+     "height_m": 6.5,
+     "basis": "a rule for the building's age and height, not its own windows (# heuristic)"
+    },
+    "footprint_method": "rectangle or ring read from the 2025 LiDAR roof grid (tools/make_landmark_roofs.py)",
+    "height_source": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+    "notes": "Read from the roof grid."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.14438954,
+       39.96992033
+      ],
+      [
+       -75.14486815,
+       39.96998939
+      ],
+      [
+       -75.14492122,
+       39.96977163
+      ],
+      [
+       -75.14444262,
+       39.96970257
+      ],
+      [
+       -75.14438954,
+       39.96992033
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "apse",
+    "height_m": 24.0,
+    "start_year": 1897.0,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     "https://en.wikipedia.org/wiki/National_Shrine_of_Saint_John_Neumann",
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     }
+    ],
+    "material": "stone_dark",
+    "material_source": "https://en.wikipedia.org/wiki/National_Shrine_of_Saint_John_Neumann",
+    "material_note": "Port Deposit granite",
+    "form": "loft",
+    "eave_m": 20.8,
+    "top": [
+     [
+      -75.1444163,
+      39.96981056,
+      24.0
+     ],
+     [
+      -75.1444163,
+      39.96981056,
+      24.0
+     ],
+     [
+      -75.1444163,
+      39.96981056,
+      24.0
+     ],
+     [
+      -75.1444163,
+      39.96981056,
+      24.0
+     ],
+     [
+      -75.1444163,
+      39.96981056,
+      24.0
+     ],
+     [
+      -75.1444163,
+      39.96981056,
+      24.0
+     ],
+     [
+      -75.1444163,
+      39.96981056,
+      24.0
+     ],
+     [
+      -75.1444163,
+      39.96981056,
+      24.0
+     ],
+     [
+      -75.1444163,
+      39.96981056,
+      24.0
+     ]
+    ],
+    "roof_material": "membrane_grey",
+    "roof_material_source": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer",
+    "roof_material_note": "2025 aerial photo: a light grey pitched roof; its covering is not known",
+    "footprint_method": "rectangle or ring read from the 2025 LiDAR roof grid (tools/make_landmark_roofs.py)",
+    "height_source": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+    "notes": "Read from the roof grid."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.1444327,
+       39.96974329
+      ],
+      [
+       -75.14440679,
+       39.96974485
+      ],
+      [
+       -75.14438234,
+       39.96975642
+      ],
+      [
+       -75.14436305,
+       39.96977623
+      ],
+      [
+       -75.14435187,
+       39.96980127
+      ],
+      [
+       -75.1443505,
+       39.96982772
+      ],
+      [
+       -75.14435915,
+       39.96985156
+      ],
+      [
+       -75.14437649,
+       39.96986916
+      ],
+      [
+       -75.1443999,
+       39.96987784
+      ],
+      [
+       -75.1444327,
+       39.96974329
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "front",
+    "height_m": 20.2,
+    "start_year": 1897.0,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     "https://en.wikipedia.org/wiki/National_Shrine_of_Saint_John_Neumann",
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     }
+    ],
+    "material": "stone_dark",
+    "material_source": "https://en.wikipedia.org/wiki/National_Shrine_of_Saint_John_Neumann",
+    "material_note": "Port Deposit granite",
+    "form": "gable",
+    "eave_m": 17.0,
+    "roof_material": "membrane_grey",
+    "roof_material_source": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer",
+    "roof_material_note": "2025 aerial photo: a light grey pitched roof; its covering is not known",
+    "windows": {
+     "bay_m": 5.0,
+     "rows": 1,
+     "width_m": 1.4,
+     "height_m": 5.0,
+     "basis": "a rule for the building's age and height, not its own windows (# heuristic)"
+    },
+    "footprint_method": "rectangle or ring read from the 2025 LiDAR roof grid (tools/make_landmark_roofs.py)",
+    "height_source": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+    "notes": "Read from the roof grid."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.14483018,
+       39.96999857
+      ],
+      [
+       -75.14496824,
+       39.97001849
+      ],
+      [
+       -75.14502822,
+       39.96977241
+      ],
+      [
+       -75.14489016,
+       39.96975249
+      ],
+      [
+       -75.14483018,
+       39.96999857
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "entrance bay",
+    "height_m": 28.0,
+    "start_year": 1897.0,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     "https://en.wikipedia.org/wiki/National_Shrine_of_Saint_John_Neumann",
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     }
+    ],
+    "material": "stone_dark",
+    "material_source": "https://en.wikipedia.org/wiki/National_Shrine_of_Saint_John_Neumann",
+    "material_note": "Port Deposit granite",
+    "roof_material": "membrane_grey",
+    "roof_material_source": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer",
+    "roof_material_note": "2025 aerial photo: a light grey pitched roof; its covering is not known",
+    "footprint_method": "rectangle or ring read from the 2025 LiDAR roof grid (tools/make_landmark_roofs.py)",
+    "height_source": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+    "notes": "Read from the roof grid."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.1449471,
+       39.96992931
+      ],
+      [
+       -75.14500117,
+       39.96993711
+      ],
+      [
+       -75.14501973,
+       39.96986098
+      ],
+      [
+       -75.14496566,
+       39.96985318
+      ],
+      [
+       -75.1449471,
+       39.96992931
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "tower",
+    "height_m": 47.5,
+    "start_year": 1897.0,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     "https://en.wikipedia.org/wiki/National_Shrine_of_Saint_John_Neumann",
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     }
+    ],
+    "material": "stone_dark",
+    "material_source": "https://en.wikipedia.org/wiki/National_Shrine_of_Saint_John_Neumann",
+    "material_note": "Port Deposit granite",
+    "roof_material": "membrane_grey",
+    "roof_material_source": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer",
+    "roof_material_note": "2025 aerial photo: a light grey pitched roof; its covering is not known",
+    "windows": {
+     "bay_m": 4.4,
+     "rows": 4,
+     "width_m": 1.4,
+     "height_m": 4.2,
+     "basis": "a rule for the building's age and height, not its own windows (# heuristic)"
+    },
+    "footprint_method": "rectangle or ring read from the 2025 LiDAR roof grid (tools/make_landmark_roofs.py)",
+    "height_source": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+    "notes": "Read from the roof grid."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.14483852,
+       39.96991547
+      ],
+      [
+       -75.14494437,
+       39.96993075
+      ],
+      [
+       -75.14496465,
+       39.96984754
+      ],
+      [
+       -75.14485881,
+       39.96983227
+      ],
+      [
+       -75.14483852,
+       39.96991547
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "spire",
+    "height_m": 66.0,
+    "start_year": 1897.0,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     "https://en.wikipedia.org/wiki/National_Shrine_of_Saint_John_Neumann",
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     }
+    ],
+    "material": "stone_dark",
+    "material_source": "https://en.wikipedia.org/wiki/National_Shrine_of_Saint_John_Neumann",
+    "material_note": "Port Deposit granite",
+    "form": "loft",
+    "eave_m": 47.55,
+    "top": [
+     [
+      -75.14490159,
+      39.96988151,
+      66.0
+     ],
+     [
+      -75.14490159,
+      39.96988151,
+      66.0
+     ],
+     [
+      -75.14490159,
+      39.96988151,
+      66.0
+     ],
+     [
+      -75.14490159,
+      39.96988151,
+      66.0
+     ]
+    ],
+    "roof_material": "membrane_grey",
+    "roof_material_source": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer",
+    "roof_material_note": "2025 aerial photo: a light grey pitched roof; its covering is not known",
+    "footprint_method": "rectangle or ring read from the 2025 LiDAR roof grid (tools/make_landmark_roofs.py)",
+    "height_source": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+    "notes": "The roof grid reads 64 m a metre from its middle; the point is a rule."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.14484399,
+       39.9699126
+      ],
+      [
+       -75.14494063,
+       39.96992654
+      ],
+      [
+       -75.14495918,
+       39.96985042
+      ],
+      [
+       -75.14486254,
+       39.96983647
+      ],
+      [
+       -75.14484399,
+       39.9699126
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "rectory and low parts 1",
+    "height_m": 7.6,
+    "start_year": 1897.0,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     "https://en.wikipedia.org/wiki/National_Shrine_of_Saint_John_Neumann",
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     }
+    ],
+    "material": "stone_dark",
+    "material_source": "https://en.wikipedia.org/wiki/National_Shrine_of_Saint_John_Neumann",
+    "material_note": "Port Deposit granite",
+    "footprint_method": "City of Philadelphia building footprint less the parts beside it (tools/make_landmark_roofs.py)",
+    "roof_material": "membrane_grey",
+    "roof_material_source": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer",
+    "roof_material_note": "2025 aerial photo: flat grey roofs",
+    "height_source": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+    "notes": "The rest of the City's outline, at the median of the roof grid's cells in it."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.14458349821057,
+       39.96994877520607
+      ],
+      [
+       -75.144569526256,
+       39.9700060990286
+      ],
+      [
+       -75.1443776218617,
+       39.96997840763769
+      ],
+      [
+       -75.1443890581364,
+       39.96993148892601
+      ],
+      [
+       -75.14439159413519,
+       39.969921084567794
+      ],
+      [
+       -75.14458349821057,
+       39.96994877520607
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "rectory and low parts 2",
+    "height_m": 7.6,
+    "start_year": 1897.0,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     "https://en.wikipedia.org/wiki/National_Shrine_of_Saint_John_Neumann",
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     }
+    ],
+    "material": "stone_dark",
+    "material_source": "https://en.wikipedia.org/wiki/National_Shrine_of_Saint_John_Neumann",
+    "material_note": "Port Deposit granite",
+    "footprint_method": "City of Philadelphia building footprint less the parts beside it (tools/make_landmark_roofs.py)",
+    "roof_material": "membrane_grey",
+    "roof_material_source": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer",
+    "roof_material_note": "2025 aerial photo: flat grey roofs",
+    "height_source": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+    "notes": "The rest of the City's outline, at the median of the roof grid's cells in it."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.14461845107854,
+       39.969662410695825
+      ],
+      [
+       -75.1447908023014,
+       39.969687279761104
+      ],
+      [
+       -75.1447878983139,
+       39.969703488082594
+      ],
+      [
+       -75.1449739191682,
+       39.96973000815159
+      ],
+      [
+       -75.144970515725,
+       39.96974397330681
+      ],
+      [
+       -75.14500417964061,
+       39.96974883091647
+      ],
+      [
+       -75.1449995520729,
+       39.969767815495
+      ],
+      [
+       -75.14489026787271,
+       39.96975204739932
+      ],
+      [
+       -75.1448902109702,
+       39.96975204139525
+      ],
+      [
+       -75.14489015357682,
+       39.96975203971144
+      ],
+      [
+       -75.14489009624532,
+       39.96975204236407
+      ],
+      [
+       -75.14489003952778,
+       39.969752049327624
+      ],
+      [
+       -75.14488998397044,
+       39.96975206053502
+      ],
+      [
+       -75.14488993010835,
+       39.96975207587833
+      ],
+      [
+       -75.14488987846019,
+       39.969752095209806
+      ],
+      [
+       -75.14488982952338,
+       39.96975211834328
+      ],
+      [
+       -75.1448897837692,
+       39.969752145055935
+      ],
+      [
+       -75.14488974163824,
+       39.969752175090555
+      ],
+      [
+       -75.14488970353631,
+       39.96975220815786
+      ],
+      [
+       -75.14488966983029,
+       39.969752243939425
+      ],
+      [
+       -75.1448896408448,
+       39.969752282090646
+      ],
+      [
+       -75.14488961685898,
+       39.96975232224414
+      ],
+      [
+       -75.14488959810383,
+       39.96975236401316
+      ],
+      [
+       -75.14488958475995,
+       39.96975240699552
+      ],
+      [
+       -75.14488624121391,
+       39.96976612461218
+      ],
+      [
+       -75.14444250608992,
+       39.9697020953965
+      ],
+      [
+       -75.1444577355261,
+       39.969623253685306
+      ],
+      [
+       -75.1445059183808,
+       39.9696302062337
+      ],
+      [
+       -75.14450602941587,
+       39.969629751480255
+      ],
+      [
+       -75.14451603996118,
+       39.969588677347986
+      ],
+      [
+       -75.14451850107845,
+       39.969578581574375
+      ],
+      [
+       -75.1445937689329,
+       39.969589443041706
+      ],
+      [
+       -75.1445737470184,
+       39.96967158869201
+      ],
+      [
+       -75.1446147711353,
+       39.96967750825629
+      ],
+      [
+       -75.1446148823122,
+       39.969677052160606
+      ],
+      [
+       -75.14461845107854,
+       39.969662410695825
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "rectory and low parts 3",
+    "height_m": 7.6,
+    "start_year": 1897.0,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     "https://en.wikipedia.org/wiki/National_Shrine_of_Saint_John_Neumann",
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     }
+    ],
+    "material": "stone_dark",
+    "material_source": "https://en.wikipedia.org/wiki/National_Shrine_of_Saint_John_Neumann",
+    "material_note": "Port Deposit granite",
+    "footprint_method": "City of Philadelphia building footprint less the parts beside it (tools/make_landmark_roofs.py)",
+    "roof_material": "membrane_grey",
+    "roof_material_source": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer",
+    "roof_material_note": "2025 aerial photo: flat grey roofs",
+    "height_source": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+    "notes": "The rest of the City's outline, at the median of the roof grid's cells in it."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.1449274748924,
+       39.97001522814569
+      ],
+      [
+       -75.14492660144377,
+       39.97001881193055
+      ],
+      [
+       -75.1449223032485,
+       39.97002210626481
+      ],
+      [
+       -75.1449169388565,
+       39.970022620596296
+      ],
+      [
+       -75.14491224548331,
+       39.97002005064718
+      ],
+      [
+       -75.1449112095867,
+       39.9700181448944
+      ],
+      [
+       -75.1448473193808,
+       39.9700089266394
+      ],
+      [
+       -75.1448405405303,
+       39.970012123631896
+      ],
+      [
+       -75.144834040872,
+       39.97001118586693
+      ],
+      [
+       -75.14483277737598,
+       39.97001079869721
+      ],
+      [
+       -75.1448311079179,
+       39.9700102867326
+      ],
+      [
+       -75.1448282422583,
+       39.970007602399875
+      ],
+      [
+       -75.1448295723073,
+       39.970002143573005
+      ],
+      [
+       -75.14483536432999,
+       39.96999977618998
+      ],
+      [
+       -75.14492501197412,
+       39.9700127110245
+      ],
+      [
+       -75.1449274748924,
+       39.97001522814569
+      ]
+     ]
+    ]
+   }
+  }
+ ]
+}

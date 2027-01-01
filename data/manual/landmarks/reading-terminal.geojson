@@ -1,0 +1,687 @@
+{
+ "type": "FeatureCollection",
+ "name": "reading-terminal",
+ "landmark": "Reading Terminal train shed",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "train shed",
+    "height_m": 33.6,
+    "start_year": 1893.0,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 2,
+    "status": "needs_url",
+    "sources": [
+     {
+      "title": "Encyclopedia of Greater Philadelphia, 'Reading Terminal'",
+      "url": ""
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     }
+    ],
+    "material": "metal_dark",
+    "material_source": "https://npgallery.nps.gov/GetAsset/4610585f-2c0a-40f2-8419-5971375b3c70",
+    "material_note": "Its structure is a series of wrought iron three-hinged arches",
+    "form": "loft",
+    "eave_m": 17.1,
+    "top": [
+     [
+      -75.15841685,
+      39.9537411,
+      17.2
+     ],
+     [
+      -75.15848378,
+      39.95374979,
+      21.4
+     ],
+     [
+      -75.15855302,
+      39.95375878,
+      25.2
+     ],
+     [
+      -75.15862225,
+      39.95376777,
+      28.2
+     ],
+     [
+      -75.15870303,
+      39.95377826,
+      30.9
+     ],
+     [
+      -75.15879535,
+      39.95379025,
+      32.8
+     ],
+     [
+      -75.1588992,
+      39.95380373,
+      33.6
+     ],
+     [
+      -75.15900306,
+      39.95381722,
+      32.8
+     ],
+     [
+      -75.15909537,
+      39.95382921,
+      30.9
+     ],
+     [
+      -75.15917615,
+      39.9538397,
+      28.2
+     ],
+     [
+      -75.15924539,
+      39.95384869,
+      25.2
+     ],
+     [
+      -75.15931462,
+      39.95385768,
+      21.4
+     ],
+     [
+      -75.15938155,
+      39.95386637,
+      17.2
+     ],
+     [
+      -75.15966035,
+      39.95259464,
+      17.2
+     ],
+     [
+      -75.15959343,
+      39.95258595,
+      21.4
+     ],
+     [
+      -75.15952419,
+      39.95257696,
+      25.2
+     ],
+     [
+      -75.15945495,
+      39.95256797,
+      28.2
+     ],
+     [
+      -75.15937418,
+      39.95255748,
+      30.9
+     ],
+     [
+      -75.15928186,
+      39.95254549,
+      32.8
+     ],
+     [
+      -75.15917801,
+      39.952532,
+      33.6
+     ],
+     [
+      -75.15907416,
+      39.95251852,
+      32.8
+     ],
+     [
+      -75.15898184,
+      39.95250653,
+      30.9
+     ],
+     [
+      -75.15890107,
+      39.95249604,
+      28.2
+     ],
+     [
+      -75.15883183,
+      39.95248705,
+      25.2
+     ],
+     [
+      -75.1587626,
+      39.95247806,
+      21.4
+     ],
+     [
+      -75.15869567,
+      39.95246937,
+      17.2
+     ]
+    ],
+    "top_faces": [
+     [
+      0,
+      1,
+      24
+     ],
+     [
+      0,
+      24,
+      25
+     ],
+     [
+      1,
+      2,
+      23
+     ],
+     [
+      1,
+      23,
+      24
+     ],
+     [
+      2,
+      3,
+      22
+     ],
+     [
+      2,
+      22,
+      23
+     ],
+     [
+      3,
+      4,
+      21
+     ],
+     [
+      3,
+      21,
+      22
+     ],
+     [
+      4,
+      5,
+      20
+     ],
+     [
+      4,
+      20,
+      21
+     ],
+     [
+      5,
+      6,
+      19
+     ],
+     [
+      5,
+      19,
+      20
+     ],
+     [
+      6,
+      7,
+      18
+     ],
+     [
+      6,
+      18,
+      19
+     ],
+     [
+      7,
+      8,
+      17
+     ],
+     [
+      7,
+      17,
+      18
+     ],
+     [
+      8,
+      9,
+      16
+     ],
+     [
+      8,
+      16,
+      17
+     ],
+     [
+      9,
+      10,
+      15
+     ],
+     [
+      9,
+      15,
+      16
+     ],
+     [
+      10,
+      11,
+      14
+     ],
+     [
+      10,
+      14,
+      15
+     ],
+     [
+      11,
+      12,
+      13
+     ],
+     [
+      11,
+      13,
+      14
+     ]
+    ],
+    "roof_material": "membrane_white",
+    "roof_material_source": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer",
+    "roof_material_note": "2025 aerial photo: a white roof; its covering is not known",
+    "footprint_method": "rectangle or ring read from the 2025 LiDAR roof grid (tools/make_landmark_roofs.py)",
+    "height_source": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+    "notes": "A parabola through the roof grid's heights: 17 m at the sides, 28 at 24 m from the middle, 33.6 at the crown."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.15841685,
+       39.9537411
+      ],
+      [
+       -75.15848378,
+       39.95374979
+      ],
+      [
+       -75.15855302,
+       39.95375878
+      ],
+      [
+       -75.15862225,
+       39.95376777
+      ],
+      [
+       -75.15870303,
+       39.95377826
+      ],
+      [
+       -75.15879535,
+       39.95379025
+      ],
+      [
+       -75.1588992,
+       39.95380373
+      ],
+      [
+       -75.15900306,
+       39.95381722
+      ],
+      [
+       -75.15909537,
+       39.95382921
+      ],
+      [
+       -75.15917615,
+       39.9538397
+      ],
+      [
+       -75.15924539,
+       39.95384869
+      ],
+      [
+       -75.15931462,
+       39.95385768
+      ],
+      [
+       -75.15938155,
+       39.95386637
+      ],
+      [
+       -75.15966035,
+       39.95259464
+      ],
+      [
+       -75.15959343,
+       39.95258595
+      ],
+      [
+       -75.15952419,
+       39.95257696
+      ],
+      [
+       -75.15945495,
+       39.95256797
+      ],
+      [
+       -75.15937418,
+       39.95255748
+      ],
+      [
+       -75.15928186,
+       39.95254549
+      ],
+      [
+       -75.15917801,
+       39.952532
+      ],
+      [
+       -75.15907416,
+       39.95251852
+      ],
+      [
+       -75.15898184,
+       39.95250653
+      ],
+      [
+       -75.15890107,
+       39.95249604
+      ],
+      [
+       -75.15883183,
+       39.95248705
+      ],
+      [
+       -75.1587626,
+       39.95247806
+      ],
+      [
+       -75.15869567,
+       39.95246937
+      ],
+      [
+       -75.15841685,
+       39.9537411
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "monitor, north end",
+    "height_m": 34.2,
+    "start_year": 1893.0,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 2,
+    "status": "needs_url",
+    "sources": [
+     {
+      "title": "Encyclopedia of Greater Philadelphia, 'Reading Terminal'",
+      "url": ""
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     }
+    ],
+    "material": "metal_dark",
+    "material_source": "https://npgallery.nps.gov/GetAsset/4610585f-2c0a-40f2-8419-5971375b3c70",
+    "material_note": "Its structure is a series of wrought iron three-hinged arches",
+    "base_m": 32.0,
+    "base_source": "the shed's roof under it, from the roof grid",
+    "roof_material": "membrane_white",
+    "roof_material_source": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer",
+    "roof_material_note": "2025 aerial photo: a white roof; its covering is not known",
+    "footprint_method": "rectangle or ring read from the 2025 LiDAR roof grid (tools/make_landmark_roofs.py)",
+    "height_source": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+    "notes": "The height is read from the roof grid."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.15891106,
+       39.95324082
+      ],
+      [
+       -75.158825,
+       39.95363335
+      ],
+      [
+       -75.15902578,
+       39.95365942
+      ],
+      [
+       -75.15911184,
+       39.95326689
+      ],
+      [
+       -75.15891106,
+       39.95324082
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "monitor, south",
+    "height_m": 36.0,
+    "start_year": 1893.0,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 2,
+    "status": "needs_url",
+    "sources": [
+     {
+      "title": "Encyclopedia of Greater Philadelphia, 'Reading Terminal'",
+      "url": ""
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     }
+    ],
+    "material": "metal_dark",
+    "material_source": "https://npgallery.nps.gov/GetAsset/4610585f-2c0a-40f2-8419-5971375b3c70",
+    "material_note": "Its structure is a series of wrought iron three-hinged arches",
+    "base_m": 32.0,
+    "base_source": "the shed's roof under it, from the roof grid",
+    "roof_material": "membrane_white",
+    "roof_material_source": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer",
+    "roof_material_note": "2025 aerial photo: a white roof; its covering is not known",
+    "footprint_method": "rectangle or ring read from the 2025 LiDAR roof grid (tools/make_landmark_roofs.py)",
+    "height_source": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+    "notes": "The height is read from the roof grid."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.15911762,
+       39.95252599
+      ],
+      [
+       -75.15895952,
+       39.95324711
+      ],
+      [
+       -75.15906107,
+       39.95326029
+      ],
+      [
+       -75.15921916,
+       39.95253917
+      ],
+      [
+       -75.15911762,
+       39.95252599
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "monitor, north",
+    "height_m": 37.6,
+    "start_year": 1893.0,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 2,
+    "status": "needs_url",
+    "sources": [
+     {
+      "title": "Encyclopedia of Greater Philadelphia, 'Reading Terminal'",
+      "url": ""
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     }
+    ],
+    "material": "metal_dark",
+    "material_source": "https://npgallery.nps.gov/GetAsset/4610585f-2c0a-40f2-8419-5971375b3c70",
+    "material_note": "Its structure is a series of wrought iron three-hinged arches",
+    "base_m": 32.0,
+    "base_source": "the shed's roof under it, from the roof grid",
+    "roof_material": "membrane_white",
+    "roof_material_source": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer",
+    "roof_material_note": "2025 aerial photo: a white roof; its covering is not known",
+    "footprint_method": "rectangle or ring read from the 2025 LiDAR roof grid (tools/make_landmark_roofs.py)",
+    "height_source": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+    "notes": "The height is read from the roof grid."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.15895952,
+       39.95324711
+      ],
+      [
+       -75.15887346,
+       39.95363964
+      ],
+      [
+       -75.15897501,
+       39.95365283
+      ],
+      [
+       -75.15906107,
+       39.95326029
+      ],
+      [
+       -75.15895952,
+       39.95324711
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "link to the Convention Center 1",
+    "height_m": 20.6,
+    "start_year": 1893.0,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 2,
+    "status": "needs_url",
+    "sources": [
+     {
+      "title": "Encyclopedia of Greater Philadelphia, 'Reading Terminal'",
+      "url": ""
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     }
+    ],
+    "material": "metal_dark",
+    "material_source": "https://npgallery.nps.gov/GetAsset/4610585f-2c0a-40f2-8419-5971375b3c70",
+    "material_note": "Its structure is a series of wrought iron three-hinged arches",
+    "footprint_method": "City of Philadelphia building footprint less the parts beside it (tools/make_landmark_roofs.py)",
+    "roof_material": "membrane_white",
+    "roof_material_source": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer",
+    "roof_material_note": "2025 aerial photo: a white roof; its covering is not known",
+    "height_source": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+    "notes": "The rest of the City's outline, at the median of the roof grid's cells in it."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.1591173637863,
+       39.953832522775876
+      ],
+      [
+       -75.1591122280618,
+       39.953856525774974
+      ],
+      [
+       -75.1586693139839,
+       39.953804024288395
+      ],
+      [
+       -75.15867549384244,
+       39.95377514087378
+      ],
+      [
+       -75.15870293259292,
+       39.95377870403233
+      ],
+      [
+       -75.15879525253031,
+       39.95379069402423
+      ],
+      [
+       -75.15889910246818,
+       39.953804174016156
+      ],
+      [
+       -75.15900296261766,
+       39.953817664035554
+      ],
+      [
+       -75.15909527258141,
+       39.95382965403088
+      ],
+      [
+       -75.1591173637863,
+       39.953832522775876
+      ]
+     ]
+    ]
+   }
+  }
+ ]
+}

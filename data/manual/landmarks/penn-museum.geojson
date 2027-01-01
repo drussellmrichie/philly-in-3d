@@ -1,0 +1,4543 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "west wing",
+    "height_m": 13.6,
+    "start_year": 1899,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "Penn Museum, Expedition Magazine, Restoration & Renewal (2002)",
+      "url": "https://www.penn.museum/sites/expedition/restoration-renewal/"
+     },
+     {
+      "title": "Penn Museum, Expedition Magazine, Architectural Archaeology (1999)",
+      "url": "https://www.penn.museum/sites/expedition/architectural-archaeology/"
+     },
+     {
+      "title": "Wikipedia, Penn Museum",
+      "url": "https://en.wikipedia.org/wiki/Penn_Museum"
+     }
+    ],
+    "footprint_method": "rectangle or ring read from the 2025 LiDAR roof grid (tools/make_landmark_roofs.py)",
+    "form": "loft",
+    "eave_m": 10.9,
+    "top": [
+     [
+      -75.19202576,
+      39.94982271,
+      11.0
+     ],
+     [
+      -75.19197008,
+      39.94978283,
+      13.6
+     ],
+     [
+      -75.19191439,
+      39.94974295,
+      11.0
+     ],
+     [
+      -75.19172307,
+      39.94990119,
+      11.0
+     ],
+     [
+      -75.19177876,
+      39.94994107,
+      13.6
+     ],
+     [
+      -75.19183444,
+      39.94998095,
+      11.0
+     ]
+    ],
+    "top_faces": [
+     [
+      0,
+      1,
+      4
+     ],
+     [
+      0,
+      4,
+      5
+     ],
+     [
+      1,
+      2,
+      3
+     ],
+     [
+      1,
+      3,
+      4
+     ]
+    ],
+    "material": "brick",
+    "material_source": "https://www.penn.museum/sites/expedition/architectural-archaeology/",
+    "material_note": "'red brick and white marble walls topped by terracotta roof tiles'",
+    "roof_material": "shingle_brown",
+    "roof_material_source": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer",
+    "roof_material_note": "2025 aerial photo: brown tiles; the nearest class",
+    "windows": {
+     "bay_m": 4.2,
+     "rows": 2,
+     "width_m": 1.8,
+     "height_m": 2.6,
+     "basis": "By rule, a row to a storey; no record of the real ones (# heuristic)"
+    },
+    "height_source": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+    "notes": "Read from the points of the City's 2025 LiDAR."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.19202576,
+       39.94982271
+      ],
+      [
+       -75.19197008,
+       39.94978283
+      ],
+      [
+       -75.19191439,
+       39.94974295
+      ],
+      [
+       -75.19172307,
+       39.94990119
+      ],
+      [
+       -75.19177876,
+       39.94994107
+      ],
+      [
+       -75.19183444,
+       39.94998095
+      ],
+      [
+       -75.19202576,
+       39.94982271
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "west lodge",
+    "height_m": 14.5,
+    "start_year": 1899,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "Penn Museum, Expedition Magazine, Restoration & Renewal (2002)",
+      "url": "https://www.penn.museum/sites/expedition/restoration-renewal/"
+     },
+     {
+      "title": "Penn Museum, Expedition Magazine, Architectural Archaeology (1999)",
+      "url": "https://www.penn.museum/sites/expedition/architectural-archaeology/"
+     },
+     {
+      "title": "Wikipedia, Penn Museum",
+      "url": "https://en.wikipedia.org/wiki/Penn_Museum"
+     }
+    ],
+    "footprint_method": "rectangle or ring read from the 2025 LiDAR roof grid (tools/make_landmark_roofs.py)",
+    "form": "loft",
+    "eave_m": 12.0,
+    "top": [
+     [
+      -75.19171734,
+      39.94988478,
+      12.1
+     ],
+     [
+      -75.19166393,
+      39.94992895,
+      14.5
+     ],
+     [
+      -75.19161052,
+      39.94997313,
+      12.1
+     ],
+     [
+      -75.19175272,
+      39.95007498,
+      12.1
+     ],
+     [
+      -75.19180613,
+      39.9500308,
+      14.5
+     ],
+     [
+      -75.19185955,
+      39.94998663,
+      12.1
+     ]
+    ],
+    "top_faces": [
+     [
+      0,
+      1,
+      4
+     ],
+     [
+      0,
+      4,
+      5
+     ],
+     [
+      1,
+      2,
+      3
+     ],
+     [
+      1,
+      3,
+      4
+     ]
+    ],
+    "material": "brick",
+    "material_source": "https://www.penn.museum/sites/expedition/architectural-archaeology/",
+    "material_note": "'red brick and white marble walls topped by terracotta roof tiles'",
+    "roof_material": "shingle_brown",
+    "roof_material_source": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer",
+    "roof_material_note": "2025 aerial photo: brown tiles; the nearest class",
+    "windows": {
+     "bay_m": 4.2,
+     "rows": 2,
+     "width_m": 1.8,
+     "height_m": 2.6,
+     "basis": "By rule, a row to a storey; no record of the real ones (# heuristic)"
+    },
+    "height_source": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+    "notes": "Read from the points of the City's 2025 LiDAR."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.19171734,
+       39.94988478
+      ],
+      [
+       -75.19166393,
+       39.94992895
+      ],
+      [
+       -75.19161052,
+       39.94997313
+      ],
+      [
+       -75.19175272,
+       39.95007498
+      ],
+      [
+       -75.19180613,
+       39.9500308
+      ],
+      [
+       -75.19185955,
+       39.94998663
+      ],
+      [
+       -75.19171734,
+       39.94988478
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "east wing",
+    "height_m": 13.6,
+    "start_year": 1899,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "Penn Museum, Expedition Magazine, Restoration & Renewal (2002)",
+      "url": "https://www.penn.museum/sites/expedition/restoration-renewal/"
+     },
+     {
+      "title": "Penn Museum, Expedition Magazine, Architectural Archaeology (1999)",
+      "url": "https://www.penn.museum/sites/expedition/architectural-archaeology/"
+     },
+     {
+      "title": "Wikipedia, Penn Museum",
+      "url": "https://en.wikipedia.org/wiki/Penn_Museum"
+     }
+    ],
+    "footprint_method": "rectangle or ring read from the 2025 LiDAR roof grid (tools/make_landmark_roofs.py)",
+    "form": "loft",
+    "eave_m": 10.9,
+    "top": [
+     [
+      -75.19148521,
+      39.94943557,
+      11.0
+     ],
+     [
+      -75.19142867,
+      39.94939507,
+      13.6
+     ],
+     [
+      -75.19137213,
+      39.94935458,
+      11.0
+     ],
+     [
+      -75.19118081,
+      39.94951282,
+      11.0
+     ],
+     [
+      -75.19123735,
+      39.94955331,
+      13.6
+     ],
+     [
+      -75.19129389,
+      39.94959381,
+      11.0
+     ]
+    ],
+    "top_faces": [
+     [
+      0,
+      1,
+      4
+     ],
+     [
+      0,
+      4,
+      5
+     ],
+     [
+      1,
+      2,
+      3
+     ],
+     [
+      1,
+      3,
+      4
+     ]
+    ],
+    "material": "brick",
+    "material_source": "https://www.penn.museum/sites/expedition/architectural-archaeology/",
+    "material_note": "'red brick and white marble walls topped by terracotta roof tiles'",
+    "roof_material": "shingle_brown",
+    "roof_material_source": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer",
+    "roof_material_note": "2025 aerial photo: brown tiles; the nearest class",
+    "windows": {
+     "bay_m": 4.2,
+     "rows": 2,
+     "width_m": 1.8,
+     "height_m": 2.6,
+     "basis": "By rule, a row to a storey; no record of the real ones (# heuristic)"
+    },
+    "height_source": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+    "notes": "Read from the points of the City's 2025 LiDAR."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.19148521,
+       39.94943557
+      ],
+      [
+       -75.19142867,
+       39.94939507
+      ],
+      [
+       -75.19137213,
+       39.94935458
+      ],
+      [
+       -75.19118081,
+       39.94951282
+      ],
+      [
+       -75.19123735,
+       39.94955331
+      ],
+      [
+       -75.19129389,
+       39.94959381
+      ],
+      [
+       -75.19148521,
+       39.94943557
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "east lodge",
+    "height_m": 14.3,
+    "start_year": 1899,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "Penn Museum, Expedition Magazine, Restoration & Renewal (2002)",
+      "url": "https://www.penn.museum/sites/expedition/restoration-renewal/"
+     },
+     {
+      "title": "Penn Museum, Expedition Magazine, Architectural Archaeology (1999)",
+      "url": "https://www.penn.museum/sites/expedition/architectural-archaeology/"
+     },
+     {
+      "title": "Wikipedia, Penn Museum",
+      "url": "https://en.wikipedia.org/wiki/Penn_Museum"
+     }
+    ],
+    "footprint_method": "rectangle or ring read from the 2025 LiDAR roof grid (tools/make_landmark_roofs.py)",
+    "form": "loft",
+    "eave_m": 11.4,
+    "top": [
+     [
+      -75.1911741,
+      39.94949325,
+      11.5
+     ],
+     [
+      -75.1911175,
+      39.94954006,
+      14.3
+     ],
+     [
+      -75.1910609,
+      39.94958687,
+      11.5
+     ],
+     [
+      -75.19120225,
+      39.94968811,
+      11.5
+     ],
+     [
+      -75.19125885,
+      39.9496413,
+      14.3
+     ],
+     [
+      -75.19131545,
+      39.94959448,
+      11.5
+     ]
+    ],
+    "top_faces": [
+     [
+      0,
+      1,
+      4
+     ],
+     [
+      0,
+      4,
+      5
+     ],
+     [
+      1,
+      2,
+      3
+     ],
+     [
+      1,
+      3,
+      4
+     ]
+    ],
+    "material": "brick",
+    "material_source": "https://www.penn.museum/sites/expedition/architectural-archaeology/",
+    "material_note": "'red brick and white marble walls topped by terracotta roof tiles'",
+    "roof_material": "shingle_brown",
+    "roof_material_source": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer",
+    "roof_material_note": "2025 aerial photo: brown tiles; the nearest class",
+    "windows": {
+     "bay_m": 4.2,
+     "rows": 2,
+     "width_m": 1.8,
+     "height_m": 2.6,
+     "basis": "By rule, a row to a storey; no record of the real ones (# heuristic)"
+    },
+    "height_source": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+    "notes": "Read from the points of the City's 2025 LiDAR."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.1911741,
+       39.94949325
+      ],
+      [
+       -75.1911175,
+       39.94954006
+      ],
+      [
+       -75.1910609,
+       39.94958687
+      ],
+      [
+       -75.19120225,
+       39.94968811
+      ],
+      [
+       -75.19125885,
+       39.9496413
+      ],
+      [
+       -75.19131545,
+       39.94959448
+      ],
+      [
+       -75.1911741,
+       39.94949325
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "pavilion",
+    "height_m": 20.5,
+    "start_year": 1899,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "Penn Museum, Expedition Magazine, Restoration & Renewal (2002)",
+      "url": "https://www.penn.museum/sites/expedition/restoration-renewal/"
+     },
+     {
+      "title": "Penn Museum, Expedition Magazine, Architectural Archaeology (1999)",
+      "url": "https://www.penn.museum/sites/expedition/architectural-archaeology/"
+     },
+     {
+      "title": "Wikipedia, Penn Museum",
+      "url": "https://en.wikipedia.org/wiki/Penn_Museum"
+     }
+    ],
+    "footprint_method": "rectangle or ring read from the 2025 LiDAR roof grid (tools/make_landmark_roofs.py)",
+    "form": "loft",
+    "eave_m": 17.4,
+    "top": [
+     [
+      -75.19192282,
+      39.94949801,
+      17.5
+     ],
+     [
+      -75.19185771,
+      39.94945138,
+      20.5
+     ],
+     [
+      -75.1917926,
+      39.94940475,
+      17.5
+     ],
+     [
+      -75.19159411,
+      39.94956893,
+      17.5
+     ],
+     [
+      -75.19165922,
+      39.94961555,
+      20.5
+     ],
+     [
+      -75.19172432,
+      39.94966218,
+      17.5
+     ]
+    ],
+    "top_faces": [
+     [
+      0,
+      1,
+      4
+     ],
+     [
+      0,
+      4,
+      5
+     ],
+     [
+      1,
+      2,
+      3
+     ],
+     [
+      1,
+      3,
+      4
+     ]
+    ],
+    "material": "brick",
+    "material_source": "https://www.penn.museum/sites/expedition/architectural-archaeology/",
+    "material_note": "'red brick and white marble walls topped by terracotta roof tiles'",
+    "roof_material": "shingle_brown",
+    "roof_material_source": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer",
+    "roof_material_note": "2025 aerial photo: brown tiles; the nearest class",
+    "windows": {
+     "bay_m": 4.2,
+     "rows": 2,
+     "width_m": 1.8,
+     "height_m": 2.6,
+     "basis": "By rule, a row to a storey; no record of the real ones (# heuristic)"
+    },
+    "height_source": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+    "notes": "Read from the points of the City's 2025 LiDAR."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.19192282,
+       39.94949801
+      ],
+      [
+       -75.19185771,
+       39.94945138
+      ],
+      [
+       -75.1917926,
+       39.94940475
+      ],
+      [
+       -75.19159411,
+       39.94956893
+      ],
+      [
+       -75.19165922,
+       39.94961555
+      ],
+      [
+       -75.19172432,
+       39.94966218
+      ],
+      [
+       -75.19192282,
+       39.94949801
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "back west",
+    "height_m": 17.4,
+    "start_year": 1899,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "Penn Museum, Expedition Magazine, Restoration & Renewal (2002)",
+      "url": "https://www.penn.museum/sites/expedition/restoration-renewal/"
+     },
+     {
+      "title": "Penn Museum, Expedition Magazine, Architectural Archaeology (1999)",
+      "url": "https://www.penn.museum/sites/expedition/architectural-archaeology/"
+     },
+     {
+      "title": "Wikipedia, Penn Museum",
+      "url": "https://en.wikipedia.org/wiki/Penn_Museum"
+     }
+    ],
+    "footprint_method": "rectangle or ring read from the 2025 LiDAR roof grid (tools/make_landmark_roofs.py)",
+    "form": "loft",
+    "eave_m": 14.2,
+    "top": [
+     [
+      -75.19188774,
+      39.94952702,
+      14.3
+     ],
+     [
+      -75.19182676,
+      39.94957746,
+      17.4
+     ],
+     [
+      -75.19176578,
+      39.9496279,
+      14.3
+     ],
+     [
+      -75.19190284,
+      39.94972606,
+      14.3
+     ],
+     [
+      -75.19196382,
+      39.94967563,
+      17.4
+     ],
+     [
+      -75.19202481,
+      39.94962519,
+      14.3
+     ]
+    ],
+    "top_faces": [
+     [
+      0,
+      1,
+      4
+     ],
+     [
+      0,
+      4,
+      5
+     ],
+     [
+      1,
+      2,
+      3
+     ],
+     [
+      1,
+      3,
+      4
+     ]
+    ],
+    "material": "brick",
+    "material_source": "https://www.penn.museum/sites/expedition/architectural-archaeology/",
+    "material_note": "'red brick and white marble walls topped by terracotta roof tiles'",
+    "roof_material": "shingle_brown",
+    "roof_material_source": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer",
+    "roof_material_note": "2025 aerial photo: brown tiles; the nearest class",
+    "windows": {
+     "bay_m": 4.2,
+     "rows": 2,
+     "width_m": 1.8,
+     "height_m": 2.6,
+     "basis": "By rule, a row to a storey; no record of the real ones (# heuristic)"
+    },
+    "height_source": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+    "notes": "Read from the points of the City's 2025 LiDAR."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.19188774,
+       39.94952702
+      ],
+      [
+       -75.19182676,
+       39.94957746
+      ],
+      [
+       -75.19176578,
+       39.9496279
+      ],
+      [
+       -75.19190284,
+       39.94972606
+      ],
+      [
+       -75.19196382,
+       39.94967563
+      ],
+      [
+       -75.19202481,
+       39.94962519
+      ],
+      [
+       -75.19188774,
+       39.94952702
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "back east",
+    "height_m": 17.4,
+    "start_year": 1899,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "Penn Museum, Expedition Magazine, Restoration & Renewal (2002)",
+      "url": "https://www.penn.museum/sites/expedition/restoration-renewal/"
+     },
+     {
+      "title": "Penn Museum, Expedition Magazine, Architectural Archaeology (1999)",
+      "url": "https://www.penn.museum/sites/expedition/architectural-archaeology/"
+     },
+     {
+      "title": "Wikipedia, Penn Museum",
+      "url": "https://en.wikipedia.org/wiki/Penn_Museum"
+     }
+    ],
+    "footprint_method": "rectangle or ring read from the 2025 LiDAR roof grid (tools/make_landmark_roofs.py)",
+    "form": "loft",
+    "eave_m": 14.2,
+    "top": [
+     [
+      -75.19163074,
+      39.94934296,
+      14.3
+     ],
+     [
+      -75.19156976,
+      39.9493934,
+      17.4
+     ],
+     [
+      -75.19150878,
+      39.94944384,
+      14.3
+     ],
+     [
+      -75.19163556,
+      39.94953464,
+      14.3
+     ],
+     [
+      -75.19169655,
+      39.9494842,
+      17.4
+     ],
+     [
+      -75.19175753,
+      39.94943376,
+      14.3
+     ]
+    ],
+    "top_faces": [
+     [
+      0,
+      1,
+      4
+     ],
+     [
+      0,
+      4,
+      5
+     ],
+     [
+      1,
+      2,
+      3
+     ],
+     [
+      1,
+      3,
+      4
+     ]
+    ],
+    "material": "brick",
+    "material_source": "https://www.penn.museum/sites/expedition/architectural-archaeology/",
+    "material_note": "'red brick and white marble walls topped by terracotta roof tiles'",
+    "roof_material": "shingle_brown",
+    "roof_material_source": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer",
+    "roof_material_note": "2025 aerial photo: brown tiles; the nearest class",
+    "windows": {
+     "bay_m": 4.2,
+     "rows": 2,
+     "width_m": 1.8,
+     "height_m": 2.6,
+     "basis": "By rule, a row to a storey; no record of the real ones (# heuristic)"
+    },
+    "height_source": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+    "notes": "Read from the points of the City's 2025 LiDAR."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.19163074,
+       39.94934296
+      ],
+      [
+       -75.19156976,
+       39.9493934
+      ],
+      [
+       -75.19150878,
+       39.94944384
+      ],
+      [
+       -75.19163556,
+       39.94953464
+      ],
+      [
+       -75.19169655,
+       39.9494842
+      ],
+      [
+       -75.19175753,
+       39.94943376
+      ],
+      [
+       -75.19163074,
+       39.94934296
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "west corner",
+    "height_m": 19.5,
+    "start_year": 1899,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "Penn Museum, Expedition Magazine, Restoration & Renewal (2002)",
+      "url": "https://www.penn.museum/sites/expedition/restoration-renewal/"
+     },
+     {
+      "title": "Penn Museum, Expedition Magazine, Architectural Archaeology (1999)",
+      "url": "https://www.penn.museum/sites/expedition/architectural-archaeology/"
+     },
+     {
+      "title": "Wikipedia, Penn Museum",
+      "url": "https://en.wikipedia.org/wiki/Penn_Museum"
+     }
+    ],
+    "footprint_method": "rectangle or ring read from the 2025 LiDAR roof grid (tools/make_landmark_roofs.py)",
+    "form": "loft",
+    "eave_m": 15.3,
+    "top": [
+     [
+      -75.192042,
+      39.94972731,
+      19.5
+     ],
+     [
+      -75.192042,
+      39.94972731,
+      19.5
+     ],
+     [
+      -75.192042,
+      39.94972731,
+      19.5
+     ],
+     [
+      -75.192042,
+      39.94972731,
+      19.5
+     ]
+    ],
+    "material": "brick",
+    "material_source": "https://www.penn.museum/sites/expedition/architectural-archaeology/",
+    "material_note": "'red brick and white marble walls topped by terracotta roof tiles'",
+    "roof_material": "shingle_brown",
+    "roof_material_source": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer",
+    "roof_material_note": "2025 aerial photo: brown tiles; the nearest class",
+    "windows": {
+     "bay_m": 4.2,
+     "rows": 2,
+     "width_m": 1.8,
+     "height_m": 2.6,
+     "basis": "By rule, a row to a storey; no record of the real ones (# heuristic)"
+    },
+    "height_source": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+    "notes": "Read from the points of the City's 2025 LiDAR."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.19219495,
+       39.94972244
+      ],
+      [
+       -75.19203732,
+       39.94960955
+      ],
+      [
+       -75.19188905,
+       39.94973218
+      ],
+      [
+       -75.19204668,
+       39.94984507
+      ],
+      [
+       -75.19219495,
+       39.94972244
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "east corner",
+    "height_m": 19.4,
+    "start_year": 1899,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "Penn Museum, Expedition Magazine, Restoration & Renewal (2002)",
+      "url": "https://www.penn.museum/sites/expedition/restoration-renewal/"
+     },
+     {
+      "title": "Penn Museum, Expedition Magazine, Architectural Archaeology (1999)",
+      "url": "https://www.penn.museum/sites/expedition/architectural-archaeology/"
+     },
+     {
+      "title": "Wikipedia, Penn Museum",
+      "url": "https://en.wikipedia.org/wiki/Penn_Museum"
+     }
+    ],
+    "footprint_method": "rectangle or ring read from the 2025 LiDAR roof grid (tools/make_landmark_roofs.py)",
+    "form": "loft",
+    "eave_m": 15.2,
+    "top": [
+     [
+      -75.19149423,
+      39.94933623,
+      19.4
+     ],
+     [
+      -75.19149423,
+      39.94933623,
+      19.4
+     ],
+     [
+      -75.19149423,
+      39.94933623,
+      19.4
+     ],
+     [
+      -75.19149423,
+      39.94933623,
+      19.4
+     ]
+    ],
+    "material": "brick",
+    "material_source": "https://www.penn.museum/sites/expedition/architectural-archaeology/",
+    "material_note": "'red brick and white marble walls topped by terracotta roof tiles'",
+    "roof_material": "shingle_brown",
+    "roof_material_source": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer",
+    "roof_material_note": "2025 aerial photo: brown tiles; the nearest class",
+    "windows": {
+     "bay_m": 4.2,
+     "rows": 2,
+     "width_m": 1.8,
+     "height_m": 2.6,
+     "basis": "By rule, a row to a storey; no record of the real ones (# heuristic)"
+    },
+    "height_source": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+    "notes": "Read from the points of the City's 2025 LiDAR."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.19164926,
+       39.94933161
+      ],
+      [
+       -75.19148906,
+       39.94921688
+      ],
+      [
+       -75.1913392,
+       39.94934084
+      ],
+      [
+       -75.19149939,
+       39.94945557
+      ],
+      [
+       -75.19164926,
+       39.94933161
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "sharpe",
+    "height_m": 18.9,
+    "start_year": 1929,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "Penn Museum, Expedition Magazine, Restoration & Renewal (2002)",
+      "url": "https://www.penn.museum/sites/expedition/restoration-renewal/"
+     },
+     {
+      "title": "Penn Museum, Expedition Magazine, Architectural Archaeology (1999)",
+      "url": "https://www.penn.museum/sites/expedition/architectural-archaeology/"
+     },
+     {
+      "title": "Wikipedia, Penn Museum",
+      "url": "https://en.wikipedia.org/wiki/Penn_Museum"
+     }
+    ],
+    "footprint_method": "rectangle or ring read from the 2025 LiDAR roof grid (tools/make_landmark_roofs.py)",
+    "form": "loft",
+    "eave_m": 14.8,
+    "top": [
+     [
+      -75.19095865,
+      39.94885176,
+      14.9
+     ],
+     [
+      -75.1908901,
+      39.94890846,
+      18.9
+     ],
+     [
+      -75.19082154,
+      39.94896516,
+      14.9
+     ],
+     [
+      -75.19138008,
+      39.94936519,
+      14.9
+     ],
+     [
+      -75.19144863,
+      39.94930849,
+      18.9
+     ],
+     [
+      -75.19151719,
+      39.94925179,
+      14.9
+     ]
+    ],
+    "top_faces": [
+     [
+      0,
+      1,
+      4
+     ],
+     [
+      0,
+      4,
+      5
+     ],
+     [
+      1,
+      2,
+      3
+     ],
+     [
+      1,
+      3,
+      4
+     ]
+    ],
+    "material": "brick",
+    "material_source": "https://www.penn.museum/sites/expedition/architectural-archaeology/",
+    "material_note": "'red brick and white marble walls topped by terracotta roof tiles'",
+    "roof_material": "shingle_brown",
+    "roof_material_source": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer",
+    "roof_material_note": "2025 aerial photo: brown tiles; the nearest class",
+    "windows": {
+     "bay_m": 4.2,
+     "rows": 2,
+     "width_m": 1.8,
+     "height_m": 2.6,
+     "basis": "By rule, a row to a storey; no record of the real ones (# heuristic)"
+    },
+    "height_source": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+    "notes": "Read from the points of the City's 2025 LiDAR."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.19095865,
+       39.94885176
+      ],
+      [
+       -75.1908901,
+       39.94890846
+      ],
+      [
+       -75.19082154,
+       39.94896516
+      ],
+      [
+       -75.19138008,
+       39.94936519
+      ],
+      [
+       -75.19144863,
+       39.94930849
+      ],
+      [
+       -75.19151719,
+       39.94925179
+      ],
+      [
+       -75.19095865,
+       39.94885176
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "sharpe back",
+    "height_m": 19.8,
+    "start_year": 1929,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "Penn Museum, Expedition Magazine, Restoration & Renewal (2002)",
+      "url": "https://www.penn.museum/sites/expedition/restoration-renewal/"
+     },
+     {
+      "title": "Penn Museum, Expedition Magazine, Architectural Archaeology (1999)",
+      "url": "https://www.penn.museum/sites/expedition/architectural-archaeology/"
+     },
+     {
+      "title": "Wikipedia, Penn Museum",
+      "url": "https://en.wikipedia.org/wiki/Penn_Museum"
+     }
+    ],
+    "footprint_method": "rectangle or ring read from the 2025 LiDAR roof grid (tools/make_landmark_roofs.py)",
+    "form": "loft",
+    "eave_m": 15.9,
+    "top": [
+     [
+      -75.19128808,
+      39.94909754,
+      16.0
+     ],
+     [
+      -75.19121955,
+      39.94904846,
+      19.8
+     ],
+     [
+      -75.19115102,
+      39.94899938,
+      16.0
+     ],
+     [
+      -75.19108884,
+      39.94905081,
+      16.0
+     ],
+     [
+      -75.19115737,
+      39.94909989,
+      19.8
+     ],
+     [
+      -75.1912259,
+      39.94914897,
+      16.0
+     ]
+    ],
+    "top_faces": [
+     [
+      0,
+      1,
+      4
+     ],
+     [
+      0,
+      4,
+      5
+     ],
+     [
+      1,
+      2,
+      3
+     ],
+     [
+      1,
+      3,
+      4
+     ]
+    ],
+    "material": "brick",
+    "material_source": "https://www.penn.museum/sites/expedition/architectural-archaeology/",
+    "material_note": "'red brick and white marble walls topped by terracotta roof tiles'",
+    "roof_material": "shingle_brown",
+    "roof_material_source": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer",
+    "roof_material_note": "2025 aerial photo: brown tiles; the nearest class",
+    "windows": {
+     "bay_m": 4.2,
+     "rows": 2,
+     "width_m": 1.8,
+     "height_m": 2.6,
+     "basis": "By rule, a row to a storey; no record of the real ones (# heuristic)"
+    },
+    "height_source": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+    "notes": "Read from the points of the City's 2025 LiDAR."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.19128808,
+       39.94909754
+      ],
+      [
+       -75.19121955,
+       39.94904846
+      ],
+      [
+       -75.19115102,
+       39.94899938
+      ],
+      [
+       -75.19108884,
+       39.94905081
+      ],
+      [
+       -75.19115737,
+       39.94909989
+      ],
+      [
+       -75.1912259,
+       39.94914897
+      ],
+      [
+       -75.19128808,
+       39.94909754
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "mainwaring",
+    "height_m": 19.2,
+    "start_year": 2002,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "Penn Museum, Expedition Magazine, Restoration & Renewal (2002)",
+      "url": "https://www.penn.museum/sites/expedition/restoration-renewal/"
+     },
+     {
+      "title": "Penn Museum, Expedition Magazine, Architectural Archaeology (1999)",
+      "url": "https://www.penn.museum/sites/expedition/architectural-archaeology/"
+     },
+     {
+      "title": "Wikipedia, Penn Museum",
+      "url": "https://en.wikipedia.org/wiki/Penn_Museum"
+     }
+    ],
+    "footprint_method": "rectangle or ring read from the 2025 LiDAR roof grid (tools/make_landmark_roofs.py)",
+    "form": "loft",
+    "eave_m": 15.4,
+    "top": [
+     [
+      -75.19074617,
+      39.94890257,
+      19.2
+     ],
+     [
+      -75.19074617,
+      39.94890257,
+      19.2
+     ],
+     [
+      -75.19047274,
+      39.94912872,
+      19.2
+     ],
+     [
+      -75.19047274,
+      39.94912872,
+      19.2
+     ]
+    ],
+    "material": "brick",
+    "material_source": "https://www.penn.museum/sites/expedition/architectural-archaeology/",
+    "material_note": "'red brick and white marble walls topped by terracotta roof tiles'",
+    "roof_material": "shingle_brown",
+    "roof_material_source": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer",
+    "roof_material_note": "2025 aerial photo: brown tiles; the nearest class",
+    "windows": {
+     "bay_m": 4.2,
+     "rows": 3,
+     "width_m": 1.8,
+     "height_m": 2.6,
+     "basis": "By rule, a row to a storey; no record of the real ones (# heuristic)"
+    },
+    "height_source": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+    "notes": "Read from the points of the City's 2025 LiDAR."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.19082626,
+       39.94895994
+      ],
+      [
+       -75.19066607,
+       39.9488452
+      ],
+      [
+       -75.19032568,
+       39.94912673
+      ],
+      [
+       -75.19048587,
+       39.94924147
+      ],
+      [
+       -75.19082626,
+       39.94895994
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "neck",
+    "height_m": 24.0,
+    "start_year": 1915,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "Penn Museum, Expedition Magazine, Restoration & Renewal (2002)",
+      "url": "https://www.penn.museum/sites/expedition/restoration-renewal/"
+     },
+     {
+      "title": "Penn Museum, Expedition Magazine, Architectural Archaeology (1999)",
+      "url": "https://www.penn.museum/sites/expedition/architectural-archaeology/"
+     },
+     {
+      "title": "Wikipedia, Penn Museum",
+      "url": "https://en.wikipedia.org/wiki/Penn_Museum"
+     }
+    ],
+    "footprint_method": "rectangle or ring read from the 2025 LiDAR roof grid (tools/make_landmark_roofs.py)",
+    "form": "loft",
+    "eave_m": 19.8,
+    "top": [
+     [
+      -75.19208539,
+      39.94939792,
+      19.9
+     ],
+     [
+      -75.19199673,
+      39.94933442,
+      24.0
+     ],
+     [
+      -75.19190806,
+      39.94927092,
+      19.9
+     ],
+     [
+      -75.19176617,
+      39.94938828,
+      19.9
+     ],
+     [
+      -75.19185483,
+      39.94945178,
+      24.0
+     ],
+     [
+      -75.1919435,
+      39.94951528,
+      19.9
+     ]
+    ],
+    "top_faces": [
+     [
+      0,
+      1,
+      4
+     ],
+     [
+      0,
+      4,
+      5
+     ],
+     [
+      1,
+      2,
+      3
+     ],
+     [
+      1,
+      3,
+      4
+     ]
+    ],
+    "material": "brick",
+    "material_source": "https://www.penn.museum/sites/expedition/architectural-archaeology/",
+    "material_note": "'red brick and white marble walls topped by terracotta roof tiles'",
+    "roof_material": "shingle_brown",
+    "roof_material_source": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer",
+    "roof_material_note": "2025 aerial photo: brown tiles; the nearest class",
+    "windows": {
+     "bay_m": 4.2,
+     "rows": 3,
+     "width_m": 1.8,
+     "height_m": 2.6,
+     "basis": "By rule, a row to a storey; no record of the real ones (# heuristic)"
+    },
+    "height_source": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+    "notes": "Read from the points of the City's 2025 LiDAR."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.19208539,
+       39.94939792
+      ],
+      [
+       -75.19199673,
+       39.94933442
+      ],
+      [
+       -75.19190806,
+       39.94927092
+      ],
+      [
+       -75.19176617,
+       39.94938828
+      ],
+      [
+       -75.19185483,
+       39.94945178
+      ],
+      [
+       -75.1919435,
+       39.94951528
+      ],
+      [
+       -75.19208539,
+       39.94939792
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "coxe",
+    "height_m": 25.6,
+    "start_year": 1926,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "Penn Museum, Expedition Magazine, Restoration & Renewal (2002)",
+      "url": "https://www.penn.museum/sites/expedition/restoration-renewal/"
+     },
+     {
+      "title": "Penn Museum, Expedition Magazine, Architectural Archaeology (1999)",
+      "url": "https://www.penn.museum/sites/expedition/architectural-archaeology/"
+     },
+     {
+      "title": "Wikipedia, Penn Museum",
+      "url": "https://en.wikipedia.org/wiki/Penn_Museum"
+     }
+    ],
+    "footprint_method": "rectangle or ring read from the 2025 LiDAR roof grid (tools/make_landmark_roofs.py)",
+    "form": "loft",
+    "eave_m": 22.4,
+    "top": [
+     [
+      -75.19162929,
+      39.94888673,
+      22.5
+     ],
+     [
+      -75.19157349,
+      39.94893288,
+      25.6
+     ],
+     [
+      -75.19151769,
+      39.94897903,
+      22.5
+     ],
+     [
+      -75.19192546,
+      39.94927107,
+      22.5
+     ],
+     [
+      -75.19198126,
+      39.94922492,
+      25.6
+     ],
+     [
+      -75.19203706,
+      39.94917877,
+      22.5
+     ]
+    ],
+    "top_faces": [
+     [
+      0,
+      1,
+      4
+     ],
+     [
+      0,
+      4,
+      5
+     ],
+     [
+      1,
+      2,
+      3
+     ],
+     [
+      1,
+      3,
+      4
+     ]
+    ],
+    "material": "brick",
+    "material_source": "https://www.penn.museum/sites/expedition/architectural-archaeology/",
+    "material_note": "'red brick and white marble walls topped by terracotta roof tiles'",
+    "roof_material": "shingle_brown",
+    "roof_material_source": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer",
+    "roof_material_note": "2025 aerial photo: brown tiles; the nearest class",
+    "windows": {
+     "bay_m": 4.2,
+     "rows": 3,
+     "width_m": 1.8,
+     "height_m": 2.6,
+     "basis": "By rule, a row to a storey; no record of the real ones (# heuristic)"
+    },
+    "height_source": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+    "notes": "Read from the points of the City's 2025 LiDAR."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.19162929,
+       39.94888673
+      ],
+      [
+       -75.19157349,
+       39.94893288
+      ],
+      [
+       -75.19151769,
+       39.94897903
+      ],
+      [
+       -75.19192546,
+       39.94927107
+      ],
+      [
+       -75.19198126,
+       39.94922492
+      ],
+      [
+       -75.19203706,
+       39.94917877
+      ],
+      [
+       -75.19162929,
+       39.94888673
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "south porch",
+    "height_m": 8.8,
+    "start_year": 1915,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "Penn Museum, Expedition Magazine, Restoration & Renewal (2002)",
+      "url": "https://www.penn.museum/sites/expedition/restoration-renewal/"
+     },
+     {
+      "title": "Penn Museum, Expedition Magazine, Architectural Archaeology (1999)",
+      "url": "https://www.penn.museum/sites/expedition/architectural-archaeology/"
+     },
+     {
+      "title": "Wikipedia, Penn Museum",
+      "url": "https://en.wikipedia.org/wiki/Penn_Museum"
+     }
+    ],
+    "footprint_method": "rectangle or ring read from the 2025 LiDAR roof grid (tools/make_landmark_roofs.py)",
+    "form": "loft",
+    "eave_m": 6.1,
+    "top": [
+     [
+      -75.19228071,
+      39.94918349,
+      6.2
+     ],
+     [
+      -75.19222674,
+      39.94914484,
+      8.8
+     ],
+     [
+      -75.19217277,
+      39.94910619,
+      6.2
+     ],
+     [
+      -75.19210262,
+      39.94916421,
+      6.2
+     ],
+     [
+      -75.19215659,
+      39.94920286,
+      8.8
+     ],
+     [
+      -75.19221056,
+      39.94924151,
+      6.2
+     ]
+    ],
+    "top_faces": [
+     [
+      0,
+      1,
+      4
+     ],
+     [
+      0,
+      4,
+      5
+     ],
+     [
+      1,
+      2,
+      3
+     ],
+     [
+      1,
+      3,
+      4
+     ]
+    ],
+    "material": "brick",
+    "material_source": "https://www.penn.museum/sites/expedition/architectural-archaeology/",
+    "material_note": "'red brick and white marble walls topped by terracotta roof tiles'",
+    "roof_material": "shingle_brown",
+    "roof_material_source": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer",
+    "roof_material_note": "2025 aerial photo: brown tiles; the nearest class",
+    "height_source": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+    "notes": "Read from the points of the City's 2025 LiDAR."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.19228071,
+       39.94918349
+      ],
+      [
+       -75.19222674,
+       39.94914484
+      ],
+      [
+       -75.19217277,
+       39.94910619
+      ],
+      [
+       -75.19210262,
+       39.94916421
+      ],
+      [
+       -75.19215659,
+       39.94920286
+      ],
+      [
+       -75.19221056,
+       39.94924151
+      ],
+      [
+       -75.19228071,
+       39.94918349
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "coxe north",
+    "height_m": 17.0,
+    "start_year": 1926,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "Penn Museum, Expedition Magazine, Restoration & Renewal (2002)",
+      "url": "https://www.penn.museum/sites/expedition/restoration-renewal/"
+     },
+     {
+      "title": "Penn Museum, Expedition Magazine, Architectural Archaeology (1999)",
+      "url": "https://www.penn.museum/sites/expedition/architectural-archaeology/"
+     },
+     {
+      "title": "Wikipedia, Penn Museum",
+      "url": "https://en.wikipedia.org/wiki/Penn_Museum"
+     }
+    ],
+    "footprint_method": "rectangle or ring read from the 2025 LiDAR roof grid (tools/make_landmark_roofs.py)",
+    "form": "loft",
+    "eave_m": 15.1,
+    "top": [
+     [
+      -75.19162563,
+      39.94905634,
+      17.0
+     ],
+     [
+      -75.19157859,
+      39.94909524,
+      15.2
+     ],
+     [
+      -75.19187414,
+      39.94930691,
+      15.2
+     ],
+     [
+      -75.19192117,
+      39.94926801,
+      17.0
+     ]
+    ],
+    "top_faces": [
+     [
+      0,
+      1,
+      2
+     ],
+     [
+      0,
+      2,
+      3
+     ]
+    ],
+    "material": "brick",
+    "material_source": "https://www.penn.museum/sites/expedition/architectural-archaeology/",
+    "material_note": "'red brick and white marble walls topped by terracotta roof tiles'",
+    "roof_material": "shingle_brown",
+    "roof_material_source": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer",
+    "roof_material_note": "2025 aerial photo: brown tiles; the nearest class",
+    "height_source": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+    "notes": "Read from the points of the City's 2025 LiDAR."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.19162563,
+       39.94905634
+      ],
+      [
+       -75.19157859,
+       39.94909524
+      ],
+      [
+       -75.19187414,
+       39.94930691
+      ],
+      [
+       -75.19192117,
+       39.94926801
+      ],
+      [
+       -75.19162563,
+       39.94905634
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "coxe south",
+    "height_m": 17.5,
+    "start_year": 1926,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "Penn Museum, Expedition Magazine, Restoration & Renewal (2002)",
+      "url": "https://www.penn.museum/sites/expedition/restoration-renewal/"
+     },
+     {
+      "title": "Penn Museum, Expedition Magazine, Architectural Archaeology (1999)",
+      "url": "https://www.penn.museum/sites/expedition/architectural-archaeology/"
+     },
+     {
+      "title": "Wikipedia, Penn Museum",
+      "url": "https://en.wikipedia.org/wiki/Penn_Museum"
+     }
+    ],
+    "footprint_method": "rectangle or ring read from the 2025 LiDAR roof grid (tools/make_landmark_roofs.py)",
+    "form": "loft",
+    "eave_m": 15.2,
+    "top": [
+     [
+      -75.19167712,
+      39.94884717,
+      15.3
+     ],
+     [
+      -75.19162929,
+      39.94888673,
+      17.5
+     ],
+     [
+      -75.19201993,
+      39.9491665,
+      17.5
+     ],
+     [
+      -75.19206776,
+      39.94912694,
+      15.3
+     ]
+    ],
+    "top_faces": [
+     [
+      0,
+      1,
+      2
+     ],
+     [
+      0,
+      2,
+      3
+     ]
+    ],
+    "material": "brick",
+    "material_source": "https://www.penn.museum/sites/expedition/architectural-archaeology/",
+    "material_note": "'red brick and white marble walls topped by terracotta roof tiles'",
+    "roof_material": "shingle_brown",
+    "roof_material_source": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer",
+    "roof_material_note": "2025 aerial photo: brown tiles; the nearest class",
+    "height_source": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+    "notes": "Read from the points of the City's 2025 LiDAR."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.19167712,
+       39.94884717
+      ],
+      [
+       -75.19162929,
+       39.94888673
+      ],
+      [
+       -75.19201993,
+       39.9491665
+      ],
+      [
+       -75.19206776,
+       39.94912694
+      ],
+      [
+       -75.19167712,
+       39.94884717
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "academic north",
+    "height_m": 23.1,
+    "start_year": 1971,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "Penn Museum, Expedition Magazine, Restoration & Renewal (2002)",
+      "url": "https://www.penn.museum/sites/expedition/restoration-renewal/"
+     },
+     {
+      "title": "Penn Museum, Expedition Magazine, Architectural Archaeology (1999)",
+      "url": "https://www.penn.museum/sites/expedition/architectural-archaeology/"
+     },
+     {
+      "title": "Wikipedia, Penn Museum",
+      "url": "https://en.wikipedia.org/wiki/Penn_Museum"
+     }
+    ],
+    "footprint_method": "rectangle or ring read from the 2025 LiDAR roof grid (tools/make_landmark_roofs.py)",
+    "form": "loft",
+    "eave_m": 18.5,
+    "top": [
+     [
+      -75.19133877,
+      39.94876477,
+      23.1
+     ],
+     [
+      -75.19124311,
+      39.94884389,
+      18.6
+     ],
+     [
+      -75.19147783,
+      39.949012,
+      18.6
+     ],
+     [
+      -75.19157349,
+      39.94893288,
+      23.1
+     ]
+    ],
+    "top_faces": [
+     [
+      0,
+      1,
+      2
+     ],
+     [
+      0,
+      2,
+      3
+     ]
+    ],
+    "material": "brick",
+    "material_source": "https://www.penn.museum/sites/expedition/architectural-archaeology/",
+    "material_note": "'red brick and white marble walls topped by terracotta roof tiles'",
+    "roof_material": "roof_red",
+    "roof_material_source": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer",
+    "roof_material_note": "2025 aerial photo: red tiles; the nearest class",
+    "windows": {
+     "bay_m": 4.2,
+     "rows": 4,
+     "width_m": 1.8,
+     "height_m": 2.6,
+     "basis": "By rule, a row to a storey; no record of the real ones (# heuristic)"
+    },
+    "height_source": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+    "notes": "Read from the points of the City's 2025 LiDAR."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.19133877,
+       39.94876477
+      ],
+      [
+       -75.19124311,
+       39.94884389
+      ],
+      [
+       -75.19147783,
+       39.949012
+      ],
+      [
+       -75.19157349,
+       39.94893288
+      ],
+      [
+       -75.19133877,
+       39.94876477
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "academic south",
+    "height_m": 23.1,
+    "start_year": 1971,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "Penn Museum, Expedition Magazine, Restoration & Renewal (2002)",
+      "url": "https://www.penn.museum/sites/expedition/restoration-renewal/"
+     },
+     {
+      "title": "Penn Museum, Expedition Magazine, Architectural Archaeology (1999)",
+      "url": "https://www.penn.museum/sites/expedition/architectural-archaeology/"
+     },
+     {
+      "title": "Wikipedia, Penn Museum",
+      "url": "https://en.wikipedia.org/wiki/Penn_Museum"
+     }
+    ],
+    "footprint_method": "rectangle or ring read from the 2025 LiDAR roof grid (tools/make_landmark_roofs.py)",
+    "form": "loft",
+    "eave_m": 20.6,
+    "top": [
+     [
+      -75.19139138,
+      39.94872125,
+      20.7
+     ],
+     [
+      -75.19133877,
+      39.94876477,
+      23.1
+     ],
+     [
+      -75.19157349,
+      39.94893288,
+      23.1
+     ],
+     [
+      -75.1916261,
+      39.94888936,
+      20.7
+     ]
+    ],
+    "top_faces": [
+     [
+      0,
+      1,
+      2
+     ],
+     [
+      0,
+      2,
+      3
+     ]
+    ],
+    "material": "brick",
+    "material_source": "https://www.penn.museum/sites/expedition/architectural-archaeology/",
+    "material_note": "'red brick and white marble walls topped by terracotta roof tiles'",
+    "roof_material": "roof_red",
+    "roof_material_source": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer",
+    "roof_material_note": "2025 aerial photo: red tiles; the nearest class",
+    "height_source": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+    "notes": "Read from the points of the City's 2025 LiDAR."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.19139138,
+       39.94872125
+      ],
+      [
+       -75.19133877,
+       39.94876477
+      ],
+      [
+       -75.19157349,
+       39.94893288
+      ],
+      [
+       -75.1916261,
+       39.94888936
+      ],
+      [
+       -75.19139138,
+       39.94872125
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "academic bay",
+    "height_m": 20.7,
+    "start_year": 1971,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "Penn Museum, Expedition Magazine, Restoration & Renewal (2002)",
+      "url": "https://www.penn.museum/sites/expedition/restoration-renewal/"
+     },
+     {
+      "title": "Penn Museum, Expedition Magazine, Architectural Archaeology (1999)",
+      "url": "https://www.penn.museum/sites/expedition/architectural-archaeology/"
+     },
+     {
+      "title": "Wikipedia, Penn Museum",
+      "url": "https://en.wikipedia.org/wiki/Penn_Museum"
+     }
+    ],
+    "footprint_method": "rectangle or ring read from the 2025 LiDAR roof grid (tools/make_landmark_roofs.py)",
+    "form": "loft",
+    "eave_m": 18.5,
+    "top": [
+     [
+      -75.19150615,
+      39.9487321,
+      18.6
+     ],
+     [
+      -75.19145991,
+      39.94877034,
+      20.7
+     ],
+     [
+      -75.19156271,
+      39.94884396,
+      20.7
+     ],
+     [
+      -75.19160895,
+      39.94880572,
+      18.6
+     ]
+    ],
+    "top_faces": [
+     [
+      0,
+      1,
+      2
+     ],
+     [
+      0,
+      2,
+      3
+     ]
+    ],
+    "material": "brick",
+    "material_source": "https://www.penn.museum/sites/expedition/architectural-archaeology/",
+    "material_note": "'red brick and white marble walls topped by terracotta roof tiles'",
+    "roof_material": "roof_red",
+    "roof_material_source": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer",
+    "roof_material_note": "2025 aerial photo: red tiles; the nearest class",
+    "height_source": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+    "notes": "Read from the points of the City's 2025 LiDAR."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.19150615,
+       39.9487321
+      ],
+      [
+       -75.19145991,
+       39.94877034
+      ],
+      [
+       -75.19156271,
+       39.94884396
+      ],
+      [
+       -75.19160895,
+       39.94880572
+      ],
+      [
+       -75.19150615,
+       39.9487321
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "west apse",
+    "height_m": 10.7,
+    "start_year": 1899,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "Penn Museum, Expedition Magazine, Restoration & Renewal (2002)",
+      "url": "https://www.penn.museum/sites/expedition/restoration-renewal/"
+     },
+     {
+      "title": "Penn Museum, Expedition Magazine, Architectural Archaeology (1999)",
+      "url": "https://www.penn.museum/sites/expedition/architectural-archaeology/"
+     },
+     {
+      "title": "Wikipedia, Penn Museum",
+      "url": "https://en.wikipedia.org/wiki/Penn_Museum"
+     }
+    ],
+    "footprint_method": "rectangle or ring read from the 2025 LiDAR roof grid (tools/make_landmark_roofs.py)",
+    "form": "loft",
+    "eave_m": 8.9,
+    "top": [
+     [
+      -75.19168162,
+      39.95002405,
+      10.7
+     ],
+     [
+      -75.19168162,
+      39.95002405,
+      10.7
+     ],
+     [
+      -75.19168162,
+      39.95002405,
+      10.7
+     ],
+     [
+      -75.19168162,
+      39.95002405,
+      10.7
+     ],
+     [
+      -75.19168162,
+      39.95002405,
+      10.7
+     ],
+     [
+      -75.19168162,
+      39.95002405,
+      10.7
+     ]
+    ],
+    "material": "brick",
+    "material_source": "https://www.penn.museum/sites/expedition/architectural-archaeology/",
+    "material_note": "'red brick and white marble walls topped by terracotta roof tiles'",
+    "roof_material": "shingle_brown",
+    "roof_material_source": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer",
+    "roof_material_note": "2025 aerial photo: brown tiles; the nearest class",
+    "height_source": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+    "notes": "Read from the points of the City's 2025 LiDAR."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.19163193,
+       39.94998847
+      ],
+      [
+       -75.19161378,
+       39.95001813
+      ],
+      [
+       -75.19162154,
+       39.95005005
+      ],
+      [
+       -75.19165224,
+       39.95007204
+      ],
+      [
+       -75.19169417,
+       39.95007571
+      ],
+      [
+       -75.19173131,
+       39.95005964
+      ],
+      [
+       -75.19163193,
+       39.94998847
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "east apse",
+    "height_m": 10.5,
+    "start_year": 1899,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "Penn Museum, Expedition Magazine, Restoration & Renewal (2002)",
+      "url": "https://www.penn.museum/sites/expedition/restoration-renewal/"
+     },
+     {
+      "title": "Penn Museum, Expedition Magazine, Architectural Archaeology (1999)",
+      "url": "https://www.penn.museum/sites/expedition/architectural-archaeology/"
+     },
+     {
+      "title": "Wikipedia, Penn Museum",
+      "url": "https://en.wikipedia.org/wiki/Penn_Museum"
+     }
+    ],
+    "footprint_method": "rectangle or ring read from the 2025 LiDAR roof grid (tools/make_landmark_roofs.py)",
+    "form": "loft",
+    "eave_m": 8.7,
+    "top": [
+     [
+      -75.191132,
+      39.9496378,
+      10.5
+     ],
+     [
+      -75.191132,
+      39.9496378,
+      10.5
+     ],
+     [
+      -75.191132,
+      39.9496378,
+      10.5
+     ],
+     [
+      -75.191132,
+      39.9496378,
+      10.5
+     ],
+     [
+      -75.191132,
+      39.9496378,
+      10.5
+     ],
+     [
+      -75.191132,
+      39.9496378,
+      10.5
+     ]
+    ],
+    "material": "brick",
+    "material_source": "https://www.penn.museum/sites/expedition/architectural-archaeology/",
+    "material_note": "'red brick and white marble walls topped by terracotta roof tiles'",
+    "roof_material": "shingle_brown",
+    "roof_material_source": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer",
+    "roof_material_note": "2025 aerial photo: brown tiles; the nearest class",
+    "height_source": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+    "notes": "Read from the points of the City's 2025 LiDAR."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.19108232,
+       39.94960221
+      ],
+      [
+       -75.19106322,
+       39.94963265
+      ],
+      [
+       -75.1910704,
+       39.94966505
+      ],
+      [
+       -75.19110111,
+       39.94968704
+      ],
+      [
+       -75.19114362,
+       39.94969023
+      ],
+      [
+       -75.19118169,
+       39.94967338
+      ],
+      [
+       -75.19108232,
+       39.94960221
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "rotunda",
+    "height_m": 29.6,
+    "start_year": 1915,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "Penn Museum, Expedition Magazine, Restoration & Renewal (2002)",
+      "url": "https://www.penn.museum/sites/expedition/restoration-renewal/"
+     },
+     {
+      "title": "Penn Museum, Expedition Magazine, Architectural Archaeology (1999)",
+      "url": "https://www.penn.museum/sites/expedition/architectural-archaeology/"
+     },
+     {
+      "title": "Wikipedia, Penn Museum",
+      "url": "https://en.wikipedia.org/wiki/Penn_Museum"
+     }
+    ],
+    "footprint_method": "rectangle or ring read from the 2025 LiDAR roof grid (tools/make_landmark_roofs.py)",
+    "form": "loft",
+    "eave_m": 28.3,
+    "top": [
+     [
+      -75.19193393,
+      39.94921271,
+      29.6
+     ],
+     [
+      -75.19191461,
+      39.94924075,
+      29.6
+     ],
+     [
+      -75.19190538,
+      39.94927168,
+      29.6
+     ],
+     [
+      -75.19190686,
+      39.9493034,
+      29.6
+     ],
+     [
+      -75.19191896,
+      39.94933374,
+      29.6
+     ],
+     [
+      -75.19194085,
+      39.94936064,
+      29.6
+     ],
+     [
+      -75.19197104,
+      39.94938227,
+      29.6
+     ],
+     [
+      -75.19200747,
+      39.94939714,
+      29.6
+     ],
+     [
+      -75.19204767,
+      39.94940425,
+      29.6
+     ],
+     [
+      -75.19208888,
+      39.9494031,
+      29.6
+     ],
+     [
+      -75.1921283,
+      39.94939379,
+      29.6
+     ],
+     [
+      -75.19216325,
+      39.94937694,
+      29.6
+     ],
+     [
+      -75.19219135,
+      39.94935371,
+      29.6
+     ],
+     [
+      -75.19221067,
+      39.94932567,
+      29.6
+     ],
+     [
+      -75.1922199,
+      39.94929473,
+      29.6
+     ],
+     [
+      -75.19221842,
+      39.94926301,
+      29.6
+     ],
+     [
+      -75.19220632,
+      39.94923267,
+      29.6
+     ],
+     [
+      -75.19218443,
+      39.94920577,
+      29.6
+     ],
+     [
+      -75.19215424,
+      39.94918415,
+      29.6
+     ],
+     [
+      -75.19211781,
+      39.94916928,
+      29.6
+     ],
+     [
+      -75.19207762,
+      39.94916217,
+      29.6
+     ],
+     [
+      -75.1920364,
+      39.94916331,
+      29.6
+     ],
+     [
+      -75.19199698,
+      39.94917262,
+      29.6
+     ],
+     [
+      -75.19196203,
+      39.94918947,
+      29.6
+     ]
+    ],
+    "material": "brick",
+    "material_source": "https://www.penn.museum/sites/expedition/architectural-archaeology/",
+    "material_note": "'red brick and white marble walls topped by terracotta roof tiles'",
+    "roof_material": "shingle_brown",
+    "roof_material_source": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer",
+    "roof_material_note": "2025 aerial photo: brown tiles; the nearest class",
+    "height_source": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+    "notes": "Read from the points of the City's 2025 LiDAR."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.19191773,
+       39.94920383
+      ],
+      [
+       -75.19189597,
+       39.9492354
+      ],
+      [
+       -75.19188557,
+       39.94927023
+      ],
+      [
+       -75.19188724,
+       39.94930594
+      ],
+      [
+       -75.19190087,
+       39.94934011
+      ],
+      [
+       -75.19192551,
+       39.9493704
+      ],
+      [
+       -75.19195951,
+       39.94939474
+      ],
+      [
+       -75.19200053,
+       39.94941148
+      ],
+      [
+       -75.19204578,
+       39.94941949
+      ],
+      [
+       -75.19209218,
+       39.9494182
+      ],
+      [
+       -75.19213657,
+       39.94940772
+      ],
+      [
+       -75.19217592,
+       39.94938875
+      ],
+      [
+       -75.19220756,
+       39.94936259
+      ],
+      [
+       -75.19222931,
+       39.94933101
+      ],
+      [
+       -75.19223971,
+       39.94929618
+      ],
+      [
+       -75.19223804,
+       39.94926047
+      ],
+      [
+       -75.19222442,
+       39.94922631
+      ],
+      [
+       -75.19219977,
+       39.94919602
+      ],
+      [
+       -75.19216578,
+       39.94917167
+      ],
+      [
+       -75.19212476,
+       39.94915493
+      ],
+      [
+       -75.1920795,
+       39.94914693
+      ],
+      [
+       -75.1920331,
+       39.94914821
+      ],
+      [
+       -75.19198871,
+       39.9491587
+      ],
+      [
+       -75.19194936,
+       39.94917767
+      ],
+      [
+       -75.19191773,
+       39.94920383
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "rotunda roof",
+    "height_m": 37.2,
+    "start_year": 1915,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "Penn Museum, Expedition Magazine, Restoration & Renewal (2002)",
+      "url": "https://www.penn.museum/sites/expedition/restoration-renewal/"
+     },
+     {
+      "title": "Penn Museum, Expedition Magazine, Architectural Archaeology (1999)",
+      "url": "https://www.penn.museum/sites/expedition/architectural-archaeology/"
+     },
+     {
+      "title": "Wikipedia, Penn Museum",
+      "url": "https://en.wikipedia.org/wiki/Penn_Museum"
+     }
+    ],
+    "footprint_method": "rectangle or ring read from the 2025 LiDAR roof grid (tools/make_landmark_roofs.py)",
+    "form": "loft",
+    "eave_m": 31.7,
+    "top": [
+     [
+      -75.19202187,
+      39.94926209,
+      37.2
+     ],
+     [
+      -75.19201538,
+      39.94927282,
+      37.2
+     ],
+     [
+      -75.19201353,
+      39.94928457,
+      37.2
+     ],
+     [
+      -75.19201647,
+      39.94929618,
+      37.2
+     ],
+     [
+      -75.19202394,
+      39.94930653,
+      37.2
+     ],
+     [
+      -75.1920352,
+      39.94931459,
+      37.2
+     ],
+     [
+      -75.19204914,
+      39.94931958,
+      37.2
+     ],
+     [
+      -75.19206441,
+      39.94932101,
+      37.2
+     ],
+     [
+      -75.1920795,
+      39.94931874,
+      37.2
+     ],
+     [
+      -75.19209294,
+      39.94931299,
+      37.2
+     ],
+     [
+      -75.19210342,
+      39.94930433,
+      37.2
+     ],
+     [
+      -75.1921099,
+      39.9492936,
+      37.2
+     ],
+     [
+      -75.19211176,
+      39.94928185,
+      37.2
+     ],
+     [
+      -75.19210881,
+      39.94927023,
+      37.2
+     ],
+     [
+      -75.19210134,
+      39.94925989,
+      37.2
+     ],
+     [
+      -75.19209008,
+      39.94925183,
+      37.2
+     ],
+     [
+      -75.19207614,
+      39.94924684,
+      37.2
+     ],
+     [
+      -75.19206087,
+      39.94924541,
+      37.2
+     ],
+     [
+      -75.19204578,
+      39.94924768,
+      37.2
+     ],
+     [
+      -75.19203234,
+      39.94925342,
+      37.2
+     ]
+    ],
+    "material": "brick",
+    "material_source": "https://www.penn.museum/sites/expedition/architectural-archaeology/",
+    "material_note": "'red brick and white marble walls topped by terracotta roof tiles'",
+    "roof_material": "shingle_brown",
+    "roof_material_source": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer",
+    "roof_material_note": "2025 aerial photo: brown tiles; the nearest class",
+    "base_m": 29.3,
+    "base_source": "the roof it stands on, from the roof grid",
+    "height_source": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+    "notes": "Read from the points of the City's 2025 LiDAR."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.19192576,
+       39.94921231
+      ],
+      [
+       -75.19190399,
+       39.94924833
+      ],
+      [
+       -75.19189775,
+       39.94928777
+      ],
+      [
+       -75.19190765,
+       39.94932677
+      ],
+      [
+       -75.19193273,
+       39.9493615
+      ],
+      [
+       -75.19197052,
+       39.94938856
+      ],
+      [
+       -75.19201733,
+       39.94940531
+      ],
+      [
+       -75.19206857,
+       39.94941011
+      ],
+      [
+       -75.19211924,
+       39.94940249
+      ],
+      [
+       -75.19216436,
+       39.94938319
+      ],
+      [
+       -75.19219953,
+       39.94935411
+      ],
+      [
+       -75.19222129,
+       39.94931808
+      ],
+      [
+       -75.19222753,
+       39.94927864
+      ],
+      [
+       -75.19221763,
+       39.94923965
+      ],
+      [
+       -75.19219255,
+       39.94920492
+      ],
+      [
+       -75.19215476,
+       39.94917785
+      ],
+      [
+       -75.19210795,
+       39.9491611
+      ],
+      [
+       -75.19205671,
+       39.9491563
+      ],
+      [
+       -75.19200605,
+       39.94916392
+      ],
+      [
+       -75.19196092,
+       39.94918322
+      ],
+      [
+       -75.19192576,
+       39.94921231
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "rotunda lantern",
+    "height_m": 40.3,
+    "start_year": 1915,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "Penn Museum, Expedition Magazine, Restoration & Renewal (2002)",
+      "url": "https://www.penn.museum/sites/expedition/restoration-renewal/"
+     },
+     {
+      "title": "Penn Museum, Expedition Magazine, Architectural Archaeology (1999)",
+      "url": "https://www.penn.museum/sites/expedition/architectural-archaeology/"
+     },
+     {
+      "title": "Wikipedia, Penn Museum",
+      "url": "https://en.wikipedia.org/wiki/Penn_Museum"
+     }
+    ],
+    "footprint_method": "rectangle or ring read from the 2025 LiDAR roof grid (tools/make_landmark_roofs.py)",
+    "form": "loft",
+    "eave_m": 37.900000000000006,
+    "top": [
+     [
+      -75.19205644,
+      39.94928068,
+      40.3
+     ],
+     [
+      -75.19205562,
+      39.9492834,
+      40.3
+     ],
+     [
+      -75.19205669,
+      39.94928608,
+      40.3
+     ],
+     [
+      -75.19205935,
+      39.94928798,
+      40.3
+     ],
+     [
+      -75.19206289,
+      39.94928861,
+      40.3
+     ],
+     [
+      -75.19206637,
+      39.94928779,
+      40.3
+     ],
+     [
+      -75.19206884,
+      39.94928574,
+      40.3
+     ],
+     [
+      -75.19206966,
+      39.94928301,
+      40.3
+     ],
+     [
+      -75.19206859,
+      39.94928034,
+      40.3
+     ],
+     [
+      -75.19206593,
+      39.94927843,
+      40.3
+     ],
+     [
+      -75.19206239,
+      39.94927781,
+      40.3
+     ],
+     [
+      -75.19205891,
+      39.94927863,
+      40.3
+     ]
+    ],
+    "material": "copper_green",
+    "material_source": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer",
+    "material_note": "2025 aerial photo: green metal",
+    "base_m": 37.0,
+    "base_source": "the roof it stands on, from the roof grid",
+    "height_source": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+    "notes": "Read from the points of the City's 2025 LiDAR."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.19201922,
+       39.94926548
+      ],
+      [
+       -75.19201353,
+       39.94928457
+      ],
+      [
+       -75.19202099,
+       39.94930329
+      ],
+      [
+       -75.19203961,
+       39.94931663
+      ],
+      [
+       -75.19206441,
+       39.94932101
+      ],
+      [
+       -75.19208873,
+       39.94931527
+      ],
+      [
+       -75.19210606,
+       39.94930093
+      ],
+      [
+       -75.19211176,
+       39.94928185
+      ],
+      [
+       -75.19210429,
+       39.94926313
+      ],
+      [
+       -75.19208567,
+       39.94924979
+      ],
+      [
+       -75.19206087,
+       39.94924541
+      ],
+      [
+       -75.19203655,
+       39.94925115
+      ],
+      [
+       -75.19201922,
+       39.94926548
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "academic deck",
+    "height_m": 20.1,
+    "start_year": 1971,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "Penn Museum, Expedition Magazine, Restoration & Renewal (2002)",
+      "url": "https://www.penn.museum/sites/expedition/restoration-renewal/"
+     },
+     {
+      "title": "Penn Museum, Expedition Magazine, Architectural Archaeology (1999)",
+      "url": "https://www.penn.museum/sites/expedition/architectural-archaeology/"
+     },
+     {
+      "title": "Wikipedia, Penn Museum",
+      "url": "https://en.wikipedia.org/wiki/Penn_Museum"
+     }
+    ],
+    "footprint_method": "rectangle or ring read from the 2025 LiDAR roof grid (tools/make_landmark_roofs.py)",
+    "material": "brick",
+    "material_source": "https://www.penn.museum/sites/expedition/architectural-archaeology/",
+    "material_note": "'red brick and white marble walls topped by terracotta roof tiles'",
+    "roof_material": "membrane_grey",
+    "roof_material_source": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer",
+    "roof_material_note": "2025 aerial photo: a dark flat roof; its covering is not known",
+    "windows": {
+     "bay_m": 4.2,
+     "rows": 4,
+     "width_m": 1.8,
+     "height_m": 2.6,
+     "basis": "By rule, a row to a storey; no record of the real ones (# heuristic)"
+    },
+    "height_source": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+    "notes": "Read from the points of the City's 2025 LiDAR."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.1913292,
+       39.94877268
+      ],
+      [
+       -75.19115959,
+       39.9486512
+      ],
+      [
+       -75.19086065,
+       39.94889845
+      ],
+      [
+       -75.19088292,
+       39.9489144
+      ],
+      [
+       -75.19095547,
+       39.9488544
+      ],
+      [
+       -75.19121398,
+       39.94882303
+      ],
+      [
+       -75.19124311,
+       39.94884389
+      ],
+      [
+       -75.1913292,
+       39.94877268
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "academic top, south",
+    "height_m": 25.6,
+    "start_year": 1971,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "Penn Museum, Expedition Magazine, Restoration & Renewal (2002)",
+      "url": "https://www.penn.museum/sites/expedition/restoration-renewal/"
+     },
+     {
+      "title": "Penn Museum, Expedition Magazine, Architectural Archaeology (1999)",
+      "url": "https://www.penn.museum/sites/expedition/architectural-archaeology/"
+     },
+     {
+      "title": "Wikipedia, Penn Museum",
+      "url": "https://en.wikipedia.org/wiki/Penn_Museum"
+     }
+    ],
+    "footprint_method": "rectangle or ring read from the 2025 LiDAR roof grid (tools/make_landmark_roofs.py)",
+    "form": "loft",
+    "eave_m": 22.299999999999997,
+    "top": [
+     [
+      -75.19139457,
+      39.94871862,
+      22.4
+     ],
+     [
+      -75.19115471,
+      39.94854683,
+      22.4
+     ],
+     [
+      -75.19115959,
+      39.9486512,
+      25.6
+     ],
+     [
+      -75.1913292,
+      39.94877268,
+      25.6
+     ]
+    ],
+    "material": "brick",
+    "material_source": "https://www.penn.museum/sites/expedition/architectural-archaeology/",
+    "material_note": "'red brick and white marble walls topped by terracotta roof tiles'",
+    "roof_material": "roof_red",
+    "roof_material_source": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer",
+    "roof_material_note": "2025 aerial photo: red tiles; the nearest class",
+    "height_source": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+    "notes": "Read from the points of the City's 2025 LiDAR."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.19139457,
+       39.94871862
+      ],
+      [
+       -75.19115471,
+       39.94854683
+      ],
+      [
+       -75.19115959,
+       39.9486512
+      ],
+      [
+       -75.1913292,
+       39.94877268
+      ],
+      [
+       -75.19139457,
+       39.94871862
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "academic top, east",
+    "height_m": 25.6,
+    "start_year": 1971,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "Penn Museum, Expedition Magazine, Restoration & Renewal (2002)",
+      "url": "https://www.penn.museum/sites/expedition/restoration-renewal/"
+     },
+     {
+      "title": "Penn Museum, Expedition Magazine, Architectural Archaeology (1999)",
+      "url": "https://www.penn.museum/sites/expedition/architectural-archaeology/"
+     },
+     {
+      "title": "Wikipedia, Penn Museum",
+      "url": "https://en.wikipedia.org/wiki/Penn_Museum"
+     }
+    ],
+    "footprint_method": "rectangle or ring read from the 2025 LiDAR roof grid (tools/make_landmark_roofs.py)",
+    "form": "loft",
+    "eave_m": 22.299999999999997,
+    "top": [
+     [
+      -75.19115471,
+      39.94854683,
+      22.4
+     ],
+     [
+      -75.19079041,
+      39.94884813,
+      22.4
+     ],
+     [
+      -75.19089812,
+      39.94886746,
+      25.6
+     ],
+     [
+      -75.19115959,
+      39.9486512,
+      25.6
+     ]
+    ],
+    "material": "brick",
+    "material_source": "https://www.penn.museum/sites/expedition/architectural-archaeology/",
+    "material_note": "'red brick and white marble walls topped by terracotta roof tiles'",
+    "roof_material": "roof_red",
+    "roof_material_source": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer",
+    "roof_material_note": "2025 aerial photo: red tiles; the nearest class",
+    "height_source": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+    "notes": "Read from the points of the City's 2025 LiDAR."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.19115471,
+       39.94854683
+      ],
+      [
+       -75.19079041,
+       39.94884813
+      ],
+      [
+       -75.19086065,
+       39.94889845
+      ],
+      [
+       -75.19115959,
+       39.9486512
+      ],
+      [
+       -75.19115471,
+       39.94854683
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "academic lower roof, south",
+    "height_m": 17.3,
+    "start_year": 1971,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "Penn Museum, Expedition Magazine, Restoration & Renewal (2002)",
+      "url": "https://www.penn.museum/sites/expedition/restoration-renewal/"
+     },
+     {
+      "title": "Penn Museum, Expedition Magazine, Architectural Archaeology (1999)",
+      "url": "https://www.penn.museum/sites/expedition/architectural-archaeology/"
+     },
+     {
+      "title": "Wikipedia, Penn Museum",
+      "url": "https://en.wikipedia.org/wiki/Penn_Museum"
+     }
+    ],
+    "footprint_method": "rectangle or ring read from the 2025 LiDAR roof grid (tools/make_landmark_roofs.py)",
+    "form": "loft",
+    "eave_m": 15.0,
+    "top": [
+     [
+      -75.19167712,
+      39.94884717,
+      15.1
+     ],
+     [
+      -75.19114943,
+      39.94846923,
+      15.1
+     ],
+     [
+      -75.19115471,
+      39.94854683,
+      17.3
+     ],
+     [
+      -75.19162929,
+      39.94888673,
+      17.3
+     ]
+    ],
+    "material": "brick",
+    "material_source": "https://www.penn.museum/sites/expedition/architectural-archaeology/",
+    "material_note": "'red brick and white marble walls topped by terracotta roof tiles'",
+    "roof_material": "roof_red",
+    "roof_material_source": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer",
+    "roof_material_note": "2025 aerial photo: red tiles; the nearest class",
+    "windows": {
+     "bay_m": 4.2,
+     "rows": 3,
+     "width_m": 1.8,
+     "height_m": 2.6,
+     "basis": "By rule, a row to a storey; no record of the real ones (# heuristic)"
+    },
+    "height_source": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+    "notes": "Read from the points of the City's 2025 LiDAR."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.19167712,
+       39.94884717
+      ],
+      [
+       -75.19114943,
+       39.94846923
+      ],
+      [
+       -75.19115471,
+       39.94854683
+      ],
+      [
+       -75.19162929,
+       39.94888673
+      ],
+      [
+       -75.19167712,
+       39.94884717
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "academic lower roof, east",
+    "height_m": 17.3,
+    "start_year": 1971,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "Penn Museum, Expedition Magazine, Restoration & Renewal (2002)",
+      "url": "https://www.penn.museum/sites/expedition/restoration-renewal/"
+     },
+     {
+      "title": "Penn Museum, Expedition Magazine, Architectural Archaeology (1999)",
+      "url": "https://www.penn.museum/sites/expedition/architectural-archaeology/"
+     },
+     {
+      "title": "Wikipedia, Penn Museum",
+      "url": "https://en.wikipedia.org/wiki/Penn_Museum"
+     }
+    ],
+    "footprint_method": "rectangle or ring read from the 2025 LiDAR roof grid (tools/make_landmark_roofs.py)",
+    "form": "loft",
+    "eave_m": 15.0,
+    "top": [
+     [
+      -75.19114943,
+      39.94846923,
+      15.1
+     ],
+     [
+      -75.19074287,
+      39.94880548,
+      15.1
+     ],
+     [
+      -75.19079599,
+      39.94884352,
+      17.3
+     ],
+     [
+      -75.19115471,
+      39.94854683,
+      17.3
+     ]
+    ],
+    "material": "brick",
+    "material_source": "https://www.penn.museum/sites/expedition/architectural-archaeology/",
+    "material_note": "'red brick and white marble walls topped by terracotta roof tiles'",
+    "roof_material": "roof_red",
+    "roof_material_source": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer",
+    "roof_material_note": "2025 aerial photo: red tiles; the nearest class",
+    "windows": {
+     "bay_m": 4.2,
+     "rows": 3,
+     "width_m": 1.8,
+     "height_m": 2.6,
+     "basis": "By rule, a row to a storey; no record of the real ones (# heuristic)"
+    },
+    "height_source": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+    "notes": "Read from the points of the City's 2025 LiDAR."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.19114943,
+       39.94846923
+      ],
+      [
+       -75.19074287,
+       39.94880548
+      ],
+      [
+       -75.19079599,
+       39.94884352
+      ],
+      [
+       -75.19115471,
+       39.94854683
+      ],
+      [
+       -75.19114943,
+       39.94846923
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "machine house",
+    "height_m": 21.0,
+    "start_year": 1971,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "Penn Museum, Expedition Magazine, Restoration & Renewal (2002)",
+      "url": "https://www.penn.museum/sites/expedition/restoration-renewal/"
+     },
+     {
+      "title": "Penn Museum, Expedition Magazine, Architectural Archaeology (1999)",
+      "url": "https://www.penn.museum/sites/expedition/architectural-archaeology/"
+     },
+     {
+      "title": "Wikipedia, Penn Museum",
+      "url": "https://en.wikipedia.org/wiki/Penn_Museum"
+     }
+    ],
+    "footprint_method": "rectangle or ring read from the 2025 LiDAR roof grid (tools/make_landmark_roofs.py)",
+    "material": "brick",
+    "material_source": "https://www.penn.museum/sites/expedition/architectural-archaeology/",
+    "material_note": "'red brick and white marble walls topped by terracotta roof tiles'",
+    "roof_material": "membrane_grey",
+    "roof_material_source": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer",
+    "roof_material_note": "2025 aerial photo: a dark flat roof; its covering is not known",
+    "height_source": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+    "notes": "Read from the points of the City's 2025 LiDAR."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.1908885,
+       39.94890978
+      ],
+      [
+       -75.19075315,
+       39.94881284
+      ],
+      [
+       -75.19068619,
+       39.94886823
+      ],
+      [
+       -75.19082154,
+       39.94896516
+      ],
+      [
+       -75.1908885,
+       39.94890978
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "academic light court",
+    "height_m": 25.7,
+    "start_year": 1971,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "Penn Museum, Expedition Magazine, Restoration & Renewal (2002)",
+      "url": "https://www.penn.museum/sites/expedition/restoration-renewal/"
+     },
+     {
+      "title": "Penn Museum, Expedition Magazine, Architectural Archaeology (1999)",
+      "url": "https://www.penn.museum/sites/expedition/architectural-archaeology/"
+     },
+     {
+      "title": "Wikipedia, Penn Museum",
+      "url": "https://en.wikipedia.org/wiki/Penn_Museum"
+     }
+    ],
+    "footprint_method": "rectangle or ring read from the 2025 LiDAR roof grid (tools/make_landmark_roofs.py)",
+    "base_m": 20.1,
+    "base_source": "Read from the points of the City's 2025 LiDAR.",
+    "material": "brick",
+    "material_source": "https://www.penn.museum/sites/expedition/architectural-archaeology/",
+    "material_note": "'red brick and white marble walls topped by terracotta roof tiles'",
+    "roof_material": "membrane_grey",
+    "roof_material_source": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer",
+    "roof_material_note": "2025 aerial photo: a dark flat roof; its covering is not known",
+    "height_source": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+    "notes": "Read from the points of the City's 2025 LiDAR."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.19115752,
+       39.94881949
+      ],
+      [
+       -75.19121384,
+       39.94874911
+      ],
+      [
+       -75.19119671,
+       39.94873684
+      ],
+      [
+       -75.19110503,
+       39.94881266
+      ],
+      [
+       -75.19111531,
+       39.94882002
+      ],
+      [
+       -75.19115752,
+       39.94881949
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "academic skylight",
+    "height_m": 21.55,
+    "start_year": 1971,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "Penn Museum, Expedition Magazine, Restoration & Renewal (2002)",
+      "url": "https://www.penn.museum/sites/expedition/restoration-renewal/"
+     },
+     {
+      "title": "Penn Museum, Expedition Magazine, Architectural Archaeology (1999)",
+      "url": "https://www.penn.museum/sites/expedition/architectural-archaeology/"
+     },
+     {
+      "title": "Wikipedia, Penn Museum",
+      "url": "https://en.wikipedia.org/wiki/Penn_Museum"
+     }
+    ],
+    "footprint_method": "rectangle or ring read from the 2025 LiDAR roof grid (tools/make_landmark_roofs.py)",
+    "base_m": 20.1,
+    "base_source": "Read from the points of the City's 2025 LiDAR.",
+    "material": "glass_light",
+    "material_source": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer",
+    "material_note": "2025 aerial photo: panes of glass",
+    "height_source": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+    "notes": "Read from the points of the City's 2025 LiDAR. Its slope is drawn flat."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.19120309,
+       39.94873156
+      ],
+      [
+       -75.19117779,
+       39.94868638
+      ],
+      [
+       -75.19101676,
+       39.94881957
+      ],
+      [
+       -75.19110503,
+       39.94881266
+      ],
+      [
+       -75.19120309,
+       39.94873156
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "patio",
+    "height_m": 9.5,
+    "start_year": 1971,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "Penn Museum, Expedition Magazine, Restoration & Renewal (2002)",
+      "url": "https://www.penn.museum/sites/expedition/restoration-renewal/"
+     },
+     {
+      "title": "Penn Museum, Expedition Magazine, Architectural Archaeology (1999)",
+      "url": "https://www.penn.museum/sites/expedition/architectural-archaeology/"
+     },
+     {
+      "title": "Wikipedia, Penn Museum",
+      "url": "https://en.wikipedia.org/wiki/Penn_Museum"
+     }
+    ],
+    "footprint_method": "rectangle or ring read from the 2025 LiDAR roof grid (tools/make_landmark_roofs.py)",
+    "material": "brick",
+    "material_source": "https://www.penn.museum/sites/expedition/architectural-archaeology/",
+    "material_note": "'red brick and white marble walls topped by terracotta roof tiles'",
+    "roof_material": "membrane_grey",
+    "roof_material_source": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer",
+    "roof_material_note": "2025 aerial photo: a dark flat roof; its covering is not known",
+    "height_source": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+    "notes": "Read from the points of the City's 2025 LiDAR."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.19141615,
+       39.94896782
+      ],
+      [
+       -75.19130821,
+       39.94889052
+      ],
+      [
+       -75.19116472,
+       39.94900919
+      ],
+      [
+       -75.19127266,
+       39.9490865
+      ],
+      [
+       -75.19141615,
+       39.94896782
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "patio tower 1",
+    "height_m": 15.3,
+    "start_year": 1971,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "Penn Museum, Expedition Magazine, Restoration & Renewal (2002)",
+      "url": "https://www.penn.museum/sites/expedition/restoration-renewal/"
+     },
+     {
+      "title": "Penn Museum, Expedition Magazine, Architectural Archaeology (1999)",
+      "url": "https://www.penn.museum/sites/expedition/architectural-archaeology/"
+     },
+     {
+      "title": "Wikipedia, Penn Museum",
+      "url": "https://en.wikipedia.org/wiki/Penn_Museum"
+     }
+    ],
+    "footprint_method": "rectangle or ring read from the 2025 LiDAR roof grid (tools/make_landmark_roofs.py)",
+    "material": "brick",
+    "material_source": "https://www.penn.museum/sites/expedition/architectural-archaeology/",
+    "material_note": "'red brick and white marble walls topped by terracotta roof tiles'",
+    "roof_material": "membrane_grey",
+    "roof_material_source": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer",
+    "roof_material_note": "2025 aerial photo: a dark flat roof; its covering is not known",
+    "height_source": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+    "notes": "Read from the points of the City's 2025 LiDAR."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.19132416,
+       39.94905449
+      ],
+      [
+       -75.19128132,
+       39.94902381
+      ],
+      [
+       -75.19123668,
+       39.94906073
+      ],
+      [
+       -75.19127952,
+       39.94909141
+      ],
+      [
+       -75.19132416,
+       39.94905449
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "patio tower 2",
+    "height_m": 15.3,
+    "start_year": 1971,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "Penn Museum, Expedition Magazine, Restoration & Renewal (2002)",
+      "url": "https://www.penn.museum/sites/expedition/restoration-renewal/"
+     },
+     {
+      "title": "Penn Museum, Expedition Magazine, Architectural Archaeology (1999)",
+      "url": "https://www.penn.museum/sites/expedition/architectural-archaeology/"
+     },
+     {
+      "title": "Wikipedia, Penn Museum",
+      "url": "https://en.wikipedia.org/wiki/Penn_Museum"
+     }
+    ],
+    "footprint_method": "rectangle or ring read from the 2025 LiDAR roof grid (tools/make_landmark_roofs.py)",
+    "material": "brick",
+    "material_source": "https://www.penn.museum/sites/expedition/architectural-archaeology/",
+    "material_note": "'red brick and white marble walls topped by terracotta roof tiles'",
+    "roof_material": "membrane_grey",
+    "roof_material_source": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer",
+    "roof_material_note": "2025 aerial photo: a dark flat roof; its covering is not known",
+    "height_source": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+    "notes": "Read from the points of the City's 2025 LiDAR."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.19124535,
+       39.94899804
+      ],
+      [
+       -75.19119909,
+       39.94896491
+      ],
+      [
+       -75.19115445,
+       39.94900183
+      ],
+      [
+       -75.1912007,
+       39.94903496
+      ],
+      [
+       -75.19124535,
+       39.94899804
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "bridge",
+    "height_m": 13.9,
+    "start_year": 1971,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "Penn Museum, Expedition Magazine, Restoration & Renewal (2002)",
+      "url": "https://www.penn.museum/sites/expedition/restoration-renewal/"
+     },
+     {
+      "title": "Penn Museum, Expedition Magazine, Architectural Archaeology (1999)",
+      "url": "https://www.penn.museum/sites/expedition/architectural-archaeology/"
+     },
+     {
+      "title": "Wikipedia, Penn Museum",
+      "url": "https://en.wikipedia.org/wiki/Penn_Museum"
+     }
+    ],
+    "footprint_method": "rectangle or ring read from the 2025 LiDAR roof grid (tools/make_landmark_roofs.py)",
+    "base_m": 9.7,
+    "base_source": "# heuristic: a storey deep",
+    "material": "brick",
+    "material_source": "https://www.penn.museum/sites/expedition/architectural-archaeology/",
+    "material_note": "'red brick and white marble walls topped by terracotta roof tiles'",
+    "roof_material": "membrane_grey",
+    "roof_material_source": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer",
+    "roof_material_note": "2025 aerial photo: a dark flat roof; its covering is not known",
+    "height_source": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+    "notes": "Read from the points of the City's 2025 LiDAR. Its underside is by rule, a storey down (# heuristic)."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.19149308,
+       39.94923207
+      ],
+      [
+       -75.19153348,
+       39.9490334
+      ],
+      [
+       -75.19151151,
+       39.94903075
+      ],
+      [
+       -75.19147112,
+       39.94922942
+      ],
+      [
+       -75.19149308,
+       39.94923207
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "garden gate",
+    "height_m": 5.9,
+    "start_year": 1899,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "Penn Museum, Expedition Magazine, Restoration & Renewal (2002)",
+      "url": "https://www.penn.museum/sites/expedition/restoration-renewal/"
+     },
+     {
+      "title": "Penn Museum, Expedition Magazine, Architectural Archaeology (1999)",
+      "url": "https://www.penn.museum/sites/expedition/architectural-archaeology/"
+     },
+     {
+      "title": "Wikipedia, Penn Museum",
+      "url": "https://en.wikipedia.org/wiki/Penn_Museum"
+     }
+    ],
+    "footprint_method": "rectangle or ring read from the 2025 LiDAR roof grid (tools/make_landmark_roofs.py)",
+    "form": "loft",
+    "eave_m": 4.8,
+    "top": [
+     [
+      -75.19132958,
+      39.94982605,
+      4.9
+     ],
+     [
+      -75.19131125,
+      39.94984122,
+      5.9
+     ],
+     [
+      -75.19129291,
+      39.94985638,
+      4.9
+     ],
+     [
+      -75.19137943,
+      39.94991835,
+      4.9
+     ],
+     [
+      -75.19139777,
+      39.94990318,
+      5.9
+     ],
+     [
+      -75.1914161,
+      39.94988802,
+      4.9
+     ]
+    ],
+    "top_faces": [
+     [
+      0,
+      1,
+      4
+     ],
+     [
+      0,
+      4,
+      5
+     ],
+     [
+      1,
+      2,
+      3
+     ],
+     [
+      1,
+      3,
+      4
+     ]
+    ],
+    "material": "brick",
+    "material_source": "https://www.penn.museum/sites/expedition/architectural-archaeology/",
+    "material_note": "'red brick and white marble walls topped by terracotta roof tiles'",
+    "roof_material": "copper_green",
+    "roof_material_source": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer",
+    "roof_material_note": "2025 aerial photo: a green roof",
+    "height_source": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+    "notes": "Read from the points of the City's 2025 LiDAR."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.19132958,
+       39.94982605
+      ],
+      [
+       -75.19131125,
+       39.94984122
+      ],
+      [
+       -75.19129291,
+       39.94985638
+      ],
+      [
+       -75.19137943,
+       39.94991835
+      ],
+      [
+       -75.19139777,
+       39.94990318
+      ],
+      [
+       -75.1914161,
+       39.94988802
+      ],
+      [
+       -75.19132958,
+       39.94982605
+      ]
+     ]
+    ]
+   }
+  }
+ ]
+}

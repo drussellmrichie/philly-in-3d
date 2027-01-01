@@ -1,0 +1,1887 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "mfl-69th-approach",
+    "length_m": 1055,
+    "geometry_source": "OpenStreetMap (c) OpenStreetMap contributors, ODbL; Overpass, cached in data/raw/osm_elevated_rail.json"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -75.2495105,
+      39.9633601
+     ],
+     [
+      -75.2503394,
+      39.963943
+     ],
+     [
+      -75.2505725,
+      39.9640608
+     ],
+     [
+      -75.250821,
+      39.9641467
+     ],
+     [
+      -75.2510634,
+      39.9642007
+     ],
+     [
+      -75.2531157,
+      39.9645473
+     ],
+     [
+      -75.2535232,
+      39.9645903
+     ],
+     [
+      -75.2539749,
+      39.9645923
+     ],
+     [
+      -75.2543458,
+      39.964552
+     ],
+     [
+      -75.2548253,
+      39.9644486
+     ],
+     [
+      -75.2551498,
+      39.9643398
+     ],
+     [
+      -75.2554004,
+      39.9642285
+     ],
+     [
+      -75.2566546,
+      39.9634834
+     ],
+     [
+      -75.2579038,
+      39.9626039
+     ],
+     [
+      -75.2580865,
+      39.9625055
+     ],
+     [
+      -75.2581943,
+      39.9624779
+     ],
+     [
+      -75.2584202,
+      39.9624779
+     ],
+     [
+      -75.2601049,
+      39.9626222
+     ],
+     [
+      -75.2601339,
+      39.9626274
+     ],
+     [
+      -75.2601942,
+      39.9626973
+     ],
+     [
+      -75.2603947,
+      39.9628378
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "mfl-69th-approach",
+    "length_m": 385,
+    "geometry_source": "OpenStreetMap (c) OpenStreetMap contributors, ODbL; Overpass, cached in data/raw/osm_elevated_rail.json"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -75.2614871,
+      39.962964
+     ],
+     [
+      -75.261467,
+      39.962897
+     ],
+     [
+      -75.2615015,
+      39.9628148
+     ],
+     [
+      -75.2615077,
+      39.9627114
+     ],
+     [
+      -75.2614858,
+      39.9625993
+     ],
+     [
+      -75.2614384,
+      39.9625033
+     ],
+     [
+      -75.2613251,
+      39.9623894
+     ],
+     [
+      -75.2612576,
+      39.9623503
+     ],
+     [
+      -75.2611368,
+      39.9623092
+     ],
+     [
+      -75.2610244,
+      39.9622923
+     ],
+     [
+      -75.2608472,
+      39.962314
+     ],
+     [
+      -75.2604252,
+      39.9624617
+     ],
+     [
+      -75.2600774,
+      39.9625323
+     ],
+     [
+      -75.2600226,
+      39.9624794
+     ],
+     [
+      -75.2588638,
+      39.9623888
+     ],
+     [
+      -75.2587979,
+      39.9624378
+     ],
+     [
+      -75.2584927,
+      39.9624117
+     ],
+     [
+      -75.2584562,
+      39.962354
+     ],
+     [
+      -75.258394,
+      39.9624077
+     ],
+     [
+      -75.2582536,
+      39.9624164
+     ],
+     [
+      -75.2581747,
+      39.962436
+     ],
+     [
+      -75.2579103,
+      39.9625747
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "mfl-69th-approach",
+    "length_m": 356,
+    "geometry_source": "OpenStreetMap (c) OpenStreetMap contributors, ODbL; Overpass, cached in data/raw/osm_elevated_rail.json"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -75.2614322,
+      39.9628574
+     ],
+     [
+      -75.2614737,
+      39.9627117
+     ],
+     [
+      -75.2614603,
+      39.9626192
+     ],
+     [
+      -75.2614254,
+      39.9625472
+     ],
+     [
+      -75.2612859,
+      39.9624074
+     ],
+     [
+      -75.2612108,
+      39.9623684
+     ],
+     [
+      -75.2610231,
+      39.9623211
+     ],
+     [
+      -75.2608541,
+      39.9623293
+     ],
+     [
+      -75.2607709,
+      39.9623499
+     ],
+     [
+      -75.260205,
+      39.9625596
+     ],
+     [
+      -75.2600226,
+      39.9625904
+     ],
+     [
+      -75.2583032,
+      39.9624536
+     ],
+     [
+      -75.2581865,
+      39.9624603
+     ],
+     [
+      -75.2580748,
+      39.9624896
+     ],
+     [
+      -75.2579103,
+      39.9625747
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "mfl-69th-approach",
+    "length_m": 93,
+    "geometry_source": "OpenStreetMap (c) OpenStreetMap contributors, ODbL; Overpass, cached in data/raw/osm_elevated_rail.json"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -75.2603947,
+      39.9628378
+     ],
+     [
+      -75.2607202,
+      39.9630709
+     ],
+     [
+      -75.2608608,
+      39.9631179
+     ],
+     [
+      -75.2610958,
+      39.9631271
+     ],
+     [
+      -75.2611934,
+      39.9631054
+     ],
+     [
+      -75.261322,
+      39.9630474
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "mfl-el-west",
+    "length_m": 3274,
+    "geometry_source": "OpenStreetMap (c) OpenStreetMap contributors, ODbL; Overpass, cached in data/raw/osm_elevated_rail.json"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -75.2495105,
+      39.9633601
+     ],
+     [
+      -75.2491914,
+      39.9631926
+     ],
+     [
+      -75.2487805,
+      39.9630331
+     ],
+     [
+      -75.2483866,
+      39.9629298
+     ],
+     [
+      -75.247961,
+      39.9628619
+     ],
+     [
+      -75.2131336,
+      39.958546
+     ],
+     [
+      -75.2127345,
+      39.9585293
+     ],
+     [
+      -75.2117794,
+      39.9585555
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "market-el-east",
+    "length_m": 2584,
+    "geometry_source": "City of Philadelphia street centerline (MARKET ST, from [-75.21178, 39.95856] to 30TH ST); route from the sources in rail_dates.yaml; end vertices: the west end of the PRT's Schuylkill bridge, 100 ft (30.5 m) north of the Market Street centre line (PRT 1908)"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -75.2118166,
+      39.9583854
+     ],
+     [
+      -75.1917361,
+      39.955893
+     ],
+     [
+      -75.1833368,
+      39.9548281
+     ],
+     [
+      -75.181951,
+      39.954958
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "market-el-incline",
+    "length_m": 457,
+    "geometry_source": "City street centerline at 22nd and 23rd Streets, then the bridge line 100 ft north of Market Street to the bridge's west end (PRT 1908)"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -75.17678,
+      39.954033
+     ],
+     [
+      -75.17783,
+      39.954168
+     ],
+     [
+      -75.178938,
+      39.954597
+     ],
+     [
+      -75.181951,
+      39.954958
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "mfl-ramp-west",
+    "length_m": 192,
+    "geometry_source": "OpenStreetMap (c) OpenStreetMap contributors, ODbL; Overpass, cached in data/raw/osm_elevated_rail.json"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -75.2095275,
+      39.958565
+     ],
+     [
+      -75.2100333,
+      39.9585797
+     ],
+     [
+      -75.2117794,
+      39.9585555
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "front-water-incline",
+    "length_m": 197,
+    "geometry_source": "City street centerline of Front Street, 27 m north of Market to 10 m south of Arch (the building lines), 25 m east (PRT 1908)"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -75.141801,
+      39.949874
+     ],
+     [
+      -75.141579,
+      39.95074
+     ],
+     [
+      -75.141386,
+      39.951623
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "delaware-ave-el-north",
+    "length_m": 446,
+    "geometry_source": "City of Philadelphia street centerline (CHRISTOPHER COLUMBUS BLVD, from [-75.14064, 39.95125] to CHESTNUT ST); route from the sources in rail_dates.yaml; end vertices: curve from the top of the incline at Arch Street along Arch to Delaware Avenue 144 ft south of Arch (PRT 1908)"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -75.141386,
+      39.951623
+     ],
+     [
+      -75.140921,
+      39.951579
+     ],
+     [
+      -75.1407,
+      39.95143
+     ],
+     [
+      -75.1406839,
+      39.9512563
+     ],
+     [
+      -75.1409918,
+      39.9499863
+     ],
+     [
+      -75.1414257,
+      39.9480519
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "delaware-ave-el-south",
+    "length_m": 792,
+    "geometry_source": "City of Philadelphia street centerline (CHRISTOPHER COLUMBUS BLVD, from CHESTNUT ST to SOUTH ST); route from the sources in rail_dates.yaml"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -75.1414257,
+      39.9480519
+     ],
+     [
+      -75.1416558,
+      39.9470259
+     ],
+     [
+      -75.1420581,
+      39.9451335
+     ],
+     [
+      -75.1422284,
+      39.9440374
+     ],
+     [
+      -75.142331,
+      39.9428106
+     ],
+     [
+      -75.1423791,
+      39.9415948
+     ],
+     [
+      -75.142386,
+      39.9409702
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "frankford-el-front-st",
+    "length_m": 1411,
+    "geometry_source": "City of Philadelphia street centerline (FRONT ST, from ARCH ST to [-75.13832, 39.9641]); route from the sources in rail_dates.yaml; end vertices: the top of the Front and Water Street incline at Arch Street (PRT 1908)"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -75.141386,
+      39.951623
+     ],
+     [
+      -75.1402361,
+      39.9554918
+     ],
+     [
+      -75.1403137,
+      39.9555372
+     ],
+     [
+      -75.1403593,
+      39.9556313
+     ],
+     [
+      -75.1403443,
+      39.955727
+     ],
+     [
+      -75.1377863,
+      39.9639227
+     ],
+     [
+      -75.137768,
+      39.963968
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "frankford-el",
+    "length_m": 8933,
+    "geometry_source": "OpenStreetMap (c) OpenStreetMap contributors, ODbL; Overpass, cached in data/raw/osm_elevated_rail.json"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -75.0775958,
+      40.0242948
+     ],
+     [
+      -75.0774406,
+      40.0241636
+     ],
+     [
+      -75.0773597,
+      40.0240339
+     ],
+     [
+      -75.0773428,
+      40.0238395
+     ],
+     [
+      -75.0773679,
+      40.0237532
+     ],
+     [
+      -75.0774208,
+      40.0236727
+     ],
+     [
+      -75.0787432,
+      40.0222751
+     ],
+     [
+      -75.0787173,
+      40.0222069
+     ],
+     [
+      -75.0794116,
+      40.0214146
+     ],
+     [
+      -75.0868513,
+      40.013334
+     ],
+     [
+      -75.0878809,
+      40.0122338
+     ],
+     [
+      -75.0880748,
+      40.0119707
+     ],
+     [
+      -75.0894305,
+      40.0098542
+     ],
+     [
+      -75.0895521,
+      40.0097062
+     ],
+     [
+      -75.0898248,
+      40.0094765
+     ],
+     [
+      -75.0902577,
+      40.0092181
+     ],
+     [
+      -75.1054689,
+      40.0008541
+     ],
+     [
+      -75.1063571,
+      40.0003516
+     ],
+     [
+      -75.1081464,
+      39.9993885
+     ],
+     [
+      -75.1120925,
+      39.997225
+     ],
+     [
+      -75.1246305,
+      39.990317
+     ],
+     [
+      -75.1315486,
+      39.986527
+     ],
+     [
+      -75.1317725,
+      39.9863803
+     ],
+     [
+      -75.1318868,
+      39.986236
+     ],
+     [
+      -75.1319339,
+      39.9861137
+     ],
+     [
+      -75.1340109,
+      39.9763469
+     ],
+     [
+      -75.1342907,
+      39.9751393
+     ],
+     [
+      -75.1369694,
+      39.9665468
+     ],
+     [
+      -75.1372186,
+      39.9656977
+     ],
+     [
+      -75.1373404,
+      39.9654002
+     ],
+     [
+      -75.1376073,
+      39.9649454
+     ],
+     [
+      -75.1378262,
+      39.9646473
+     ],
+     [
+      -75.1383011,
+      39.9640866
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "mfl-i95",
+    "length_m": 1281,
+    "geometry_source": "OpenStreetMap (c) OpenStreetMap contributors, ODbL; Overpass, cached in data/raw/osm_elevated_rail.json"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -75.138302,
+      39.9640854
+     ],
+     [
+      -75.138579,
+      39.9637604
+     ],
+     [
+      -75.1390049,
+      39.9631874
+     ],
+     [
+      -75.1396618,
+      39.9621689
+     ],
+     [
+      -75.1399263,
+      39.9616914
+     ],
+     [
+      -75.1401554,
+      39.9611894
+     ],
+     [
+      -75.1403573,
+      39.9606853
+     ],
+     [
+      -75.1407453,
+      39.9594781
+     ],
+     [
+      -75.1409995,
+      39.9584386
+     ],
+     [
+      -75.1412525,
+      39.9571935
+     ],
+     [
+      -75.1413418,
+      39.9566085
+     ],
+     [
+      -75.1414165,
+      39.9559396
+     ],
+     [
+      -75.1414712,
+      39.9551209
+     ],
+     [
+      -75.1414764,
+      39.9547706
+     ],
+     [
+      -75.1414539,
+      39.9539927
+     ],
+     [
+      -75.1413707,
+      39.9529841
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "reading-viaduct",
+    "length_m": 699,
+    "geometry_source": "OpenStreetMap (c) OpenStreetMap contributors, ODbL; Overpass, cached in data/raw/osm_elevated_rail.json"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -75.1528574,
+      39.9625705
+     ],
+     [
+      -75.1535781,
+      39.9610729
+     ],
+     [
+      -75.1538017,
+      39.9607468
+     ],
+     [
+      -75.1541297,
+      39.9604322
+     ],
+     [
+      -75.154405,
+      39.9602423
+     ],
+     [
+      -75.1550097,
+      39.9599304
+     ],
+     [
+      -75.1559703,
+      39.9594734
+     ],
+     [
+      -75.155999,
+      39.9594376
+     ],
+     [
+      -75.1564194,
+      39.9592458
+     ],
+     [
+      -75.1566095,
+      39.9591201
+     ],
+     [
+      -75.1568806,
+      39.9588866
+     ],
+     [
+      -75.1570833,
+      39.9586729
+     ],
+     [
+      -75.157207,
+      39.9585079
+     ],
+     [
+      -75.1575843,
+      39.9578639
+     ],
+     [
+      -75.1576345,
+      39.9577438
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "reading-viaduct-south",
+    "length_m": 452,
+    "geometry_source": "USGS 7.5' Philadelphia quadrangle, 1949 (public domain): the tracks run straight north from the train shed to Vine Street"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -75.159247,
+      39.953863
+     ],
+     [
+      -75.157635,
+      39.957744
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "septa-airport-line",
+    "length_m": 1518,
+    "geometry_source": "OpenStreetMap (c) OpenStreetMap contributors, ODbL: the centre line between the two tracks of ways 46699643 and 61694723 (the bridge, bridge=yes, layer 2) and the terminal tracks 61695169, 457488033, 769725002, 769725003, 1494117672, and 1494117673, all named 'Airport Line', from Geofabrik's Pennsylvania extract of 2026-09-30, less the stretch within 4 m of the scene's rail"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -75.248262,
+      39.875634
+     ],
+     [
+      -75.249932,
+      39.875296
+     ],
+     [
+      -75.2521,
+      39.87488
+     ],
+     [
+      -75.252435,
+      39.874835
+     ],
+     [
+      -75.252729,
+      39.874814
+     ],
+     [
+      -75.253043,
+      39.874806
+     ],
+     [
+      -75.253338,
+      39.87482
+     ],
+     [
+      -75.25378,
+      39.874875
+     ],
+     [
+      -75.254265,
+      39.874986
+     ],
+     [
+      -75.254697,
+      39.875133
+     ],
+     [
+      -75.255035,
+      39.875288
+     ],
+     [
+      -75.255374,
+      39.875484
+     ],
+     [
+      -75.255711,
+      39.875734
+     ],
+     [
+      -75.255891,
+      39.875897
+     ],
+     [
+      -75.256201,
+      39.876255
+     ],
+     [
+      -75.256362,
+      39.876496
+     ],
+     [
+      -75.256533,
+      39.876852
+     ],
+     [
+      -75.25662,
+      39.877121
+     ],
+     [
+      -75.256681,
+      39.877441
+     ],
+     [
+      -75.256691,
+      39.877748
+     ],
+     [
+      -75.256656,
+      39.87807
+     ],
+     [
+      -75.256593,
+      39.878327
+     ],
+     [
+      -75.256484,
+      39.878614
+     ],
+     [
+      -75.256291,
+      39.878953
+     ],
+     [
+      -75.255999,
+      39.879345
+     ],
+     [
+      -75.253296,
+      39.882361
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "west-philadelphia-elevated",
+    "length_m": 3313,
+    "geometry_source": "OpenStreetMap (c) OpenStreetMap contributors, ODbL, from Geofabrik's Pennsylvania extract on disk: ways 30952982, 134093246, and 134093254 (the south embankment), 30953527, 1467129900, and 134086166 (the viaduct, with the abandoned track 133569928 beside it: the line between the two), 134093257 and 134090879 (the north end, on the ground)"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -75.192656,
+      39.943861
+     ],
+     [
+      -75.192864,
+      39.944072
+     ],
+     [
+      -75.19294,
+      39.94418
+     ],
+     [
+      -75.193038,
+      39.944353
+     ],
+     [
+      -75.193091,
+      39.944489
+     ],
+     [
+      -75.193126,
+      39.944608
+     ],
+     [
+      -75.193157,
+      39.944871
+     ],
+     [
+      -75.193128,
+      39.945133
+     ],
+     [
+      -75.193047,
+      39.945359
+     ],
+     [
+      -75.192899,
+      39.945608
+     ],
+     [
+      -75.192733,
+      39.945793
+     ],
+     [
+      -75.192538,
+      39.945968
+     ],
+     [
+      -75.191998,
+      39.946398
+     ],
+     [
+      -75.19,
+      39.947873
+     ],
+     [
+      -75.188863,
+      39.948877
+     ],
+     [
+      -75.187536,
+      39.950205
+     ],
+     [
+      -75.186538,
+      39.951166
+     ],
+     [
+      -75.186342,
+      39.951399
+     ],
+     [
+      -75.186156,
+      39.951659
+     ],
+     [
+      -75.186012,
+      39.951903
+     ],
+     [
+      -75.185883,
+      39.952175
+     ],
+     [
+      -75.185795,
+      39.952433
+     ],
+     [
+      -75.18539,
+      39.954321
+     ],
+     [
+      -75.185286,
+      39.954677
+     ],
+     [
+      -75.184255,
+      39.957458
+     ],
+     [
+      -75.1841,
+      39.958006
+     ],
+     [
+      -75.18399,
+      39.958605
+     ],
+     [
+      -75.183926,
+      39.959219
+     ],
+     [
+      -75.183915,
+      39.959715
+     ],
+     [
+      -75.183937,
+      39.960205
+     ],
+     [
+      -75.184002,
+      39.960731
+     ],
+     [
+      -75.184164,
+      39.961467
+     ],
+     [
+      -75.184282,
+      39.961856
+     ],
+     [
+      -75.184474,
+      39.962367
+     ],
+     [
+      -75.184806,
+      39.96307
+     ],
+     [
+      -75.185062,
+      39.963519
+     ],
+     [
+      -75.18531,
+      39.963881
+     ],
+     [
+      -75.185335,
+      39.963953
+     ],
+     [
+      -75.185895,
+      39.964572
+     ],
+     [
+      -75.18708,
+      39.965787
+     ],
+     [
+      -75.187294,
+      39.965993
+     ],
+     [
+      -75.187559,
+      39.966205
+     ],
+     [
+      -75.18803,
+      39.966509
+     ],
+     [
+      -75.188296,
+      39.966643
+     ],
+     [
+      -75.188805,
+      39.966856
+     ],
+     [
+      -75.189103,
+      39.966948
+     ],
+     [
+      -75.190724,
+      39.967384
+     ],
+     [
+      -75.192841,
+      39.967941
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "suburban-north-viaduct",
+    "length_m": 820,
+    "geometry_source": "OpenStreetMap (c) OpenStreetMap contributors, ODbL, from Geofabrik's Pennsylvania extract on disk: the centre line between the two tracks of the ways named 'Main Line' from the tunnel's mouth at 20th Street (310318257, 43350779) to 43350775 and 96343287 in the station and 769773531 west of it"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -75.174859,
+      39.955198
+     ],
+     [
+      -75.176556,
+      39.955412
+     ],
+     [
+      -75.177248,
+      39.955505
+     ],
+     [
+      -75.17748,
+      39.955545
+     ],
+     [
+      -75.177707,
+      39.955593
+     ],
+     [
+      -75.178097,
+      39.955696
+     ],
+     [
+      -75.178635,
+      39.955876
+     ],
+     [
+      -75.179912,
+      39.956325
+     ],
+     [
+      -75.180126,
+      39.956393
+     ],
+     [
+      -75.180345,
+      39.956449
+     ],
+     [
+      -75.180854,
+      39.95655
+     ],
+     [
+      -75.184108,
+      39.957034
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "suburban-north-suburban-approach",
+    "length_m": 153,
+    "geometry_source": "OpenStreetMap (c) OpenStreetMap contributors, ODbL, from Geofabrik's Pennsylvania extract on disk: the centre line between the two tracks of the ways named 'Main Line' from the tunnel's mouth at 20th Street (310318257, 43350779) to 43350775 and 96343287 in the station and 769773531 west of it"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -75.173092,
+      39.954974
+     ],
+     [
+      -75.174859,
+      39.955198
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "main-line-loop-east",
+    "length_m": 1824,
+    "geometry_source": "OpenStreetMap (c) OpenStreetMap contributors, ODbL, from Geofabrik's Pennsylvania extract on disk: the centre line between the two tracks of the ways named 'Main Line' from the tunnel's mouth at 20th Street (310318257, 43350779) to 43350775 and 96343287 in the station and 769773531 west of it"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -75.184108,
+      39.957034
+     ],
+     [
+      -75.184365,
+      39.957073
+     ],
+     [
+      -75.184474,
+      39.957105
+     ],
+     [
+      -75.184584,
+      39.957146
+     ],
+     [
+      -75.184738,
+      39.957216
+     ],
+     [
+      -75.184883,
+      39.957292
+     ],
+     [
+      -75.185021,
+      39.957382
+     ],
+     [
+      -75.185148,
+      39.957481
+     ],
+     [
+      -75.185262,
+      39.957583
+     ],
+     [
+      -75.185365,
+      39.957695
+     ],
+     [
+      -75.185454,
+      39.95782
+     ],
+     [
+      -75.185519,
+      39.957946
+     ],
+     [
+      -75.185591,
+      39.958119
+     ],
+     [
+      -75.185629,
+      39.958253
+     ],
+     [
+      -75.186236,
+      39.961144
+     ],
+     [
+      -75.186279,
+      39.961458
+     ],
+     [
+      -75.186299,
+      39.961684
+     ],
+     [
+      -75.186359,
+      39.962899
+     ],
+     [
+      -75.186382,
+      39.963168
+     ],
+     [
+      -75.186403,
+      39.963347
+     ],
+     [
+      -75.186428,
+      39.963479
+     ],
+     [
+      -75.186515,
+      39.963787
+     ],
+     [
+      -75.186603,
+      39.964
+     ],
+     [
+      -75.186685,
+      39.964168
+     ],
+     [
+      -75.186775,
+      39.964333
+     ],
+     [
+      -75.186854,
+      39.964453
+     ],
+     [
+      -75.187116,
+      39.964802
+     ],
+     [
+      -75.187392,
+      39.965147
+     ],
+     [
+      -75.187579,
+      39.965374
+     ],
+     [
+      -75.187935,
+      39.965785
+     ],
+     [
+      -75.188151,
+      39.965999
+     ],
+     [
+      -75.188268,
+      39.9661
+     ],
+     [
+      -75.188481,
+      39.966254
+     ],
+     [
+      -75.188851,
+      39.966475
+     ],
+     [
+      -75.189102,
+      39.966592
+     ],
+     [
+      -75.189309,
+      39.966676
+     ],
+     [
+      -75.189577,
+      39.966765
+     ],
+     [
+      -75.189851,
+      39.966845
+     ],
+     [
+      -75.190901,
+      39.967127
+     ],
+     [
+      -75.191119,
+      39.967193
+     ],
+     [
+      -75.195875,
+      39.968466
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "suburban-south-viaduct",
+    "length_m": 805,
+    "geometry_source": "OpenStreetMap (c) OpenStreetMap contributors, ODbL, from Geofabrik's Pennsylvania extract on disk: the centre line between the two tracks of the ways named 'Main Line' from the tunnel's mouth at 20th Street (769773496, 769773493) to 43352433 and 43356333 in the station and 97861597 west of it"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -75.174856,
+      39.955113
+     ],
+     [
+      -75.177327,
+      39.955422
+     ],
+     [
+      -75.177668,
+      39.955489
+     ],
+     [
+      -75.178059,
+      39.955591
+     ],
+     [
+      -75.178653,
+      39.955784
+     ],
+     [
+      -75.179077,
+      39.955939
+     ],
+     [
+      -75.179094,
+      39.955921
+     ],
+     [
+      -75.179474,
+      39.956038
+     ],
+     [
+      -75.179697,
+      39.956098
+     ],
+     [
+      -75.180097,
+      39.956167
+     ],
+     [
+      -75.184006,
+      39.956647
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "suburban-south-suburban-approach",
+    "length_m": 151,
+    "geometry_source": "OpenStreetMap (c) OpenStreetMap contributors, ODbL, from Geofabrik's Pennsylvania extract on disk: the centre line between the two tracks of the ways named 'Main Line' from the tunnel's mouth at 20th Street (769773496, 769773493) to 43352433 and 43356333 in the station and 97861597 west of it"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -75.173111,
+      39.954894
+     ],
+     [
+      -75.174856,
+      39.955113
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "main-line-loop-west",
+    "length_m": 2156,
+    "geometry_source": "OpenStreetMap (c) OpenStreetMap contributors, ODbL, from Geofabrik's Pennsylvania extract on disk: the centre line between the two tracks of the ways named 'Main Line' from the tunnel's mouth at 20th Street (769773496, 769773493) to 43352433 and 43356333 in the station and 97861597 west of it"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -75.184006,
+      39.956647
+     ],
+     [
+      -75.184209,
+      39.956672
+     ],
+     [
+      -75.184617,
+      39.956701
+     ],
+     [
+      -75.185435,
+      39.956708
+     ],
+     [
+      -75.185667,
+      39.956721
+     ],
+     [
+      -75.185783,
+      39.956734
+     ],
+     [
+      -75.186063,
+      39.95679
+     ],
+     [
+      -75.186275,
+      39.956858
+     ],
+     [
+      -75.186427,
+      39.95692
+     ],
+     [
+      -75.186572,
+      39.956994
+     ],
+     [
+      -75.186711,
+      39.957076
+     ],
+     [
+      -75.186837,
+      39.957168
+     ],
+     [
+      -75.186987,
+      39.957301
+     ],
+     [
+      -75.187088,
+      39.957412
+     ],
+     [
+      -75.187201,
+      39.957565
+     ],
+     [
+      -75.187288,
+      39.957729
+     ],
+     [
+      -75.187334,
+      39.957858
+     ],
+     [
+      -75.187375,
+      39.958034
+     ],
+     [
+      -75.187394,
+      39.95821
+     ],
+     [
+      -75.187393,
+      39.958344
+     ],
+     [
+      -75.18735,
+      39.958657
+     ],
+     [
+      -75.186854,
+      39.961058
+     ],
+     [
+      -75.186788,
+      39.961462
+     ],
+     [
+      -75.186754,
+      39.962003
+     ],
+     [
+      -75.186757,
+      39.962318
+     ],
+     [
+      -75.186771,
+      39.962544
+     ],
+     [
+      -75.186833,
+      39.963039
+     ],
+     [
+      -75.186925,
+      39.963484
+     ],
+     [
+      -75.187001,
+      39.963749
+     ],
+     [
+      -75.187158,
+      39.964185
+     ],
+     [
+      -75.187252,
+      39.964399
+     ],
+     [
+      -75.187393,
+      39.964695
+     ],
+     [
+      -75.187541,
+      39.964943
+     ],
+     [
+      -75.187775,
+      39.965257
+     ],
+     [
+      -75.187939,
+      39.965446
+     ],
+     [
+      -75.188194,
+      39.965694
+     ],
+     [
+      -75.188351,
+      39.965829
+     ],
+     [
+      -75.188584,
+      39.966016
+     ],
+     [
+      -75.188764,
+      39.966138
+     ],
+     [
+      -75.189003,
+      39.966278
+     ],
+     [
+      -75.189294,
+      39.966436
+     ],
+     [
+      -75.189542,
+      39.966555
+     ],
+     [
+      -75.189801,
+      39.966661
+     ],
+     [
+      -75.190065,
+      39.966757
+     ],
+     [
+      -75.190282,
+      39.966825
+     ],
+     [
+      -75.190615,
+      39.966913
+     ],
+     [
+      -75.190954,
+      39.966982
+     ],
+     [
+      -75.191468,
+      39.967072
+     ],
+     [
+      -75.192261,
+      39.96723
+     ],
+     [
+      -75.192992,
+      39.967395
+     ],
+     [
+      -75.193703,
+      39.967603
+     ],
+     [
+      -75.194023,
+      39.967714
+     ],
+     [
+      -75.195344,
+      39.968199
+     ],
+     [
+      -75.19572,
+      39.968325
+     ],
+     [
+      -75.196481,
+      39.96856
+     ],
+     [
+      -75.19786,
+      39.968935
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "west-chester-line-viaduct",
+    "length_m": 499,
+    "geometry_source": "OpenStreetMap (c) OpenStreetMap contributors, ODbL, from Geofabrik's Pennsylvania extract on disk: the centre line between the two tracks of the ways named 'West Chester Line' from its junction over the river (96343265) to its tunnel's mouth (43344427, 43344423)"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -75.179077,
+      39.955939
+     ],
+     [
+      -75.179722,
+      39.956158
+     ],
+     [
+      -75.180155,
+      39.956289
+     ],
+     [
+      -75.180264,
+      39.956319
+     ],
+     [
+      -75.18043,
+      39.956352
+     ],
+     [
+      -75.182665,
+      39.956707
+     ],
+     [
+      -75.184,
+      39.956876
+     ],
+     [
+      -75.184282,
+      39.956912
+     ],
+     [
+      -75.184573,
+      39.956936
+     ],
+     [
+      -75.184748,
+      39.956938
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "west-chester-line-approach",
+    "length_m": 76,
+    "geometry_source": "OpenStreetMap (c) OpenStreetMap contributors, ODbL, from Geofabrik's Pennsylvania extract on disk: the centre line between the two tracks of the ways named 'West Chester Line' from its junction over the river (96343265) to its tunnel's mouth (43344427, 43344423)"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -75.184748,
+      39.956938
+     ],
+     [
+      -75.184812,
+      39.956904
+     ],
+     [
+      -75.185042,
+      39.956907
+     ],
+     [
+      -75.185214,
+      39.956899
+     ],
+     [
+      -75.185443,
+      39.956872
+     ],
+     [
+      -75.185611,
+      39.956841
+     ]
+    ]
+   }
+  }
+ ]
+}

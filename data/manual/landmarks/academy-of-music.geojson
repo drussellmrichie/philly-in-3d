@@ -1,0 +1,798 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "auditorium",
+    "height_m": 28.0,
+    "start_year": 1857.0,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "Encyclopedia of Greater Philadelphia, Opera and Opera Houses",
+      "url": "https://philadelphiaencyclopedia.org/essays/opera-and-opera-houses/"
+     },
+     {
+      "title": "Wikipedia, Academy of Music (Philadelphia)",
+      "url": "https://en.wikipedia.org/wiki/Academy_of_Music_(Philadelphia)"
+     }
+    ],
+    "material": "brick",
+    "material_source": "https://en.wikipedia.org/wiki/Academy_of_Music_(Philadelphia)",
+    "material_note": "a relatively plain brick and brownstone exterior",
+    "roof_material": "membrane_grey",
+    "roof_material_source": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer",
+    "roof_material_note": "2025 aerial photo: a pale to mid grey roof; its covering is not known",
+    "form": "loft",
+    "eave_m": 17.2,
+    "top": [
+     [
+      -75.16502122,
+      39.94801042,
+      28.0
+     ],
+     [
+      -75.16533886,
+      39.94805009,
+      28.0
+     ],
+     [
+      -75.16533886,
+      39.94805009,
+      28.0
+     ],
+     [
+      -75.16502122,
+      39.94801042,
+      28.0
+     ]
+    ],
+    "windows": {
+     "bay_m": 4.6,
+     "rows": 3,
+     "width_m": 1.5,
+     "height_m": 2.8,
+     "basis": "a rule for the building's age and height, not its own windows (# heuristic)"
+    },
+    "footprint_method": "rectangle or ring read from the 2025 LiDAR roof grid (tools/make_landmark_roofs.py)",
+    "height_source": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+    "notes": "The roof's edge and top are read from the roof grid."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.16471017,
+       39.94818691
+      ],
+      [
+       -75.16529463,
+       39.94825989
+      ],
+      [
+       -75.16538065,
+       39.94785184
+      ],
+      [
+       -75.16479619,
+       39.94777886
+      ],
+      [
+       -75.16471017,
+       39.94818691
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "stage house",
+    "height_m": 28.0,
+    "start_year": 1857.0,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "Encyclopedia of Greater Philadelphia, Opera and Opera Houses",
+      "url": "https://philadelphiaencyclopedia.org/essays/opera-and-opera-houses/"
+     },
+     {
+      "title": "Wikipedia, Academy of Music (Philadelphia)",
+      "url": "https://en.wikipedia.org/wiki/Academy_of_Music_(Philadelphia)"
+     }
+    ],
+    "material": "brick",
+    "material_source": "https://en.wikipedia.org/wiki/Academy_of_Music_(Philadelphia)",
+    "material_note": "a relatively plain brick and brownstone exterior",
+    "roof_material": "membrane_grey",
+    "roof_material_source": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer",
+    "roof_material_note": "2025 aerial photo: a pale to mid grey roof; its covering is not known",
+    "form": "loft",
+    "eave_m": 16.9,
+    "top": [
+     [
+      -75.16557185,
+      39.94829451,
+      17.2
+     ],
+     [
+      -75.16558815,
+      39.94821717,
+      20.5
+     ],
+     [
+      -75.16558834,
+      39.94821628,
+      23.5
+     ],
+     [
+      -75.16559733,
+      39.9481736,
+      25.6
+     ],
+     [
+      -75.16561607,
+      39.9480847,
+      28.0
+     ],
+     [
+      -75.16562544,
+      39.94804025,
+      26.2
+     ],
+     [
+      -75.16564568,
+      39.94794424,
+      24.5
+     ],
+     [
+      -75.16564587,
+      39.94794335,
+      19.6
+     ],
+     [
+      -75.16566554,
+      39.94785001,
+      17.0
+     ],
+     [
+      -75.16538833,
+      39.94781539,
+      17.0
+     ],
+     [
+      -75.16536865,
+      39.94790874,
+      19.6
+     ],
+     [
+      -75.16536847,
+      39.94790962,
+      24.5
+     ],
+     [
+      -75.16534823,
+      39.94800564,
+      26.2
+     ],
+     [
+      -75.16533886,
+      39.94805009,
+      28.0
+     ],
+     [
+      -75.16532012,
+      39.94813899,
+      25.6
+     ],
+     [
+      -75.16531112,
+      39.94818166,
+      23.5
+     ],
+     [
+      -75.16531094,
+      39.94818255,
+      20.5
+     ],
+     [
+      -75.16529463,
+      39.94825989,
+      17.2
+     ]
+    ],
+    "top_faces": [
+     [
+      0,
+      1,
+      16
+     ],
+     [
+      0,
+      16,
+      17
+     ],
+     [
+      1,
+      2,
+      15
+     ],
+     [
+      1,
+      15,
+      16
+     ],
+     [
+      2,
+      3,
+      14
+     ],
+     [
+      2,
+      14,
+      15
+     ],
+     [
+      3,
+      4,
+      13
+     ],
+     [
+      3,
+      13,
+      14
+     ],
+     [
+      4,
+      5,
+      12
+     ],
+     [
+      4,
+      12,
+      13
+     ],
+     [
+      5,
+      6,
+      11
+     ],
+     [
+      5,
+      11,
+      12
+     ],
+     [
+      6,
+      7,
+      10
+     ],
+     [
+      6,
+      10,
+      11
+     ],
+     [
+      7,
+      8,
+      9
+     ],
+     [
+      7,
+      9,
+      10
+     ]
+    ],
+    "windows": {
+     "bay_m": 4.6,
+     "rows": 3,
+     "width_m": 1.5,
+     "height_m": 2.8,
+     "basis": "a rule for the building's age and height, not its own windows (# heuristic)"
+    },
+    "footprint_method": "rectangle or ring read from the 2025 LiDAR roof grid (tools/make_landmark_roofs.py)",
+    "height_source": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+    "notes": "The roof's section is read from the roof grid."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.16557185,
+       39.94829451
+      ],
+      [
+       -75.16558815,
+       39.94821717
+      ],
+      [
+       -75.16558834,
+       39.94821628
+      ],
+      [
+       -75.16559733,
+       39.9481736
+      ],
+      [
+       -75.16561607,
+       39.9480847
+      ],
+      [
+       -75.16562544,
+       39.94804025
+      ],
+      [
+       -75.16564568,
+       39.94794424
+      ],
+      [
+       -75.16564587,
+       39.94794335
+      ],
+      [
+       -75.16566554,
+       39.94785001
+      ],
+      [
+       -75.16538833,
+       39.94781539
+      ],
+      [
+       -75.16536865,
+       39.94790874
+      ],
+      [
+       -75.16536847,
+       39.94790962
+      ],
+      [
+       -75.16534823,
+       39.94800564
+      ],
+      [
+       -75.16533886,
+       39.94805009
+      ],
+      [
+       -75.16532012,
+       39.94813899
+      ],
+      [
+       -75.16531112,
+       39.94818166
+      ],
+      [
+       -75.16531094,
+       39.94818255
+      ],
+      [
+       -75.16529463,
+       39.94825989
+      ],
+      [
+       -75.16557185,
+       39.94829451
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "roof ventilator",
+    "height_m": 32.6,
+    "start_year": 1857.0,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "Encyclopedia of Greater Philadelphia, Opera and Opera Houses",
+      "url": "https://philadelphiaencyclopedia.org/essays/opera-and-opera-houses/"
+     },
+     {
+      "title": "Wikipedia, Academy of Music (Philadelphia)",
+      "url": "https://en.wikipedia.org/wiki/Academy_of_Music_(Philadelphia)"
+     }
+    ],
+    "material": "brick",
+    "material_source": "https://en.wikipedia.org/wiki/Academy_of_Music_(Philadelphia)",
+    "material_note": "a relatively plain brick and brownstone exterior",
+    "roof_material": "membrane_grey",
+    "roof_material_source": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer",
+    "roof_material_note": "2025 aerial photo: a pale to mid grey roof; its covering is not known",
+    "form": "loft",
+    "eave_m": 30.5,
+    "top": [
+     [
+      -75.16515874,
+      39.94801946,
+      32.6
+     ],
+     [
+      -75.16515613,
+      39.94801667,
+      32.6
+     ],
+     [
+      -75.16515171,
+      39.94801612,
+      32.6
+     ],
+     [
+      -75.16514807,
+      39.94801813,
+      32.6
+     ],
+     [
+      -75.16514736,
+      39.94802153,
+      32.6
+     ],
+     [
+      -75.16514997,
+      39.94802433,
+      32.6
+     ],
+     [
+      -75.1651544,
+      39.94802488,
+      32.6
+     ],
+     [
+      -75.16515803,
+      39.94802287,
+      32.6
+     ]
+    ],
+    "base_m": 26.5,
+    "base_source": "the roof it stands on, from the roof grid",
+    "footprint_method": "rectangle or ring read from the 2025 LiDAR roof grid (tools/make_landmark_roofs.py)",
+    "height_source": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+    "notes": "The round ventilator on the ridge."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.16519177,
+       39.94801346
+      ],
+      [
+       -75.16517397,
+       39.94799445
+      ],
+      [
+       -75.16514391,
+       39.9479907
+      ],
+      [
+       -75.16511921,
+       39.9480044
+      ],
+      [
+       -75.16511433,
+       39.94802754
+      ],
+      [
+       -75.16513214,
+       39.94804655
+      ],
+      [
+       -75.16516219,
+       39.9480503
+      ],
+      [
+       -75.1651869,
+       39.9480366
+      ],
+      [
+       -75.16519177,
+       39.94801346
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "south side, block 1",
+    "height_m": 20.6,
+    "start_year": 1857.0,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "Encyclopedia of Greater Philadelphia, Opera and Opera Houses",
+      "url": "https://philadelphiaencyclopedia.org/essays/opera-and-opera-houses/"
+     },
+     {
+      "title": "Wikipedia, Academy of Music (Philadelphia)",
+      "url": "https://en.wikipedia.org/wiki/Academy_of_Music_(Philadelphia)"
+     }
+    ],
+    "material": "brick",
+    "material_source": "https://en.wikipedia.org/wiki/Academy_of_Music_(Philadelphia)",
+    "material_note": "a relatively plain brick and brownstone exterior",
+    "roof_material": "membrane_grey",
+    "roof_material_source": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer",
+    "roof_material_note": "2025 aerial photo: a pale to mid grey roof; its covering is not known",
+    "footprint_method": "City of Philadelphia building footprint less the parts beside it (tools/make_landmark_roofs.py)",
+    "windows": {
+     "bay_m": 4.6,
+     "rows": 3,
+     "width_m": 1.5,
+     "height_m": 2.8,
+     "basis": "a rule for the building's age and height, not its own windows (# heuristic)"
+    },
+    "height_source": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+    "notes": "The rest of the City's outline, at the median of the roof grid's cells in it."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.1655691484377,
+       39.94830342489199
+      ],
+      [
+       -75.1647172369795,
+       39.948197046273094
+      ],
+      [
+       -75.16471904404769,
+       39.94818847430669
+      ],
+      [
+       -75.16529453625525,
+       39.948260334498094
+      ],
+      [
+       -75.16557095504959,
+       39.94829485444233
+      ],
+      [
+       -75.1655691484377,
+       39.94830342489199
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "south side, block 2",
+    "height_m": 20.6,
+    "start_year": 1857.0,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "Encyclopedia of Greater Philadelphia, Opera and Opera Houses",
+      "url": "https://philadelphiaencyclopedia.org/essays/opera-and-opera-houses/"
+     },
+     {
+      "title": "Wikipedia, Academy of Music (Philadelphia)",
+      "url": "https://en.wikipedia.org/wiki/Academy_of_Music_(Philadelphia)"
+     }
+    ],
+    "material": "brick",
+    "material_source": "https://en.wikipedia.org/wiki/Academy_of_Music_(Philadelphia)",
+    "material_note": "a relatively plain brick and brownstone exterior",
+    "roof_material": "membrane_grey",
+    "roof_material_source": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer",
+    "roof_material_note": "2025 aerial photo: a pale to mid grey roof; its covering is not known",
+    "footprint_method": "City of Philadelphia building footprint less the parts beside it (tools/make_landmark_roofs.py)",
+    "windows": {
+     "bay_m": 4.6,
+     "rows": 3,
+     "width_m": 1.5,
+     "height_m": 2.8,
+     "basis": "a rule for the building's age and height, not its own windows (# heuristic)"
+    },
+    "height_source": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+    "notes": "The rest of the City's outline, at the median of the roof grid's cells in it."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.1653685497411,
+       39.9478393761053
+      ],
+      [
+       -75.1653762443576,
+       39.94781386511891
+      ],
+      [
+       -75.1653877521791,
+       39.947815319272465
+      ],
+      [
+       -75.16538016192844,
+       39.94785132285364
+      ],
+      [
+       -75.16505042258073,
+       39.947810149542484
+      ],
+      [
+       -75.1650608066401,
+       39.9477545729691
+      ],
+      [
+       -75.1652416992091,
+       39.94777687862522
+      ],
+      [
+       -75.165232246819,
+       39.94782296254071
+      ],
+      [
+       -75.1653685497411,
+       39.9478393761053
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "south side, block 3",
+    "height_m": 20.6,
+    "start_year": 1857.0,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "Encyclopedia of Greater Philadelphia, Opera and Opera Houses",
+      "url": "https://philadelphiaencyclopedia.org/essays/opera-and-opera-houses/"
+     },
+     {
+      "title": "Wikipedia, Academy of Music (Philadelphia)",
+      "url": "https://en.wikipedia.org/wiki/Academy_of_Music_(Philadelphia)"
+     }
+    ],
+    "material": "brick",
+    "material_source": "https://en.wikipedia.org/wiki/Academy_of_Music_(Philadelphia)",
+    "material_note": "a relatively plain brick and brownstone exterior",
+    "roof_material": "membrane_grey",
+    "roof_material_source": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer",
+    "roof_material_note": "2025 aerial photo: a pale to mid grey roof; its covering is not known",
+    "footprint_method": "City of Philadelphia building footprint less the parts beside it (tools/make_landmark_roofs.py)",
+    "windows": {
+     "bay_m": 4.6,
+     "rows": 3,
+     "width_m": 1.5,
+     "height_m": 2.8,
+     "basis": "a rule for the building's age and height, not its own windows (# heuristic)"
+    },
+    "height_source": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+    "notes": "The rest of the City's outline, at the median of the roof grid's cells in it."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.1656747872871,
+       39.947851589264594
+      ],
+      [
+       -75.1656472150587,
+       39.9479777500278
+      ],
+      [
+       -75.1656358135568,
+       39.94802864112751
+      ],
+      [
+       -75.16562015156214,
+       39.94810165754381
+      ],
+      [
+       -75.16561327082086,
+       39.94810079078321
+      ],
+      [
+       -75.16561664753004,
+       39.94808477211805
+      ],
+      [
+       -75.16562601752796,
+       39.94804032212627
+      ],
+      [
+       -75.16564625743415,
+       39.94794431256726
+      ],
+      [
+       -75.16564644704626,
+       39.94794342438424
+      ],
+      [
+       -75.16566603303146,
+       39.94785048308085
+      ],
+      [
+       -75.1656747872871,
+       39.947851589264594
+      ]
+     ]
+    ]
+   }
+  }
+ ]
+}

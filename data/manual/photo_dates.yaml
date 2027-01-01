@@ -1,0 +1,1049 @@
+# The first aerial photo that shows each large undated building (DESIGN.md 6.2 rule 6c; pipeline/photodates.py).
+# One entry per city footprint `bin`, for every building `uv run pipeline photodates` lists (no assessor year, over
+# 1,000 m2, in the City's 1996 footprint layer, standing in the scene before 1900 without this rule).
+# first_seen: a key of config.PHOTO_INTERVALS. photos: what the 1928, 1959, 1975, 1996, and 2025 photos show on the
+# outline (the City's tile caches for 1928 to 1975, its PASDA orthophotos for 1996 and 2025; docs/sources.md).
+# confidence: the reader's, 2 plain in the photos, 1 probable, 0 a guess. Read by eye from the review sheets on
+# 15 Nov 2026 (reader: Claude, from the images, with the scene's start shown). A written date for a building goes
+# into tall_buildings.yaml, with its source, not here.
+buildings:
+  - bin: "1501768"
+    first_seen: "by 1959"
+    confidence: 1
+    photos: "building in 1959 and 1975 on the footprint; 1928 unclear; flat roof rebuilt or resurfaced by 1996"
+  - bin: "1156146"
+    first_seen: "by 1959"
+    confidence: 2
+    photos: "same building outline 1959 to 2025"
+  - bin: "1151982"
+    name: "Germantown Friends Meeting"
+    first_seen: "by 1959"
+    confidence: 2
+    photos: "same building 1959 to 2025; 1928 too soft"
+  - bin: "1148824"
+    first_seen: "by 1959"
+    confidence: 1
+    photos: "large light roof in 1959 and 1975; same outline in 1996"
+  - bin: "1151985"
+    name: "Field House"
+    first_seen: "by 1959"
+    confidence: 1
+    photos: "both wings present in 1959"
+  - bin: "1151870"
+    first_seen: "by 1959"
+    confidence: 1
+    photos: "curved outline visible in 1959 and 1975"
+  - bin: "1126400"
+    first_seen: "by 1959"
+    confidence: 2
+    photos: "same roof forms 1959 to 2025"
+  - bin: "1151989"
+    first_seen: "1959-1975"
+    confidence: 1
+    photos: "1959 shows small buildings and trees inside the outline; one flat roof fills it by 1975"
+  - bin: "1129633"
+    name: "Waterview Recreation Center Building"
+    first_seen: "by 1959"
+    confidence: 2
+    photos: "cross-shaped building present in 1959"
+  - bin: "1455556"
+    first_seen: "cannot tell"
+    confidence: 0
+    photos: "long thin structure along the street (a canopy or elevated way?); not readable"
+  - bin: "1511549"
+    name: "Independence Hall"
+    first_seen: "before 1928"
+    confidence: 2
+    photos: "the State House block is plain in 1928 and 1959 (1975 tile missing)"
+  - bin: "1022572"
+    name: "Police Forensic Science Center"
+    first_seen: "by 1959"
+    confidence: 1
+    photos: "same flat-roofed block in 1959; 1928 shows a dark rectangle, probably the same"
+  - bin: "1517084"
+    name: "Second Bank of the United States"
+    first_seen: "before 1928"
+    confidence: 2
+    photos: "same rectangle in 1928 and 1959 (1975 tile missing)"
+  - bin: "1147365"
+    name: "Impacting Your World Christian Center"
+    first_seen: "by 1959"
+    confidence: 1
+    photos: "the L-shaped building is there in 1959"
+  - bin: "1066109"
+    name: "Shissler Recreation Center Building"
+    first_seen: "1975-1996"
+    confidence: 1
+    photos: "open ground in 1959 and 1975, no edges or shadow; dark flat roof in 1996"
+  - bin: "1091868"
+    name: "Saint Vincent's Church"
+    first_seen: "before 1928"
+    confidence: 1
+    photos: "cross-shaped church outline readable in 1928 and plain in 1959"
+  - bin: "1126556"
+    name: "Germantown Municipal Building"
+    first_seen: "by 1959"
+    confidence: 2
+    photos: "the rounded end is plain in 1959; 1928 faint"
+  - bin: "1496396"
+    name: "Kings Court"
+    first_seen: "by 1959"
+    confidence: 1
+    photos: "the same I-shaped block in 1959 and 1975"
+  - bin: "1010977"
+    first_seen: "by 1959"
+    confidence: 2
+    photos: "one flat roof fills the outline in 1959"
+  - bin: "1551884"
+    first_seen: "1959-1996"
+    confidence: 1
+    photos: "rowhouse roofs inside the outline in 1959; 1975 uniformly white (cleared, or a new flat roof); the building in 1996"
+  - bin: "1516959"
+    name: "Palumbo Recreation Center Building"
+    first_seen: "1959-1996"
+    confidence: 1
+    photos: "rowhouse roofs inside the outline in 1959; 1975 uniform dark (cleared lot or flat roof); the building in 1996"
+  - bin: "1036343"
+    first_seen: "cannot tell"
+    confidence: 0
+    photos: "a composite outline over rowhouses; parts change between 1975 and 1996, parts do not"
+  - bin: "1126011"
+    first_seen: "1959-1975"
+    confidence: 2
+    photos: "open ground in 1959; the flat-roofed building in 1975"
+  - bin: "1385696"
+    name: "Cohen Hall"
+    first_seen: "before 1928"
+    confidence: 1
+    photos: "the dark block in 1928 and the same building in 1959"
+  - bin: "1545322"
+    name: "Alumni Engineering Labs"
+    first_seen: "by 1959"
+    confidence: 1
+    photos: "a roof on the outline in 1959, plain in 1975"
+  - bin: "1031085"
+    first_seen: "1959-1975"
+    confidence: 2
+    photos: "smaller buildings in 1959; one flat roof with the 1996 rooftop structure by 1975"
+  - bin: "1527690"
+    first_seen: "by 1959"
+    confidence: 2
+    photos: "the same flat roof and rooftop structure in 1959 and 1975"
+  - bin: "1495120"
+    name: "40th Street Trolley Portal"
+    first_seen: "by 1959"
+    confidence: 1
+    photos: "the long portal structure is there in 1959"
+  - bin: "1550080"
+    first_seen: "by 1959"
+    confidence: 1
+    photos: "the same flat roof in 1959"
+  - bin: "1426447"
+    name: "Stiteler Hall"
+    first_seen: "1959-1975"
+    confidence: 2
+    photos: "rowhouses inside the outline in 1959; the building in 1975"
+  - bin: "1475403"
+    name: "Van Pelt College House"
+    first_seen: "1959-1975"
+    confidence: 2
+    photos: "rowhouses along the street in 1959; the long building in 1975"
+  - bin: "1304604"
+    first_seen: "by 1959"
+    confidence: 2
+    photos: "the same L-shaped building in 1959"
+  - bin: "1471776"
+    name: "Samuel Powel Elementary School"
+    first_seen: "1959-1975"
+    confidence: 1
+    photos: "1928 shows a dark block, 1959 something broken up (cleared or under way); the present building by 1975"
+  - bin: "1521217"
+    name: "Tindley Temple United Methodist Church"
+    first_seen: "before 1928"
+    confidence: 2
+    photos: "the square hall is plain in 1928 and 1959"
+  - bin: "1426446"
+    name: "Grad School of Education"
+    first_seen: "1959-1975"
+    confidence: 2
+    photos: "small roofs (rowhouses) inside the outline in 1959; one flat roof in 1975"
+  - bin: "1019401"
+    name: "Cohocksink Recreation Center Building"
+    first_seen: "1959-1996"
+    confidence: 0
+    photos: "mixed small buildings in 1959; 1975 unclear; the present building in 1996"
+  - bin: "1496894"
+    name: "The ARCH"
+    first_seen: "before 1928"
+    confidence: 1
+    photos: "the building's dark mass is there in 1928 and 1959"
+  - bin: "1264458"
+    name: "Holmesburg Baptist Church"
+    first_seen: "by 1959"
+    confidence: 2
+    photos: "the church outline in 1959"
+  - bin: "1035781"
+    name: "Central Library Warehouse - 20th Street Annex"
+    first_seen: "by 1959"
+    confidence: 2
+    photos: "the same flat roof in 1959; 1928 shows a dark L, probably the same"
+  - bin: "1122074"
+    name: "Lonnie Young Recreation Center Building"
+    first_seen: "by 1959"
+    confidence: 1
+    photos: "the wings are there in 1959"
+  - bin: "1045963"
+    name: "Fire Administration Building"
+    first_seen: "1959-1975"
+    confidence: 1
+    photos: "a yard with trees inside the outline in 1959; the flat-roofed building in 1975"
+  - bin: "1105549"
+    first_seen: "1959-1975"
+    confidence: 1
+    photos: "no U-shaped building in 1959 (trees, one small wing); the U in 1975"
+  - bin: "1476200"
+    name: "Fisher Bennett Hall"
+    first_seen: "before 1928"
+    confidence: 2
+    photos: "the same outline in 1928 and 1959"
+  - bin: "1110559"
+    name: "Imani Education Circle Charter School"
+    first_seen: "by 1959"
+    confidence: 1
+    photos: "the building with its rooftop block is there in 1959"
+  - bin: "1054038"
+    first_seen: "1975-1996"
+    confidence: 2
+    photos: "rail sidings and rubble in 1959, scrub in 1975; the long building in 1996"
+  - bin: "1551127"
+    first_seen: "before 1928"
+    confidence: 2
+    photos: "the same parallel blocks in 1928 and 1959"
+  - bin: "1118367"
+    first_seen: "by 1959"
+    confidence: 1
+    photos: "a long building beside the tracks in 1959"
+  - bin: "1155318"
+    first_seen: "by 1959"
+    confidence: 2
+    photos: "the same zigzag block in 1959"
+  - bin: "1225836"
+    name: "Allen M Stearne Elementary-Middle School"
+    first_seen: "1959-1975"
+    confidence: 1
+    photos: "other buildings inside the outline in 1959; the L-shaped school in 1975"
+  - bin: "1446679"
+    first_seen: "before 1928"
+    confidence: 2
+    photos: "the H-shaped block in 1928 and 1959"
+  - bin: "1067355"
+    name: "Philadelphia Museum of Jewish Art"
+    first_seen: "before 1928"
+    confidence: 1
+    photos: "the same large block in 1928 and 1959"
+  - bin: "1548965"
+    first_seen: "cannot tell"
+    confidence: 0
+    photos: "a building on the outline from 1959; the 2025 roof is flat and white where 1996 shows pitched roofs (rebuilt or re-roofed after 1996?)"
+  - bin: "1118365"
+    first_seen: "1959-1975"
+    confidence: 1
+    photos: "small buildings in 1959; the south end of the building in 1975, the whole by 1996"
+  - bin: "1108069"
+    first_seen: "1975-1996"
+    confidence: 2
+    photos: "a parking lot in 1959 and open ground in 1975; the building in 1996"
+  - bin: "1384752"
+    first_seen: "by 1959"
+    confidence: 2
+    photos: "one large flat roof in 1959"
+  - bin: "1541254"
+    first_seen: "1959-1996"
+    confidence: 2
+    photos: "rowhouse roofs in 1959 (1975 tile missing); the building in 1996"
+  - bin: "1466678"
+    name: "Weightman Hall"
+    first_seen: "before 1928"
+    confidence: 2
+    photos: "the long building beside the field in 1928 and 1959"
+  - bin: "1433449"
+    name: "Mayer Residence Hall"
+    first_seen: "1959-1975"
+    confidence: 2
+    photos: "small buildings in 1959; the block in 1975"
+  - bin: "1044411"
+    name: "Saint Anne's Church"
+    first_seen: "before 1928"
+    confidence: 1
+    photos: "the long church roof in 1928 and 1959"
+  - bin: "1372144"
+    name: "Garage Walnut 32"
+    first_seen: "1959-1975"
+    confidence: 2
+    photos: "open ground inside the outline in 1959; the garage in 1975"
+  - bin: "1022571"
+    name: "Ukrainian Catholic Cathedral of the Immaculate Conception"
+    first_seen: "1959-1975"
+    confidence: 2
+    photos: "rowhouses in 1959; the domed cathedral in 1975"
+  - bin: "1090350"
+    name: "Francis D Pastorius Elementary"
+    first_seen: "before 1928"
+    confidence: 1
+    photos: "a large building on the outline in 1928 and 1959; the 2025 roof is one white sheet (re-roofed or rebuilt after 1996?)"
+  - bin: "1531836"
+    name: "McNeil Building"
+    first_seen: "1959-1975"
+    confidence: 2
+    photos: "small buildings in 1959; the square block with its court in 1975"
+  - bin: "1128192"
+    first_seen: "by 1959"
+    confidence: 1
+    photos: "a flat roof with rooftop structures on the outline in 1959"
+  - bin: "1004098"
+    name: "Temple Towers"
+    first_seen: "1959-1975"
+    confidence: 2
+    photos: "rowhouse blocks in 1959; the towers in 1975"
+  - bin: "1299199"
+    first_seen: "1959-1975"
+    confidence: 2
+    photos: "open ground in 1959; the long white roof in 1975"
+  - bin: "1004814"
+    name: "Rock Hall"
+    first_seen: "by 1959"
+    confidence: 2
+    photos: "the same building in 1959"
+  - bin: "1107021"
+    first_seen: "by 1959"
+    confidence: 2
+    photos: "the same long row in 1959"
+  - bin: "1100404"
+    first_seen: "before 1928"
+    confidence: 1
+    photos: "the same stepped outline in 1928 and 1959"
+  - bin: "1002439"
+    name: "R W Brown Community Center"
+    first_seen: "1975-1996"
+    confidence: 2
+    photos: "rowhouses in 1959, cleared ground in 1975; the building in 1996"
+  - bin: "1532124"
+    first_seen: "before 1928"
+    confidence: 1
+    photos: "the same courtyard block in 1928 and 1959"
+  - bin: "1507368"
+    name: "Museum Garage"
+    first_seen: "1959-1975"
+    confidence: 1
+    photos: "open ground with parked cars in 1959; the parking deck in 1975"
+  - bin: "1010629"
+    name: "Harrison William H School"
+    first_seen: "by 1959"
+    confidence: 2
+    photos: "the same E-shaped school in 1959"
+  - bin: "1227511"
+    first_seen: "by 1959"
+    confidence: 2
+    photos: "the same long flat roof in 1959"
+  - bin: "1243468"
+    first_seen: "1959-1975"
+    confidence: 1
+    photos: "trees in 1959; the building in 1975"
+  - bin: "1014267"
+    name: "Laura W. Waring School"
+    first_seen: "before 1928"
+    confidence: 1
+    photos: "a dark L on the outline in 1928; the same L in 1959 and 1975"
+  - bin: "1005509"
+    name: "The Shops on Liacouras Walk"
+    first_seen: "before 1928"
+    confidence: 1
+    photos: "rowhouses with the same rear outline in 1928 and 1959"
+  - bin: "1044410"
+    name: "NHS School Saint Anne's"
+    first_seen: "before 1928"
+    confidence: 1
+    photos: "the same block in 1928 and 1959"
+  - bin: "1053518"
+    first_seen: "by 1959"
+    confidence: 1
+    photos: "a long building with the same middle projection in 1959 and 1975"
+  - bin: "1037604"
+    name: "Saint Peter the Apostle Church"
+    first_seen: "before 1928"
+    confidence: 2
+    photos: "the church in 1928 and 1959"
+  - bin: "1405685"
+    name: "Academy of Music"
+    first_seen: "before 1928"
+    confidence: 2
+    photos: "the large hall in 1928 and 1959"
+  - bin: "1199052"
+    first_seen: "by 1959"
+    confidence: 2
+    photos: "the same wedge-shaped building in 1959"
+  - bin: "1001155"
+    name: "TEMPLE STUDENT SERVICES"
+    first_seen: "after 1996"
+    confidence: 2
+    photos: "rowhouses on the outline in 1928, 1959, 1975, and 1996; one new flat-roofed building in 2025"
+  - bin: "1053870"
+    name: "Health Facilities Maintenance (Bldg #9)"
+    first_seen: "before 1928"
+    confidence: 1
+    photos: "a long building on the outline in 1928 and 1959"
+  - bin: "1503293"
+    first_seen: "before 1928"
+    confidence: 2
+    photos: "the long roof with its skylights in 1928 and 1959"
+  - bin: "1089289"
+    name: "Saint John the Baptist RC Church"
+    first_seen: "before 1928"
+    confidence: 2
+    photos: "the church in 1928 and 1959"
+  - bin: "1394515"
+    first_seen: "before 1928"
+    confidence: 2
+    photos: "the same block with light courts in 1928 and 1959"
+  - bin: "1439442"
+    first_seen: "by 1959"
+    confidence: 1
+    photos: "the building in 1959 and 1996; an empty lot in 2025 (demolished; LiDAR height 0 m)"
+  - bin: "1146006"
+    first_seen: "before 1928"
+    confidence: 1
+    photos: "the same stepped group in 1928 and 1959"
+  - bin: "1030824"
+    first_seen: "1975-1996"
+    confidence: 2
+    photos: "trees and open ground in 1959 and 1975; the building in 1996"
+  - bin: "1034260"
+    first_seen: "1959-1975"
+    confidence: 2
+    photos: "rowhouses in 1959; the flat-roofed building in 1975"
+  - bin: "1108464"
+    first_seen: "under way 1996"
+    confidence: 2
+    photos: "sawtooth factory sheds across the site in 1959 and 1975; a cleared site with a steel frame on the outline in 1996"
+  - bin: "1104806"
+    first_seen: "1928-1959"
+    confidence: 1
+    photos: "open ground in 1928; the striped roof in 1959"
+  - bin: "1129647"
+    name: "Jefferson"
+    first_seen: "1959-1975"
+    confidence: 2
+    photos: "trees in 1959; the long building in 1975"
+  - bin: "1005037"
+    first_seen: "1959-1975"
+    confidence: 1
+    photos: "rowhouses in 1959; a long flat roof in 1975"
+  - bin: "1494647"
+    first_seen: "1975-1996"
+    confidence: 1
+    photos: "rowhouses in 1959; a mix of small buildings and open ground in 1975; one flat roof in 1996"
+  - bin: "1438469"
+    first_seen: "1959-1975"
+    confidence: 2
+    photos: "trees in 1928, open ground in 1959; the building in 1975"
+  - bin: "1321767"
+    first_seen: "1959-1975"
+    confidence: 2
+    photos: "open ground and trees in 1959; the building in 1975"
+  - bin: "1084509"
+    first_seen: "1928-1959"
+    confidence: 1
+    photos: "open ground in 1928; the building in 1959"
+  - bin: "1519751"
+    name: "Edison Building"
+    first_seen: "before 1928"
+    confidence: 1
+    photos: "a dark block on the outline in 1928 and the building in 1959 (1975 tile missing)"
+  - bin: "1224998"
+    first_seen: "by 1959"
+    confidence: 2
+    photos: "the same long flat roof in 1959"
+  - bin: "1538685"
+    name: "Barringer Building"
+    first_seen: "before 1928"
+    confidence: 1
+    photos: "a light L on the outline in 1928; the building in 1959 (1975 tile missing)"
+  - bin: "1183525"
+    first_seen: "1959-1975"
+    confidence: 2
+    photos: "several smaller buildings in 1959; one flat roof filling the outline in 1975"
+  - bin: "1053519"
+    first_seen: "by 1959"
+    confidence: 0
+    photos: "a dark mass on the outline in 1928, 1959, and 1975; its edges are not readable"
+  - bin: "1546809"
+    name: "Gesu School"
+    first_seen: "before 1928"
+    confidence: 1
+    photos: "the long block in 1928 and 1959"
+  - bin: "1306858"
+    first_seen: "1975-1996"
+    confidence: 1
+    photos: "trees and rubble in 1959; a small building at one end in 1975; the large shed in 1996"
+  - bin: "1100401"
+    first_seen: "before 1928"
+    confidence: 1
+    photos: "the long row in 1928 and 1959"
+  - bin: "1155158"
+    first_seen: "by 1959"
+    confidence: 2
+    photos: "the same large roof in 1959"
+  - bin: "1157849"
+    name: "Canaan Baptist Church"
+    first_seen: "before 1928"
+    confidence: 1
+    photos: "the church group in 1928 and 1959"
+  - bin: "1501271"
+    name: "Mütter Museum"
+    first_seen: "before 1928"
+    confidence: 2
+    photos: "the same building in 1928 and 1959"
+  - bin: "1151979"
+    first_seen: "before 1928"
+    confidence: 1
+    photos: "the same branching group in 1928 and 1959"
+  - bin: "1530834"
+    name: "Saint Nicholas of Tolentine Church"
+    first_seen: "before 1928"
+    confidence: 1
+    photos: "the block with its small court in 1928 and 1959"
+  - bin: "1369510"
+    name: "Christopher Columbus Charter Middle School"
+    first_seen: "after 1996"
+    confidence: 2
+    photos: "rowhouses on the outline in 1928, 1959, 1975, and 1996; one new white-roofed building in 2025"
+  - bin: "1423545"
+    name: "General George A. McCall Elementary School"
+    first_seen: "before 1928"
+    confidence: 1
+    photos: "the school's main wing in 1928 and 1959 (1975 tile missing)"
+  - bin: "1061336"
+    name: "Visitation BVM Catholic School"
+    first_seen: "before 1928"
+    confidence: 1
+    photos: "the triangular block in 1928 and 1959"
+  - bin: "1435854"
+    name: "Parent Infant Center"
+    first_seen: "before 1928"
+    confidence: 1
+    photos: "the same branching group in 1928 and 1959"
+  - bin: "1391010"
+    name: "Du Bois College House"
+    first_seen: "1959-1975"
+    confidence: 2
+    photos: "rowhouses in 1959; the long block in 1975"
+  - bin: "1033233"
+    first_seen: "by 1959"
+    confidence: 1
+    photos: "the building in 1959 to 1996; an empty lot in 2025 (demolished; LiDAR height 0 m)"
+  - bin: "1034833"
+    name: "Parkway Center City High School"
+    first_seen: "before 1928"
+    confidence: 2
+    photos: "the block with two light courts in 1928 and 1959"
+  - bin: "1552200"
+    first_seen: "cannot tell"
+    confidence: 0
+    photos: "rowhouses in 1959, open ground in 1975, a paved lot or low building in 1996 and 2025 (LiDAR height 0 m)"
+  - bin: "1443619"
+    name: "Fisher Fine Arts Library"
+    first_seen: "before 1928"
+    confidence: 2
+    photos: "the apsed building in 1928 and 1959"
+  - bin: "1467893"
+    name: "Hayden Hall"
+    first_seen: "before 1928"
+    confidence: 2
+    photos: "the same T-shaped hall in 1928 and 1959"
+  - bin: "1088415"
+    name: "Eagle's Nest Christian Fellowship"
+    first_seen: "by 1959"
+    confidence: 2
+    photos: "the same long roof in 1959"
+  - bin: "1076386"
+    first_seen: "by 1959"
+    confidence: 1
+    photos: "a long ridged roof on the outline in 1959 and 1975; re-roofed in white by 1996"
+  - bin: "1443880"
+    name: "Houston Hall"
+    first_seen: "before 1928"
+    confidence: 2
+    photos: "the hall with its courts in 1928 and 1959"
+  - bin: "1315198"
+    first_seen: "by 1959"
+    confidence: 1
+    photos: "a long narrow structure beside the tracks in 1959 (1928 shows a line there)"
+  - bin: "1104334"
+    name: "Germantown Post Office"
+    first_seen: "1959-1975"
+    confidence: 1
+    photos: "open ground with paths in 1959; a building on the outline in 1975"
+  - bin: "1002344"
+    first_seen: "by 1959"
+    confidence: 2
+    photos: "the same L-shaped block in 1959"
+  - bin: "1451778"
+    name: "Hill College House"
+    first_seen: "1959-1975"
+    confidence: 2
+    photos: "small buildings in 1959; the block with its court in 1975"
+  - bin: "1545324"
+    name: "Curtis Hall"
+    first_seen: "before 1928"
+    confidence: 1
+    photos: "a light block on the outline in 1928; the building in 1959"
+  - bin: "1013248"
+    first_seen: "by 1959"
+    confidence: 2
+    photos: "the same flat roof in 1959"
+  - bin: "1543276"
+    first_seen: "1975-1996"
+    confidence: 1
+    photos: "rowhouses and small buildings in 1959 and on most of the outline in 1975; the building in 1996"
+  - bin: "1453140"
+    first_seen: "by 1959"
+    confidence: 1
+    photos: "a long light roof on the outline (a few metres off) in 1959; plain in 1975"
+  - bin: "1067687"
+    first_seen: "cannot tell"
+    confidence: 0
+    photos: "a long strip through open ground and a tower's shadow; not readable"
+  - bin: "1058793"
+    first_seen: "by 1959"
+    confidence: 1
+    photos: "a light flat roof on the outline in 1959 and 1975"
+  - bin: "1509835"
+    name: "First Presbyterian Church in Philadelphia"
+    first_seen: "before 1928"
+    confidence: 2
+    photos: "the church in 1928 and 1959"
+  - bin: "1213263"
+    first_seen: "1975-1996"
+    confidence: 2
+    photos: "houses inside the outline in 1959 and 1975; the white-roofed building in 1996"
+  - bin: "1001064"
+    first_seen: "before 1928"
+    confidence: 2
+    photos: "the same building in 1928 and 1959"
+  - bin: "1457944"
+    first_seen: "by 1959"
+    confidence: 1
+    photos: "a long dark roof on the outline in 1959 and 1975"
+  - bin: "1428440"
+    first_seen: "by 1959"
+    confidence: 1
+    photos: "the L-shaped roof in 1959 to 1996; a parking lot in 2025 (demolished)"
+  - bin: "1128347"
+    name: "Franklin"
+    first_seen: "1959-1975"
+    confidence: 2
+    photos: "trees in 1959; the long building in 1975"
+  - bin: "1094256"
+    first_seen: "1959-1975"
+    confidence: 2
+    photos: "open ground in 1959; the T-shaped building in 1975"
+  - bin: "1417686"
+    first_seen: "before 1928"
+    confidence: 1
+    photos: "the long shed roof in 1928; the whole outline built in 1959"
+  - bin: "1144607"
+    name: "J. E. Sampson Freedman Hill School"
+    first_seen: "1975-1996"
+    confidence: 2
+    photos: "woods with paths in 1959 and 1975; the school in 1996"
+  - bin: "1492272"
+    name: "Saint Patrick's Church"
+    first_seen: "before 1928"
+    confidence: 2
+    photos: "the church in 1928 and 1959"
+  - bin: "1144608"
+    name: "Supportive Housing - Stenton Shelter"
+    first_seen: "by 1959"
+    confidence: 1
+    photos: "the long wing and the two short wings in 1959"
+  - bin: "1093852"
+    name: "Anna Blakiston Day Elementary-Middle School"
+    first_seen: "1928-1959"
+    confidence: 2
+    photos: "open fields in 1928; the L-shaped school in 1959"
+  - bin: "1020664"
+    first_seen: "before 1928"
+    confidence: 1
+    photos: "the same block in 1928 and 1959"
+  - bin: "1100135"
+    name: "Holy Temple of Deliverance"
+    first_seen: "by 1959"
+    confidence: 2
+    photos: "the church outline in 1959"
+  - bin: "1005895"
+    name: "PGW Meter Shop"
+    first_seen: "before 1928"
+    confidence: 2
+    photos: "the same hall in 1928 and 1959"
+  - bin: "1547183"
+    first_seen: "1975-1996"
+    confidence: 2
+    photos: "open ground in 1959 and a parking lot in 1975; the building in 1996"
+  - bin: "1419941"
+    name: "Goodman Residence Hall"
+    first_seen: "1975-1996"
+    confidence: 1
+    photos: "rowhouses along the street on the outline in 1959 and 1975; one building in 1996"
+  - bin: "1138119"
+    name: "Settlement Music School"
+    first_seen: "before 1928"
+    confidence: 1
+    photos: "a dark long building on the outline in 1928; the same in 1959"
+  - bin: "1448900"
+    name: "Pharmacology Toxicology Center"
+    first_seen: "cannot tell"
+    confidence: 0
+    photos: "a long row of house roofs on the outline in every photo; it may be rowhouses drawn as one polygon"
+  - bin: "1176053"
+    first_seen: "1975-1996"
+    confidence: 2
+    photos: "other buildings in 1959, cleared ground in 1975; the building in 1996"
+  - bin: "1108471"
+    first_seen: "before 1928"
+    confidence: 1
+    photos: "the long shed in 1928 and 1959"
+  - bin: "1298458"
+    first_seen: "1959-1996"
+    confidence: 1
+    photos: "open ground with vehicles in 1959; 1975 unclear; the building in 1996"
+  - bin: "1138287"
+    first_seen: "1959-1975"
+    confidence: 2
+    photos: "open ground in 1959; the building in 1975"
+  - bin: "1004800"
+    first_seen: "by 1959"
+    confidence: 1
+    photos: "a building on the outline in 1959 to 1996; an empty lot in 2025 (demolished; LiDAR height 0 m)"
+  - bin: "1020493"
+    name: "Saint Adalbert Roman Catholic Church Philadelphia"
+    first_seen: "before 1928"
+    confidence: 2
+    photos: "the church in 1928 and 1959"
+  - bin: "1100406"
+    first_seen: "by 1959"
+    confidence: 1
+    photos: "the building in 1959 (1928 shows a light shape on the outline)"
+  - bin: "1067669"
+    name: "Philadelphia Technician Training Institute"
+    first_seen: "1959-1975"
+    confidence: 2
+    photos: "rowhouses and other buildings in 1959; the L-shaped building in 1975"
+  - bin: "1107023"
+    first_seen: "1959-1975"
+    confidence: 1
+    photos: "small buildings and open ground in 1959; the two dark roofs in 1975"
+  - bin: "1422644"
+    name: "Health Center 4"
+    first_seen: "1959-1975"
+    confidence: 2
+    photos: "open ground with trees in 1959; the health centre in 1975"
+  - bin: "1114503"
+    first_seen: "1975-1996"
+    confidence: 2
+    photos: "rail sidings in 1959 and 1975; the building in 1996"
+  - bin: "1488553"
+    name: "Marian Anderson Recreation Center Handball Court"
+    first_seen: "by 1959"
+    confidence: 1
+    photos: "a long building on the outline in 1959 and 1975"
+  - bin: "1395627"
+    first_seen: "1928-1959"
+    confidence: 2
+    photos: "open ground in 1928; the L-shaped building in 1959"
+  - bin: "1324910"
+    first_seen: "1928-1959"
+    confidence: 1
+    photos: "open ground beside the tracks in 1928; the long building in 1959"
+  - bin: "1192883"
+    name: "From the Heart Church Ministries"
+    first_seen: "1959-1975"
+    confidence: 1
+    photos: "several buildings of other shapes in 1959; one flat roof filling the outline in 1975"
+  - bin: "1100399"
+    first_seen: "1959-1975"
+    confidence: 1
+    photos: "open ground in 1959; the two buildings in 1975"
+  - bin: "1493960"
+    name: "Martha Washington Elementary School"
+    first_seen: "before 1928"
+    confidence: 1
+    photos: "the school's lower block in 1928; the whole outline built in 1959"
+  - bin: "1547179"
+    first_seen: "before 1928"
+    confidence: 1
+    photos: "a long dark block on the outline in 1928; the same in 1959"
+  - bin: "1000797"
+    name: "Sullivan Hall"
+    first_seen: "before 1928"
+    confidence: 0
+    photos: "a block on the outline in 1928 and 1959; Wikipedia dates Sullivan Hall 1936, so the 1928 block may be an earlier building"
+  - bin: "1113876"
+    name: "True Light Fellowship Church"
+    first_seen: "1928-1959"
+    confidence: 1
+    photos: "open ground in 1928; the stepped building in 1959"
+  - bin: "1476017"
+    name: "Belmont Charter School"
+    first_seen: "1959-1975"
+    confidence: 1
+    photos: "two parts: the north wing stands in 1959, the larger south part is rowhouses in 1928 and 1959 and a new building in 1975"
+  - bin: "1219181"
+    name: "PennDOT Maintenance District 6-5"
+    first_seen: "1959-1975"
+    confidence: 1
+    photos: "part of the outline built in 1959; the whole building in 1975"
+  - bin: "1455057"
+    first_seen: "before 1928"
+    confidence: 1
+    photos: "a dark L on the outline in 1928; the same in 1959"
+  - bin: "1475311"
+    first_seen: "before 1928"
+    confidence: 1
+    photos: "the same long row in 1928 and 1959"
+  - bin: "1048392"
+    first_seen: "before 1928"
+    confidence: 1
+    photos: "the same L-shaped block in 1928 and 1959"
+  - bin: "1001035"
+    name: "Bell Parking Garage"
+    first_seen: "1975-1996"
+    confidence: 2
+    photos: "rowhouses in 1959, a parking lot in 1975; the garage in 1996"
+  - bin: "1545558"
+    first_seen: "after 1996"
+    confidence: 1
+    photos: "other buildings on the outline in 1959, 1975, and 1996; a new white-roofed L in 2025"
+  - bin: "1031855"
+    first_seen: "1975-1996"
+    confidence: 2
+    photos: "rowhouses in 1959; a parking lot over most of the outline in 1975; the long building in 1996"
+  - bin: "1061335"
+    name: "Visitation Church"
+    first_seen: "before 1928"
+    confidence: 2
+    photos: "the church in 1928 and 1959"
+  - bin: "1455061"
+    name: "Garage 423"
+    first_seen: "by 1959"
+    confidence: 1
+    photos: "a building on the outline in 1959 and 1975"
+  - bin: "1285656"
+    first_seen: "1928-1959"
+    confidence: 2
+    photos: "open ground in 1928; the dark-roofed building in 1959"
+  - bin: "1013212"
+    first_seen: "1975-1996"
+    confidence: 2
+    photos: "open ground in 1959, a parking lot in 1975; the building in 1996"
+  - bin: "1029025"
+    first_seen: "before 1928"
+    confidence: 1
+    photos: "a dark L on the outline in 1928; the same in 1959"
+  - bin: "1054760"
+    name: "Athletic Recreation Center Building"
+    first_seen: "before 1928"
+    confidence: 1
+    photos: "the same narrow building in 1928 and 1959"
+  - bin: "1432214"
+    name: "Benjamin B. Comegys Elementary School"
+    first_seen: "1959-1975"
+    confidence: 0
+    photos: "rowhouses and a yard over most of the outline in 1959; the school in 1975"
+  - bin: "1081122"
+    name: "Edwin M. Stanton Middle School"
+    first_seen: "1928-1959"
+    confidence: 2
+    photos: "rowhouses in 1928; one large flat roof in 1959"
+  - bin: "1182515"
+    first_seen: "1959-1975"
+    confidence: 2
+    photos: "open ground in 1959; the building in 1975"
+  - bin: "1064251"
+    name: "Lewis Elkin Elementary School"
+    first_seen: "1959-1975"
+    confidence: 2
+    photos: "rowhouses in 1959; the clover-shaped school in 1975"
+  - bin: "1143503"
+    first_seen: "1928-1959"
+    confidence: 1
+    photos: "open ground in 1928; the building in 1959"
+  - bin: "1445927"
+    name: "Pennovation Center"
+    first_seen: "by 1959"
+    confidence: 1
+    photos: "the building in 1959 and 1975; 1928 shows a light block on part of the outline"
+  - bin: "1092013"
+    name: "Kendrick Recreation Center Building"
+    first_seen: "before 1928"
+    confidence: 1
+    photos: "a dark long building on the outline in 1928; the same in 1959"
+  - bin: "1091975"
+    first_seen: "by 1959"
+    confidence: 1
+    photos: "the buildings on the outline in 1959"
+  - bin: "1117007"
+    first_seen: "before 1928"
+    confidence: 2
+    photos: "the same cross-shaped wings in 1928 and 1959"
+  - bin: "1273970"
+    first_seen: "before 1928"
+    confidence: 1
+    photos: "a building with roof lines on the outline in 1928; the same in 1959"
+  - bin: "1063033"
+    first_seen: "by 1959"
+    confidence: 2
+    photos: "the same large roof in 1959"
+  - bin: "1049112"
+    first_seen: "1959-1975"
+    confidence: 2
+    photos: "trees and open ground in 1959; the building in 1975"
+  - bin: "1137405"
+    name: "Germantown Adult Day Care Center"
+    first_seen: "before 1928"
+    confidence: 1
+    photos: "a light shape with the rounded end on the outline in 1928; the same in 1959"
+  - bin: "1098534"
+    first_seen: "1959-1996"
+    confidence: 1
+    photos: "small buildings and yards in 1959; a white roof over the west part in 1975; the whole building in 1996"
+  - bin: "1546808"
+    first_seen: "by 1959"
+    confidence: 0
+    photos: "a white flat roof on the outline in 1959; the 1996 roof has other rooftop works (rebuilt or altered)"
+  - bin: "1070406"
+    name: "Park Towne Place (South Tower)"
+    first_seen: "1959-1975"
+    confidence: 2
+    photos: "other low buildings in 1959; the tower and its shadow in 1975"
+  - bin: "1031017"
+    name: "Ascension of Our Lord School"
+    first_seen: "before 1928"
+    confidence: 1
+    photos: "both parts on the outline in 1928 and 1959"
+  - bin: "1339919"
+    first_seen: "1975-1996"
+    confidence: 2
+    photos: "open ground with trees in 1975 (1959 tile missing); the building in 1996"
+  - bin: "1158553"
+    name: "Khepera Charter School"
+    first_seen: "1928-1959"
+    confidence: 2
+    photos: "woods in 1928; the X-shaped school in 1959"
+  - bin: "1551335"
+    first_seen: "cannot tell"
+    confidence: 0
+    photos: "1959 tile missing; the building in 1975; 1928 too soft to say"
+  - bin: "1028035"
+    first_seen: "by 1959"
+    confidence: 1
+    photos: "a building on the outline in 1959 and 1975"
+  - bin: "1524445"
+    first_seen: "by 1959"
+    confidence: 0
+    photos: "a building on the outline in 1959 and 1975; the 1996 photo shows a tower on its north side"
+  - bin: "1389857"
+    first_seen: "before 1928"
+    confidence: 2
+    photos: "the U-shaped block in 1928 and 1959"
+  - bin: "1526463"
+    name: "Blockley Hall"
+    first_seen: "1959-1975"
+    confidence: 2
+    photos: "other buildings in 1959; the slab in 1975"
+  - bin: "1176456"
+    first_seen: "before 1928"
+    confidence: 1
+    photos: "a square block on the outline in 1928 and 1959"
+  - bin: "1015495"
+    first_seen: "1959-1975"
+    confidence: 2
+    photos: "open ground in 1959; the building in 1975"
+  - bin: "1123798"
+    name: "Roxborough Baptist Church"
+    first_seen: "before 1928"
+    confidence: 1
+    photos: "the church's dark mass in 1928; the same in 1959"
+  - bin: "1126725"
+    first_seen: "1928-1959"
+    confidence: 1
+    photos: "open ground beside the tracks in 1928; the long building in 1959"
+  - bin: "1023206"
+    first_seen: "by 1959"
+    confidence: 1
+    photos: "a building with a striped roof on the outline in 1959"
+  - bin: "1069615"
+    first_seen: "1959-1975"
+    confidence: 2
+    photos: "open ground in 1959; the building in 1975"
+  - bin: "1545208"
+    name: "Sidney Kimmel Medical College"
+    first_seen: "by 1959"
+    confidence: 1
+    photos: "the E-shaped block in 1959 (1975 tile missing); 1928 too soft to say"
+  - bin: "1060162"
+    first_seen: "by 1959"
+    confidence: 2
+    photos: "the same long roof in 1959"
+  - bin: "1069117"
+    name: "Anna B Pratt Headstart Elementary School"
+    first_seen: "1928-1959"
+    confidence: 2
+    photos: "open ground with trees in 1928; the school in 1959"
+  - bin: "1035315"
+    name: "Fairhill Elementary School"
+    first_seen: "1959-1975"
+    confidence: 2
+    photos: "rowhouses in 1959; one large flat roof in 1975"
+  - bin: "1063177"
+    name: "City Commissioners Storage"
+    first_seen: "before 1928"
+    confidence: 1
+    photos: "a large block on the outline in 1928; the same in 1959"
+  - bin: "1514233"
+    first_seen: "by 1959"
+    confidence: 1
+    photos: "a building on the outline in 1959 and 1975 (1928 shows a light shape)"
+  - bin: "1550909"
+    first_seen: "before 1928"
+    confidence: 1
+    photos: "the L-shaped block in 1928 and 1959"
+  # New outlines of the footprints refresh (2026-12-09); read by eye on 10 Dec 2026 from the City's 1928, 1959, and
+  # 1975 tile caches only (reader: Claude; no 1996 or 2025 chips were drawn).
+  - bin: "1496395"
+    name: "Silverman Hall (the City's name; Penn Law block, 3400 Chestnut)"
+    first_seen: "1928-1959"
+    confidence: 1
+    photos: "1928 shows small separate buildings in the outline; in 1959 a flat-roofed building and its east wing fill
+      most of it; the closed court building plain in 1975. Penn's Silverman Hall (1900) marker is 112 m east, so the
+      outline may be another Law School building; the written year is not used"
+  - bin: "1552211"
+    name: "Chemistry Laboratories (the City's 'Chemistry 1973 Wing')"
+    first_seen: "1928-1959"
+    confidence: 1
+    photos: "open ground and trees in 1928; a flat-roofed building on the outline in 1959 and 1975. Penn's markers for the
+      Cret Wing (1940) and the 1958 Wing both lie inside the outline"
+  - bin: "1503780"
+    name: "Steinberg Conference Center"
+    first_seen: "1975-1996"
+    confidence: 2
+    photos: "rowhouses on the site in 1928 and 1959, a parking lot in 1975; Penn gives 1986 (tall_buildings.yaml)"
+  - bin: "1496919"
+    name: "Annenberg Center"
+    first_seen: "1959-1975"
+    confidence: 2
+    photos: "other buildings with pitched roofs in 1959; the theatre block plain in 1975; Penn gives 1971 (tall_buildings.yaml)"
+  - bin: "1488376"
+    name: "Franklin Building"
+    first_seen: "1959-1975"
+    confidence: 2
+    photos: "open ground in 1928 and 1959; the building in 1975; Penn gives 1967 (tall_buildings.yaml)"

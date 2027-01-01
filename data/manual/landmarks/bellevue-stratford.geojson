@@ -1,0 +1,4425 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "main block",
+    "height_m": 62.7,
+    "start_year": 1904.0,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "Wikipedia, The Bellevue-Stratford Hotel (opened 1904, extended to the west in 1912)",
+      "url": "https://en.wikipedia.org/wiki/The_Bellevue-Stratford_Hotel"
+     },
+     {
+      "title": "Wikimedia Commons, Bellevue-Stratford Philadelphia top from northwest",
+      "url": "https://commons.wikimedia.org/wiki/File:Bellevue-Stratford_Philadelphia_top_from_northwest.jpg"
+     },
+     {
+      "title": "HABS PA-1226, photographs 2 and 3, upper stories and roof (Library of Congress)",
+      "url": "https://www.loc.gov/pictures/item/pa1106/"
+     }
+    ],
+    "roof_material": "membrane_grey",
+    "roof_material_source": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer",
+    "roof_material_note": "2025 aerial photo: a pale to mid grey roof; its covering is not known",
+    "material": "stone_light",
+    "material_source": "https://en.wikipedia.org/wiki/The_Bellevue-Stratford_Hotel",
+    "material_note": "a steel-frame structure and terra cotta cladding; the nearest tone to its cream terra cotta",
+    "windows": {
+     "bay_m": 3.4,
+     "rows": 16,
+     "width_m": 1.5,
+     "height_m": 2.2,
+     "basis": "rows of single and paired windows on the photographs; their spacing and the storey height are a rule (# heuristic)"
+    },
+    "footprint_method": "rectangle or ring read from the 2025 LiDAR roof grid (tools/make_landmark_roofs.py)",
+    "height_source": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+    "notes": "To the main cornice, which the roof grid shows on three sides."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.1645782,
+       39.94878045
+      ],
+      [
+       -75.16446763,
+       39.94930496
+      ],
+      [
+       -75.16509484,
+       39.94938329
+      ],
+      [
+       -75.16520541,
+       39.94885877
+      ],
+      [
+       -75.1645782,
+       39.94878045
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "west front, south",
+    "height_m": 62.7,
+    "start_year": 1904.0,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "Wikipedia, The Bellevue-Stratford Hotel (opened 1904, extended to the west in 1912)",
+      "url": "https://en.wikipedia.org/wiki/The_Bellevue-Stratford_Hotel"
+     },
+     {
+      "title": "Wikimedia Commons, Bellevue-Stratford Philadelphia top from northwest",
+      "url": "https://commons.wikimedia.org/wiki/File:Bellevue-Stratford_Philadelphia_top_from_northwest.jpg"
+     },
+     {
+      "title": "HABS PA-1226, photographs 2 and 3, upper stories and roof (Library of Congress)",
+      "url": "https://www.loc.gov/pictures/item/pa1106/"
+     }
+    ],
+    "roof_material": "membrane_grey",
+    "roof_material_source": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer",
+    "roof_material_note": "2025 aerial photo: a pale to mid grey roof; its covering is not known",
+    "material": "stone_light",
+    "material_source": "https://en.wikipedia.org/wiki/The_Bellevue-Stratford_Hotel",
+    "material_note": "a steel-frame structure and terra cotta cladding; the nearest tone to its cream terra cotta",
+    "windows": {
+     "bay_m": 3.4,
+     "rows": 16,
+     "width_m": 1.5,
+     "height_m": 2.2,
+     "basis": "rows of single and paired windows on the photographs; their spacing and the storey height are a rule (# heuristic)"
+    },
+    "footprint_method": "rectangle or ring read from the 2025 LiDAR roof grid (tools/make_landmark_roofs.py)",
+    "height_source": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+    "notes": "One of three fronts the west side stands out in, over two narrow courts."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.16520541,
+       39.94885877
+      ],
+      [
+       -75.16517261,
+       39.94901435
+      ],
+      [
+       -75.1652165,
+       39.94901983
+      ],
+      [
+       -75.1652493,
+       39.94886425
+      ],
+      [
+       -75.16520541,
+       39.94885877
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "west front, middle",
+    "height_m": 62.7,
+    "start_year": 1904.0,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "Wikipedia, The Bellevue-Stratford Hotel (opened 1904, extended to the west in 1912)",
+      "url": "https://en.wikipedia.org/wiki/The_Bellevue-Stratford_Hotel"
+     },
+     {
+      "title": "Wikimedia Commons, Bellevue-Stratford Philadelphia top from northwest",
+      "url": "https://commons.wikimedia.org/wiki/File:Bellevue-Stratford_Philadelphia_top_from_northwest.jpg"
+     },
+     {
+      "title": "HABS PA-1226, photographs 2 and 3, upper stories and roof (Library of Congress)",
+      "url": "https://www.loc.gov/pictures/item/pa1106/"
+     }
+    ],
+    "roof_material": "membrane_grey",
+    "roof_material_source": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer",
+    "roof_material_note": "2025 aerial photo: a pale to mid grey roof; its covering is not known",
+    "material": "stone_light",
+    "material_source": "https://en.wikipedia.org/wiki/The_Bellevue-Stratford_Hotel",
+    "material_note": "a steel-frame structure and terra cotta cladding; the nearest tone to its cream terra cotta",
+    "windows": {
+     "bay_m": 3.4,
+     "rows": 16,
+     "width_m": 1.5,
+     "height_m": 2.2,
+     "basis": "rows of single and paired windows on the photographs; their spacing and the storey height are a rule (# heuristic)"
+    },
+    "footprint_method": "rectangle or ring read from the 2025 LiDAR roof grid (tools/make_landmark_roofs.py)",
+    "height_source": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+    "notes": "One of three fronts the west side stands out in, over two narrow courts."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.16516418,
+       39.94905435
+      ],
+      [
+       -75.165137,
+       39.94918326
+      ],
+      [
+       -75.1651809,
+       39.94918874
+      ],
+      [
+       -75.16520807,
+       39.94905983
+      ],
+      [
+       -75.16516418,
+       39.94905435
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "west front, north",
+    "height_m": 62.7,
+    "start_year": 1904.0,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "Wikipedia, The Bellevue-Stratford Hotel (opened 1904, extended to the west in 1912)",
+      "url": "https://en.wikipedia.org/wiki/The_Bellevue-Stratford_Hotel"
+     },
+     {
+      "title": "Wikimedia Commons, Bellevue-Stratford Philadelphia top from northwest",
+      "url": "https://commons.wikimedia.org/wiki/File:Bellevue-Stratford_Philadelphia_top_from_northwest.jpg"
+     },
+     {
+      "title": "HABS PA-1226, photographs 2 and 3, upper stories and roof (Library of Congress)",
+      "url": "https://www.loc.gov/pictures/item/pa1106/"
+     }
+    ],
+    "roof_material": "membrane_grey",
+    "roof_material_source": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer",
+    "roof_material_note": "2025 aerial photo: a pale to mid grey roof; its covering is not known",
+    "material": "stone_light",
+    "material_source": "https://en.wikipedia.org/wiki/The_Bellevue-Stratford_Hotel",
+    "material_note": "a steel-frame structure and terra cotta cladding; the nearest tone to its cream terra cotta",
+    "windows": {
+     "bay_m": 3.4,
+     "rows": 16,
+     "width_m": 1.5,
+     "height_m": 2.2,
+     "basis": "rows of single and paired windows on the photographs; their spacing and the storey height are a rule (# heuristic)"
+    },
+    "footprint_method": "rectangle or ring read from the 2025 LiDAR roof grid (tools/make_landmark_roofs.py)",
+    "height_source": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+    "notes": "One of three fronts the west side stands out in, over two narrow courts."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.16512857,
+       39.94922327
+      ],
+      [
+       -75.16509484,
+       39.94938329
+      ],
+      [
+       -75.16513873,
+       39.94938877
+      ],
+      [
+       -75.16517246,
+       39.94922875
+      ],
+      [
+       -75.16512857,
+       39.94922327
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "cornice",
+    "height_m": 62.7,
+    "start_year": 1904.0,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "Wikipedia, The Bellevue-Stratford Hotel (opened 1904, extended to the west in 1912)",
+      "url": "https://en.wikipedia.org/wiki/The_Bellevue-Stratford_Hotel"
+     },
+     {
+      "title": "Wikimedia Commons, Bellevue-Stratford Philadelphia top from northwest",
+      "url": "https://commons.wikimedia.org/wiki/File:Bellevue-Stratford_Philadelphia_top_from_northwest.jpg"
+     },
+     {
+      "title": "HABS PA-1226, photographs 2 and 3, upper stories and roof (Library of Congress)",
+      "url": "https://www.loc.gov/pictures/item/pa1106/"
+     }
+    ],
+    "roof_material": "membrane_grey",
+    "roof_material_source": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer",
+    "roof_material_note": "2025 aerial photo: a pale to mid grey roof; its covering is not known",
+    "base_m": 61.5,
+    "base_source": "a cornice 1.2 m deep (# heuristic)",
+    "material": "stone_light",
+    "material_source": "https://en.wikipedia.org/wiki/The_Bellevue-Stratford_Hotel",
+    "material_note": "a steel-frame structure and terra cotta cladding; the nearest tone to its cream terra cotta",
+    "footprint_method": "rectangle or ring read from the 2025 LiDAR roof grid (tools/make_landmark_roofs.py)",
+    "height_source": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+    "notes": "Its place and height are read from the roof grid; its shape is simplified by eye from the photographs (# heuristic)."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.16456949,
+       39.94877115
+      ],
+      [
+       -75.16445555,
+       39.94931167
+      ],
+      [
+       -75.16490256,
+       39.94936749
+      ],
+      [
+       -75.16501651,
+       39.94882697
+      ],
+      [
+       -75.16456949,
+       39.94877115
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "attic storeys",
+    "height_m": 72.0,
+    "start_year": 1904.0,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "Wikipedia, The Bellevue-Stratford Hotel (opened 1904, extended to the west in 1912)",
+      "url": "https://en.wikipedia.org/wiki/The_Bellevue-Stratford_Hotel"
+     },
+     {
+      "title": "Wikimedia Commons, Bellevue-Stratford Philadelphia top from northwest",
+      "url": "https://commons.wikimedia.org/wiki/File:Bellevue-Stratford_Philadelphia_top_from_northwest.jpg"
+     },
+     {
+      "title": "HABS PA-1226, photographs 2 and 3, upper stories and roof (Library of Congress)",
+      "url": "https://www.loc.gov/pictures/item/pa1106/"
+     }
+    ],
+    "roof_material": "membrane_grey",
+    "roof_material_source": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer",
+    "roof_material_note": "2025 aerial photo: a pale to mid grey roof; its covering is not known",
+    "base_m": 62.7,
+    "base_source": "the main cornice, from the roof grid",
+    "material": "stone_light",
+    "material_source": "https://en.wikipedia.org/wiki/The_Bellevue-Stratford_Hotel",
+    "material_note": "a steel-frame structure and terra cotta cladding; the nearest tone to its cream terra cotta",
+    "windows": {
+     "bay_m": 3.4,
+     "rows": 2,
+     "width_m": 1.5,
+     "height_m": 2.2,
+     "basis": "rows of single and paired windows on the photographs; their spacing and the storey height are a rule (# heuristic)"
+    },
+    "footprint_method": "rectangle or ring read from the 2025 LiDAR roof grid (tools/make_landmark_roofs.py)",
+    "height_source": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+    "notes": "Its place and height are read from the roof grid; its shape is simplified by eye from the photographs (# heuristic)."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.16459368,
+       39.94879698
+      ],
+      [
+       -75.16448911,
+       39.94929305
+      ],
+      [
+       -75.1649188,
+       39.94934671
+      ],
+      [
+       -75.16502337,
+       39.94885064
+      ],
+      [
+       -75.16459368,
+       39.94879698
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "mansard roof",
+    "height_m": 84.0,
+    "start_year": 1904.0,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "Wikipedia, The Bellevue-Stratford Hotel (opened 1904, extended to the west in 1912)",
+      "url": "https://en.wikipedia.org/wiki/The_Bellevue-Stratford_Hotel"
+     },
+     {
+      "title": "Wikimedia Commons, Bellevue-Stratford Philadelphia top from northwest",
+      "url": "https://commons.wikimedia.org/wiki/File:Bellevue-Stratford_Philadelphia_top_from_northwest.jpg"
+     },
+     {
+      "title": "HABS PA-1226, photographs 2 and 3, upper stories and roof (Library of Congress)",
+      "url": "https://www.loc.gov/pictures/item/pa1106/"
+     }
+    ],
+    "roof_material": "slate",
+    "roof_material_source": "https://commons.wikimedia.org/wiki/File:Bellevue-Stratford_Philadelphia_top_from_northwest.jpg",
+    "roof_material_note": "dark grey roofs and domes on the photograph; the covering is not named",
+    "form": "loft",
+    "eave_m": 72.05,
+    "top": [
+     [
+      -75.1646382,
+      39.94884451,
+      84.0
+     ],
+     [
+      -75.16455086,
+      39.94925879,
+      84.0
+     ],
+     [
+      -75.16492742,
+      39.94930581,
+      84.0
+     ],
+     [
+      -75.16501475,
+      39.94889153,
+      84.0
+     ]
+    ],
+    "base_m": 72.0,
+    "base_source": "the attic's top, from the roof grid",
+    "material": "stone_light",
+    "material_source": "https://en.wikipedia.org/wiki/The_Bellevue-Stratford_Hotel",
+    "material_note": "a steel-frame structure and terra cotta cladding; the nearest tone to its cream terra cotta",
+    "footprint_method": "rectangle or ring read from the 2025 LiDAR roof grid (tools/make_landmark_roofs.py)",
+    "height_source": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+    "notes": "Its place and height are read from the roof grid; its shape is simplified by eye from the photographs (# heuristic)."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.16459368,
+       39.94879698
+      ],
+      [
+       -75.16448911,
+       39.94929305
+      ],
+      [
+       -75.1649188,
+       39.94934671
+      ],
+      [
+       -75.16502337,
+       39.94885064
+      ],
+      [
+       -75.16459368,
+       39.94879698
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "large dormer, Broad Street 1",
+    "height_m": 84.6,
+    "start_year": 1904.0,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "Wikipedia, The Bellevue-Stratford Hotel (opened 1904, extended to the west in 1912)",
+      "url": "https://en.wikipedia.org/wiki/The_Bellevue-Stratford_Hotel"
+     },
+     {
+      "title": "Wikimedia Commons, Bellevue-Stratford Philadelphia top from northwest",
+      "url": "https://commons.wikimedia.org/wiki/File:Bellevue-Stratford_Philadelphia_top_from_northwest.jpg"
+     },
+     {
+      "title": "HABS PA-1226, photographs 2 and 3, upper stories and roof (Library of Congress)",
+      "url": "https://www.loc.gov/pictures/item/pa1106/"
+     }
+    ],
+    "roof_material": "slate",
+    "roof_material_source": "https://commons.wikimedia.org/wiki/File:Bellevue-Stratford_Philadelphia_top_from_northwest.jpg",
+    "roof_material_note": "dark grey roofs and domes on the photograph; the covering is not named",
+    "base_m": 72.0,
+    "base_source": "the attic's top, from the roof grid",
+    "material": "stone_light",
+    "material_source": "https://en.wikipedia.org/wiki/The_Bellevue-Stratford_Hotel",
+    "material_note": "a steel-frame structure and terra cotta cladding; the nearest tone to its cream terra cotta",
+    "footprint_method": "rectangle or ring read from the 2025 LiDAR roof grid (tools/make_landmark_roofs.py)",
+    "height_source": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+    "notes": "A dormer: the photographs show a row of them along each street, of two sizes; their number is a rule (# heuristic)."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.16458179,
+       39.94883656
+      ],
+      [
+       -75.16457279,
+       39.94887923
+      ],
+      [
+       -75.16463978,
+       39.94888759
+      ],
+      [
+       -75.16464878,
+       39.94884492
+      ],
+      [
+       -75.16458179,
+       39.94883656
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "large dormer, Broad Street 2",
+    "height_m": 82.5,
+    "start_year": 1904.0,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "Wikipedia, The Bellevue-Stratford Hotel (opened 1904, extended to the west in 1912)",
+      "url": "https://en.wikipedia.org/wiki/The_Bellevue-Stratford_Hotel"
+     },
+     {
+      "title": "Wikimedia Commons, Bellevue-Stratford Philadelphia top from northwest",
+      "url": "https://commons.wikimedia.org/wiki/File:Bellevue-Stratford_Philadelphia_top_from_northwest.jpg"
+     },
+     {
+      "title": "HABS PA-1226, photographs 2 and 3, upper stories and roof (Library of Congress)",
+      "url": "https://www.loc.gov/pictures/item/pa1106/"
+     }
+    ],
+    "roof_material": "slate",
+    "roof_material_source": "https://commons.wikimedia.org/wiki/File:Bellevue-Stratford_Philadelphia_top_from_northwest.jpg",
+    "roof_material_note": "dark grey roofs and domes on the photograph; the covering is not named",
+    "base_m": 72.0,
+    "base_source": "the attic's top, from the roof grid",
+    "material": "stone_light",
+    "material_source": "https://en.wikipedia.org/wiki/The_Bellevue-Stratford_Hotel",
+    "material_note": "a steel-frame structure and terra cotta cladding; the nearest tone to its cream terra cotta",
+    "footprint_method": "rectangle or ring read from the 2025 LiDAR roof grid (tools/make_landmark_roofs.py)",
+    "height_source": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+    "notes": "A dormer: the photographs show a row of them along each street, of two sizes; their number is a rule (# heuristic)."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.16455555,
+       39.94896102
+      ],
+      [
+       -75.16454655,
+       39.94900369
+      ],
+      [
+       -75.16461355,
+       39.94901205
+      ],
+      [
+       -75.16462254,
+       39.94896938
+      ],
+      [
+       -75.16455555,
+       39.94896102
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "large dormer, Broad Street 3",
+    "height_m": 82.5,
+    "start_year": 1904.0,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "Wikipedia, The Bellevue-Stratford Hotel (opened 1904, extended to the west in 1912)",
+      "url": "https://en.wikipedia.org/wiki/The_Bellevue-Stratford_Hotel"
+     },
+     {
+      "title": "Wikimedia Commons, Bellevue-Stratford Philadelphia top from northwest",
+      "url": "https://commons.wikimedia.org/wiki/File:Bellevue-Stratford_Philadelphia_top_from_northwest.jpg"
+     },
+     {
+      "title": "HABS PA-1226, photographs 2 and 3, upper stories and roof (Library of Congress)",
+      "url": "https://www.loc.gov/pictures/item/pa1106/"
+     }
+    ],
+    "roof_material": "slate",
+    "roof_material_source": "https://commons.wikimedia.org/wiki/File:Bellevue-Stratford_Philadelphia_top_from_northwest.jpg",
+    "roof_material_note": "dark grey roofs and domes on the photograph; the covering is not named",
+    "base_m": 72.0,
+    "base_source": "the attic's top, from the roof grid",
+    "material": "stone_light",
+    "material_source": "https://en.wikipedia.org/wiki/The_Bellevue-Stratford_Hotel",
+    "material_note": "a steel-frame structure and terra cotta cladding; the nearest tone to its cream terra cotta",
+    "footprint_method": "rectangle or ring read from the 2025 LiDAR roof grid (tools/make_landmark_roofs.py)",
+    "height_source": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+    "notes": "A dormer: the photographs show a row of them along each street, of two sizes; their number is a rule (# heuristic)."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.16453118,
+       39.94907659
+      ],
+      [
+       -75.16452219,
+       39.94911926
+      ],
+      [
+       -75.16458918,
+       39.94912763
+      ],
+      [
+       -75.16459818,
+       39.94908495
+      ],
+      [
+       -75.16453118,
+       39.94907659
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "large dormer, Broad Street 4",
+    "height_m": 84.6,
+    "start_year": 1904.0,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "Wikipedia, The Bellevue-Stratford Hotel (opened 1904, extended to the west in 1912)",
+      "url": "https://en.wikipedia.org/wiki/The_Bellevue-Stratford_Hotel"
+     },
+     {
+      "title": "Wikimedia Commons, Bellevue-Stratford Philadelphia top from northwest",
+      "url": "https://commons.wikimedia.org/wiki/File:Bellevue-Stratford_Philadelphia_top_from_northwest.jpg"
+     },
+     {
+      "title": "HABS PA-1226, photographs 2 and 3, upper stories and roof (Library of Congress)",
+      "url": "https://www.loc.gov/pictures/item/pa1106/"
+     }
+    ],
+    "roof_material": "slate",
+    "roof_material_source": "https://commons.wikimedia.org/wiki/File:Bellevue-Stratford_Philadelphia_top_from_northwest.jpg",
+    "roof_material_note": "dark grey roofs and domes on the photograph; the covering is not named",
+    "base_m": 72.0,
+    "base_source": "the attic's top, from the roof grid",
+    "material": "stone_light",
+    "material_source": "https://en.wikipedia.org/wiki/The_Bellevue-Stratford_Hotel",
+    "material_note": "a steel-frame structure and terra cotta cladding; the nearest tone to its cream terra cotta",
+    "footprint_method": "rectangle or ring read from the 2025 LiDAR roof grid (tools/make_landmark_roofs.py)",
+    "height_source": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+    "notes": "A dormer: the photographs show a row of them along each street, of two sizes; their number is a rule (# heuristic)."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.16450495,
+       39.94920105
+      ],
+      [
+       -75.16449595,
+       39.94924372
+      ],
+      [
+       -75.16456295,
+       39.94925209
+      ],
+      [
+       -75.16457194,
+       39.94920941
+      ],
+      [
+       -75.16450495,
+       39.94920105
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "dormer, Broad Street 1",
+    "height_m": 76.6,
+    "start_year": 1904.0,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "Wikipedia, The Bellevue-Stratford Hotel (opened 1904, extended to the west in 1912)",
+      "url": "https://en.wikipedia.org/wiki/The_Bellevue-Stratford_Hotel"
+     },
+     {
+      "title": "Wikimedia Commons, Bellevue-Stratford Philadelphia top from northwest",
+      "url": "https://commons.wikimedia.org/wiki/File:Bellevue-Stratford_Philadelphia_top_from_northwest.jpg"
+     },
+     {
+      "title": "HABS PA-1226, photographs 2 and 3, upper stories and roof (Library of Congress)",
+      "url": "https://www.loc.gov/pictures/item/pa1106/"
+     }
+    ],
+    "roof_material": "slate",
+    "roof_material_source": "https://commons.wikimedia.org/wiki/File:Bellevue-Stratford_Philadelphia_top_from_northwest.jpg",
+    "roof_material_note": "dark grey roofs and domes on the photograph; the covering is not named",
+    "base_m": 72.0,
+    "base_source": "the attic's top, from the roof grid",
+    "material": "stone_light",
+    "material_source": "https://en.wikipedia.org/wiki/The_Bellevue-Stratford_Hotel",
+    "material_note": "a steel-frame structure and terra cotta cladding; the nearest tone to its cream terra cotta",
+    "footprint_method": "rectangle or ring read from the 2025 LiDAR roof grid (tools/make_landmark_roofs.py)",
+    "height_source": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+    "notes": "A dormer: the photographs show a row of them along each street, of two sizes; their number is a rule (# heuristic)."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.16459353,
+       39.94880335
+      ],
+      [
+       -75.16458903,
+       39.94882469
+      ],
+      [
+       -75.16461791,
+       39.94882829
+      ],
+      [
+       -75.1646224,
+       39.94880696
+      ],
+      [
+       -75.16459353,
+       39.94880335
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "dormer, Broad Street 2",
+    "height_m": 76.6,
+    "start_year": 1904.0,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "Wikipedia, The Bellevue-Stratford Hotel (opened 1904, extended to the west in 1912)",
+      "url": "https://en.wikipedia.org/wiki/The_Bellevue-Stratford_Hotel"
+     },
+     {
+      "title": "Wikimedia Commons, Bellevue-Stratford Philadelphia top from northwest",
+      "url": "https://commons.wikimedia.org/wiki/File:Bellevue-Stratford_Philadelphia_top_from_northwest.jpg"
+     },
+     {
+      "title": "HABS PA-1226, photographs 2 and 3, upper stories and roof (Library of Congress)",
+      "url": "https://www.loc.gov/pictures/item/pa1106/"
+     }
+    ],
+    "roof_material": "slate",
+    "roof_material_source": "https://commons.wikimedia.org/wiki/File:Bellevue-Stratford_Philadelphia_top_from_northwest.jpg",
+    "roof_material_note": "dark grey roofs and domes on the photograph; the covering is not named",
+    "base_m": 72.0,
+    "base_source": "the attic's top, from the roof grid",
+    "material": "stone_light",
+    "material_source": "https://en.wikipedia.org/wiki/The_Bellevue-Stratford_Hotel",
+    "material_note": "a steel-frame structure and terra cotta cladding; the nearest tone to its cream terra cotta",
+    "footprint_method": "rectangle or ring read from the 2025 LiDAR roof grid (tools/make_landmark_roofs.py)",
+    "height_source": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+    "notes": "A dormer: the photographs show a row of them along each street, of two sizes; their number is a rule (# heuristic)."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.16457535,
+       39.94888958
+      ],
+      [
+       -75.16457085,
+       39.94891092
+      ],
+      [
+       -75.16459973,
+       39.94891453
+      ],
+      [
+       -75.16460423,
+       39.94889319
+      ],
+      [
+       -75.16457535,
+       39.94888958
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "dormer, Broad Street 3",
+    "height_m": 76.6,
+    "start_year": 1904.0,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "Wikipedia, The Bellevue-Stratford Hotel (opened 1904, extended to the west in 1912)",
+      "url": "https://en.wikipedia.org/wiki/The_Bellevue-Stratford_Hotel"
+     },
+     {
+      "title": "Wikimedia Commons, Bellevue-Stratford Philadelphia top from northwest",
+      "url": "https://commons.wikimedia.org/wiki/File:Bellevue-Stratford_Philadelphia_top_from_northwest.jpg"
+     },
+     {
+      "title": "HABS PA-1226, photographs 2 and 3, upper stories and roof (Library of Congress)",
+      "url": "https://www.loc.gov/pictures/item/pa1106/"
+     }
+    ],
+    "roof_material": "slate",
+    "roof_material_source": "https://commons.wikimedia.org/wiki/File:Bellevue-Stratford_Philadelphia_top_from_northwest.jpg",
+    "roof_material_note": "dark grey roofs and domes on the photograph; the covering is not named",
+    "base_m": 72.0,
+    "base_source": "the attic's top, from the roof grid",
+    "material": "stone_light",
+    "material_source": "https://en.wikipedia.org/wiki/The_Bellevue-Stratford_Hotel",
+    "material_note": "a steel-frame structure and terra cotta cladding; the nearest tone to its cream terra cotta",
+    "footprint_method": "rectangle or ring read from the 2025 LiDAR roof grid (tools/make_landmark_roofs.py)",
+    "height_source": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+    "notes": "A dormer: the photographs show a row of them along each street, of two sizes; their number is a rule (# heuristic)."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.16456654,
+       39.94893137
+      ],
+      [
+       -75.16456204,
+       39.9489527
+      ],
+      [
+       -75.16459092,
+       39.94895631
+      ],
+      [
+       -75.16459542,
+       39.94893497
+      ],
+      [
+       -75.16456654,
+       39.94893137
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "dormer, Broad Street 4",
+    "height_m": 76.6,
+    "start_year": 1904.0,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "Wikipedia, The Bellevue-Stratford Hotel (opened 1904, extended to the west in 1912)",
+      "url": "https://en.wikipedia.org/wiki/The_Bellevue-Stratford_Hotel"
+     },
+     {
+      "title": "Wikimedia Commons, Bellevue-Stratford Philadelphia top from northwest",
+      "url": "https://commons.wikimedia.org/wiki/File:Bellevue-Stratford_Philadelphia_top_from_northwest.jpg"
+     },
+     {
+      "title": "HABS PA-1226, photographs 2 and 3, upper stories and roof (Library of Congress)",
+      "url": "https://www.loc.gov/pictures/item/pa1106/"
+     }
+    ],
+    "roof_material": "slate",
+    "roof_material_source": "https://commons.wikimedia.org/wiki/File:Bellevue-Stratford_Philadelphia_top_from_northwest.jpg",
+    "roof_material_note": "dark grey roofs and domes on the photograph; the covering is not named",
+    "base_m": 72.0,
+    "base_source": "the attic's top, from the roof grid",
+    "material": "stone_light",
+    "material_source": "https://en.wikipedia.org/wiki/The_Bellevue-Stratford_Hotel",
+    "material_note": "a steel-frame structure and terra cotta cladding; the nearest tone to its cream terra cotta",
+    "footprint_method": "rectangle or ring read from the 2025 LiDAR roof grid (tools/make_landmark_roofs.py)",
+    "height_source": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+    "notes": "A dormer: the photographs show a row of them along each street, of two sizes; their number is a rule (# heuristic)."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.16454967,
+       39.94901138
+      ],
+      [
+       -75.16454518,
+       39.94903271
+      ],
+      [
+       -75.16457405,
+       39.94903632
+      ],
+      [
+       -75.16457855,
+       39.94901498
+      ],
+      [
+       -75.16454967,
+       39.94901138
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "dormer, Broad Street 5",
+    "height_m": 76.6,
+    "start_year": 1904.0,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "Wikipedia, The Bellevue-Stratford Hotel (opened 1904, extended to the west in 1912)",
+      "url": "https://en.wikipedia.org/wiki/The_Bellevue-Stratford_Hotel"
+     },
+     {
+      "title": "Wikimedia Commons, Bellevue-Stratford Philadelphia top from northwest",
+      "url": "https://commons.wikimedia.org/wiki/File:Bellevue-Stratford_Philadelphia_top_from_northwest.jpg"
+     },
+     {
+      "title": "HABS PA-1226, photographs 2 and 3, upper stories and roof (Library of Congress)",
+      "url": "https://www.loc.gov/pictures/item/pa1106/"
+     }
+    ],
+    "roof_material": "slate",
+    "roof_material_source": "https://commons.wikimedia.org/wiki/File:Bellevue-Stratford_Philadelphia_top_from_northwest.jpg",
+    "roof_material_note": "dark grey roofs and domes on the photograph; the covering is not named",
+    "base_m": 72.0,
+    "base_source": "the attic's top, from the roof grid",
+    "material": "stone_light",
+    "material_source": "https://en.wikipedia.org/wiki/The_Bellevue-Stratford_Hotel",
+    "material_note": "a steel-frame structure and terra cotta cladding; the nearest tone to its cream terra cotta",
+    "footprint_method": "rectangle or ring read from the 2025 LiDAR roof grid (tools/make_landmark_roofs.py)",
+    "height_source": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+    "notes": "A dormer: the photographs show a row of them along each street, of two sizes; their number is a rule (# heuristic)."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.1645418,
+       39.94904872
+      ],
+      [
+       -75.1645373,
+       39.94907005
+      ],
+      [
+       -75.16456618,
+       39.94907366
+      ],
+      [
+       -75.16457068,
+       39.94905232
+      ],
+      [
+       -75.1645418,
+       39.94904872
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "dormer, Broad Street 6",
+    "height_m": 76.6,
+    "start_year": 1904.0,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "Wikipedia, The Bellevue-Stratford Hotel (opened 1904, extended to the west in 1912)",
+      "url": "https://en.wikipedia.org/wiki/The_Bellevue-Stratford_Hotel"
+     },
+     {
+      "title": "Wikimedia Commons, Bellevue-Stratford Philadelphia top from northwest",
+      "url": "https://commons.wikimedia.org/wiki/File:Bellevue-Stratford_Philadelphia_top_from_northwest.jpg"
+     },
+     {
+      "title": "HABS PA-1226, photographs 2 and 3, upper stories and roof (Library of Congress)",
+      "url": "https://www.loc.gov/pictures/item/pa1106/"
+     }
+    ],
+    "roof_material": "slate",
+    "roof_material_source": "https://commons.wikimedia.org/wiki/File:Bellevue-Stratford_Philadelphia_top_from_northwest.jpg",
+    "roof_material_note": "dark grey roofs and domes on the photograph; the covering is not named",
+    "base_m": 72.0,
+    "base_source": "the attic's top, from the roof grid",
+    "material": "stone_light",
+    "material_source": "https://en.wikipedia.org/wiki/The_Bellevue-Stratford_Hotel",
+    "material_note": "a steel-frame structure and terra cotta cladding; the nearest tone to its cream terra cotta",
+    "footprint_method": "rectangle or ring read from the 2025 LiDAR roof grid (tools/make_landmark_roofs.py)",
+    "height_source": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+    "notes": "A dormer: the photographs show a row of them along each street, of two sizes; their number is a rule (# heuristic)."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.16452475,
+       39.94912962
+      ],
+      [
+       -75.16452025,
+       39.94915095
+      ],
+      [
+       -75.16454913,
+       39.94915456
+      ],
+      [
+       -75.16455362,
+       39.94913322
+      ],
+      [
+       -75.16452475,
+       39.94912962
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "dormer, Broad Street 7",
+    "height_m": 76.6,
+    "start_year": 1904.0,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "Wikipedia, The Bellevue-Stratford Hotel (opened 1904, extended to the west in 1912)",
+      "url": "https://en.wikipedia.org/wiki/The_Bellevue-Stratford_Hotel"
+     },
+     {
+      "title": "Wikimedia Commons, Bellevue-Stratford Philadelphia top from northwest",
+      "url": "https://commons.wikimedia.org/wiki/File:Bellevue-Stratford_Philadelphia_top_from_northwest.jpg"
+     },
+     {
+      "title": "HABS PA-1226, photographs 2 and 3, upper stories and roof (Library of Congress)",
+      "url": "https://www.loc.gov/pictures/item/pa1106/"
+     }
+    ],
+    "roof_material": "slate",
+    "roof_material_source": "https://commons.wikimedia.org/wiki/File:Bellevue-Stratford_Philadelphia_top_from_northwest.jpg",
+    "roof_material_note": "dark grey roofs and domes on the photograph; the covering is not named",
+    "base_m": 72.0,
+    "base_source": "the attic's top, from the roof grid",
+    "material": "stone_light",
+    "material_source": "https://en.wikipedia.org/wiki/The_Bellevue-Stratford_Hotel",
+    "material_note": "a steel-frame structure and terra cotta cladding; the nearest tone to its cream terra cotta",
+    "footprint_method": "rectangle or ring read from the 2025 LiDAR roof grid (tools/make_landmark_roofs.py)",
+    "height_source": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+    "notes": "A dormer: the photographs show a row of them along each street, of two sizes; their number is a rule (# heuristic)."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.16451613,
+       39.94917051
+      ],
+      [
+       -75.16451163,
+       39.94919185
+      ],
+      [
+       -75.16454051,
+       39.94919545
+      ],
+      [
+       -75.164545,
+       39.94917412
+      ],
+      [
+       -75.16451613,
+       39.94917051
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "dormer, Broad Street 8",
+    "height_m": 76.6,
+    "start_year": 1904.0,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "Wikipedia, The Bellevue-Stratford Hotel (opened 1904, extended to the west in 1912)",
+      "url": "https://en.wikipedia.org/wiki/The_Bellevue-Stratford_Hotel"
+     },
+     {
+      "title": "Wikimedia Commons, Bellevue-Stratford Philadelphia top from northwest",
+      "url": "https://commons.wikimedia.org/wiki/File:Bellevue-Stratford_Philadelphia_top_from_northwest.jpg"
+     },
+     {
+      "title": "HABS PA-1226, photographs 2 and 3, upper stories and roof (Library of Congress)",
+      "url": "https://www.loc.gov/pictures/item/pa1106/"
+     }
+    ],
+    "roof_material": "slate",
+    "roof_material_source": "https://commons.wikimedia.org/wiki/File:Bellevue-Stratford_Philadelphia_top_from_northwest.jpg",
+    "roof_material_note": "dark grey roofs and domes on the photograph; the covering is not named",
+    "base_m": 72.0,
+    "base_source": "the attic's top, from the roof grid",
+    "material": "stone_light",
+    "material_source": "https://en.wikipedia.org/wiki/The_Bellevue-Stratford_Hotel",
+    "material_note": "a steel-frame structure and terra cotta cladding; the nearest tone to its cream terra cotta",
+    "footprint_method": "rectangle or ring read from the 2025 LiDAR roof grid (tools/make_landmark_roofs.py)",
+    "height_source": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+    "notes": "A dormer: the photographs show a row of them along each street, of two sizes; their number is a rule (# heuristic)."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.16449832,
+       39.94925497
+      ],
+      [
+       -75.16449382,
+       39.9492763
+      ],
+      [
+       -75.1645227,
+       39.94927991
+      ],
+      [
+       -75.1645272,
+       39.94925857
+      ],
+      [
+       -75.16449832,
+       39.94925497
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "dormer, Walnut Street 9",
+    "height_m": 76.6,
+    "start_year": 1904.0,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "Wikipedia, The Bellevue-Stratford Hotel (opened 1904, extended to the west in 1912)",
+      "url": "https://en.wikipedia.org/wiki/The_Bellevue-Stratford_Hotel"
+     },
+     {
+      "title": "Wikimedia Commons, Bellevue-Stratford Philadelphia top from northwest",
+      "url": "https://commons.wikimedia.org/wiki/File:Bellevue-Stratford_Philadelphia_top_from_northwest.jpg"
+     },
+     {
+      "title": "HABS PA-1226, photographs 2 and 3, upper stories and roof (Library of Congress)",
+      "url": "https://www.loc.gov/pictures/item/pa1106/"
+     }
+    ],
+    "roof_material": "slate",
+    "roof_material_source": "https://commons.wikimedia.org/wiki/File:Bellevue-Stratford_Philadelphia_top_from_northwest.jpg",
+    "roof_material_note": "dark grey roofs and domes on the photograph; the covering is not named",
+    "base_m": 72.0,
+    "base_source": "the attic's top, from the roof grid",
+    "material": "stone_light",
+    "material_source": "https://en.wikipedia.org/wiki/The_Bellevue-Stratford_Hotel",
+    "material_note": "a steel-frame structure and terra cotta cladding; the nearest tone to its cream terra cotta",
+    "footprint_method": "rectangle or ring read from the 2025 LiDAR roof grid (tools/make_landmark_roofs.py)",
+    "height_source": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+    "notes": "A dormer: the photographs show a row of them along each street, of two sizes; their number is a rule (# heuristic)."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.16451708,
+       39.94927282
+      ],
+      [
+       -75.1645124,
+       39.94929504
+      ],
+      [
+       -75.16454012,
+       39.94929851
+      ],
+      [
+       -75.1645448,
+       39.94927628
+      ],
+      [
+       -75.16451708,
+       39.94927282
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "dormer, Walnut Street 10",
+    "height_m": 76.6,
+    "start_year": 1904.0,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "Wikipedia, The Bellevue-Stratford Hotel (opened 1904, extended to the west in 1912)",
+      "url": "https://en.wikipedia.org/wiki/The_Bellevue-Stratford_Hotel"
+     },
+     {
+      "title": "Wikimedia Commons, Bellevue-Stratford Philadelphia top from northwest",
+      "url": "https://commons.wikimedia.org/wiki/File:Bellevue-Stratford_Philadelphia_top_from_northwest.jpg"
+     },
+     {
+      "title": "HABS PA-1226, photographs 2 and 3, upper stories and roof (Library of Congress)",
+      "url": "https://www.loc.gov/pictures/item/pa1106/"
+     }
+    ],
+    "roof_material": "slate",
+    "roof_material_source": "https://commons.wikimedia.org/wiki/File:Bellevue-Stratford_Philadelphia_top_from_northwest.jpg",
+    "roof_material_note": "dark grey roofs and domes on the photograph; the covering is not named",
+    "base_m": 72.0,
+    "base_source": "the attic's top, from the roof grid",
+    "material": "stone_light",
+    "material_source": "https://en.wikipedia.org/wiki/The_Bellevue-Stratford_Hotel",
+    "material_note": "a steel-frame structure and terra cotta cladding; the nearest tone to its cream terra cotta",
+    "footprint_method": "rectangle or ring read from the 2025 LiDAR roof grid (tools/make_landmark_roofs.py)",
+    "height_source": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+    "notes": "A dormer: the photographs show a row of them along each street, of two sizes; their number is a rule (# heuristic)."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.16457484,
+       39.94928003
+      ],
+      [
+       -75.16457015,
+       39.94930226
+      ],
+      [
+       -75.16459787,
+       39.94930572
+      ],
+      [
+       -75.16460256,
+       39.94928349
+      ],
+      [
+       -75.16457484,
+       39.94928003
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "dormer, Walnut Street 11",
+    "height_m": 76.6,
+    "start_year": 1904.0,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "Wikipedia, The Bellevue-Stratford Hotel (opened 1904, extended to the west in 1912)",
+      "url": "https://en.wikipedia.org/wiki/The_Bellevue-Stratford_Hotel"
+     },
+     {
+      "title": "Wikimedia Commons, Bellevue-Stratford Philadelphia top from northwest",
+      "url": "https://commons.wikimedia.org/wiki/File:Bellevue-Stratford_Philadelphia_top_from_northwest.jpg"
+     },
+     {
+      "title": "HABS PA-1226, photographs 2 and 3, upper stories and roof (Library of Congress)",
+      "url": "https://www.loc.gov/pictures/item/pa1106/"
+     }
+    ],
+    "roof_material": "slate",
+    "roof_material_source": "https://commons.wikimedia.org/wiki/File:Bellevue-Stratford_Philadelphia_top_from_northwest.jpg",
+    "roof_material_note": "dark grey roofs and domes on the photograph; the covering is not named",
+    "base_m": 72.0,
+    "base_source": "the attic's top, from the roof grid",
+    "material": "stone_light",
+    "material_source": "https://en.wikipedia.org/wiki/The_Bellevue-Stratford_Hotel",
+    "material_note": "a steel-frame structure and terra cotta cladding; the nearest tone to its cream terra cotta",
+    "footprint_method": "rectangle or ring read from the 2025 LiDAR roof grid (tools/make_landmark_roofs.py)",
+    "height_source": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+    "notes": "A dormer: the photographs show a row of them along each street, of two sizes; their number is a rule (# heuristic)."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.16463259,
+       39.94928724
+      ],
+      [
+       -75.16462791,
+       39.94930947
+      ],
+      [
+       -75.16465563,
+       39.94931293
+      ],
+      [
+       -75.16466031,
+       39.9492907
+      ],
+      [
+       -75.16463259,
+       39.94928724
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "dormer, Walnut Street 12",
+    "height_m": 76.6,
+    "start_year": 1904.0,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "Wikipedia, The Bellevue-Stratford Hotel (opened 1904, extended to the west in 1912)",
+      "url": "https://en.wikipedia.org/wiki/The_Bellevue-Stratford_Hotel"
+     },
+     {
+      "title": "Wikimedia Commons, Bellevue-Stratford Philadelphia top from northwest",
+      "url": "https://commons.wikimedia.org/wiki/File:Bellevue-Stratford_Philadelphia_top_from_northwest.jpg"
+     },
+     {
+      "title": "HABS PA-1226, photographs 2 and 3, upper stories and roof (Library of Congress)",
+      "url": "https://www.loc.gov/pictures/item/pa1106/"
+     }
+    ],
+    "roof_material": "slate",
+    "roof_material_source": "https://commons.wikimedia.org/wiki/File:Bellevue-Stratford_Philadelphia_top_from_northwest.jpg",
+    "roof_material_note": "dark grey roofs and domes on the photograph; the covering is not named",
+    "base_m": 72.0,
+    "base_source": "the attic's top, from the roof grid",
+    "material": "stone_light",
+    "material_source": "https://en.wikipedia.org/wiki/The_Bellevue-Stratford_Hotel",
+    "material_note": "a steel-frame structure and terra cotta cladding; the nearest tone to its cream terra cotta",
+    "footprint_method": "rectangle or ring read from the 2025 LiDAR roof grid (tools/make_landmark_roofs.py)",
+    "height_source": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+    "notes": "A dormer: the photographs show a row of them along each street, of two sizes; their number is a rule (# heuristic)."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.16469034,
+       39.94929446
+      ],
+      [
+       -75.16468566,
+       39.94931668
+      ],
+      [
+       -75.16471338,
+       39.94932014
+      ],
+      [
+       -75.16471807,
+       39.94929792
+      ],
+      [
+       -75.16469034,
+       39.94929446
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "dormer, Walnut Street 13",
+    "height_m": 76.6,
+    "start_year": 1904.0,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "Wikipedia, The Bellevue-Stratford Hotel (opened 1904, extended to the west in 1912)",
+      "url": "https://en.wikipedia.org/wiki/The_Bellevue-Stratford_Hotel"
+     },
+     {
+      "title": "Wikimedia Commons, Bellevue-Stratford Philadelphia top from northwest",
+      "url": "https://commons.wikimedia.org/wiki/File:Bellevue-Stratford_Philadelphia_top_from_northwest.jpg"
+     },
+     {
+      "title": "HABS PA-1226, photographs 2 and 3, upper stories and roof (Library of Congress)",
+      "url": "https://www.loc.gov/pictures/item/pa1106/"
+     }
+    ],
+    "roof_material": "slate",
+    "roof_material_source": "https://commons.wikimedia.org/wiki/File:Bellevue-Stratford_Philadelphia_top_from_northwest.jpg",
+    "roof_material_note": "dark grey roofs and domes on the photograph; the covering is not named",
+    "base_m": 72.0,
+    "base_source": "the attic's top, from the roof grid",
+    "material": "stone_light",
+    "material_source": "https://en.wikipedia.org/wiki/The_Bellevue-Stratford_Hotel",
+    "material_note": "a steel-frame structure and terra cotta cladding; the nearest tone to its cream terra cotta",
+    "footprint_method": "rectangle or ring read from the 2025 LiDAR roof grid (tools/make_landmark_roofs.py)",
+    "height_source": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+    "notes": "A dormer: the photographs show a row of them along each street, of two sizes; their number is a rule (# heuristic)."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.1647481,
+       39.94930167
+      ],
+      [
+       -75.16474341,
+       39.94932389
+      ],
+      [
+       -75.16477114,
+       39.94932735
+      ],
+      [
+       -75.16477582,
+       39.94930513
+      ],
+      [
+       -75.1647481,
+       39.94930167
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "dormer, Walnut Street 14",
+    "height_m": 76.6,
+    "start_year": 1904.0,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "Wikipedia, The Bellevue-Stratford Hotel (opened 1904, extended to the west in 1912)",
+      "url": "https://en.wikipedia.org/wiki/The_Bellevue-Stratford_Hotel"
+     },
+     {
+      "title": "Wikimedia Commons, Bellevue-Stratford Philadelphia top from northwest",
+      "url": "https://commons.wikimedia.org/wiki/File:Bellevue-Stratford_Philadelphia_top_from_northwest.jpg"
+     },
+     {
+      "title": "HABS PA-1226, photographs 2 and 3, upper stories and roof (Library of Congress)",
+      "url": "https://www.loc.gov/pictures/item/pa1106/"
+     }
+    ],
+    "roof_material": "slate",
+    "roof_material_source": "https://commons.wikimedia.org/wiki/File:Bellevue-Stratford_Philadelphia_top_from_northwest.jpg",
+    "roof_material_note": "dark grey roofs and domes on the photograph; the covering is not named",
+    "base_m": 72.0,
+    "base_source": "the attic's top, from the roof grid",
+    "material": "stone_light",
+    "material_source": "https://en.wikipedia.org/wiki/The_Bellevue-Stratford_Hotel",
+    "material_note": "a steel-frame structure and terra cotta cladding; the nearest tone to its cream terra cotta",
+    "footprint_method": "rectangle or ring read from the 2025 LiDAR roof grid (tools/make_landmark_roofs.py)",
+    "height_source": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+    "notes": "A dormer: the photographs show a row of them along each street, of two sizes; their number is a rule (# heuristic)."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.16480585,
+       39.94930888
+      ],
+      [
+       -75.16480117,
+       39.9493311
+      ],
+      [
+       -75.16482889,
+       39.94933457
+      ],
+      [
+       -75.16483357,
+       39.94931234
+      ],
+      [
+       -75.16480585,
+       39.94930888
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "dormer, Walnut Street 15",
+    "height_m": 76.6,
+    "start_year": 1904.0,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "Wikipedia, The Bellevue-Stratford Hotel (opened 1904, extended to the west in 1912)",
+      "url": "https://en.wikipedia.org/wiki/The_Bellevue-Stratford_Hotel"
+     },
+     {
+      "title": "Wikimedia Commons, Bellevue-Stratford Philadelphia top from northwest",
+      "url": "https://commons.wikimedia.org/wiki/File:Bellevue-Stratford_Philadelphia_top_from_northwest.jpg"
+     },
+     {
+      "title": "HABS PA-1226, photographs 2 and 3, upper stories and roof (Library of Congress)",
+      "url": "https://www.loc.gov/pictures/item/pa1106/"
+     }
+    ],
+    "roof_material": "slate",
+    "roof_material_source": "https://commons.wikimedia.org/wiki/File:Bellevue-Stratford_Philadelphia_top_from_northwest.jpg",
+    "roof_material_note": "dark grey roofs and domes on the photograph; the covering is not named",
+    "base_m": 72.0,
+    "base_source": "the attic's top, from the roof grid",
+    "material": "stone_light",
+    "material_source": "https://en.wikipedia.org/wiki/The_Bellevue-Stratford_Hotel",
+    "material_note": "a steel-frame structure and terra cotta cladding; the nearest tone to its cream terra cotta",
+    "footprint_method": "rectangle or ring read from the 2025 LiDAR roof grid (tools/make_landmark_roofs.py)",
+    "height_source": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+    "notes": "A dormer: the photographs show a row of them along each street, of two sizes; their number is a rule (# heuristic)."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.16486361,
+       39.94931609
+      ],
+      [
+       -75.16485892,
+       39.94933832
+      ],
+      [
+       -75.16488664,
+       39.94934178
+      ],
+      [
+       -75.16489133,
+       39.94931955
+      ],
+      [
+       -75.16486361,
+       39.94931609
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "dormer, south side 16",
+    "height_m": 76.6,
+    "start_year": 1904.0,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "Wikipedia, The Bellevue-Stratford Hotel (opened 1904, extended to the west in 1912)",
+      "url": "https://en.wikipedia.org/wiki/The_Bellevue-Stratford_Hotel"
+     },
+     {
+      "title": "Wikimedia Commons, Bellevue-Stratford Philadelphia top from northwest",
+      "url": "https://commons.wikimedia.org/wiki/File:Bellevue-Stratford_Philadelphia_top_from_northwest.jpg"
+     },
+     {
+      "title": "HABS PA-1226, photographs 2 and 3, upper stories and roof (Library of Congress)",
+      "url": "https://www.loc.gov/pictures/item/pa1106/"
+     }
+    ],
+    "roof_material": "slate",
+    "roof_material_source": "https://commons.wikimedia.org/wiki/File:Bellevue-Stratford_Philadelphia_top_from_northwest.jpg",
+    "roof_material_note": "dark grey roofs and domes on the photograph; the covering is not named",
+    "base_m": 72.0,
+    "base_source": "the attic's top, from the roof grid",
+    "material": "stone_light",
+    "material_source": "https://en.wikipedia.org/wiki/The_Bellevue-Stratford_Hotel",
+    "material_note": "a steel-frame structure and terra cotta cladding; the nearest tone to its cream terra cotta",
+    "footprint_method": "rectangle or ring read from the 2025 LiDAR roof grid (tools/make_landmark_roofs.py)",
+    "height_source": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+    "notes": "A dormer: the photographs show a row of them along each street, of two sizes; their number is a rule (# heuristic)."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.1646166,
+       39.94880076
+      ],
+      [
+       -75.16461191,
+       39.94882298
+      ],
+      [
+       -75.16463964,
+       39.94882644
+      ],
+      [
+       -75.16464432,
+       39.94880422
+      ],
+      [
+       -75.1646166,
+       39.94880076
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "dormer, south side 17",
+    "height_m": 76.6,
+    "start_year": 1904.0,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "Wikipedia, The Bellevue-Stratford Hotel (opened 1904, extended to the west in 1912)",
+      "url": "https://en.wikipedia.org/wiki/The_Bellevue-Stratford_Hotel"
+     },
+     {
+      "title": "Wikimedia Commons, Bellevue-Stratford Philadelphia top from northwest",
+      "url": "https://commons.wikimedia.org/wiki/File:Bellevue-Stratford_Philadelphia_top_from_northwest.jpg"
+     },
+     {
+      "title": "HABS PA-1226, photographs 2 and 3, upper stories and roof (Library of Congress)",
+      "url": "https://www.loc.gov/pictures/item/pa1106/"
+     }
+    ],
+    "roof_material": "slate",
+    "roof_material_source": "https://commons.wikimedia.org/wiki/File:Bellevue-Stratford_Philadelphia_top_from_northwest.jpg",
+    "roof_material_note": "dark grey roofs and domes on the photograph; the covering is not named",
+    "base_m": 72.0,
+    "base_source": "the attic's top, from the roof grid",
+    "material": "stone_light",
+    "material_source": "https://en.wikipedia.org/wiki/The_Bellevue-Stratford_Hotel",
+    "material_note": "a steel-frame structure and terra cotta cladding; the nearest tone to its cream terra cotta",
+    "footprint_method": "rectangle or ring read from the 2025 LiDAR roof grid (tools/make_landmark_roofs.py)",
+    "height_source": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+    "notes": "A dormer: the photographs show a row of them along each street, of two sizes; their number is a rule (# heuristic)."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.16467435,
+       39.94880797
+      ],
+      [
+       -75.16466967,
+       39.94883019
+      ],
+      [
+       -75.16469739,
+       39.94883366
+      ],
+      [
+       -75.16470207,
+       39.94881143
+      ],
+      [
+       -75.16467435,
+       39.94880797
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "dormer, south side 18",
+    "height_m": 76.6,
+    "start_year": 1904.0,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "Wikipedia, The Bellevue-Stratford Hotel (opened 1904, extended to the west in 1912)",
+      "url": "https://en.wikipedia.org/wiki/The_Bellevue-Stratford_Hotel"
+     },
+     {
+      "title": "Wikimedia Commons, Bellevue-Stratford Philadelphia top from northwest",
+      "url": "https://commons.wikimedia.org/wiki/File:Bellevue-Stratford_Philadelphia_top_from_northwest.jpg"
+     },
+     {
+      "title": "HABS PA-1226, photographs 2 and 3, upper stories and roof (Library of Congress)",
+      "url": "https://www.loc.gov/pictures/item/pa1106/"
+     }
+    ],
+    "roof_material": "slate",
+    "roof_material_source": "https://commons.wikimedia.org/wiki/File:Bellevue-Stratford_Philadelphia_top_from_northwest.jpg",
+    "roof_material_note": "dark grey roofs and domes on the photograph; the covering is not named",
+    "base_m": 72.0,
+    "base_source": "the attic's top, from the roof grid",
+    "material": "stone_light",
+    "material_source": "https://en.wikipedia.org/wiki/The_Bellevue-Stratford_Hotel",
+    "material_note": "a steel-frame structure and terra cotta cladding; the nearest tone to its cream terra cotta",
+    "footprint_method": "rectangle or ring read from the 2025 LiDAR roof grid (tools/make_landmark_roofs.py)",
+    "height_source": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+    "notes": "A dormer: the photographs show a row of them along each street, of two sizes; their number is a rule (# heuristic)."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.16473211,
+       39.94881518
+      ],
+      [
+       -75.16472742,
+       39.94883741
+      ],
+      [
+       -75.16475514,
+       39.94884087
+      ],
+      [
+       -75.16475983,
+       39.94881864
+      ],
+      [
+       -75.16473211,
+       39.94881518
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "dormer, south side 19",
+    "height_m": 76.6,
+    "start_year": 1904.0,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "Wikipedia, The Bellevue-Stratford Hotel (opened 1904, extended to the west in 1912)",
+      "url": "https://en.wikipedia.org/wiki/The_Bellevue-Stratford_Hotel"
+     },
+     {
+      "title": "Wikimedia Commons, Bellevue-Stratford Philadelphia top from northwest",
+      "url": "https://commons.wikimedia.org/wiki/File:Bellevue-Stratford_Philadelphia_top_from_northwest.jpg"
+     },
+     {
+      "title": "HABS PA-1226, photographs 2 and 3, upper stories and roof (Library of Congress)",
+      "url": "https://www.loc.gov/pictures/item/pa1106/"
+     }
+    ],
+    "roof_material": "slate",
+    "roof_material_source": "https://commons.wikimedia.org/wiki/File:Bellevue-Stratford_Philadelphia_top_from_northwest.jpg",
+    "roof_material_note": "dark grey roofs and domes on the photograph; the covering is not named",
+    "base_m": 72.0,
+    "base_source": "the attic's top, from the roof grid",
+    "material": "stone_light",
+    "material_source": "https://en.wikipedia.org/wiki/The_Bellevue-Stratford_Hotel",
+    "material_note": "a steel-frame structure and terra cotta cladding; the nearest tone to its cream terra cotta",
+    "footprint_method": "rectangle or ring read from the 2025 LiDAR roof grid (tools/make_landmark_roofs.py)",
+    "height_source": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+    "notes": "A dormer: the photographs show a row of them along each street, of two sizes; their number is a rule (# heuristic)."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.16478986,
+       39.94882239
+      ],
+      [
+       -75.16478517,
+       39.94884462
+      ],
+      [
+       -75.1648129,
+       39.94884808
+      ],
+      [
+       -75.16481758,
+       39.94882585
+      ],
+      [
+       -75.16478986,
+       39.94882239
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "dormer, south side 20",
+    "height_m": 76.6,
+    "start_year": 1904.0,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "Wikipedia, The Bellevue-Stratford Hotel (opened 1904, extended to the west in 1912)",
+      "url": "https://en.wikipedia.org/wiki/The_Bellevue-Stratford_Hotel"
+     },
+     {
+      "title": "Wikimedia Commons, Bellevue-Stratford Philadelphia top from northwest",
+      "url": "https://commons.wikimedia.org/wiki/File:Bellevue-Stratford_Philadelphia_top_from_northwest.jpg"
+     },
+     {
+      "title": "HABS PA-1226, photographs 2 and 3, upper stories and roof (Library of Congress)",
+      "url": "https://www.loc.gov/pictures/item/pa1106/"
+     }
+    ],
+    "roof_material": "slate",
+    "roof_material_source": "https://commons.wikimedia.org/wiki/File:Bellevue-Stratford_Philadelphia_top_from_northwest.jpg",
+    "roof_material_note": "dark grey roofs and domes on the photograph; the covering is not named",
+    "base_m": 72.0,
+    "base_source": "the attic's top, from the roof grid",
+    "material": "stone_light",
+    "material_source": "https://en.wikipedia.org/wiki/The_Bellevue-Stratford_Hotel",
+    "material_note": "a steel-frame structure and terra cotta cladding; the nearest tone to its cream terra cotta",
+    "footprint_method": "rectangle or ring read from the 2025 LiDAR roof grid (tools/make_landmark_roofs.py)",
+    "height_source": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+    "notes": "A dormer: the photographs show a row of them along each street, of two sizes; their number is a rule (# heuristic)."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.16484761,
+       39.9488296
+      ],
+      [
+       -75.16484293,
+       39.94885183
+      ],
+      [
+       -75.16487065,
+       39.94885529
+      ],
+      [
+       -75.16487533,
+       39.94883307
+      ],
+      [
+       -75.16484761,
+       39.9488296
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "dormer, south side 21",
+    "height_m": 76.6,
+    "start_year": 1904.0,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "Wikipedia, The Bellevue-Stratford Hotel (opened 1904, extended to the west in 1912)",
+      "url": "https://en.wikipedia.org/wiki/The_Bellevue-Stratford_Hotel"
+     },
+     {
+      "title": "Wikimedia Commons, Bellevue-Stratford Philadelphia top from northwest",
+      "url": "https://commons.wikimedia.org/wiki/File:Bellevue-Stratford_Philadelphia_top_from_northwest.jpg"
+     },
+     {
+      "title": "HABS PA-1226, photographs 2 and 3, upper stories and roof (Library of Congress)",
+      "url": "https://www.loc.gov/pictures/item/pa1106/"
+     }
+    ],
+    "roof_material": "slate",
+    "roof_material_source": "https://commons.wikimedia.org/wiki/File:Bellevue-Stratford_Philadelphia_top_from_northwest.jpg",
+    "roof_material_note": "dark grey roofs and domes on the photograph; the covering is not named",
+    "base_m": 72.0,
+    "base_source": "the attic's top, from the roof grid",
+    "material": "stone_light",
+    "material_source": "https://en.wikipedia.org/wiki/The_Bellevue-Stratford_Hotel",
+    "material_note": "a steel-frame structure and terra cotta cladding; the nearest tone to its cream terra cotta",
+    "footprint_method": "rectangle or ring read from the 2025 LiDAR roof grid (tools/make_landmark_roofs.py)",
+    "height_source": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+    "notes": "A dormer: the photographs show a row of them along each street, of two sizes; their number is a rule (# heuristic)."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.16490537,
+       39.94883682
+      ],
+      [
+       -75.16490068,
+       39.94885904
+      ],
+      [
+       -75.1649284,
+       39.9488625
+      ],
+      [
+       -75.16493309,
+       39.94884028
+      ],
+      [
+       -75.16490537,
+       39.94883682
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "dormer, south side 22",
+    "height_m": 76.6,
+    "start_year": 1904.0,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "Wikipedia, The Bellevue-Stratford Hotel (opened 1904, extended to the west in 1912)",
+      "url": "https://en.wikipedia.org/wiki/The_Bellevue-Stratford_Hotel"
+     },
+     {
+      "title": "Wikimedia Commons, Bellevue-Stratford Philadelphia top from northwest",
+      "url": "https://commons.wikimedia.org/wiki/File:Bellevue-Stratford_Philadelphia_top_from_northwest.jpg"
+     },
+     {
+      "title": "HABS PA-1226, photographs 2 and 3, upper stories and roof (Library of Congress)",
+      "url": "https://www.loc.gov/pictures/item/pa1106/"
+     }
+    ],
+    "roof_material": "slate",
+    "roof_material_source": "https://commons.wikimedia.org/wiki/File:Bellevue-Stratford_Philadelphia_top_from_northwest.jpg",
+    "roof_material_note": "dark grey roofs and domes on the photograph; the covering is not named",
+    "base_m": 72.0,
+    "base_source": "the attic's top, from the roof grid",
+    "material": "stone_light",
+    "material_source": "https://en.wikipedia.org/wiki/The_Bellevue-Stratford_Hotel",
+    "material_note": "a steel-frame structure and terra cotta cladding; the nearest tone to its cream terra cotta",
+    "footprint_method": "rectangle or ring read from the 2025 LiDAR roof grid (tools/make_landmark_roofs.py)",
+    "height_source": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+    "notes": "A dormer: the photographs show a row of them along each street, of two sizes; their number is a rule (# heuristic)."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.16496312,
+       39.94884403
+      ],
+      [
+       -75.16495843,
+       39.94886625
+      ],
+      [
+       -75.16498616,
+       39.94886972
+      ],
+      [
+       -75.16499084,
+       39.94884749
+      ],
+      [
+       -75.16496312,
+       39.94884403
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "south ballroom",
+    "height_m": 78.0,
+    "start_year": 1904.0,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "Wikipedia, The Bellevue-Stratford Hotel (opened 1904, extended to the west in 1912)",
+      "url": "https://en.wikipedia.org/wiki/The_Bellevue-Stratford_Hotel"
+     },
+     {
+      "title": "Wikimedia Commons, Bellevue-Stratford Philadelphia top from northwest",
+      "url": "https://commons.wikimedia.org/wiki/File:Bellevue-Stratford_Philadelphia_top_from_northwest.jpg"
+     },
+     {
+      "title": "HABS PA-1226, photographs 2 and 3, upper stories and roof (Library of Congress)",
+      "url": "https://www.loc.gov/pictures/item/pa1106/"
+     }
+    ],
+    "roof_material": "membrane_grey",
+    "roof_material_source": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer",
+    "roof_material_note": "2025 aerial photo: a pale to mid grey roof; its covering is not known",
+    "base_m": 62.7,
+    "base_source": "the main cornice, from the roof grid",
+    "material": "stone_light",
+    "material_source": "https://en.wikipedia.org/wiki/The_Bellevue-Stratford_Hotel",
+    "material_note": "a steel-frame structure and terra cotta cladding; the nearest tone to its cream terra cotta",
+    "windows": {
+     "bay_m": 3.4,
+     "rows": 3,
+     "width_m": 1.5,
+     "height_m": 2.2,
+     "basis": "rows of single and paired windows on the photographs; their spacing and the storey height are a rule (# heuristic)"
+    },
+    "footprint_method": "rectangle or ring read from the 2025 LiDAR roof grid (tools/make_landmark_roofs.py)",
+    "height_source": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+    "notes": "Its place and height are read from the roof grid; its shape is simplified by eye from the photographs (# heuristic)."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.16504716,
+       39.94883901
+      ],
+      [
+       -75.16501437,
+       39.94899459
+      ],
+      [
+       -75.1652165,
+       39.94901983
+      ],
+      [
+       -75.1652493,
+       39.94886425
+      ],
+      [
+       -75.16504716,
+       39.94883901
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "south dome, stage 1",
+    "height_m": 82.0,
+    "start_year": 1904.0,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "Wikipedia, The Bellevue-Stratford Hotel (opened 1904, extended to the west in 1912)",
+      "url": "https://en.wikipedia.org/wiki/The_Bellevue-Stratford_Hotel"
+     },
+     {
+      "title": "Wikimedia Commons, Bellevue-Stratford Philadelphia top from northwest",
+      "url": "https://commons.wikimedia.org/wiki/File:Bellevue-Stratford_Philadelphia_top_from_northwest.jpg"
+     },
+     {
+      "title": "HABS PA-1226, photographs 2 and 3, upper stories and roof (Library of Congress)",
+      "url": "https://www.loc.gov/pictures/item/pa1106/"
+     }
+    ],
+    "roof_material": "slate",
+    "roof_material_source": "https://commons.wikimedia.org/wiki/File:Bellevue-Stratford_Philadelphia_top_from_northwest.jpg",
+    "roof_material_note": "dark grey roofs and domes on the photograph; the covering is not named",
+    "form": "loft",
+    "eave_m": 78.05,
+    "top": [
+     [
+      -75.16505587,
+      39.94884831,
+      82.0
+     ],
+     [
+      -75.16502645,
+      39.94898789,
+      82.0
+     ],
+     [
+      -75.16520779,
+      39.94901053,
+      82.0
+     ],
+     [
+      -75.16523722,
+      39.94887096,
+      82.0
+     ]
+    ],
+    "base_m": 78.0,
+    "base_source": "the stage below",
+    "material": "stone_light",
+    "material_source": "https://en.wikipedia.org/wiki/The_Bellevue-Stratford_Hotel",
+    "material_note": "a steel-frame structure and terra cotta cladding; the nearest tone to its cream terra cotta",
+    "footprint_method": "rectangle or ring read from the 2025 LiDAR roof grid (tools/make_landmark_roofs.py)",
+    "height_source": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+    "notes": "Its place and height are read from the roof grid; its shape is simplified by eye from the photographs (# heuristic)."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.16505006,
+       39.94884211
+      ],
+      [
+       -75.16501839,
+       39.94899235
+      ],
+      [
+       -75.1652136,
+       39.94901673
+      ],
+      [
+       -75.16524527,
+       39.94886649
+      ],
+      [
+       -75.16505006,
+       39.94884211
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "south dome, stage 2",
+    "height_m": 85.5,
+    "start_year": 1904.0,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "Wikipedia, The Bellevue-Stratford Hotel (opened 1904, extended to the west in 1912)",
+      "url": "https://en.wikipedia.org/wiki/The_Bellevue-Stratford_Hotel"
+     },
+     {
+      "title": "Wikimedia Commons, Bellevue-Stratford Philadelphia top from northwest",
+      "url": "https://commons.wikimedia.org/wiki/File:Bellevue-Stratford_Philadelphia_top_from_northwest.jpg"
+     },
+     {
+      "title": "HABS PA-1226, photographs 2 and 3, upper stories and roof (Library of Congress)",
+      "url": "https://www.loc.gov/pictures/item/pa1106/"
+     }
+    ],
+    "roof_material": "slate",
+    "roof_material_source": "https://commons.wikimedia.org/wiki/File:Bellevue-Stratford_Philadelphia_top_from_northwest.jpg",
+    "roof_material_note": "dark grey roofs and domes on the photograph; the covering is not named",
+    "form": "loft",
+    "eave_m": 82.05,
+    "top": [
+     [
+      -75.16506942,
+      39.94886278,
+      85.5
+     ],
+     [
+      -75.16504524,
+      39.94897746,
+      85.5
+     ],
+     [
+      -75.16519425,
+      39.94899607,
+      85.5
+     ],
+     [
+      -75.16521842,
+      39.94888138,
+      85.5
+     ]
+    ],
+    "base_m": 82.0,
+    "base_source": "the stage below",
+    "material": "stone_light",
+    "material_source": "https://en.wikipedia.org/wiki/The_Bellevue-Stratford_Hotel",
+    "material_note": "a steel-frame structure and terra cotta cladding; the nearest tone to its cream terra cotta",
+    "footprint_method": "rectangle or ring read from the 2025 LiDAR roof grid (tools/make_landmark_roofs.py)",
+    "height_source": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+    "notes": "Its place and height are read from the roof grid; its shape is simplified by eye from the photographs (# heuristic)."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.16505587,
+       39.94884831
+      ],
+      [
+       -75.16502645,
+       39.94898789
+      ],
+      [
+       -75.16520779,
+       39.94901053
+      ],
+      [
+       -75.16523722,
+       39.94887096
+      ],
+      [
+       -75.16505587,
+       39.94884831
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "south dome, stage 3",
+    "height_m": 88.3,
+    "start_year": 1904.0,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "Wikipedia, The Bellevue-Stratford Hotel (opened 1904, extended to the west in 1912)",
+      "url": "https://en.wikipedia.org/wiki/The_Bellevue-Stratford_Hotel"
+     },
+     {
+      "title": "Wikimedia Commons, Bellevue-Stratford Philadelphia top from northwest",
+      "url": "https://commons.wikimedia.org/wiki/File:Bellevue-Stratford_Philadelphia_top_from_northwest.jpg"
+     },
+     {
+      "title": "HABS PA-1226, photographs 2 and 3, upper stories and roof (Library of Congress)",
+      "url": "https://www.loc.gov/pictures/item/pa1106/"
+     }
+    ],
+    "roof_material": "slate",
+    "roof_material_source": "https://commons.wikimedia.org/wiki/File:Bellevue-Stratford_Philadelphia_top_from_northwest.jpg",
+    "roof_material_note": "dark grey roofs and domes on the photograph; the covering is not named",
+    "form": "loft",
+    "eave_m": 85.55,
+    "top": [
+     [
+      -75.1650878,
+      39.94888241,
+      88.3
+     ],
+     [
+      -75.16507075,
+      39.94896331,
+      88.3
+     ],
+     [
+      -75.16517586,
+      39.94897643,
+      88.3
+     ],
+     [
+      -75.16519291,
+      39.94889553,
+      88.3
+     ]
+    ],
+    "base_m": 85.5,
+    "base_source": "the stage below",
+    "material": "stone_light",
+    "material_source": "https://en.wikipedia.org/wiki/The_Bellevue-Stratford_Hotel",
+    "material_note": "a steel-frame structure and terra cotta cladding; the nearest tone to its cream terra cotta",
+    "footprint_method": "rectangle or ring read from the 2025 LiDAR roof grid (tools/make_landmark_roofs.py)",
+    "height_source": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+    "notes": "Its place and height are read from the roof grid; its shape is simplified by eye from the photographs (# heuristic)."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.16506942,
+       39.94886278
+      ],
+      [
+       -75.16504524,
+       39.94897746
+      ],
+      [
+       -75.16519425,
+       39.94899607
+      ],
+      [
+       -75.16521842,
+       39.94888138
+      ],
+      [
+       -75.16506942,
+       39.94886278
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "south dome, stage 4",
+    "height_m": 90.0,
+    "start_year": 1904.0,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "Wikipedia, The Bellevue-Stratford Hotel (opened 1904, extended to the west in 1912)",
+      "url": "https://en.wikipedia.org/wiki/The_Bellevue-Stratford_Hotel"
+     },
+     {
+      "title": "Wikimedia Commons, Bellevue-Stratford Philadelphia top from northwest",
+      "url": "https://commons.wikimedia.org/wiki/File:Bellevue-Stratford_Philadelphia_top_from_northwest.jpg"
+     },
+     {
+      "title": "HABS PA-1226, photographs 2 and 3, upper stories and roof (Library of Congress)",
+      "url": "https://www.loc.gov/pictures/item/pa1106/"
+     }
+    ],
+    "roof_material": "slate",
+    "roof_material_source": "https://commons.wikimedia.org/wiki/File:Bellevue-Stratford_Philadelphia_top_from_northwest.jpg",
+    "roof_material_note": "dark grey roofs and domes on the photograph; the covering is not named",
+    "form": "loft",
+    "eave_m": 88.35,
+    "top": [
+     [
+      -75.16510232,
+      39.94889791,
+      90.0
+     ],
+     [
+      -75.16509089,
+      39.94895214,
+      90.0
+     ],
+     [
+      -75.16516135,
+      39.94896093,
+      90.0
+     ],
+     [
+      -75.16517278,
+      39.94890671,
+      90.0
+     ]
+    ],
+    "base_m": 88.3,
+    "base_source": "the stage below",
+    "material": "stone_light",
+    "material_source": "https://en.wikipedia.org/wiki/The_Bellevue-Stratford_Hotel",
+    "material_note": "a steel-frame structure and terra cotta cladding; the nearest tone to its cream terra cotta",
+    "footprint_method": "rectangle or ring read from the 2025 LiDAR roof grid (tools/make_landmark_roofs.py)",
+    "height_source": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+    "notes": "Its place and height are read from the roof grid; its shape is simplified by eye from the photographs (# heuristic)."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.1650878,
+       39.94888241
+      ],
+      [
+       -75.16507075,
+       39.94896331
+      ],
+      [
+       -75.16517586,
+       39.94897643
+      ],
+      [
+       -75.16519291,
+       39.94889553
+      ],
+      [
+       -75.1650878,
+       39.94888241
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "south dome, crest",
+    "height_m": 91.0,
+    "start_year": 1904.0,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "Wikipedia, The Bellevue-Stratford Hotel (opened 1904, extended to the west in 1912)",
+      "url": "https://en.wikipedia.org/wiki/The_Bellevue-Stratford_Hotel"
+     },
+     {
+      "title": "Wikimedia Commons, Bellevue-Stratford Philadelphia top from northwest",
+      "url": "https://commons.wikimedia.org/wiki/File:Bellevue-Stratford_Philadelphia_top_from_northwest.jpg"
+     },
+     {
+      "title": "HABS PA-1226, photographs 2 and 3, upper stories and roof (Library of Congress)",
+      "url": "https://www.loc.gov/pictures/item/pa1106/"
+     }
+    ],
+    "roof_material": "slate",
+    "roof_material_source": "https://commons.wikimedia.org/wiki/File:Bellevue-Stratford_Philadelphia_top_from_northwest.jpg",
+    "roof_material_note": "dark grey roofs and domes on the photograph; the covering is not named",
+    "base_m": 90.0,
+    "base_source": "the dome's flat top",
+    "material": "stone_light",
+    "material_source": "https://en.wikipedia.org/wiki/The_Bellevue-Stratford_Hotel",
+    "material_note": "a steel-frame structure and terra cotta cladding; the nearest tone to its cream terra cotta",
+    "footprint_method": "rectangle or ring read from the 2025 LiDAR roof grid (tools/make_landmark_roofs.py)",
+    "height_source": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+    "notes": "Its place and height are read from the roof grid; its shape is simplified by eye from the photographs (# heuristic)."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.16510087,
+       39.94889636
+      ],
+      [
+       -75.16508887,
+       39.94895325
+      ],
+      [
+       -75.1651628,
+       39.94896248
+      ],
+      [
+       -75.16517479,
+       39.94890559
+      ],
+      [
+       -75.16510087,
+       39.94889636
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "south dome, west window",
+    "height_m": 84.5,
+    "start_year": 1904.0,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "Wikipedia, The Bellevue-Stratford Hotel (opened 1904, extended to the west in 1912)",
+      "url": "https://en.wikipedia.org/wiki/The_Bellevue-Stratford_Hotel"
+     },
+     {
+      "title": "Wikimedia Commons, Bellevue-Stratford Philadelphia top from northwest",
+      "url": "https://commons.wikimedia.org/wiki/File:Bellevue-Stratford_Philadelphia_top_from_northwest.jpg"
+     },
+     {
+      "title": "HABS PA-1226, photographs 2 and 3, upper stories and roof (Library of Congress)",
+      "url": "https://www.loc.gov/pictures/item/pa1106/"
+     }
+    ],
+    "roof_material": "slate",
+    "roof_material_source": "https://commons.wikimedia.org/wiki/File:Bellevue-Stratford_Philadelphia_top_from_northwest.jpg",
+    "roof_material_note": "dark grey roofs and domes on the photograph; the covering is not named",
+    "base_m": 78.0,
+    "base_source": "the dome's foot",
+    "material": "stone_light",
+    "material_source": "https://en.wikipedia.org/wiki/The_Bellevue-Stratford_Hotel",
+    "material_note": "a steel-frame structure and terra cotta cladding; the nearest tone to its cream terra cotta",
+    "windows": {
+     "bay_m": 8.0,
+     "rows": 1,
+     "width_m": 5.6,
+     "height_m": 4.0,
+     "basis": "The round-headed ballroom window's stone surround, squared off; the photograph shows one to each open side."
+    },
+    "footprint_method": "rectangle or ring read from the 2025 LiDAR roof grid (tools/make_landmark_roofs.py)",
+    "height_source": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+    "notes": "The round-headed ballroom window's stone surround, squared off; the photograph shows one to each open side."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.16521227,
+       39.94889932
+      ],
+      [
+       -75.16519578,
+       39.94897755
+      ],
+      [
+       -75.16522928,
+       39.94898173
+      ],
+      [
+       -75.16524577,
+       39.9489035
+      ],
+      [
+       -75.16521227,
+       39.94889932
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "south dome, side window",
+    "height_m": 84.5,
+    "start_year": 1904.0,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "Wikipedia, The Bellevue-Stratford Hotel (opened 1904, extended to the west in 1912)",
+      "url": "https://en.wikipedia.org/wiki/The_Bellevue-Stratford_Hotel"
+     },
+     {
+      "title": "Wikimedia Commons, Bellevue-Stratford Philadelphia top from northwest",
+      "url": "https://commons.wikimedia.org/wiki/File:Bellevue-Stratford_Philadelphia_top_from_northwest.jpg"
+     },
+     {
+      "title": "HABS PA-1226, photographs 2 and 3, upper stories and roof (Library of Congress)",
+      "url": "https://www.loc.gov/pictures/item/pa1106/"
+     }
+    ],
+    "roof_material": "slate",
+    "roof_material_source": "https://commons.wikimedia.org/wiki/File:Bellevue-Stratford_Philadelphia_top_from_northwest.jpg",
+    "roof_material_note": "dark grey roofs and domes on the photograph; the covering is not named",
+    "base_m": 78.0,
+    "base_source": "the dome's foot",
+    "material": "stone_light",
+    "material_source": "https://en.wikipedia.org/wiki/The_Bellevue-Stratford_Hotel",
+    "material_note": "a steel-frame structure and terra cotta cladding; the nearest tone to its cream terra cotta",
+    "windows": {
+     "bay_m": 8.0,
+     "rows": 1,
+     "width_m": 5.6,
+     "height_m": 4.0,
+     "basis": "The round-headed ballroom window's stone surround, squared off; the photograph shows one to each open side."
+    },
+    "footprint_method": "rectangle or ring read from the 2025 LiDAR roof grid (tools/make_landmark_roofs.py)",
+    "height_source": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+    "notes": "The round-headed ballroom window's stone surround, squared off; the photograph shows one to each open side."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.16509816,
+       39.94884173
+      ],
+      [
+       -75.16509272,
+       39.94886751
+      ],
+      [
+       -75.16519437,
+       39.9488802
+      ],
+      [
+       -75.1651998,
+       39.94885442
+      ],
+      [
+       -75.16509816,
+       39.94884173
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "north ballroom",
+    "height_m": 78.0,
+    "start_year": 1904.0,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "Wikipedia, The Bellevue-Stratford Hotel (opened 1904, extended to the west in 1912)",
+      "url": "https://en.wikipedia.org/wiki/The_Bellevue-Stratford_Hotel"
+     },
+     {
+      "title": "Wikimedia Commons, Bellevue-Stratford Philadelphia top from northwest",
+      "url": "https://commons.wikimedia.org/wiki/File:Bellevue-Stratford_Philadelphia_top_from_northwest.jpg"
+     },
+     {
+      "title": "HABS PA-1226, photographs 2 and 3, upper stories and roof (Library of Congress)",
+      "url": "https://www.loc.gov/pictures/item/pa1106/"
+     }
+    ],
+    "roof_material": "membrane_grey",
+    "roof_material_source": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer",
+    "roof_material_note": "2025 aerial photo: a pale to mid grey roof; its covering is not known",
+    "base_m": 62.7,
+    "base_source": "the main cornice, from the roof grid",
+    "material": "stone_light",
+    "material_source": "https://en.wikipedia.org/wiki/The_Bellevue-Stratford_Hotel",
+    "material_note": "a steel-frame structure and terra cotta cladding; the nearest tone to its cream terra cotta",
+    "windows": {
+     "bay_m": 3.4,
+     "rows": 3,
+     "width_m": 1.5,
+     "height_m": 2.2,
+     "basis": "rows of single and paired windows on the photographs; their spacing and the storey height are a rule (# heuristic)"
+    },
+    "footprint_method": "rectangle or ring read from the 2025 LiDAR roof grid (tools/make_landmark_roofs.py)",
+    "height_source": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+    "notes": "Its place and height are read from the roof grid; its shape is simplified by eye from the photographs (# heuristic)."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.16496455,
+       39.94920278
+      ],
+      [
+       -75.16493082,
+       39.9493628
+      ],
+      [
+       -75.16513873,
+       39.94938877
+      ],
+      [
+       -75.16517246,
+       39.94922875
+      ],
+      [
+       -75.16496455,
+       39.94920278
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "north dome, stage 1",
+    "height_m": 82.0,
+    "start_year": 1904.0,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "Wikipedia, The Bellevue-Stratford Hotel (opened 1904, extended to the west in 1912)",
+      "url": "https://en.wikipedia.org/wiki/The_Bellevue-Stratford_Hotel"
+     },
+     {
+      "title": "Wikimedia Commons, Bellevue-Stratford Philadelphia top from northwest",
+      "url": "https://commons.wikimedia.org/wiki/File:Bellevue-Stratford_Philadelphia_top_from_northwest.jpg"
+     },
+     {
+      "title": "HABS PA-1226, photographs 2 and 3, upper stories and roof (Library of Congress)",
+      "url": "https://www.loc.gov/pictures/item/pa1106/"
+     }
+    ],
+    "roof_material": "slate",
+    "roof_material_source": "https://commons.wikimedia.org/wiki/File:Bellevue-Stratford_Philadelphia_top_from_northwest.jpg",
+    "roof_material_note": "dark grey roofs and domes on the photograph; the covering is not named",
+    "form": "loft",
+    "eave_m": 78.05,
+    "top": [
+     [
+      -75.16497326,
+      39.94921208,
+      82.0
+     ],
+     [
+      -75.1649429,
+      39.9493561,
+      82.0
+     ],
+     [
+      -75.16513002,
+      39.94937947,
+      82.0
+     ],
+     [
+      -75.16516038,
+      39.94923545,
+      82.0
+     ]
+    ],
+    "base_m": 78.0,
+    "base_source": "the stage below",
+    "material": "stone_light",
+    "material_source": "https://en.wikipedia.org/wiki/The_Bellevue-Stratford_Hotel",
+    "material_note": "a steel-frame structure and terra cotta cladding; the nearest tone to its cream terra cotta",
+    "footprint_method": "rectangle or ring read from the 2025 LiDAR roof grid (tools/make_landmark_roofs.py)",
+    "height_source": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+    "notes": "Its place and height are read from the roof grid; its shape is simplified by eye from the photographs (# heuristic)."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.16496745,
+       39.94920588
+      ],
+      [
+       -75.16493484,
+       39.94936057
+      ],
+      [
+       -75.16513583,
+       39.94938567
+      ],
+      [
+       -75.16516844,
+       39.94923098
+      ],
+      [
+       -75.16496745,
+       39.94920588
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "north dome, stage 2",
+    "height_m": 85.5,
+    "start_year": 1904.0,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "Wikipedia, The Bellevue-Stratford Hotel (opened 1904, extended to the west in 1912)",
+      "url": "https://en.wikipedia.org/wiki/The_Bellevue-Stratford_Hotel"
+     },
+     {
+      "title": "Wikimedia Commons, Bellevue-Stratford Philadelphia top from northwest",
+      "url": "https://commons.wikimedia.org/wiki/File:Bellevue-Stratford_Philadelphia_top_from_northwest.jpg"
+     },
+     {
+      "title": "HABS PA-1226, photographs 2 and 3, upper stories and roof (Library of Congress)",
+      "url": "https://www.loc.gov/pictures/item/pa1106/"
+     }
+    ],
+    "roof_material": "slate",
+    "roof_material_source": "https://commons.wikimedia.org/wiki/File:Bellevue-Stratford_Philadelphia_top_from_northwest.jpg",
+    "roof_material_note": "dark grey roofs and domes on the photograph; the covering is not named",
+    "form": "loft",
+    "eave_m": 82.05,
+    "top": [
+     [
+      -75.16498681,
+      39.94922655,
+      85.5
+     ],
+     [
+      -75.16496169,
+      39.94934568,
+      85.5
+     ],
+     [
+      -75.16511647,
+      39.949365,
+      85.5
+     ],
+     [
+      -75.16514159,
+      39.94924588,
+      85.5
+     ]
+    ],
+    "base_m": 82.0,
+    "base_source": "the stage below",
+    "material": "stone_light",
+    "material_source": "https://en.wikipedia.org/wiki/The_Bellevue-Stratford_Hotel",
+    "material_note": "a steel-frame structure and terra cotta cladding; the nearest tone to its cream terra cotta",
+    "footprint_method": "rectangle or ring read from the 2025 LiDAR roof grid (tools/make_landmark_roofs.py)",
+    "height_source": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+    "notes": "Its place and height are read from the roof grid; its shape is simplified by eye from the photographs (# heuristic)."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.16497326,
+       39.94921208
+      ],
+      [
+       -75.1649429,
+       39.9493561
+      ],
+      [
+       -75.16513002,
+       39.94937947
+      ],
+      [
+       -75.16516038,
+       39.94923545
+      ],
+      [
+       -75.16497326,
+       39.94921208
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "north dome, stage 3",
+    "height_m": 88.3,
+    "start_year": 1904.0,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "Wikipedia, The Bellevue-Stratford Hotel (opened 1904, extended to the west in 1912)",
+      "url": "https://en.wikipedia.org/wiki/The_Bellevue-Stratford_Hotel"
+     },
+     {
+      "title": "Wikimedia Commons, Bellevue-Stratford Philadelphia top from northwest",
+      "url": "https://commons.wikimedia.org/wiki/File:Bellevue-Stratford_Philadelphia_top_from_northwest.jpg"
+     },
+     {
+      "title": "HABS PA-1226, photographs 2 and 3, upper stories and roof (Library of Congress)",
+      "url": "https://www.loc.gov/pictures/item/pa1106/"
+     }
+    ],
+    "roof_material": "slate",
+    "roof_material_source": "https://commons.wikimedia.org/wiki/File:Bellevue-Stratford_Philadelphia_top_from_northwest.jpg",
+    "roof_material_note": "dark grey roofs and domes on the photograph; the covering is not named",
+    "form": "loft",
+    "eave_m": 85.55,
+    "top": [
+     [
+      -75.16500519,
+      39.94924618,
+      88.3
+     ],
+     [
+      -75.1649872,
+      39.94933152,
+      88.3
+     ],
+     [
+      -75.16509809,
+      39.94934537,
+      88.3
+     ],
+     [
+      -75.16511608,
+      39.94926003,
+      88.3
+     ]
+    ],
+    "base_m": 85.5,
+    "base_source": "the stage below",
+    "material": "stone_light",
+    "material_source": "https://en.wikipedia.org/wiki/The_Bellevue-Stratford_Hotel",
+    "material_note": "a steel-frame structure and terra cotta cladding; the nearest tone to its cream terra cotta",
+    "footprint_method": "rectangle or ring read from the 2025 LiDAR roof grid (tools/make_landmark_roofs.py)",
+    "height_source": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+    "notes": "Its place and height are read from the roof grid; its shape is simplified by eye from the photographs (# heuristic)."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.16498681,
+       39.94922655
+      ],
+      [
+       -75.16496169,
+       39.94934568
+      ],
+      [
+       -75.16511647,
+       39.949365
+      ],
+      [
+       -75.16514159,
+       39.94924588
+      ],
+      [
+       -75.16498681,
+       39.94922655
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "north dome, stage 4",
+    "height_m": 90.0,
+    "start_year": 1904.0,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "Wikipedia, The Bellevue-Stratford Hotel (opened 1904, extended to the west in 1912)",
+      "url": "https://en.wikipedia.org/wiki/The_Bellevue-Stratford_Hotel"
+     },
+     {
+      "title": "Wikimedia Commons, Bellevue-Stratford Philadelphia top from northwest",
+      "url": "https://commons.wikimedia.org/wiki/File:Bellevue-Stratford_Philadelphia_top_from_northwest.jpg"
+     },
+     {
+      "title": "HABS PA-1226, photographs 2 and 3, upper stories and roof (Library of Congress)",
+      "url": "https://www.loc.gov/pictures/item/pa1106/"
+     }
+    ],
+    "roof_material": "slate",
+    "roof_material_source": "https://commons.wikimedia.org/wiki/File:Bellevue-Stratford_Philadelphia_top_from_northwest.jpg",
+    "roof_material_note": "dark grey roofs and domes on the photograph; the covering is not named",
+    "form": "loft",
+    "eave_m": 88.35,
+    "top": [
+     [
+      -75.16501971,
+      39.94926168,
+      90.0
+     ],
+     [
+      -75.16500734,
+      39.94932035,
+      90.0
+     ],
+     [
+      -75.16508357,
+      39.94932987,
+      90.0
+     ],
+     [
+      -75.16509594,
+      39.9492712,
+      90.0
+     ]
+    ],
+    "base_m": 88.3,
+    "base_source": "the stage below",
+    "material": "stone_light",
+    "material_source": "https://en.wikipedia.org/wiki/The_Bellevue-Stratford_Hotel",
+    "material_note": "a steel-frame structure and terra cotta cladding; the nearest tone to its cream terra cotta",
+    "footprint_method": "rectangle or ring read from the 2025 LiDAR roof grid (tools/make_landmark_roofs.py)",
+    "height_source": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+    "notes": "Its place and height are read from the roof grid; its shape is simplified by eye from the photographs (# heuristic)."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.16500519,
+       39.94924618
+      ],
+      [
+       -75.1649872,
+       39.94933152
+      ],
+      [
+       -75.16509809,
+       39.94934537
+      ],
+      [
+       -75.16511608,
+       39.94926003
+      ],
+      [
+       -75.16500519,
+       39.94924618
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "north dome, crest",
+    "height_m": 91.0,
+    "start_year": 1904.0,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "Wikipedia, The Bellevue-Stratford Hotel (opened 1904, extended to the west in 1912)",
+      "url": "https://en.wikipedia.org/wiki/The_Bellevue-Stratford_Hotel"
+     },
+     {
+      "title": "Wikimedia Commons, Bellevue-Stratford Philadelphia top from northwest",
+      "url": "https://commons.wikimedia.org/wiki/File:Bellevue-Stratford_Philadelphia_top_from_northwest.jpg"
+     },
+     {
+      "title": "HABS PA-1226, photographs 2 and 3, upper stories and roof (Library of Congress)",
+      "url": "https://www.loc.gov/pictures/item/pa1106/"
+     }
+    ],
+    "roof_material": "slate",
+    "roof_material_source": "https://commons.wikimedia.org/wiki/File:Bellevue-Stratford_Philadelphia_top_from_northwest.jpg",
+    "roof_material_note": "dark grey roofs and domes on the photograph; the covering is not named",
+    "base_m": 90.0,
+    "base_source": "the dome's flat top",
+    "material": "stone_light",
+    "material_source": "https://en.wikipedia.org/wiki/The_Bellevue-Stratford_Hotel",
+    "material_note": "a steel-frame structure and terra cotta cladding; the nearest tone to its cream terra cotta",
+    "footprint_method": "rectangle or ring read from the 2025 LiDAR roof grid (tools/make_landmark_roofs.py)",
+    "height_source": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+    "notes": "Its place and height are read from the roof grid; its shape is simplified by eye from the photographs (# heuristic)."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.16502067,
+       39.94926271
+      ],
+      [
+       -75.16500868,
+       39.94931961
+      ],
+      [
+       -75.16508261,
+       39.94932884
+      ],
+      [
+       -75.1650946,
+       39.94927194
+      ],
+      [
+       -75.16502067,
+       39.94926271
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "north dome, west window",
+    "height_m": 84.5,
+    "start_year": 1904.0,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "Wikipedia, The Bellevue-Stratford Hotel (opened 1904, extended to the west in 1912)",
+      "url": "https://en.wikipedia.org/wiki/The_Bellevue-Stratford_Hotel"
+     },
+     {
+      "title": "Wikimedia Commons, Bellevue-Stratford Philadelphia top from northwest",
+      "url": "https://commons.wikimedia.org/wiki/File:Bellevue-Stratford_Philadelphia_top_from_northwest.jpg"
+     },
+     {
+      "title": "HABS PA-1226, photographs 2 and 3, upper stories and roof (Library of Congress)",
+      "url": "https://www.loc.gov/pictures/item/pa1106/"
+     }
+    ],
+    "roof_material": "slate",
+    "roof_material_source": "https://commons.wikimedia.org/wiki/File:Bellevue-Stratford_Philadelphia_top_from_northwest.jpg",
+    "roof_material_note": "dark grey roofs and domes on the photograph; the covering is not named",
+    "base_m": 78.0,
+    "base_source": "the dome's foot",
+    "material": "stone_light",
+    "material_source": "https://en.wikipedia.org/wiki/The_Bellevue-Stratford_Hotel",
+    "material_note": "a steel-frame structure and terra cotta cladding; the nearest tone to its cream terra cotta",
+    "windows": {
+     "bay_m": 8.0,
+     "rows": 1,
+     "width_m": 5.6,
+     "height_m": 4.0,
+     "basis": "The round-headed ballroom window's stone surround, squared off; the photograph shows one to each open side."
+    },
+    "footprint_method": "rectangle or ring read from the 2025 LiDAR roof grid (tools/make_landmark_roofs.py)",
+    "height_source": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+    "notes": "The round-headed ballroom window's stone surround, squared off; the photograph shows one to each open side."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.16513497,
+       39.94926603
+      ],
+      [
+       -75.16511847,
+       39.94934427
+      ],
+      [
+       -75.16515197,
+       39.94934845
+      ],
+      [
+       -75.16516846,
+       39.94927022
+      ],
+      [
+       -75.16513497,
+       39.94926603
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "north dome, side window",
+    "height_m": 84.5,
+    "start_year": 1904.0,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "Wikipedia, The Bellevue-Stratford Hotel (opened 1904, extended to the west in 1912)",
+      "url": "https://en.wikipedia.org/wiki/The_Bellevue-Stratford_Hotel"
+     },
+     {
+      "title": "Wikimedia Commons, Bellevue-Stratford Philadelphia top from northwest",
+      "url": "https://commons.wikimedia.org/wiki/File:Bellevue-Stratford_Philadelphia_top_from_northwest.jpg"
+     },
+     {
+      "title": "HABS PA-1226, photographs 2 and 3, upper stories and roof (Library of Congress)",
+      "url": "https://www.loc.gov/pictures/item/pa1106/"
+     }
+    ],
+    "roof_material": "slate",
+    "roof_material_source": "https://commons.wikimedia.org/wiki/File:Bellevue-Stratford_Philadelphia_top_from_northwest.jpg",
+    "roof_material_note": "dark grey roofs and domes on the photograph; the covering is not named",
+    "base_m": 78.0,
+    "base_source": "the dome's foot",
+    "material": "stone_light",
+    "material_source": "https://en.wikipedia.org/wiki/The_Bellevue-Stratford_Hotel",
+    "material_note": "a steel-frame structure and terra cotta cladding; the nearest tone to its cream terra cotta",
+    "windows": {
+     "bay_m": 8.0,
+     "rows": 1,
+     "width_m": 5.6,
+     "height_m": 4.0,
+     "basis": "The round-headed ballroom window's stone surround, squared off; the photograph shows one to each open side."
+    },
+    "footprint_method": "rectangle or ring read from the 2025 LiDAR roof grid (tools/make_landmark_roofs.py)",
+    "height_source": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+    "notes": "The round-headed ballroom window's stone surround, squared off; the photograph shows one to each open side."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.16498863,
+       39.94934721
+      ],
+      [
+       -75.1649832,
+       39.949373
+      ],
+      [
+       -75.16508485,
+       39.94938569
+      ],
+      [
+       -75.16509028,
+       39.94935991
+      ],
+      [
+       -75.16498863,
+       39.94934721
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "middle pavilion",
+    "height_m": 82.5,
+    "start_year": 1904.0,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "Wikipedia, The Bellevue-Stratford Hotel (opened 1904, extended to the west in 1912)",
+      "url": "https://en.wikipedia.org/wiki/The_Bellevue-Stratford_Hotel"
+     },
+     {
+      "title": "Wikimedia Commons, Bellevue-Stratford Philadelphia top from northwest",
+      "url": "https://commons.wikimedia.org/wiki/File:Bellevue-Stratford_Philadelphia_top_from_northwest.jpg"
+     },
+     {
+      "title": "HABS PA-1226, photographs 2 and 3, upper stories and roof (Library of Congress)",
+      "url": "https://www.loc.gov/pictures/item/pa1106/"
+     }
+    ],
+    "roof_material": "membrane_grey",
+    "roof_material_source": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer",
+    "roof_material_note": "2025 aerial photo: a pale to mid grey roof; its covering is not known",
+    "base_m": 62.7,
+    "base_source": "the main cornice, from the roof grid",
+    "material": "stone_light",
+    "material_source": "https://en.wikipedia.org/wiki/The_Bellevue-Stratford_Hotel",
+    "material_note": "a steel-frame structure and terra cotta cladding; the nearest tone to its cream terra cotta",
+    "windows": {
+     "bay_m": 4.6,
+     "rows": 4,
+     "width_m": 2.6,
+     "height_m": 2.8,
+     "basis": "rows of single and paired windows on the photographs; their spacing and the storey height are a rule (# heuristic)"
+    },
+    "footprint_method": "rectangle or ring read from the 2025 LiDAR roof grid (tools/make_landmark_roofs.py)",
+    "height_source": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+    "notes": "Its place and height are read from the roof grid; its shape is simplified by eye from the photographs (# heuristic)."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.16498514,
+       39.949032
+      ],
+      [
+       -75.16495797,
+       39.9491609
+      ],
+      [
+       -75.1651809,
+       39.94918874
+      ],
+      [
+       -75.16520807,
+       39.94905983
+      ],
+      [
+       -75.16498514,
+       39.949032
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "middle pavilion, roof",
+    "height_m": 88.6,
+    "start_year": 1904.0,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "Wikipedia, The Bellevue-Stratford Hotel (opened 1904, extended to the west in 1912)",
+      "url": "https://en.wikipedia.org/wiki/The_Bellevue-Stratford_Hotel"
+     },
+     {
+      "title": "Wikimedia Commons, Bellevue-Stratford Philadelphia top from northwest",
+      "url": "https://commons.wikimedia.org/wiki/File:Bellevue-Stratford_Philadelphia_top_from_northwest.jpg"
+     },
+     {
+      "title": "HABS PA-1226, photographs 2 and 3, upper stories and roof (Library of Congress)",
+      "url": "https://www.loc.gov/pictures/item/pa1106/"
+     }
+    ],
+    "roof_material": "slate",
+    "roof_material_source": "https://commons.wikimedia.org/wiki/File:Bellevue-Stratford_Philadelphia_top_from_northwest.jpg",
+    "roof_material_note": "dark grey roofs and domes on the photograph; the covering is not named",
+    "form": "loft",
+    "eave_m": 82.55,
+    "top": [
+     [
+      -75.16498046,
+      39.94905422,
+      88.6
+     ],
+     [
+      -75.16496265,
+      39.94913868,
+      88.6
+     ],
+     [
+      -75.16515093,
+      39.94916219,
+      88.6
+     ],
+     [
+      -75.16516873,
+      39.94907773,
+      88.6
+     ]
+    ],
+    "base_m": 82.5,
+    "base_source": "the pavilion's walls",
+    "material": "stone_light",
+    "material_source": "https://en.wikipedia.org/wiki/The_Bellevue-Stratford_Hotel",
+    "material_note": "a steel-frame structure and terra cotta cladding; the nearest tone to its cream terra cotta",
+    "footprint_method": "rectangle or ring read from the 2025 LiDAR roof grid (tools/make_landmark_roofs.py)",
+    "height_source": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+    "notes": "Its place and height are read from the roof grid; its shape is simplified by eye from the photographs (# heuristic)."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.16498514,
+       39.949032
+      ],
+      [
+       -75.16495797,
+       39.9491609
+      ],
+      [
+       -75.1651809,
+       39.94918874
+      ],
+      [
+       -75.16520807,
+       39.94905983
+      ],
+      [
+       -75.16498514,
+       39.949032
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "link south",
+    "height_m": 84.0,
+    "start_year": 1904.0,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "Wikipedia, The Bellevue-Stratford Hotel (opened 1904, extended to the west in 1912)",
+      "url": "https://en.wikipedia.org/wiki/The_Bellevue-Stratford_Hotel"
+     },
+     {
+      "title": "Wikimedia Commons, Bellevue-Stratford Philadelphia top from northwest",
+      "url": "https://commons.wikimedia.org/wiki/File:Bellevue-Stratford_Philadelphia_top_from_northwest.jpg"
+     },
+     {
+      "title": "HABS PA-1226, photographs 2 and 3, upper stories and roof (Library of Congress)",
+      "url": "https://www.loc.gov/pictures/item/pa1106/"
+     }
+    ],
+    "roof_material": "membrane_grey",
+    "roof_material_source": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer",
+    "roof_material_note": "2025 aerial photo: a pale to mid grey roof; its covering is not known",
+    "base_m": 62.7,
+    "base_source": "the main cornice, from the roof grid",
+    "material": "stone_light",
+    "material_source": "https://en.wikipedia.org/wiki/The_Bellevue-Stratford_Hotel",
+    "material_note": "a steel-frame structure and terra cotta cladding; the nearest tone to its cream terra cotta",
+    "footprint_method": "rectangle or ring read from the 2025 LiDAR roof grid (tools/make_landmark_roofs.py)",
+    "height_source": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+    "notes": "The height is read from the roof grid."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.16499357,
+       39.94899199
+      ],
+      [
+       -75.16498514,
+       39.949032
+      ],
+      [
+       -75.16516418,
+       39.94905435
+      ],
+      [
+       -75.16517261,
+       39.94901435
+      ],
+      [
+       -75.16499357,
+       39.94899199
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "link north",
+    "height_m": 82.0,
+    "start_year": 1904.0,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "Wikipedia, The Bellevue-Stratford Hotel (opened 1904, extended to the west in 1912)",
+      "url": "https://en.wikipedia.org/wiki/The_Bellevue-Stratford_Hotel"
+     },
+     {
+      "title": "Wikimedia Commons, Bellevue-Stratford Philadelphia top from northwest",
+      "url": "https://commons.wikimedia.org/wiki/File:Bellevue-Stratford_Philadelphia_top_from_northwest.jpg"
+     },
+     {
+      "title": "HABS PA-1226, photographs 2 and 3, upper stories and roof (Library of Congress)",
+      "url": "https://www.loc.gov/pictures/item/pa1106/"
+     }
+    ],
+    "roof_material": "membrane_grey",
+    "roof_material_source": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer",
+    "roof_material_note": "2025 aerial photo: a pale to mid grey roof; its covering is not known",
+    "base_m": 62.7,
+    "base_source": "the main cornice, from the roof grid",
+    "material": "stone_light",
+    "material_source": "https://en.wikipedia.org/wiki/The_Bellevue-Stratford_Hotel",
+    "material_note": "a steel-frame structure and terra cotta cladding; the nearest tone to its cream terra cotta",
+    "footprint_method": "rectangle or ring read from the 2025 LiDAR roof grid (tools/make_landmark_roofs.py)",
+    "height_source": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+    "notes": "The height is read from the roof grid."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.16495797,
+       39.9491609
+      ],
+      [
+       -75.16494953,
+       39.94920091
+      ],
+      [
+       -75.16512857,
+       39.94922327
+      ],
+      [
+       -75.165137,
+       39.94918326
+      ],
+      [
+       -75.16495797,
+       39.9491609
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "roof house",
+    "height_m": 89.0,
+    "start_year": 1904.0,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "Wikipedia, The Bellevue-Stratford Hotel (opened 1904, extended to the west in 1912)",
+      "url": "https://en.wikipedia.org/wiki/The_Bellevue-Stratford_Hotel"
+     },
+     {
+      "title": "Wikimedia Commons, Bellevue-Stratford Philadelphia top from northwest",
+      "url": "https://commons.wikimedia.org/wiki/File:Bellevue-Stratford_Philadelphia_top_from_northwest.jpg"
+     },
+     {
+      "title": "HABS PA-1226, photographs 2 and 3, upper stories and roof (Library of Congress)",
+      "url": "https://www.loc.gov/pictures/item/pa1106/"
+     }
+    ],
+    "roof_material": "membrane_grey",
+    "roof_material_source": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer",
+    "roof_material_note": "2025 aerial photo: a pale to mid grey roof; its covering is not known",
+    "base_m": 80.0,
+    "base_source": "stands on the roof",
+    "material": "stone_light",
+    "material_source": "https://en.wikipedia.org/wiki/The_Bellevue-Stratford_Hotel",
+    "material_note": "a steel-frame structure and terra cotta cladding; the nearest tone to its cream terra cotta",
+    "footprint_method": "rectangle or ring read from the 2025 LiDAR roof grid (tools/make_landmark_roofs.py)",
+    "height_source": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+    "notes": "The height is read from the roof grid."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.16468576,
+       39.94899005
+      ],
+      [
+       -75.16465765,
+       39.9491234
+      ],
+      [
+       -75.16495797,
+       39.9491609
+      ],
+      [
+       -75.16498608,
+       39.94902755
+      ],
+      [
+       -75.16468576,
+       39.94899005
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "roof house, top",
+    "height_m": 93.0,
+    "start_year": 1904.0,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "Wikipedia, The Bellevue-Stratford Hotel (opened 1904, extended to the west in 1912)",
+      "url": "https://en.wikipedia.org/wiki/The_Bellevue-Stratford_Hotel"
+     },
+     {
+      "title": "Wikimedia Commons, Bellevue-Stratford Philadelphia top from northwest",
+      "url": "https://commons.wikimedia.org/wiki/File:Bellevue-Stratford_Philadelphia_top_from_northwest.jpg"
+     },
+     {
+      "title": "HABS PA-1226, photographs 2 and 3, upper stories and roof (Library of Congress)",
+      "url": "https://www.loc.gov/pictures/item/pa1106/"
+     }
+    ],
+    "roof_material": "membrane_grey",
+    "roof_material_source": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer",
+    "roof_material_note": "2025 aerial photo: a pale to mid grey roof; its covering is not known",
+    "base_m": 89.0,
+    "base_source": "stands on the roof house",
+    "material": "stone_light",
+    "material_source": "https://en.wikipedia.org/wiki/The_Bellevue-Stratford_Hotel",
+    "material_note": "a steel-frame structure and terra cotta cladding; the nearest tone to its cream terra cotta",
+    "footprint_method": "rectangle or ring read from the 2025 LiDAR roof grid (tools/make_landmark_roofs.py)",
+    "height_source": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+    "notes": "The height is read from the roof grid."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.16482921,
+       39.94901253
+      ],
+      [
+       -75.16480297,
+       39.94913699
+      ],
+      [
+       -75.1649589,
+       39.94915646
+      ],
+      [
+       -75.16498514,
+       39.949032
+      ],
+      [
+       -75.16482921,
+       39.94901253
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "roof house, south",
+    "height_m": 89.0,
+    "start_year": 1904.0,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "Wikipedia, The Bellevue-Stratford Hotel (opened 1904, extended to the west in 1912)",
+      "url": "https://en.wikipedia.org/wiki/The_Bellevue-Stratford_Hotel"
+     },
+     {
+      "title": "Wikimedia Commons, Bellevue-Stratford Philadelphia top from northwest",
+      "url": "https://commons.wikimedia.org/wiki/File:Bellevue-Stratford_Philadelphia_top_from_northwest.jpg"
+     },
+     {
+      "title": "HABS PA-1226, photographs 2 and 3, upper stories and roof (Library of Congress)",
+      "url": "https://www.loc.gov/pictures/item/pa1106/"
+     }
+    ],
+    "roof_material": "membrane_grey",
+    "roof_material_source": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer",
+    "roof_material_note": "2025 aerial photo: a pale to mid grey roof; its covering is not known",
+    "base_m": 80.0,
+    "base_source": "stands on the roof",
+    "material": "stone_light",
+    "material_source": "https://en.wikipedia.org/wiki/The_Bellevue-Stratford_Hotel",
+    "material_note": "a steel-frame structure and terra cotta cladding; the nearest tone to its cream terra cotta",
+    "footprint_method": "rectangle or ring read from the 2025 LiDAR roof grid (tools/make_landmark_roofs.py)",
+    "height_source": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+    "notes": "The height is read from the roof grid."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.16497317,
+       39.94885258
+      ],
+      [
+       -75.16495256,
+       39.94895037
+      ],
+      [
+       -75.16501724,
+       39.94895845
+      ],
+      [
+       -75.16503786,
+       39.94886066
+      ],
+      [
+       -75.16497317,
+       39.94885258
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "roof house, north",
+    "height_m": 88.0,
+    "start_year": 1904.0,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "Wikipedia, The Bellevue-Stratford Hotel (opened 1904, extended to the west in 1912)",
+      "url": "https://en.wikipedia.org/wiki/The_Bellevue-Stratford_Hotel"
+     },
+     {
+      "title": "Wikimedia Commons, Bellevue-Stratford Philadelphia top from northwest",
+      "url": "https://commons.wikimedia.org/wiki/File:Bellevue-Stratford_Philadelphia_top_from_northwest.jpg"
+     },
+     {
+      "title": "HABS PA-1226, photographs 2 and 3, upper stories and roof (Library of Congress)",
+      "url": "https://www.loc.gov/pictures/item/pa1106/"
+     }
+    ],
+    "roof_material": "membrane_grey",
+    "roof_material_source": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer",
+    "roof_material_note": "2025 aerial photo: a pale to mid grey roof; its covering is not known",
+    "base_m": 80.0,
+    "base_source": "stands on the roof",
+    "material": "stone_light",
+    "material_source": "https://en.wikipedia.org/wiki/The_Bellevue-Stratford_Hotel",
+    "material_note": "a steel-frame structure and terra cotta cladding; the nearest tone to its cream terra cotta",
+    "footprint_method": "rectangle or ring read from the 2025 LiDAR roof grid (tools/make_landmark_roofs.py)",
+    "height_source": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+    "notes": "The height is read from the roof grid."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.16467881,
+       39.94919174
+      ],
+      [
+       -75.16467018,
+       39.94923263
+      ],
+      [
+       -75.16481457,
+       39.94925066
+      ],
+      [
+       -75.16482319,
+       39.94920977
+      ],
+      [
+       -75.16467881,
+       39.94919174
+      ]
+     ]
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,1 @@
+{"note":"Written by tools/make_near_models.py from pipeline/config.py NEAR_MODELS. Do not edit.","radius":85.0,"houses":[{"x":[-108.4,-102.6],"open":-24.0,"shut":-4.4,"height":5.5,"panes":8,"landing":1.8,"depth":4.9},{"x":[-108.3,-102.2],"open":30.5,"shut":4.7,"height":5.5,"panes":10,"landing":1.8,"depth":4.9}]}

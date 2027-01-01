@@ -1,0 +1,2501 @@
+# Buildings on the city's college campuses: the year built, the wall, and the use of each, read from a named page.
+#
+# Read by pipeline/campus.py. Edit it by hand; the export applies it to standing buildings (docs/design/campuses.md).
+#   bin or bins   the City's building number(s). One outline often holds several buildings: `note` names the others, and
+#                 the entry describes the largest or the one that faces the street.
+#   year          the year the building was finished, with `year_source`, the page opened. `year_words` are the page's own
+#                 words where they were kept. A year that is already in tall_buildings.yaml is not repeated here.
+#   year_status   needs_check: no page gives the year, or two pages disagree. The year is then not used.
+#   wall          a wall class of pipeline/materials.py WALL, with `wall_source` and one of
+#                   wall_words   the page's own words, or
+#                   wall_seen    what the photograph on that page shows, as read in December 2026
+#   tone          optional [r, g, b], where the class has no color near the wall's (green serpentine, copper-brown glass)
+#   wall_status   needs_check: no page or photograph was found, or it may not be this building. The wall is then not used,
+#                 and the building takes the campus rule (config.CAMPUS_*).
+#   use           how it is drawn and labelled: institutional (teaching, laboratory, library, hospital, sports, garage),
+#                 apartment (dormitories), or commercial (offices, shops, hotels).
+# Nothing here is copied from a campus map, and no photograph is kept: the pages are cited, not redistributed.
+buildings:
+  # --- Penn
+- bin: '1543322'
+  name: Perelman Center for Advanced Medicine
+  campus: Penn
+  year: 2008
+  year_source: https://facilities.upenn.edu/maps/locations/perelman-center-advanced-medicine
+  wall: curtain_wall
+  wall_source: https://facilities.upenn.edu/maps/locations/perelman-center-advanced-medicine
+  wall_seen: glass with pale panels
+  tone: [196, 193, 182]
+- bin: '1466955'
+  name: Franklin Field
+  campus: Penn
+  year: 1922
+  year_source: https://facilities.upenn.edu/maps/locations/franklin-field
+  wall: brick_pressed
+  wall_source: https://facilities.upenn.edu/maps/locations/franklin-field
+  wall_seen: dark red-brown brick arcades
+  use: institutional
+- bin: '1376150'
+  name: The Quadrangle
+  campus: Penn
+  year: 1895
+  year_source: https://facilities.upenn.edu/maps/locations/the-quadrangle
+  wall: brick_pressed
+  wall_source: https://facilities.upenn.edu/maps/locations/the-quadrangle
+  wall_seen: red brick with limestone trim (seen behind Stouffer College House)
+  use: apartment
+  note: built in stages, 1895 to 1959; the first year is used
+- bin: '1452665'
+  name: Left Bank
+  campus: Penn
+  year: 1929
+  year_source: https://facilities.upenn.edu/maps/locations/left-bank
+  wall: brick_buff
+  wall_source: https://facilities.upenn.edu/maps/locations/left-bank
+  wall_words: first floor is sheathed in limestone with the upper stories clad in buff colored brick
+  use: apartment
+- bin: '1545548'
+  name: John Morgan Building
+  campus: Penn
+  year: 1904
+  year_source: https://facilities.upenn.edu/maps/locations/john-morgan-building
+  wall: brick_pressed
+  wall_source: https://facilities.upenn.edu/maps/locations/john-morgan-building
+  wall_seen: red-brown brick with limestone trim
+  use: institutional
+  note: one outline with the Anatomy-Chemistry wing of 1928
+- bin: '1545550'
+  name: Clifton Center for Medical Breakthroughs (New Patient Pavilion)
+  campus: Penn
+  year: 2020
+  year_source: https://facilities.upenn.edu/maps/locations/new-patient-pavilion
+  wall: precast
+  wall_source: https://facilities.upenn.edu/maps/locations/new-patient-pavilion
+  wall_seen: copper-brown bands between bands of glass
+  tone: [166, 116, 86]
+- bin: '1509311'
+  name: Inn at Penn
+  campus: Penn
+  year: 1999
+  year_source: https://facilities.upenn.edu/maps/locations/inn-penn-hilton
+  wall: brick_modern
+  wall_source: https://facilities.upenn.edu/maps/locations/inn-penn-hilton
+  wall_seen: red brick
+  use: commercial
+- bin: '1368799'
+  name: Parking garage, 3700 Civic Center Boulevard
+  campus: Penn
+  year: 1998
+  year_source: https://facilities.upenn.edu/maps/locations/parking-garage-3700-civic-center-boulevard
+  wall: precast
+  wall_source: https://facilities.upenn.edu/maps/locations/parking-garage-3700-civic-center-boulevard
+  wall_seen: concrete
+  use: commercial
+- bin: '1466679'
+  name: David Rittenhouse Laboratory
+  campus: Penn
+  year: 1954
+  year_source: https://facilities.upenn.edu/maps/locations/david-rittenhouse-laboratory
+  wall: brick_modern
+  wall_source: https://facilities.upenn.edu/maps/locations/david-rittenhouse-laboratory
+  wall_words: original wing is a red brick structure
+  use: institutional
+- bin: '1404506'
+  name: Evans Building and Robert Schattner Center (Penn Dental)
+  campus: Penn
+  year: 1915
+  year_source: https://facilities.upenn.edu/maps/locations/evans-building
+  wall: brick_pressed
+  wall_source: https://facilities.upenn.edu/maps/locations/evans-building
+  wall_words: brick and limestone facade
+  use: institutional
+  note: one outline with the Schattner Center of 2002
+- bin: '1486007'
+  name: Steinberg Hall-Dietrich Hall
+  campus: Penn
+  year: 1952
+  year_source: https://facilities.upenn.edu/maps/locations/steinberg-hall-dietrich-hall
+  wall: brick_modern
+  wall_source: https://facilities.upenn.edu/maps/locations/steinberg-hall-dietrich-hall
+  wall_words: slightly orange brick with limestone trim
+  use: institutional
+  note: enlarged in 1983
+- bin: '1470786'
+  name: Module 7 Utility Building
+  campus: Penn
+  year: 2000
+  year_source: https://facilities.upenn.edu/maps/locations/module-7-utility-building
+  wall: shed
+  wall_source: https://facilities.upenn.edu/maps/locations/module-7-utility-building
+  wall_words: corrugated perforated stainless steel screen
+- bin: '1386251'
+  name: Van Pelt-Dietrich Library Center
+  campus: Penn
+  year: 1962
+  year_source: https://facilities.upenn.edu/maps/locations/van-pelt-dietrich-library-center
+  wall: brick_modern
+  wall_source: https://commons.wikimedia.org/wiki/File:Van_Pelt-Dietrich_Library_Center_-_IMG_6590.JPG
+  wall_seen: tan-brown brick panels between pale columns
+  use: institutional
+- bin: '1378509'
+  name: Translational Research Laboratory
+  campus: Penn
+  year: 1948
+  year_source: https://facilities.upenn.edu/maps/locations/translational-research-laboratory
+  wall: brick_modern
+  wall_source: https://facilities.upenn.edu/maps/locations/translational-research-laboratory
+  wall_seen: red-orange brick with glass
+  use: institutional
+- bin: '1519993'
+  name: Hecht (Levy) Tennis Center
+  campus: Penn
+  year: 1973
+  year_source: https://facilities.upenn.edu/maps/locations/levy-tennis-pavilion-robert-p
+  wall: shed
+  wall_source: https://facilities.upenn.edu/maps/locations/levy-tennis-pavilion-robert-p
+  wall_seen: pale metal walls
+- bin: '1545179'
+  name: Cira Centre South Garage
+  campus: Penn
+  year: 2011
+  year_source: https://facilities.upenn.edu/maps/locations/parking-garage-cira-centre-south
+  wall: curtain_wall
+  wall_source: https://facilities.upenn.edu/maps/locations/parking-garage-cira-centre-south
+  wall_seen: glass
+  use: commercial
+- bin: '1525521'
+  name: Class of 1923 Ice Rink
+  campus: Penn
+  year: 1970
+  year_source: https://facilities.upenn.edu/maps/locations/class-1923-ice-rink
+  wall: precast
+  wall_source: https://facilities.upenn.edu/maps/locations/class-1923-ice-rink
+  wall_words: poured-in-place concrete
+  use: commercial
+- bin: '1466018'
+  name: The Radian
+  campus: Penn
+  year: 2008
+  year_source: https://facilities.upenn.edu/maps/locations/radian
+  wall: precast
+  wall_source: https://facilities.upenn.edu/maps/locations/radian
+  wall_seen: grey panels with punched windows
+  use: apartment
+- bin: '1543326'
+  name: Parking garage, 426 Curie Boulevard
+  campus: Penn
+  year: 1991
+  year_source: https://facilities.upenn.edu/maps/locations/parking-garage-426-curie-boulevard
+  wall: brick_modern
+  wall_source: https://facilities.upenn.edu/maps/locations/parking-garage-426-curie-boulevard
+  wall_seen: red-brown brick with concrete bands
+  use: institutional
+- bin: '1422414'
+  name: Wistar Institute
+  campus: Penn
+  year: 1894
+  year_source: https://collaborativehistory.gse.upenn.edu/search/content/Wistar%20Institute%20building
+  wall: brick_buff
+  wall_source: https://facilities.upenn.edu/maps/locations/wistar-institute
+  wall_seen: brown and tan brick, with a newer glass tower
+  use: institutional
+  note: enlarged in 1897; the glass tower is later
+- bin: '1476199'
+  name: Towne Building
+  campus: Penn
+  year: 1906
+  year_source: https://facilities.upenn.edu/maps/locations/towne-building
+  wall: brick_pressed
+  wall_source: https://facilities.upenn.edu/maps/locations/towne-building
+  wall_seen: dark red brick with limestone trim
+  use: institutional
+- bin: '1479157'
+  name: Parking garage, 119 South 38th Street
+  campus: Penn
+  year: 1995
+  year_source: https://facilities.upenn.edu/maps/locations/parking-garage-119-s-38th-street
+  wall: brick_modern
+  wall_source: https://facilities.upenn.edu/maps/locations/parking-garage-119-s-38th-street
+  wall_seen: red brick with pale concrete
+  use: institutional
+- bin: '1435258'
+  name: Class of 1920 Commons
+  campus: Penn
+  year: 1970
+  year_source: https://facilities.upenn.edu/maps/locations/class-1920-commons
+  wall: precast
+  wall_source: https://facilities.upenn.edu/maps/locations/class-1920-commons
+  wall_words: metal, bowed front
+  use: institutional
+  note: one outline with the concrete Spruce Street garage of 1968
+- bin: '1488375'
+  name: 3401 Walnut Street
+  campus: Penn
+  year: 1987
+  year_source: https://facilities.upenn.edu/maps/locations/walnut-street-3401
+  wall: precast
+  wall_source: https://facilities.upenn.edu/maps/locations/walnut-street-3401
+  wall_seen: pale grey with red bands
+  use: commercial
+- bin: '1466956'
+  name: The Palestra
+  campus: Penn
+  year: 1926
+  year_source: https://facilities.upenn.edu/maps/locations/palestra
+  wall: brick_pressed
+  wall_source: https://facilities.upenn.edu/maps/locations/palestra
+  wall_seen: brown brick
+  use: institutional
+- bin: '1425882'
+  name: Jon M. Huntsman Hall
+  campus: Penn
+  year: 2002
+  year_source: https://facilities.upenn.edu/maps/locations/huntsman-hall-jon-m
+  wall: brick_modern
+  wall_source: https://facilities.upenn.edu/maps/locations/huntsman-hall-jon-m
+  wall_seen: dark red brick with stone
+  use: institutional
+- bin: '1477231'
+  name: Pottruck Health and Fitness Center
+  campus: Penn
+  year: 2002
+  year_source: https://facilities.upenn.edu/maps/locations/pottruck-health-and-fitness-center-david
+  wall: precast
+  wall_source: https://facilities.upenn.edu/maps/locations/pottruck-health-and-fitness-center-david
+  wall_seen: grey metal panels with bands of glass
+  use: institutional
+  note: the page gives 1968 and 2002; the front seen today is of 2002
+- bin: '1542055'
+  name: Stouffer College House
+  campus: Penn
+  year: 1972
+  year_source: https://facilities.upenn.edu/maps/locations/stouffer-college-house
+  wall: brick_modern
+  wall_source: https://facilities.upenn.edu/maps/locations/stouffer-college-house
+  wall_seen: red-brown brick
+  use: apartment
+- bin: '1368473'
+  name: Parking garage and Fresh Grocer, 4001 Walnut Street
+  campus: Penn
+  year: 1999
+  year_source: https://facilities.upenn.edu/maps/locations/fresh-grocer
+  wall: curtain_wall
+  wall_source: https://facilities.upenn.edu/maps/locations/fresh-grocer
+  wall_seen: dark glass and metal
+  use: commercial
+- bin: '1507368'
+  name: Penn Museum garage
+  campus: Penn
+  wall: brick_modern
+  wall_source: https://facilities.upenn.edu/maps/locations/parking-garage-penn-museum
+  wall_words: red brick facade
+  use: institutional
+- bin: '1503780'
+  name: Steinberg Conference Center
+  campus: Penn
+  wall: brick_modern
+  wall_source: https://facilities.upenn.edu/maps/locations/steinberg-conference-center
+  wall_words: brownish brick and cast stone
+  use: commercial
+- bin: '1545185'
+  name: Biomedical Research Building II/III
+  campus: Penn
+  year: 1999
+  year_source: https://facilities.upenn.edu/maps/locations/biomedical-research-building-2
+  wall: brick_modern
+  wall_source: https://facilities.upenn.edu/maps/locations/biomedical-research-building-2
+  wall_seen: orange-buff brick with glass
+  use: institutional
+- bin: '1451778'
+  name: Hill College House
+  campus: Penn
+  wall: brick_modern
+  wall_source: https://facilities.upenn.edu/maps/locations/hill-college-house
+  wall_seen: red-brown brick
+  use: apartment
+- bin: '3000600'
+  name: Gutmann College House
+  campus: Penn
+  year: 2021
+  year_source: https://facilities.upenn.edu/maps/locations/gutmann-college-house
+  wall: brick_modern
+  wall_source: https://facilities.upenn.edu/maps/locations/gutmann-college-house
+  wall_seen: red brick and yellow panels, a grey tower behind
+  use: apartment
+- bin: '1372145'
+  name: Singh Center for Nanotechnology
+  campus: Penn
+  year: 2013
+  year_source: https://facilities.upenn.edu/maps/locations/singh-center-nanotechnology-krishna-p
+  wall: curtain_wall
+  wall_source: https://facilities.upenn.edu/maps/locations/singh-center-nanotechnology-krishna-p
+  wall_seen: glass
+  use: institutional
+- bin: '1364436'
+  name: Parking garage, 3335 Chestnut Street
+  campus: Penn
+  year: 1988
+  year_source: https://facilities.upenn.edu/maps/locations/parking-garage-3335-chestnut-street
+  wall: brick_modern
+  wall_source: https://facilities.upenn.edu/maps/locations/parking-garage-3335-chestnut-street
+  wall_seen: bands of red-brown brick
+  use: institutional
+- bin: '1451780'
+  name: Lauder College House
+  campus: Penn
+  year: 2016
+  year_source: https://facilities.upenn.edu/maps/locations/lauder
+  wall: brick_modern
+  wall_source: https://facilities.upenn.edu/maps/locations/lauder
+  wall_seen: red brick with glass
+  use: apartment
+- bin: '1446679'
+  name: Leidy Laboratories of Biology
+  campus: Penn
+  year: 1910
+  year_source: https://facilities.upenn.edu/maps/locations/leidy-laboratories-biology
+  wall: brick_pressed
+  wall_source: https://facilities.upenn.edu/maps/locations/leidy-laboratories-biology
+  wall_seen: dark grey-brown brick with limestone trim
+  use: institutional
+  note: one outline with the Levin Building
+- bin: '1496919'
+  name: Annenberg Center for the Performing Arts
+  campus: Penn
+  wall: brick_modern
+  wall_source: https://facilities.upenn.edu/maps/locations/annenberg-center-performing-arts
+  wall_seen: pinkish-brown brick
+  use: institutional
+- bin: '1491797'
+  name: Sansom Place East (Accolade)
+  campus: Penn
+  year: 1970
+  year_source: https://facilities.upenn.edu/maps/locations/accolade-chestnut
+  wall: precast
+  wall_source: https://facilities.upenn.edu/maps/locations/accolade-chestnut
+  wall_seen: tan and buff walls
+  use: apartment
+  note: one outline with the Institute of Contemporary Art of 1990
+- bin: '1372144'
+  name: Parking garage, 3201 Walnut Street
+  campus: Penn
+  wall: brick_modern
+  wall_source: https://facilities.upenn.edu/maps/locations/parking-garage-3201-walnut-street
+  wall_words: freestanding brick panels
+  use: institutional
+- bin: '1445927'
+  name: Pennovation Center
+  campus: Penn
+  year_status: needs_check
+  wall: brick_buff
+  wall_source: https://facilities.upenn.edu/maps/locations/pennovation-center
+  wall_seen: orange-tan brick in a concrete frame, with glass
+  use: commercial
+  note: the page's 2016 is the renovation of an older factory
+- bin: '1436707'
+  name: FMC Tower
+  campus: Penn
+  wall: curtain_wall
+  wall_source: https://facilities.upenn.edu/maps/locations/fmc-tower-cira-centre-south
+  wall_seen: glass
+- bin: '1436706'
+  name: Evo at Cira Centre South
+  campus: Penn
+  year: 2014
+  year_source: https://facilities.upenn.edu/maps/locations/grove-cira-centre-south
+  wall: curtain_wall
+  wall_source: https://facilities.upenn.edu/maps/locations/grove-cira-centre-south
+  wall_seen: glass
+- bin: '3000612'
+  name: Hollenback Center
+  campus: Penn
+  year: 1925
+  year_source: https://facilities.upenn.edu/maps/locations/hollenback-center
+  wall: brick_pressed
+  wall_source: https://facilities.upenn.edu/maps/locations/hollenback-center
+  wall_seen: red brick
+  use: institutional
+- bin: '1385695'
+  name: College Hall
+  campus: Penn
+  year: 1871
+  year_source: https://facilities.upenn.edu/maps/locations/college-hall
+  use: institutional
+  note: its green serpentine is in wall_materials.yaml
+- bin: '1509625'
+  name: Claire M. Fagin Hall
+  campus: Penn
+  year: 1972
+  year_source: https://facilities.upenn.edu/maps/locations/fagin-hall-claire-m
+  wall: brick_modern
+  wall_source: https://facilities.upenn.edu/maps/locations/fagin-hall-claire-m
+  wall_seen: dark red-brown brick
+  use: institutional
+- bin: '1446615'
+  name: Carolyn Lynch Laboratory
+  campus: Penn
+  year: 2006
+  year_source: https://facilities.upenn.edu/maps/locations/carolyn-lynch-laboratory
+  wall: brick_modern
+  wall_source: https://facilities.upenn.edu/maps/locations/carolyn-lynch-laboratory
+  wall_seen: red brick with glass, grey metal above
+  use: institutional
+- bin: '1543328'
+  name: Clinical Research Building
+  campus: Penn
+  year: 1989
+  year_source: https://facilities.upenn.edu/maps/locations/clinical-research-building
+  wall: brick_modern
+  wall_source: https://facilities.upenn.edu/maps/locations/clinical-research-building
+  wall_seen: pinkish-red brick
+  use: institutional
+- bin: '1496395'
+  name: Silverman Hall and the Law School
+  campus: Penn
+  year: 1900
+  year_source: https://facilities.upenn.edu/maps/locations/silverman-hall
+  wall: brick_pressed
+  wall_source: https://facilities.upenn.edu/maps/locations/silverman-hall
+  wall_seen: red brick with limestone trim
+  use: institutional
+  note: one outline with Gittis (1963), Tanenbaum (1993), and Golkin (2012) Halls
+- bin: '1443880'
+  name: Houston Hall
+  campus: Penn
+  wall: stone_schist
+  wall_source: https://facilities.upenn.edu/maps/locations/houston-hall
+  wall_seen: grey stone
+  use: institutional
+- bin: '1443619'
+  name: Fisher Fine Arts Library
+  campus: Penn
+  wall: brick_pressed
+  wall_source: https://facilities.upenn.edu/maps/locations/fisher-fine-arts-library-anne-and-jerome
+  wall_words: stone, brick, and terracotta façade
+  use: institutional
+- bin: '1467894'
+  name: Chemistry Laboratories, 1973 Wing
+  campus: Penn
+  year: 1973
+  year_source: https://facilities.upenn.edu/maps/locations/chemistry-laboratories-1973-wing
+  wall: brick_modern
+  wall_source: https://facilities.upenn.edu/maps/locations/chemistry-laboratories-1973-wing
+  wall_words: Flemish-bond brickwork
+  use: institutional
+- bin: '1486706'
+  name: Robert Wood Johnson Pavilion
+  campus: Penn
+  year: 1969
+  year_source: https://facilities.upenn.edu/maps/locations/johnson-pavilion-robert-wood
+  wall: precast
+  wall_source: https://facilities.upenn.edu/maps/locations/johnson-pavilion-robert-wood
+  wall_seen: pale precast panels with glass
+  use: institutional
+- bin: '1543279'
+  name: Hill Pavilion
+  campus: Penn
+  year: 2006
+  year_source: https://facilities.upenn.edu/maps/locations/hill-pavilion-vernon-and-shirley
+  wall: brick_modern
+  wall_source: https://facilities.upenn.edu/maps/locations/hill-pavilion-vernon-and-shirley
+  wall_seen: dark red brick with pale bands and glass
+  use: institutional
+- bin: '1531836'
+  name: McNeil Building
+  campus: Penn
+  wall: precast
+  wall_source: https://facilities.upenn.edu/maps/locations/mcneil-building
+  wall_seen: pale grey-tan concrete frame
+  use: institutional
+- bin: '1385697'
+  name: Irvine Auditorium
+  campus: Penn
+  year: 1928
+  year_source: https://facilities.upenn.edu/maps/locations/irvine-auditorium
+  wall: brick_pressed
+  wall_source: https://facilities.upenn.edu/maps/locations/irvine-auditorium
+  wall_seen: red-brown brick
+  tone: [138, 84, 68]
+  use: institutional
+- bin: 'added:gutmann-hall:1'
+  name: Amy Gutmann Hall
+  campus: Penn
+  wall: curtain_wall
+  wall_source: https://facilities.upenn.edu/maps/locations/amygutmannhall
+  wall_seen: dark glass and fins
+  use: institutional
+- bins: ['added:lrsm:1', 'added:lrsm:2', 'added:lrsm:3']
+  name: Laboratory for Research on the Structure of Matter
+  campus: Penn
+  wall: brick_buff
+  wall_source: https://facilities.upenn.edu/maps/locations/laboratory-research-structure-matter
+  wall_seen: tan brick piers with dark glass
+  use: institutional
+- bin: '1466678'
+  name: Weightman Hall
+  campus: Penn
+  wall: brick_pressed
+  wall_source: https://facilities.upenn.edu/maps/locations/weightman-hall
+  wall_seen: brown brick
+  use: institutional
+- bin: '1545174'
+  name: Richards and Goddard Laboratories
+  campus: Penn
+  year: 1962
+  year_source: https://facilities.upenn.edu/maps/locations/richards-medical-research-laboratories
+  wall: brick_modern
+  wall_source: https://facilities.upenn.edu/maps/locations/richards-medical-research-laboratories
+  wall_words: tall brick-faced towers
+  use: institutional
+  note: Goddard followed in 1964
+- bin: '1488376'
+  name: Franklin Building Annex
+  campus: Penn
+  wall: brick_modern
+  wall_source: https://facilities.upenn.edu/maps/locations/franklin-building-annex
+  wall_seen: red-brown brick
+  use: institutional
+- bin: '1443459'
+  name: Ralston House
+  campus: Penn
+  year_status: needs_check
+  wall: brick_pressed
+  wall_source: https://facilities.upenn.edu/maps/locations/ralston-house
+  wall_seen: red brick
+  use: institutional
+  note: the page gives no year; the recorded 2024 belongs to a neighbour
+- bin: '1552211'
+  name: Chemistry Laboratories, 1958 Wing
+  campus: Penn
+  year: 1958
+  year_source: https://facilities.upenn.edu/maps/locations/chemistry-laboratories-1958-wing
+  wall: brick_modern
+  wall_source: https://facilities.upenn.edu/maps/locations/chemistry-laboratories-1958-wing
+  wall_seen: red brick
+  use: institutional
+  note: one outline with the wing of 1940
+- bin: '1391010'
+  name: W. E. B. Du Bois College House
+  campus: Penn
+  wall: brick_modern
+  wall_source: https://facilities.upenn.edu/maps/locations/du-bois-college-house-web
+  wall_seen: red-brown brick
+  use: apartment
+- bin: '1543327'
+  name: Stellar-Chance Laboratories
+  campus: Penn
+  year: 1994
+  year_source: https://facilities.upenn.edu/maps/locations/stellar-chance-laboratories
+  wall: brick_modern
+  wall_source: https://facilities.upenn.edu/maps/locations/stellar-chance-laboratories
+  wall_seen: orange brick
+  use: institutional
+- bin: '2001341'
+  name: Vagelos Laboratory for Energy Science and Technology
+  campus: Penn
+  year_status: needs_check
+  wall: curtain_wall
+  wall_source: https://facilities.upenn.edu/maps/locations/vagelos-laboratory-energy-science-and-technology
+  wall_seen: blue glass and metal fins
+  use: institutional
+  note: the page gives no year
+- bin: '1552212'
+  name: Vagelos Laboratories (IAST)
+  campus: Penn
+  wall: brick_modern
+  wall_source: https://facilities.upenn.edu/maps/locations/vagelos-laboratories-iast-roy-and-diana
+  wall_seen: red-orange brick
+  use: institutional
+- bin: '1551195'
+  name: Penn Center for Rehabilitation and Care
+  campus: Penn
+  year_status: needs_check
+  wall: brick_modern
+  wall_source: https://facilities.upenn.edu/maps/locations/penn-center-rehabilitation-and-care
+  wall_seen: red-brown brick
+  use: institutional
+  note: the page gives no year
+- bin: '1386291'
+  name: Williams Hall
+  campus: Penn
+  year: 1972
+  year_source: https://facilities.upenn.edu/maps/locations/williams-hall
+  wall: brick_modern
+  wall_source: https://facilities.upenn.edu/maps/locations/williams-hall
+  wall_seen: orange-brown brick
+  use: institutional
+- bin: '1476200'
+  name: Fisher-Bennett Hall
+  campus: Penn
+  wall: brick_pressed
+  wall_source: https://facilities.upenn.edu/maps/locations/fisher-bennett-hall
+  wall_seen: red brick
+  use: institutional
+- bin: '1386250'
+  name: Meyerson Hall
+  campus: Penn
+  year: 1967
+  year_source: https://facilities.upenn.edu/maps/locations/meyerson-hall
+  wall: brick_modern
+  wall_source: https://facilities.upenn.edu/maps/locations/meyerson-hall
+  wall_seen: purple-brown brick in a concrete frame
+  use: institutional
+- bin: '1382021'
+  name: Rodin College House
+  campus: Penn
+  year: 1970
+  year_source: https://facilities.upenn.edu/maps/locations/rodin-college-house
+  wall: precast
+  wall_source: https://facilities.upenn.edu/maps/locations/rodin-college-house
+  wall_words: slab of poured-in-place concrete
+  use: apartment
+- bin: '1433450'
+  name: Harnwell College House
+  campus: Penn
+  year: 1970
+  year_source: https://facilities.upenn.edu/maps/locations/harnwell-college-house
+  wall: precast
+  wall_source: https://facilities.upenn.edu/maps/locations/harnwell-college-house
+  wall_words: slab of poured-in-place concrete
+  use: apartment
+- bin: '1475400'
+  name: Harrison College House
+  campus: Penn
+  year: 1970
+  year_source: https://facilities.upenn.edu/maps/locations/harrison-college-house
+  wall: precast
+  wall_source: https://facilities.upenn.edu/maps/locations/harrison-college-house
+  wall_words: slab of poured-in-place concrete
+  use: apartment
+- bins: ['added:annenberg-school:1', 'added:annenberg-school:2']
+  name: Annenberg School for Communication
+  campus: Penn
+  wall: stone_light
+  wall_source: https://facilities.upenn.edu/maps/locations/annenberg-school-communication
+  wall_seen: tan stone
+  use: institutional
+- bin: '1385696'
+  name: Claudia Cohen Hall
+  campus: Penn
+  wall: stone_schist
+  wall_source: https://commons.wikimedia.org/wiki/File:Claudia_Cohen_Hall_-_panoramio.jpg
+  wall_seen: grey-green stone with red brick window heads and a slate mansard
+  tone: [128, 140, 116]
+  use: institutional
+- bin: '1467893'
+  name: Hayden Hall
+  campus: Penn
+  wall: brick_pressed
+  wall_source: https://facilities.upenn.edu/maps/locations/hayden-hall
+  wall_seen: red brick and terra cotta
+  use: institutional
+- bin: '1498607'
+  name: The Rotunda
+  campus: Penn
+  year: 1911
+  year_source: https://facilities.upenn.edu/maps/locations/rotunda
+  wall: stucco
+  wall_source: https://facilities.upenn.edu/maps/locations/rotunda
+  wall_seen: white stucco
+  use: institutional
+- bin: '1475403'
+  name: Van Pelt Manor
+  campus: Penn
+  wall: brick_modern
+  wall_source: https://facilities.upenn.edu/maps/locations/van-pelt-manor-gregory-college-house
+  wall_words: shift to brick
+  use: apartment
+- bin: '1537201'
+  name: Class of 1925 House
+  campus: Penn
+  year: 1971
+  year_source: https://facilities.upenn.edu/maps/locations/class-1925-gregory-college-house
+  wall: brick_modern
+  wall_source: https://facilities.upenn.edu/maps/locations/class-1925-gregory-college-house
+  wall_words: shift to brick
+  use: apartment
+- bin: '1426447'
+  name: Stiteler Hall
+  campus: Penn
+  wall: brick_modern
+  wall_source: https://facilities.upenn.edu/maps/locations/stiteler-hall
+  wall_seen: pinkish-brown piers
+  use: institutional
+- bin: '1496396'
+  name: Kings Court
+  campus: Penn
+  wall: brick_pressed
+  wall_source: https://facilities.upenn.edu/maps/locations/kings-court-english-college-house
+  wall_seen: red brick
+  use: apartment
+- bin: '1425679'
+  name: 4015 Walnut Street
+  campus: Penn
+  year: 1925
+  year_source: https://facilities.upenn.edu/maps/locations/walnut-street-4015
+  wall: stone_light
+  wall_source: https://facilities.upenn.edu/maps/locations/walnut-street-4015
+  wall_seen: pale stone front
+  use: commercial
+- bin: '1438078'
+  name: Penn Vet Working Dog Center
+  campus: Penn
+  year_status: needs_check
+  wall: stucco
+  wall_source: https://facilities.upenn.edu/maps/locations/penn-vet-working-dog-center
+  wall_seen: white painted walls
+  use: institutional
+  note: the page's 2012 is the center's opening, not the building's
+- bin: '1551318'
+  name: Moore School Building
+  campus: Penn
+  year: 1912
+  year_source: https://facilities.upenn.edu/maps/locations/moore-school-building
+  year_status: needs_check
+  wall: brick_pressed
+  wall_source: https://commons.wikimedia.org/wiki/File:MooreSchool001.jpg
+  wall_seen: dark brown brick with pale bands
+  use: institutional
+  note: Penn's page gives 1912; Wikipedia says it was constructed in 1921, with a third storey of 1940
+- bin: '1426458'
+  name: Sansom Place West
+  campus: Penn
+  year: 1970
+  year_source: https://facilities.upenn.edu/maps/locations/sansom-place-west
+  wall: precast
+  wall_source: https://facilities.upenn.edu/maps/locations/sansom-place-west
+  wall_seen: grey-tan concrete
+  use: apartment
+- bin: '1526463'
+  name: Blockley Hall
+  campus: Penn
+  wall: brick_modern
+  wall_source: https://facilities.upenn.edu/maps/locations/blockley-hall
+  wall_seen: orange-red brick with pale strips
+  use: institutional
+- bin: '1496894'
+  name: The ARCH
+  campus: Penn
+  wall: brick_pressed
+  wall_source: https://facilities.upenn.edu/maps/locations/arch
+  wall_seen: red brick with limestone trim
+  use: institutional
+- bin: '1426446'
+  name: Graduate School of Education
+  campus: Penn
+  wall: brick_modern
+  wall_source: https://facilities.upenn.edu/maps/locations/graduate-school-education-building
+  wall_seen: red-brown brick and fins with glass
+  use: institutional
+- bin: '1443460'
+  name: 20 South 36th Street
+  campus: Penn
+  year: 1925
+  year_source: https://facilities.upenn.edu/maps/locations/36th-street-20-south
+  wall: brick_pressed
+  wall_source: https://facilities.upenn.edu/maps/locations/36th-street-20-south
+  wall_seen: red-brown brick
+  use: apartment
+- bin: '1433449'
+  name: Mayer Hall
+  campus: Penn
+  wall: brick_modern
+  wall_source: https://facilities.upenn.edu/maps/locations/mayer-residence-hall-stouffer-college-house
+  wall_seen: red-brown brick
+  use: apartment
+- bin: '1426445'
+  name: Solomon Laboratories of Experimental Psychology
+  campus: Penn
+  year: 1966
+  year_source: https://facilities.upenn.edu/maps/locations/solomon-laboratories-experimental-psychology-richard-l
+  wall: brick_modern
+  wall_source: https://facilities.upenn.edu/maps/locations/solomon-laboratories-experimental-psychology-richard-l
+  wall_seen: orange brick
+  use: institutional
+- bins: ['added:wharton-arb:1', 'added:wharton-arb:2']
+  name: Wharton Academic Research Building
+  campus: Penn
+  wall: brick_modern
+  wall_source: https://facilities.upenn.edu/maps/locations/academic-research-building
+  wall_words: red brick, slate-toned tile panels, and a diagonal glass curtainwall
+  use: institutional
+- bin: '1496896'
+  name: Charles Addams Fine Arts Hall
+  campus: Penn
+  year: 1959
+  year_source: https://facilities.upenn.edu/maps/locations/charles-addams-fine-arts-hall
+  wall: brick_modern
+  wall_source: https://facilities.upenn.edu/maps/locations/charles-addams-fine-arts-hall
+  wall_seen: red brick with metal and glass
+  use: institutional
+- bin: '1551317'
+  name: Skirkanich Hall
+  campus: Penn
+  year: 2006
+  year_source: https://facilities.upenn.edu/maps/locations/skirkanich-hall
+  wall: brick_modern
+  wall_source: https://facilities.upenn.edu/maps/locations/skirkanich-hall
+  wall_seen: olive-brown brick with glass
+  tone: [112, 100, 72]
+  use: institutional
+- bin: '1402617'
+  name: Steinhardt Hall (Hillel)
+  campus: Penn
+  year: 2003
+  year_source: https://facilities.upenn.edu/maps/locations/hillel-steinhardt-hall
+  wall: brick_modern
+  wall_source: https://facilities.upenn.edu/maps/locations/hillel-steinhardt-hall
+  wall_seen: red brick with pale bands
+  use: institutional
+- bin: '3000027'
+  name: Tangen Hall
+  campus: Penn
+  year: 2020
+  year_source: https://facilities.upenn.edu/maps/locations/tangen-hall
+  wall: curtain_wall
+  wall_source: https://facilities.upenn.edu/maps/locations/tangen-hall
+  wall_seen: blue glass
+  use: institutional
+- bin: '1496895'
+  name: Annenberg Public Policy Center
+  campus: Penn
+  year: 2009
+  year_source: https://facilities.upenn.edu/maps/locations/annenberg-public-policy-center
+  wall: curtain_wall
+  wall_source: https://facilities.upenn.edu/maps/locations/annenberg-public-policy-center
+  wall_seen: glass
+  use: institutional
+- bin: '1551316'
+  name: Levine Hall
+  campus: Penn
+  year: 2003
+  year_source: https://kierantimberlake.com/updates/learning-from-levine/
+  year_words: Completed in 2003
+  wall: curtain_wall
+  wall_source: https://facilities.upenn.edu/maps/locations/levine-hall-melvin-and-claire-weiss-tech-house
+  wall_seen: glass
+  use: institutional
+  note: Penn's page gives 1996, before the building was designed
+- bin: '1551319'
+  name: Graduate Research Wing, Moore School
+  campus: Penn
+  year: 1966
+  year_source: https://facilities.upenn.edu/maps/locations/graduate-research-wing-moore-school
+  wall: brick_modern
+  wall_source: https://facilities.upenn.edu/maps/locations/graduate-research-wing-moore-school
+  wall_seen: dark brown brick with glass
+  use: institutional
+- bin: '1439069'
+  name: Lerner Center (Music Building)
+  campus: Penn
+  year: 1892
+  year_source: https://facilities.upenn.edu/maps/locations/music-building
+  wall: brick_pressed
+  wall_source: https://facilities.upenn.edu/maps/locations/music-building
+  wall_seen: dark red brick
+  use: institutional
+- bin: '1430255'
+  name: Stuart Weitzman Hall (Morgan Building)
+  campus: Penn
+  year: 1892
+  year_source: https://facilities.upenn.edu/maps/locations/stuart-weitzman-hall
+  wall: brick_pressed
+  wall_source: https://facilities.upenn.edu/maps/locations/stuart-weitzman-hall
+  wall_seen: orange-red brick
+  use: institutional
+- bin: 'added:perelman-pcpse:1'
+  name: Perelman Center for Political Science and Economics
+  campus: Penn
+  wall: curtain_wall
+  wall_source: https://facilities.upenn.edu/maps/locations/perelman-center-political-science-and-economics
+  wall_seen: glass and metal fins
+  use: institutional
+- bin: '1408175'
+  name: Fels Institute of Government
+  campus: Penn
+  year: 1907
+  year_source: https://facilities.upenn.edu/maps/locations/fels-institute-government
+  wall: brick_pressed
+  wall_source: https://facilities.upenn.edu/maps/locations/fels-institute-government
+  wall_seen: red brick
+  use: institutional
+- bin: '1531837'
+  name: Lauder-Fischer Hall
+  campus: Penn
+  year: 1990
+  year_source: https://facilities.upenn.edu/maps/locations/lauder-fischer-hall
+  wall: brick_modern
+  wall_source: https://facilities.upenn.edu/maps/locations/lauder-fischer-hall
+  wall_seen: red brick
+  use: institutional
+- bin: '1545551'
+  name: Perry World House
+  campus: Penn
+  year: 2016
+  year_source: https://facilities.upenn.edu/maps/locations/perry-world-house
+  wall: stone_light
+  wall_source: https://facilities.upenn.edu/maps/locations/perry-world-house
+  wall_seen: pale stone
+  use: institutional
+- bin: '1496897'
+  name: Graduate Student Center, 3615 Locust Walk
+  campus: Penn
+  year: 1951
+  year_source: https://facilities.upenn.edu/maps/locations/locust-walk-3615
+  wall: brick_modern
+  wall_source: https://facilities.upenn.edu/maps/locations/locust-walk-3615
+  wall_seen: brick
+  use: institutional
+- bin: '1551555'
+  name: 3935 Walnut Street
+  campus: Penn
+  year: 2024
+  year_source: https://facilities.upenn.edu/maps/locations/walnut-street-3935
+  wall: brick_modern
+  wall_source: https://facilities.upenn.edu/maps/locations/walnut-street-3935
+  wall_seen: brown-red brick
+  use: apartment
+- bin: '1422413'
+  name: 250 South 36th Street
+  campus: Penn
+  year: 1890
+  year_source: https://facilities.upenn.edu/maps/locations/36th-street-250-south
+  wall: stone_schist
+  wall_source: https://facilities.upenn.edu/maps/locations/36th-street-250-south
+  wall_seen: grey stone
+  use: institutional
+- bin: '1426444'
+  name: Caster Building
+  campus: Penn
+  year: 1966
+  year_source: https://facilities.upenn.edu/maps/locations/caster-building
+  wall: precast
+  wall_source: https://facilities.upenn.edu/maps/locations/caster-building
+  wall_seen: grey-tan concrete piers
+  use: institutional
+- bin: '1466020'
+  name: 3901 Walnut Street
+  campus: Penn
+  year: 2015
+  year_source: https://facilities.upenn.edu/maps/locations/walnut-street-3901
+  wall: brick_modern
+  wall_source: https://facilities.upenn.edu/maps/locations/walnut-street-3901
+  wall_seen: dark brown brick
+  use: apartment
+- bin: '1386252'
+  name: Sweeten Alumni House
+  campus: Penn
+  year: 1914
+  year_source: https://facilities.upenn.edu/maps/locations/sweeten-alumni-house-e-craig-sweeten
+  wall: brick_pressed
+  wall_source: https://facilities.upenn.edu/maps/locations/sweeten-alumni-house-e-craig-sweeten
+  wall_seen: dark red brick with limestone trim
+  use: institutional
+- bin: '1451781'
+  name: McNeil Center for Early American Studies
+  campus: Penn
+  year: 2005
+  year_source: https://facilities.upenn.edu/maps/locations/mcneil-center-early-american-studies
+  wall: brick_modern
+  wall_source: https://facilities.upenn.edu/maps/locations/mcneil-center-early-american-studies
+  wall_seen: red brick
+  use: institutional
+- bin: '1494720'
+  name: Dunning Coaches' Center
+  campus: Penn
+  year: 1905
+  year_source: https://facilities.upenn.edu/maps/locations/dunning-coaches-center-james-d
+  wall: brick_pressed
+  wall_source: https://facilities.upenn.edu/maps/locations/dunning-coaches-center-james-d
+  wall_seen: brown-red brick
+  use: institutional
+- bin: '1402616'
+  name: University Meeting and Guest House
+  campus: Penn
+  year: 1898
+  year_source: https://facilities.upenn.edu/maps/locations/university-meeting-and-guest-house
+  wall: brick_pressed
+  wall_source: https://facilities.upenn.edu/maps/locations/university-meeting-and-guest-house
+  wall_seen: orange-red Roman brick
+  use: institutional
+- bin: '1408173'
+  name: President's House
+  campus: Penn
+  year: 1912
+  year_source: https://facilities.upenn.edu/maps/locations/presidents-house
+  wall: stone_schist
+  wall_source: https://facilities.upenn.edu/maps/locations/presidents-house
+  wall_seen: grey-tan stone
+  use: institutional
+- bin: '1475402'
+  name: 3905 Spruce Street
+  campus: Penn
+  year: 1876
+  year_source: https://facilities.upenn.edu/maps/locations/spruce-street-3905
+  wall: brick_pressed
+  wall_source: https://facilities.upenn.edu/maps/locations/spruce-street-3905
+  wall_seen: red brick
+  use: institutional
+- bin: '1492842'
+  name: 3933 Walnut Street
+  campus: Penn
+  year: 1875
+  year_source: https://facilities.upenn.edu/maps/locations/walnut-street-3933
+  wall: brownstone
+  wall_source: https://facilities.upenn.edu/maps/locations/walnut-street-3933
+  wall_seen: brownstone
+  use: institutional
+- bin: '1524246'
+  name: Colonial Penn Center
+  campus: Penn
+  year: 1904
+  year_source: https://facilities.upenn.edu/maps/locations/colonial-penn-center
+  wall: brick_pressed
+  wall_source: https://facilities.upenn.edu/maps/locations/colonial-penn-center
+  wall_seen: dark red brick
+  use: institutional
+- bin: '1443058'
+  name: Robbins Building (Jerome Fisher Program)
+  campus: Penn
+  year: 1913
+  year_source: https://facilities.upenn.edu/maps/locations/robbins-building
+  wall: brick_pressed
+  wall_source: https://facilities.upenn.edu/maps/locations/robbins-building
+  wall_seen: brown brick
+  use: institutional
+- bin: '1475401'
+  name: Carriage House, 3907 Spruce Street
+  campus: Penn
+  year: 1876
+  year_source: https://facilities.upenn.edu/maps/locations/carriage-house
+  wall: brick_pressed
+  wall_source: https://facilities.upenn.edu/maps/locations/carriage-house
+  wall_seen: red brick
+  use: institutional
+- bin: '1386249'
+  name: Jaffe History of Art Building
+  campus: Penn
+  year: 1900
+  year_source: https://facilities.upenn.edu/maps/locations/jaffe-history-art-building-elliot-and-roslyn
+  wall: brick_pressed
+  wall_source: https://facilities.upenn.edu/maps/locations/jaffe-history-art-building-elliot-and-roslyn
+  wall_seen: red brick with a pale bay
+  use: institutional
+- bin: '1469455'
+  name: 3815 Walnut Street
+  campus: Penn
+  year: 1889
+  year_source: https://facilities.upenn.edu/maps/locations/walnut-street-3815
+  wall: brick_pressed
+  wall_source: https://facilities.upenn.edu/maps/locations/walnut-street-3815
+  wall_seen: brown and red brick
+  use: institutional
+- bin: '1513105'
+  name: Locust House
+  campus: Penn
+  year: 1920
+  year_source: https://facilities.upenn.edu/maps/locations/locust-house
+  wall: stucco
+  wall_source: https://facilities.upenn.edu/maps/locations/locust-house
+  wall_seen: pale stucco
+  use: institutional
+- bin: '1407628'
+  name: Kelly Writers House
+  campus: Penn
+  year: 1851
+  year_source: https://facilities.upenn.edu/maps/locations/kelly-writers-house
+  wall: stucco
+  wall_source: https://facilities.upenn.edu/maps/locations/kelly-writers-house
+  wall_seen: pale stucco
+  use: institutional
+- bin: '1503897'
+  name: Civic House
+  campus: Penn
+  year: 1850
+  year_source: https://facilities.upenn.edu/maps/locations/civic-house
+  wall: stucco
+  wall_source: https://facilities.upenn.edu/maps/locations/civic-house
+  wall_seen: white walls
+  use: institutional
+- bin: '1475488'
+  name: Perelman Center for Political Science and Economics, older part
+  campus: Penn
+  year_status: needs_check
+  wall: stone_light
+  wall_source: https://commons.wikimedia.org/wiki/File:Perelman_Center_for_Political_Science_and_Economics_-_UPenn_(53590175871).jpg
+  wall_seen: pale limestone
+  use: institutional
+  note: 133 South 36th Street; the year of the older building was not found
+- bin: '1545544'
+  name: Hospital of the University of Pennsylvania
+  campus: Penn
+  year_status: needs_check
+  wall: brick_modern
+  wall_source: https://commons.wikimedia.org/wiki/File:Hospital_of_the_University_of_Pennsylvania,_2024.jpg
+  wall_seen: orange-brown brick with small windows over a pale stone base
+  use: institutional
+  note: one outline of many buildings; the page gives 1883, the first of them
+- bin: '1543280'
+  name: Ryan Veterinary Hospital
+  campus: Penn
+  year: 1980
+  year_source: https://facilities.upenn.edu/maps/locations/ryan-veterinary-hospital-university-pennsylvania
+  wall: brick_modern
+  wall_source: https://facilities.upenn.edu/maps/locations/ryan-veterinary-hospital-university-pennsylvania
+  wall_seen: red-brown brick
+  use: institutional
+  note: matched by address, 3850 Spruce Street
+- bin: '1398066'
+  name: Veterinary Medicine Old Quadrangle and Rosenthal Building
+  campus: Penn
+  year: 1912
+  year_source: https://facilities.upenn.edu/maps/locations/veterinary-medicine-old-quadrangle
+  wall: brick_pressed
+  wall_source: https://facilities.upenn.edu/maps/locations/veterinary-medicine-old-quadrangle
+  wall_seen: brown brick
+  use: institutional
+  note: matched by address, 3800 Spruce Street; one outline with the Rosenthal Building of 1964
+  # --- Drexel
+- bin: '1543278'
+  name: Main Building
+  campus: Drexel
+  year: 1891
+  year_source: https://library.drexel.edu/archives-collections/university-archives/drexel-history-resources/du-history-reference-tools/timeline-drexel-buildings
+  wall: brick_buff
+  wall_source: https://commons.wikimedia.org/wiki/File:Drexel_Main_Building.jpg
+  wall_seen: grey-tan brick and terra cotta
+  use: institutional
+- bin: '1545323'
+  name: Randell Hall
+  campus: Drexel
+  year: 1901
+  year_source: https://library.drexel.edu/archives-collections/university-archives/drexel-history-resources/du-history-reference-tools/timeline-drexel-buildings
+  wall: brick_buff
+  wall_source: https://commons.wikimedia.org/wiki/File:Randell_Hall_-_Drexel_University_-_IMG_7267.JPG
+  wall_seen: tan brick and terra cotta
+  use: institutional
+- bin: '1545324'
+  name: Curtis Hall
+  campus: Drexel
+  wall: stone_light
+  wall_source: https://commons.wikimedia.org/wiki/File:Curtis_Hall_-_Drexel_University_-_IMG_7265.JPG
+  wall_seen: grey-tan stone
+  use: institutional
+- bin: '1545322'
+  name: Alumni Engineering Laboratories
+  campus: Drexel
+  wall: precast
+  wall_source: https://commons.wikimedia.org/wiki/File:Alumni_Engineering_Labs_-_Drexel_University_-_IMG_7266.JPG
+  wall_seen: pale panels with bands of glass
+  use: institutional
+- bin: '1393403'
+  name: Chestnut Square, with MacAlister Hall, Creese Student Center, and Mandell Theater
+  campus: Drexel
+  year: 2013
+  year_source: https://www.ramsa.com/projects/project/chestnut-square
+  wall: stone_light
+  wall_source: https://www.ramsa.com/projects/project/chestnut-square
+  wall_words: clad in precast concrete finished to match Indiana limestone
+  use: apartment
+  note: 'one outline: Chestnut Square is the tall part along Chestnut Street, Creese is of 1962, and Mandell and MacAlister, in orange-red brick, of 1973'
+- bin: '1381816'
+  name: Hagerty Library and Kline School of Law
+  campus: Drexel
+  year: 1983
+  year_source: https://library.drexel.edu/archives-collections/university-archives/drexel-history-resources/du-history-reference-tools/timeline-drexel-buildings
+  wall: brick_modern
+  wall_source: https://commons.wikimedia.org/wiki/File:W.W._Hagerty_Library_-_Drexel_University_(53590623455).jpg
+  wall_seen: orange-tan brick (the library); red brick and glass (the law school)
+  use: institutional
+  note: one outline; the law school is of 2007
+- bin: '1391330'
+  name: Daskalakis Athletic Center and Recreation Center
+  campus: Drexel
+  year: 1975
+  year_source: https://library.drexel.edu/archives-collections/university-archives/drexel-history-resources/du-history-reference-tools/timeline-drexel-buildings
+  wall: brick_modern
+  wall_source: https://commons.wikimedia.org/wiki/File:Daskalakis_Athletic_Center_Drexel.JPG
+  wall_seen: orange-red brick, with a white and glass front of 2010 on Market Street
+  use: institutional
+  note: one outline
+- bin: '1438510'
+  name: 32nd Street Armory
+  campus: Drexel
+  year: 1916
+  year_source: https://en.wikipedia.org/wiki/Arlen_Specter_US_Squash_Center
+  year_words: originally built in 1916
+  wall: brick_pressed
+  wall_source: https://commons.wikimedia.org/wiki/File:The_Drexel_Armory.JPG
+  wall_seen: red-brown brick with limestone trim
+  use: institutional
+  note: one outline with the squash center
+- bin: '1453254'
+  name: One Drexel Plaza (Bulletin Building)
+  campus: Drexel
+  year: 1954
+  year_source: https://www.inquirer.com/real-estate/inga-saffron/philadelphia-schuylkill-yards-bulletin-building-architecture-george-howe-20190509.html
+  year_words: constructed for the Evening Bulletin in 1954
+  wall: precast
+  wall_source: https://www.inquirer.com/real-estate/inga-saffron/philadelphia-schuylkill-yards-bulletin-building-architecture-george-howe-20190509.html
+  wall_words: The architects plan to peel away virtually all the gray brick on the east facade
+  use: commercial
+  note: 'renovated about 2020: glass on the east front, grey brick bands with ribbon windows elsewhere; drawn as bands'
+- bin: '1531894'
+  name: University Crossings (Pennsylvania Railroad Office Building)
+  campus: Drexel
+  year: 1927
+  year_source: https://en.wikipedia.org/wiki/Pennsylvania_Railroad_Office_Building
+  year_words: Built by the Pennsylvania Railroad in 1927
+  wall: brick_buff
+  wall_source: https://en.wikipedia.org/wiki/Pennsylvania_Railroad_Office_Building
+  wall_words: a ten-story, E-shaped tower of buff-colored brick
+  use: apartment
+- bin: '1375914'
+  name: Disque and Stratton Halls
+  campus: Drexel
+  year: 1967
+  year_source: https://library.drexel.edu/archives-collections/university-archives/drexel-history-resources/du-history-reference-tools/timeline-drexel-buildings
+  wall: brick_modern
+  wall_source: https://commons.wikimedia.org/wiki/File:Disque_Hall_-_Drexel_University_-_IMG_7312.JPG
+  wall_seen: orange brick with concrete panels
+  use: institutional
+  note: one outline; Stratton Hall is of 1955
+- bin: '1522178'
+  name: URBN Center
+  campus: Drexel
+  year_status: needs_check
+  wall: brick_buff
+  wall_source: https://commons.wikimedia.org/wiki/File:Drexel_URBN_Center.JPG
+  wall_seen: patterned buff and brown brick
+  use: institutional
+  note: the timeline's 2009 is when Drexel took it over
+- bin: '1463003'
+  name: North Hall
+  campus: Drexel
+  year: 1999
+  year_source: https://library.drexel.edu/archives-collections/university-archives/drexel-history-resources/du-history-reference-tools/timeline-drexel-buildings
+  wall: brick_buff
+  wall_source: https://commons.wikimedia.org/wiki/File:North_Hall.JPG
+  wall_seen: tan brick with a red brick base
+  use: apartment
+- bin: '1447570'
+  name: Papadakis Integrated Sciences Building
+  campus: Drexel
+  year: 2011
+  year_source: https://library.drexel.edu/archives-collections/university-archives/drexel-history-resources/du-history-reference-tools/timeline-drexel-buildings
+  wall: stone_light
+  wall_source: https://dsai.ca/projects/papadakis-integrated-sciences-building/
+  wall_words: Indiana limestone, low-iron glazing
+  use: institutional
+- bin: '1547106'
+  name: Bossone Research Enterprise Center
+  campus: Drexel
+  year: 2005
+  year_source: https://library.drexel.edu/archives-collections/university-archives/drexel-history-resources/du-history-reference-tools/timeline-drexel-buildings
+  wall: brick_modern
+  wall_source: https://commons.wikimedia.org/wiki/File:Bossone_Research_Enterprise_Center_-_Drexel_University_(53589303917).jpg
+  wall_seen: red-orange brick behind a glass front
+  use: institutional
+- bin: '1410612'
+  name: Bossone Research Enterprise Center, glass front
+  campus: Drexel
+  year: 2005
+  year_source: https://library.drexel.edu/archives-collections/university-archives/drexel-history-resources/du-history-reference-tools/timeline-drexel-buildings
+  wall: curtain_wall
+  wall_source: https://commons.wikimedia.org/wiki/File:Bossone_Research_Enterprise_Center_-_Drexel_University_(53589303917).jpg
+  wall_seen: glass
+  use: institutional
+  note: 'two outlines: the taller, eastern one is taken as the glass front'
+- bin: '1375917'
+  name: Gerri C. LeBow Hall
+  campus: Drexel
+  year: 2013
+  year_source: https://library.drexel.edu/archives-collections/university-archives/drexel-history-resources/du-history-reference-tools/timeline-drexel-buildings
+  wall: stone_light
+  wall_source: https://commons.wikimedia.org/wiki/File:LeBow_College_of_Business_-_Drexel_University_(53590179026).jpg
+  wall_seen: pale tan stone with glass
+  use: institutional
+- bin: '1547107'
+  name: LeBow Engineering Center
+  campus: Drexel
+  year: 1989
+  year_source: https://library.drexel.edu/archives-collections/university-archives/drexel-history-resources/du-history-reference-tools/timeline-drexel-buildings
+  wall: brick_modern
+  wall_source: https://commons.wikimedia.org/wiki/File:Lebow_Engineering_Center_-_Drexel_University_College_of_Engineering_(53590179226).jpg
+  wall_seen: orange brick with yellow walls
+  use: institutional
+- bin: '1375915'
+  name: Korman Center
+  campus: Drexel
+  year: 1959
+  year_source: https://library.drexel.edu/archives-collections/university-archives/drexel-history-resources/du-history-reference-tools/timeline-drexel-buildings
+  wall: brick_modern
+  wall_source: https://commons.wikimedia.org/wiki/File:Korman_Center_-_Drexel_University_-_IMG_7316.JPG
+  wall_seen: orange brick, before its later new front
+  use: institutional
+- bin: '1372605'
+  name: Nesbitt Hall
+  campus: Drexel
+  year: 1970
+  year_source: https://library.drexel.edu/archives-collections/university-archives/drexel-history-resources/du-history-reference-tools/timeline-drexel-buildings
+  wall: brick_modern
+  wall_source: https://commons.wikimedia.org/wiki/File:Drexel_Nesbitt_Hall.JPG
+  wall_seen: orange brick with concrete panels
+  use: institutional
+- bin: '1530873'
+  name: Caneris Hall
+  campus: Drexel
+  year: 2000
+  year_source: https://library.drexel.edu/archives-collections/university-archives/drexel-history-resources/du-history-reference-tools/timeline-drexel-buildings
+  wall: brick_modern
+  wall_source: https://drexel.edu/studentlife/campus-living/housing/options
+  wall_seen: red brick with a glass corner
+  use: apartment
+- bin: '1463269'
+  name: Kelly Hall
+  campus: Drexel
+  year: 1967
+  year_source: https://library.drexel.edu/archives-collections/university-archives/drexel-history-resources/du-history-reference-tools/timeline-drexel-buildings
+  wall: brick_modern
+  wall_source: https://drexel.edu/studentlife/campus-living/housing/options
+  wall_seen: red-tan brick
+  use: apartment
+- bin: '1439437'
+  name: Race Street Residences
+  campus: Drexel
+  year: 2007
+  year_source: https://library.drexel.edu/archives-collections/university-archives/drexel-history-resources/du-history-reference-tools/timeline-drexel-buildings
+  wall: precast
+  wall_source: https://drexel.edu/studentlife/campus-living/housing/options
+  wall_seen: grey and white panels with glass
+  use: apartment
+- bin: '1463268'
+  name: Millennium Hall
+  campus: Drexel
+  year: 2009
+  year_source: https://library.drexel.edu/archives-collections/university-archives/drexel-history-resources/du-history-reference-tools/timeline-drexel-buildings
+  wall: curtain_wall
+  wall_source: https://drexel.edu/studentlife/campus-living/housing/options
+  wall_seen: glass
+- bin: '1472615'
+  name: Bentley (Calhoun) Hall
+  campus: Drexel
+  year: 1972
+  year_source: https://library.drexel.edu/archives-collections/university-archives/drexel-history-resources/du-history-reference-tools/timeline-drexel-buildings
+  wall: brick_modern
+  wall_source: https://drexel.edu/studentlife/campus-living/housing/options
+  wall_seen: orange brick
+  use: apartment
+- bin: '1472616'
+  name: Towers Hall
+  campus: Drexel
+  year: 1986
+  year_source: https://library.drexel.edu/archives-collections/university-archives/drexel-history-resources/du-history-reference-tools/timeline-drexel-buildings
+  wall: brick_modern
+  wall_source: https://drexel.edu/studentlife/campus-living/housing/options
+  wall_seen: tan-brown brick
+  use: apartment
+- bin: '1463004'
+  name: Van Rensselaer Hall
+  campus: Drexel
+  year: 1931
+  year_source: https://library.drexel.edu/archives-collections/university-archives/drexel-history-resources/du-history-reference-tools/timeline-drexel-buildings
+  wall: brick_buff
+  wall_source: https://drexel.edu/studentlife/campus-living/housing/options
+  wall_seen: buff brick with limestone trim
+  use: apartment
+- bin: '1375913'
+  name: Pearlstein Business Learning Center
+  campus: Drexel
+  year: 2002
+  year_source: https://library.drexel.edu/archives-collections/university-archives/drexel-history-resources/du-history-reference-tools/timeline-drexel-buildings
+  wall: brick_modern
+  wall_source: https://commons.wikimedia.org/wiki/File:Pearlstein_Business_Center_-_Drexel_University_-_IMG_7308.JPG
+  wall_seen: orange-red brick with blue glass
+  use: institutional
+- bin: '1515778'
+  name: Rush Building
+  campus: Drexel
+  year_status: needs_check
+  wall: brick_pressed
+  wall_source: https://commons.wikimedia.org/wiki/File:Rush_Building_-_Drexel_University_-_IMG_7301.JPG
+  wall_seen: red brick with limestone trim
+  use: institutional
+  note: the timeline's 1961 is when Drexel took it over
+- bin: '1463005'
+  name: Ross Commons
+  campus: Drexel
+  year: 1888
+  year_source: https://drexel.edu/now/archive/2017/January/Past-Lives
+  year_words: originally built in 1888
+  wall: stone_schist
+  wall_source: https://commons.wikimedia.org/wiki/File:DURossCommons.jpg
+  wall_seen: pale rubble stone with red trim
+  use: institutional
+- bin: '1547108'
+  name: Paul Peck Alumni Center (Centennial National Bank)
+  campus: Drexel
+  year: 1876
+  year_source: https://drexel.edu/now/archive/2017/January/Past-Lives
+  year_words: built in 1876
+  wall: brick_pressed
+  wall_source: https://commons.wikimedia.org/wiki/File:Centennial_National_Bank_-_Drexel_University,_Philadelphia_(53589303747).jpg
+  wall_seen: red brick
+  use: institutional
+- bin: '1542285'
+  name: Queen Lane Campus
+  campus: Drexel
+  year_status: needs_check
+  wall: brick_modern
+  wall_source: https://commons.wikimedia.org/wiki/File:Queen_Lane_Campus.JPG
+  wall_seen: red-brown brick with a tan stone entrance
+  use: institutional
+  note: the entrance is newer than the building
+  # --- Temple
+- bin: '1006718'
+  name: Pearson and McGonigle Halls
+  campus: Temple
+  year: 1969
+  year_source: https://templeuniv.shorthandstories.com/temples-140th-anniversary-behind-the-temple-building-namesakes/index.html
+  wall: precast
+  wall_source: https://templeuniv.shorthandstories.com/temples-140th-anniversary-behind-the-temple-building-namesakes/index.html
+  wall_seen: grey panels and glass, from the later renovation
+  use: institutional
+- bin: '1004293'
+  name: Liacouras Center
+  campus: Temple
+  year: 1997
+  year_source: https://templeuniv.shorthandstories.com/temples-140th-anniversary-behind-the-temple-building-namesakes/index.html
+  wall: brick_modern
+  wall_source: https://templeuniv.shorthandstories.com/temples-140th-anniversary-behind-the-temple-building-namesakes/index.html
+  wall_seen: orange-tan brick
+  use: institutional
+- bin: '1007233'
+  name: Tyler School of Art and Architecture
+  campus: Temple
+  year: 2009
+  year_source: https://en.wikipedia.org/wiki/Campus_of_Temple_University
+  wall: precast
+  wall_source: https://templeuniv.shorthandstories.com/temples-140th-anniversary-behind-the-temple-building-namesakes/index.html
+  wall_seen: grey-tan panels with glass
+  use: institutional
+  note: one outline with Presser Hall (1968, orange brick) and Architecture (2012)
+- bin: '1008045'
+  name: Paley Hall and Tuttleman Learning Center
+  campus: Temple
+  year: 1966
+  year_source: https://temple-university-ia.shorthandstories.com/temple-architects-paley-hall-barnett-college-public-health/index.html
+  year_status: needs_check
+  wall_status: needs_check
+  use: institutional
+  note: rebuilt to six storeys with a terra-cotta front, reopened 2025; no picture of the new front was opened, and the height here may be the old one
+- bin: '1007232'
+  name: Mazur (Anderson) Hall
+  campus: Temple
+  year: 1973
+  year_source: https://templeuniv.shorthandstories.com/temples-140th-anniversary-behind-the-temple-building-namesakes/index.html
+  wall: precast
+  wall_source: https://templeuniv.shorthandstories.com/temples-140th-anniversary-behind-the-temple-building-namesakes/index.html
+  wall_seen: pale tan concrete
+  use: institutional
+  note: one outline with part of Gladfelter Hall
+- bin: '1549784'
+  name: Gladfelter Hall
+  campus: Temple
+  year: 1973
+  year_source: https://templeuniv.shorthandstories.com/temples-140th-anniversary-behind-the-temple-building-namesakes/index.html
+  wall: precast
+  wall_source: https://commons.wikimedia.org/wiki/File:Gladfelter_Hall.jpg
+  wall_seen: pinkish-tan concrete
+  use: institutional
+- bin: '1003830'
+  name: Howard Gittis Student Center
+  campus: Temple
+  year: 1971
+  year_source: https://templeuniv.shorthandstories.com/temples-140th-anniversary-behind-the-temple-building-namesakes/index.html
+  wall: precast
+  wall_source: https://templeuniv.shorthandstories.com/temples-140th-anniversary-behind-the-temple-building-namesakes/index.html
+  wall_seen: grey, red, and white panels with glass
+  use: institutional
+  note: the Temple page gives 1971, and the age map of Temple's 2014 master plan 1971 to 1980; Wikipedia gives 1965; remodelled 2000 to 2005
+- bin: '1002323'
+  name: 1300 Residence Hall
+  campus: Temple
+  year: 2001
+  year_source: https://en.wikipedia.org/wiki/Campus_of_Temple_University
+  wall: brick_buff
+  wall_source: https://studentaffairs.temple.edu/housing/residence-halls/1300-residence-hall
+  wall_seen: tan brick with a red brick base
+  use: apartment
+- bin: '1006776'
+  name: Alter Hall and Speakman Hall
+  campus: Temple
+  year: 2008
+  year_source: https://en.wikipedia.org/wiki/Campus_of_Temple_University
+  wall: brick_modern
+  wall_source: https://commons.wikimedia.org/wiki/File:WTP_B20_Audrey_1.jpg
+  wall_seen: red brick with blue glass
+  use: institutional
+  note: one outline; Speakman Hall is of 1966
+- bin: '1006724'
+  name: Beury Hall
+  campus: Temple
+  year: 1964
+  year_source: https://templeuniv.shorthandstories.com/temples-140th-anniversary-behind-the-temple-building-namesakes/index.html
+  wall: brick_buff
+  wall_source: https://templeuniv.shorthandstories.com/temples-140th-anniversary-behind-the-temple-building-namesakes/index.html
+  wall_seen: tan-brown brick
+  use: institutional
+  note: the Temple page gives 1964, Wikipedia about 1963
+- bin: '1003184'
+  name: Annenberg Hall and Tomlinson Theater
+  campus: Temple
+  year: 1968
+  year_source: https://templeuniv.shorthandstories.com/temples-140th-anniversary-behind-the-temple-building-namesakes/index.html
+  wall: brick_modern
+  wall_source: https://templeuniv.shorthandstories.com/temples-140th-anniversary-behind-the-temple-building-namesakes/index.html
+  wall_seen: red-brown and tan brick
+  use: institutional
+- bin: '1002635'
+  name: James S. White Hall
+  campus: Temple
+  year: 1993
+  year_source: https://templeuniv.shorthandstories.com/temples-140th-anniversary-behind-the-temple-building-namesakes/index.html
+  wall: brick_modern
+  wall_source: https://templeuniv.shorthandstories.com/temples-140th-anniversary-behind-the-temple-building-namesakes/index.html
+  wall_seen: orange-brown brick
+  use: apartment
+- bin: '1007541'
+  name: Charles Library
+  campus: Temple
+  year: 2019
+  year_source: https://en.wikipedia.org/wiki/Campus_of_Temple_University
+  wall: stone_schist
+  wall_source: https://www.inquirer.com/columnists/temple-university-library-inga-saffron-architecture-review-snohetta-20190919.html
+  wall_words: black granite that covers the library
+  use: institutional
+- bin: '1549783'
+  name: Science Education and Research Center
+  campus: Temple
+  year: 2014
+  year_source: https://en.wikipedia.org/wiki/Campus_of_Temple_University
+  wall: curtain_wall
+  wall_source: https://commons.wikimedia.org/wiki/File:Science_and_Education_Research_Center.jpg
+  wall_seen: bands of glass
+  use: institutional
+- bin: '1005619'
+  name: Klein Hall (Law)
+  campus: Temple
+  year: 1973
+  year_source: https://en.wikipedia.org/wiki/Campus_of_Temple_University
+  wall: precast
+  wall_source: https://commons.wikimedia.org/wiki/File:Temple_University_Beasley_School_of_Law_(53564185276).jpg
+  wall_seen: ribbed pale concrete
+  use: institutional
+  note: Wikipedia gives 1973, and the age map of Temple's 2014 master plan 1971 to 1980; the Temple page gives 1937
+- bin: '1001853'
+  name: Mitten Hall
+  campus: Temple
+  year: 1931
+  year_source: https://templeuniv.shorthandstories.com/temples-140th-anniversary-behind-the-temple-building-namesakes/index.html
+  wall: stone_schist
+  wall_source: https://templeuniv.shorthandstories.com/temples-140th-anniversary-behind-the-temple-building-namesakes/index.html
+  wall_seen: grey-tan stone
+  use: institutional
+- bin: '1525594'
+  name: Morgan Hall North
+  campus: Temple
+  year: 2013
+  year_source: https://en.wikipedia.org/wiki/Campus_of_Temple_University
+  wall: curtain_wall
+  wall_source: https://templeuniv.shorthandstories.com/temples-140th-anniversary-behind-the-temple-building-namesakes/index.html
+  wall_seen: glass and white panels
+- bin: '1000870'
+  name: Morgan Hall South
+  campus: Temple
+  year: 2013
+  year_source: https://en.wikipedia.org/wiki/Campus_of_Temple_University
+  wall: precast
+  wall_source: https://templeuniv.shorthandstories.com/temples-140th-anniversary-behind-the-temple-building-namesakes/index.html
+  wall_seen: white panels with punched windows
+  use: apartment
+- bin: '1547103'
+  name: Ritter Hall
+  campus: Temple
+  year: 1965
+  year_source: https://templeuniv.shorthandstories.com/temples-140th-anniversary-behind-the-temple-building-namesakes/index.html
+  wall: brick_modern
+  wall_source: https://templeuniv.shorthandstories.com/temples-140th-anniversary-behind-the-temple-building-namesakes/index.html
+  wall_seen: orange-red brick
+  use: institutional
+- bin: '1001314'
+  name: Ritter Annex
+  campus: Temple
+  year: 1974
+  year_source: https://templeuniv.shorthandstories.com/temples-140th-anniversary-behind-the-temple-building-namesakes/index.html
+  wall: brick_modern
+  wall_source: https://templeuniv.shorthandstories.com/temples-140th-anniversary-behind-the-temple-building-namesakes/index.html
+  wall_seen: orange brick
+  use: institutional
+- bin: '1005865'
+  name: Wachman Hall, with Conwell and Carnell Halls
+  campus: Temple
+  year: 1978
+  year_source: https://templeuniv.shorthandstories.com/temples-140th-anniversary-behind-the-temple-building-namesakes/index.html
+  wall: precast
+  wall_source: https://templeuniv.shorthandstories.com/temples-140th-anniversary-behind-the-temple-building-namesakes/index.html
+  wall_words: light gray, 12-story building
+  use: institutional
+  note: one outline; Conwell and Carnell Halls are grey stone of the 1920s
+- bin: '1546778'
+  name: 1940 Residence Hall
+  campus: Temple
+  year: 1999
+  year_source: https://en.wikipedia.org/wiki/Campus_of_Temple_University
+  wall: brick_modern
+  wall_source: https://studentaffairs.temple.edu/housing/residence-halls/1940-residence-hall
+  wall_seen: orange-red brick
+  use: apartment
+- bin: '1001013'
+  name: Johnson and Hardwick Halls
+  campus: Temple
+  year: 1961
+  year_source: https://templeuniv.shorthandstories.com/temples-140th-anniversary-behind-the-temple-building-namesakes/index.html
+  wall_status: needs_check
+  use: apartment
+  note: 'Hardwick Hall followed: 1967 by the text, 1964 by a caption'
+- bin: '1001155'
+  name: 1810 Liacouras Walk
+  campus: Temple
+  year_status: needs_check
+  wall: brick_pressed
+  wall_source: https://templeuniv.shorthandstories.com/temples-140th-anniversary-behind-the-temple-building-namesakes/index.html
+  wall_seen: red brick
+  use: institutional
+- bin: '1546648'
+  name: Temple Performing Arts Center (Baptist Temple)
+  campus: Temple
+  year: 1891
+  year_source: https://en.wikipedia.org/wiki/Campus_of_Temple_University
+  wall: stone_light
+  wall_source: https://commons.wikimedia.org/wiki/File:Temple_University_Performing_Arts_Center_in_2016.jpg
+  wall_seen: pale grey-tan stone
+  use: institutional
+- bin: '1003857'
+  name: Weiss Hall
+  campus: Temple
+  year: 1974
+  year_source: https://templeuniv.shorthandstories.com/temples-140th-anniversary-behind-the-temple-building-namesakes/index.html
+  wall: precast
+  wall_source: https://templeuniv.shorthandstories.com/temples-140th-anniversary-behind-the-temple-building-namesakes/index.html
+  wall_seen: pale concrete
+  use: institutional
+- bin: '1000797'
+  name: Sullivan Hall
+  campus: Temple
+  year: 1936
+  year_source: https://templeuniv.shorthandstories.com/temples-140th-anniversary-behind-the-temple-building-namesakes/index.html
+  wall: stone_schist
+  wall_source: https://templeuniv.shorthandstories.com/temples-140th-anniversary-behind-the-temple-building-namesakes/index.html
+  wall_seen: grey stone
+  use: institutional
+  note: the page shows it finished in 1936; the cornerstone was laid in 1935
+- bin: '1001064'
+  name: Barrack Hall
+  campus: Temple
+  year: 1893
+  year_source: https://en.wikipedia.org/wiki/Campus_of_Temple_University
+  wall: stone_schist
+  wall_source: https://templeuniv.shorthandstories.com/temples-140th-anniversary-behind-the-temple-building-namesakes/index.html
+  wall_seen: grey-tan rough stone
+  use: institutional
+- bin: '1004814'
+  name: Rock Hall
+  campus: Temple
+  year_status: needs_check
+  wall: stone_light
+  wall_source: https://templeuniv.shorthandstories.com/temples-140th-anniversary-behind-the-temple-building-namesakes/index.html
+  wall_seen: pale limestone
+  use: institutional
+  note: the page's 1986 is a renovation
+- bin: '1005625'
+  name: Shusterman Hall
+  campus: Temple
+  year_status: needs_check
+  wall: stone_schist
+  wall_source: https://templeuniv.shorthandstories.com/temples-140th-anniversary-behind-the-temple-building-namesakes/index.html
+  wall_seen: grey stone
+  use: institutional
+  note: the page's 1997 is a conversion of an older church
+- bin: '1001862'
+  name: Edward H. Rosen Hillel Center
+  campus: Temple
+  year: 2009
+  year_source: https://templeuniv.shorthandstories.com/temples-140th-anniversary-behind-the-temple-building-namesakes/index.html
+  wall_status: needs_check
+  use: institutional
+- bin: '1001046'
+  name: TECH Center (Bell Building)
+  campus: Temple
+  year_status: needs_check
+  wall_status: needs_check
+  use: institutional
+  note: 2006 is a conversion
+- bin: '1525593'
+  name: Kardon Atlantic Apartments
+  campus: Temple
+  year_status: needs_check
+  wall: brick_buff
+  wall_source: https://commons.wikimedia.org/wiki/File:N_Snellenberg.JPG
+  wall_seen: buff brick in a concrete frame
+  wall_status: needs_check
+  use: apartment
+  note: matched by the title of the photograph (the Snellenberg factory); not confirmed
+  # --- Temple Health Sciences
+- bin: '1186252'
+  name: Medical Education and Research Building
+  campus: Temple Health Sciences
+  year: 2009
+  year_source: https://now.temple.edu/news/2009-10-30/kindest-cut-new-medical-education-research-building-officially-opens
+  year_words: New Medical Education and Research Building officially opens
+  wall: brick_modern
+  wall_source: https://commons.wikimedia.org/wiki/File:WTP_B15_Audrey_1.jpg
+  wall_seen: red brick with a curved blue glass front
+  use: institutional
+  note: the City names this outline Kresge Hall, which is the building beside it
+- bin: '1191966'
+  name: Kornberg School of Dentistry
+  campus: Temple Health Sciences
+  year: 1990
+  year_source: https://campusoperations.acquiadev.temple.edu/sites/campusoperations/files/2014-1029TempleUniversityMPFinalDraftREV1.pdf
+  wall: stone_light
+  wall_source: https://commons.wikimedia.org/wiki/File:Kornberg_School_of_Dentistry_-_Temple_University_(53564621495).jpg
+  wall_seen: pale stone with dark glass
+  use: institutional
+- bin: '1168788'
+  name: Shriners Children's Philadelphia
+  campus: Temple Health Sciences
+  year_status: needs_check
+  wall: precast
+  wall_source: https://commons.wikimedia.org/wiki/File:Shriners_Children's_Philadelphia_(53564185676).jpg
+  wall_seen: tan panels with glass
+  use: institutional
+  note: one outline with the Tioga Street garage
+- bin: '1543261'
+  name: Temple University Hospital
+  campus: Temple Health Sciences
+  year_status: needs_check
+  wall: brick_buff
+  wall_source: https://commons.wikimedia.org/wiki/File:Temple_University_Hospital_(53564373238).jpg
+  wall_seen: tan brick
+  use: institutional
+  note: one outline of four buildings
+- bin: '1170707'
+  name: School of Pharmacy and Allied Health
+  campus: Temple Health Sciences
+  year: 1974
+  year_source: https://campusoperations.acquiadev.temple.edu/sites/campusoperations/files/2014-1029TempleUniversityMPFinalDraftREV1.pdf
+  wall: precast
+  wall_source: https://commons.wikimedia.org/wiki/File:Temple_University_School_of_Pharmacy_(53564373178).jpg
+  wall_seen: pale concrete bands with a dark brown brick stair tower
+  use: institutional
+  note: pages 87 and 148 of the plan; page 91 says the 1960s
+  # --- Saint Joseph's
+- bin: '1371311'
+  name: Barbelin Hall and Lonergan Hall
+  campus: Saint Joseph's
+  year: 1927
+  year_source: https://en.wikipedia.org/wiki/Barbelin_Hall
+  wall: stone_schist
+  wall_source: https://en.wikipedia.org/wiki/Barbelin_Hall
+  wall_words: Constructed of Wissahickon schist (a local stone) and limestone
+  use: institutional
+- bin: '1387986'
+  name: Mandeville Hall
+  campus: Saint Joseph's
+  year: 1998
+  year_source: https://theclio.com/tour/2198
+  wall: stone_schist
+  wall_source: https://commons.wikimedia.org/wiki/File:Mandeville_Hall,_Saint_Joseph's_University_(03-05-2007).jpg
+  wall_seen: grey rubble stone with a white tower
+  use: institutional
+  note: the assessor's year is 1980
+- bin: '1395097'
+  name: Campion Student Center
+  campus: Saint Joseph's
+  year: 1961
+  year_source: https://theclio.com/entry/148012
+  wall: stone_schist
+  wall_source: https://theclio.com/entry/148012
+  wall_seen: 'a black and white photograph of 1966: rubble stone round tall windows'
+  use: institutional
+  note: enlarged in 1970
+- bin: '1371306'
+  name: Bellarmine Hall
+  campus: Saint Joseph's
+  year: 1960
+  year_source: https://theclio.com/entry/148015
+  wall_status: needs_check
+  use: institutional
+  note: seen only in black and white
+- bin: '1387984'
+  name: Post Hall
+  campus: Saint Joseph's
+  year: 1965
+  year_source: https://theclio.com/entry/148015
+  wall_status: needs_check
+  use: institutional
+  note: seen only in black and white
+- bin: '1395101'
+  name: Science Center
+  campus: Saint Joseph's
+  year: 1971
+  year_source: https://theclio.com/entry/148015
+  wall_status: needs_check
+  use: institutional
+- bin: '1371310'
+  name: LaFarge Residence Center
+  campus: Saint Joseph's
+  year: 1970
+  year_source: https://theclio.com/entry/148012
+  wall_status: needs_check
+  use: apartment
+- bin: '1395096'
+  name: Sourin Residence Center
+  campus: Saint Joseph's
+  year: 1981
+  year_source: https://theclio.com/entry/148012
+  wall: brick_modern
+  wall_source: https://theclio.com/entry/148012
+  wall_seen: brown brick with pale concrete bands
+  use: apartment
+  note: Wikipedia gives 1980
+- bin: '1394548'
+  name: Villiger Residence Hall
+  campus: Saint Joseph's
+  year: 2012
+  year_source: https://en.wikipedia.org/wiki/List_of_Saint_Joseph%27s_University_buildings
+  wall: stone_schist
+  wall_source: https://www.sju.edu/offices/student-life/residence-life
+  wall_seen: grey rubble stone with pale trim and a slate roof
+  use: apartment
+- bin: '1371312'
+  name: Drexel Library
+  campus: Saint Joseph's
+  year: 1962
+  year_source: https://www.sju.edu/news/magazine/campus-community/then-and-now-50-year-look-back
+  wall: stone_light
+  wall_source: https://www.sju.edu/visit
+  wall_seen: pale stone with tall windows, from the air
+  use: institutional
+  note: one outline with the Post Learning Commons (2012)
+- bin: '1371313'
+  name: Hagan Arena
+  campus: Saint Joseph's
+  year: 1949
+  year_source: https://en.wikipedia.org/wiki/Hagan_Arena
+  wall: stone_light
+  wall_source: https://www.sju.edu/visit
+  wall_seen: pale stone front, from the air
+  use: institutional
+  note: the front was rebuilt from 2007 to 2009
+- bin: '1387985'
+  name: Chapel of Saint Joseph
+  campus: Saint Joseph's
+  year: 1992
+  year_source: https://theclio.com/tour/2198
+  wall_status: needs_check
+  use: institutional
+- bin: '1387378'
+  name: Maguire Wolfington Welcome Center
+  campus: Saint Joseph's
+  year: 1882
+  year_source: https://theclio.com/tour/2198
+  wall_status: needs_check
+  use: institutional
+- bins:
+  - '1516549'
+  - '1418488'
+  name: Lannon Hall and Rashford Hall
+  campus: Saint Joseph's
+  year_status: needs_check
+  wall: brick_modern
+  wall_source: https://www.sju.edu/saint-josephs-university-175th-anniversary
+  wall_seen: dark brown brick with pale trim, from the air
+  use: apartment
+  note: begun in 2003 (sju.edu); no page gives the year they opened. The photograph shows one of the two
+- bin: '1441478'
+  name: Moore Hall
+  campus: Saint Joseph's
+  year_status: needs_check
+  wall_status: needs_check
+  use: apartment
+  note: Wikipedia gives 1989 and says that the Salvation Army used it before
+- bins:
+  - '1442366'
+  - '1441477'
+  - '1441476'
+  name: Morris Quadrangle Townhouses
+  campus: Saint Joseph's
+  year: 1997
+  year_source: https://en.wikipedia.org/wiki/List_of_Saint_Joseph%27s_University_buildings
+  wall_status: needs_check
+  use: apartment
+- bin: '1505326'
+  name: Hawks’ Landing
+  campus: Saint Joseph's
+  year: 2008
+  year_source: https://www.sju.edu/history-mission/our-history
+  wall_status: needs_check
+  use: commercial
+  # --- Saint Joseph's University City
+- bin: '1436125'
+  name: Griffith Hall
+  campus: Saint Joseph's University City
+  wall: brick_pressed
+  wall_source: https://commons.wikimedia.org/wiki/File:Philadelphia_College_Of_Pharmacy_%26_Science.jpg
+  wall_seen: dark red-brown brick with a limestone portico
+  use: institutional
+- bin: '1496571'
+  name: McNeil Science and Technology Center
+  campus: Saint Joseph's University City
+  year: 2006
+  year_source: https://en.wikipedia.org/wiki/University_of_the_Sciences
+  wall: brick_modern
+  wall_source: https://commons.wikimedia.org/wiki/File:McNeil_Science_And_Technology_Center.jpg
+  wall_seen: red brick with a curved glass front
+  use: institutional
+- bin: '1551459'
+  name: Integrated Professional Education Complex
+  campus: Saint Joseph's University City
+  year: 2014
+  year_source: https://en.wikipedia.org/wiki/University_of_the_Sciences
+  wall_status: needs_check
+  use: institutional
+- bin: '1545558'
+  name: Living and Learning Commons
+  campus: Saint Joseph's University City
+  year: 2019
+  year_source: https://en.wikipedia.org/wiki/University_of_the_Sciences
+  wall_status: needs_check
+  use: apartment
+  note: matched by its place and by being the only outline of about that year
+- bin: '1419942'
+  name: Joseph W. England Library
+  campus: Saint Joseph's University City
+  year_status: needs_check
+  wall_status: needs_check
+  use: institutional
+  note: Wikipedia says that the library moved in in 1973; the assessor's year is 1967
+- bin: '1448900'
+  name: Whitecar Hall
+  campus: Saint Joseph's University City
+  year_status: needs_check
+  wall_status: needs_check
+  use: institutional
+  note: about 1960 (Penn's Colenda archive); the City's historical nomination should give the year
+  # --- La Salle
+- bin: '1134877'
+  name: College Hall
+  campus: La Salle
+  wall: brick_pressed
+  wall_source: https://commons.wikimedia.org/wiki/File:CollegeHall.jpg
+  wall_seen: dark brown-red brick with pale stone trim, by night
+  use: institutional
+- bin: '1134708'
+  name: Wister Hall
+  campus: La Salle
+  year_status: needs_check
+  wall: brick_pressed
+  wall_source: https://commons.wikimedia.org/wiki/File:Wister_Hall.JPG
+  tone:
+  - 132
+  - 90
+  - 76
+  wall_seen: brown-red brick with a pale roof
+  use: institutional
+  note: begun in 1928 with College Hall; no page gives the year it was finished
+- bin: '1135600'
+  name: Hayman Hall (Olney Hall)
+  campus: La Salle
+  year: 1971
+  year_source: https://en.wikipedia.org/wiki/La_Salle_University
+  wall_status: needs_check
+  use: institutional
+- bin: '1134711'
+  name: Holroyd Hall
+  campus: La Salle
+  year_status: needs_check
+  wall: precast
+  wall_source: https://commons.wikimedia.org/wiki/File:HSC-Exterior.jpeg
+  wall_seen: pale panels and bands of windows
+  use: institutional
+- bin: '1135571'
+  name: La Salle Union
+  campus: La Salle
+  year_status: needs_check
+  wall: brick_modern
+  wall_source: https://commons.wikimedia.org/wiki/File:The_Union.jpg
+  wall_seen: red-brown brick with a glass stair tower
+  use: institutional
+- bin: '1146808'
+  name: Lawrence Center
+  campus: La Salle
+  year_status: needs_check
+  wall: brick_modern
+  wall_source: https://commons.wikimedia.org/wiki/File:Lawrence_Center.jpg
+  wall_seen: brown brick in a pale concrete frame, with a glass stair
+  use: institutional
+- bin: '1087179'
+  name: Connelly Library
+  campus: La Salle
+  year_status: needs_check
+  wall: brick_modern
+  wall_source: https://commons.wikimedia.org/wiki/File:LaSalleLibrary.jpg
+  wall_seen: red brick with white bands
+  use: institutional
+  note: late 1980s by La Salle's own page; the year itself was not found
+- bin: '1545195'
+  name: Founder's Hall
+  campus: La Salle
+  year: 2016
+  year_source: https://en.wikipedia.org/wiki/La_Salle_University
+  wall: brick_modern
+  wall_source: https://commons.wikimedia.org/wiki/File:LaSalleBSchool1.jpg
+  wall_seen: orange-red brick and blue glass
+  use: institutional
+- bin: '1084078'
+  name: John Glaser Arena and Hayman Center
+  campus: La Salle
+  year_status: needs_check
+  wall_status: needs_check
+  use: institutional
+  note: 'one outline: the arena opened in 1998 (Wikipedia) inside an older building'
+- bin: '1134304'
+  name: St. Basil Court
+  campus: La Salle
+  year: 2005
+  year_source: https://en.wikipedia.org/wiki/La_Salle_University
+  wall: brick_modern
+  wall_source: https://commons.wikimedia.org/wiki/File:St_Basil_Court.JPG
+  wall_seen: red brick with grey-brown stucco
+  use: apartment
+- bin: '1134710'
+  name: Treetops Cafe
+  campus: La Salle
+  year: 2005
+  year_source: https://en.wikipedia.org/wiki/La_Salle_University
+  wall_status: needs_check
+  use: institutional
+- bins:
+  - '1094245'
+  - '1091975'
+  - '1094248'
+  - '1095935'
+  - '1084101'
+  name: North Halls
+  campus: La Salle
+  wall: brick_modern
+  wall_source: https://commons.wikimedia.org/wiki/File:North_Halls_La_Salle.JPG
+  wall_seen: orange-pink brick
+  use: apartment
+  note: the photograph shows one of the halls; the others are taken to match it
+- bin: '1147094'
+  name: Communication Center
+  campus: La Salle
+  year_status: needs_check
+  wall: brick_buff
+  wall_source: https://commons.wikimedia.org/wiki/File:LaSalle_Comm_Center.JPG
+  wall_seen: low, with pale yellow-tan walls
+  use: institutional
+- bins:
+  - '1135567'
+  - '1134305'
+  name: McCarthy Stadium stands
+  campus: La Salle
+  year: 1936
+  year_source: https://en.wikipedia.org/wiki/McCarthy_Stadium
+  use: institutional
+  # --- Jefferson Center City
+- bin: '1525818'
+  name: Gibbon Building
+  campus: Jefferson Center City
+  year: 1978
+  year_source: https://library.jefferson.edu/archives/exhibits/history/today.cfm
+  wall: brick_buff
+  wall_source: https://commons.wikimedia.org/wiki/File:Thomas_Jefferson_University_Hospital.jpg
+  wall_seen: orange-tan brick and tile with dark glass
+  use: institutional
+  note: the assessor's year is 1910
+- bin: '1471091'
+  name: Jefferson Alumni Hall
+  campus: Jefferson Center City
+  year: 1968
+  year_source: https://library.jefferson.edu/archives/exhibits/history/today.cfm
+  wall_status: needs_check
+  use: institutional
+- bin: '1381234'
+  name: Scott Memorial Library
+  campus: Jefferson Center City
+  year: 1970
+  year_source: https://library.jefferson.edu/archives/exhibits/history/today.cfm
+  wall: brick_modern
+  wall_source: https://commons.wikimedia.org/wiki/File:Jefferson_University_Scott_Memorial_LIbrary.jpg
+  wall_seen: brown-red brick
+  use: institutional
+- bin: '1545208'
+  name: College Building and Curtis Clinic
+  campus: Jefferson Center City
+  wall: brick_buff
+  wall_source: https://commons.wikimedia.org/wiki/File:Sidney_Kimmel_Medical_College_-_Thomas_Jefferson_University_(53590615375).jpg
+  wall_seen: buff and orange brick
+  use: institutional
+  note: one outline of two buildings
+- bin: '1381230'
+  name: Hamilton Building
+  campus: Jefferson Center City
+  year: 2007
+  year_source: https://library.jefferson.edu/archives/exhibits/history/today.cfm
+  wall: brick_modern
+  wall_source: https://www.jefferson.edu/about/hamilton.html
+  wall_seen: red brick with a curved glass front, by night
+  use: institutional
+- bin: '1550186'
+  name: Bluemle Life Sciences Building
+  campus: Jefferson Center City
+  year: 1991
+  year_source: https://library.jefferson.edu/archives/exhibits/history/today.cfm
+  wall: brick_modern
+  wall_source: https://commons.wikimedia.org/wiki/File:KimmelCancerCenterBLSB.jpg
+  wall_seen: red-brown brick with bands of dark glass
+  use: institutional
+- bin: '1381232'
+  name: Martin Residence
+  campus: Jefferson Center City
+  year: 1959
+  year_source: https://library.jefferson.edu/archives/collections/highlights/Modest_Proposal
+  wall_status: needs_check
+  use: apartment
+- bin: '1545210'
+  name: Main Hospital Building
+  campus: Jefferson Center City
+  year: 1907
+  year_source: https://library.jefferson.edu/archives/exhibits/history/today.cfm
+  wall_status: needs_check
+  use: institutional
+- bin: '1394489'
+  name: 833 Chestnut Street
+  campus: Jefferson Center City
+  wall: stone_light
+  wall_source: https://commons.wikimedia.org/wiki/File:833_Chestnut_Street.jpg
+  wall_seen: grey limestone
+  use: commercial
+- bin: '1475220'
+  name: Jefferson Hospital for Neuroscience
+  campus: Jefferson Center City
+  year_status: needs_check
+  wall: precast
+  wall_source: https://commons.wikimedia.org/wiki/File:Jefferson_Hospital_for_Neuroscience_2023-01.jpg
+  wall_seen: pale grey panels with bands of dark windows
+  use: institutional
+  note: built as Wills Eye Hospital; the assessor's year is 1910, too early for the building in the photograph
+  # --- Jefferson East Falls
+- bin: '1095746'
+  name: Gutman Library
+  campus: Jefferson East Falls
+  year: 1992
+  year_source: https://en.wikipedia.org/wiki/Paul_J._Gutman_Library
+  wall: brick_modern
+  wall_source: https://commons.wikimedia.org/wiki/File:Phila_U_2021_(08)_jeh.jpg
+  wall_seen: orange-red brick with a green metal roof
+  use: institutional
+- bin: '1112753'
+  name: Kanbar Campus Center
+  campus: Jefferson East Falls
+  year: 2006
+  year_source: https://shepleybulfinch.com/projects/philadelphia-university-kanbar-campus-center/
+  wall: curtain_wall
+  wall_source: https://www.nasonconstruction.com/work/education/philadelphia-university-kanbar-student-center
+  wall_seen: glass fronts between pale panelled wings
+  use: institutional
+- bin: '1097638'
+  name: Lawrence N. Field DEC Center
+  campus: Jefferson East Falls
+  year_status: needs_check
+  wall: precast
+  wall_source: https://commons.wikimedia.org/wiki/File:Phila_U_2021_(12)_jeh.jpg
+  wall_seen: pale grey panels with metal and glass
+  use: institutional
+- bin: '1097282'
+  name: Hayward Hall
+  campus: Jefferson East Falls
+  year_status: needs_check
+  wall: brick_modern
+  wall_source: https://jefflibraries.libguides.com/campushistory
+  wall_words: warm-hued brick, marble and cast stone
+  use: institutional
+  note: the first building after the land was bought in 1946. The new Health and Applied Science Center, its addition, may
+    be missing from the outline
+- bin: '1546772'
+  name: Ravenhill Mansion
+  campus: Jefferson East Falls
+  year_status: needs_check
+  wall: stone_schist
+  wall_source: https://commons.wikimedia.org/wiki/File:Phila_U_2021_(16)_uncut_jeh.jpg
+  wall_seen: grey rubble stone
+  use: institutional
+  note: parts from 1802, rebuilt in 1876 and 1887
+- bin: '1107146'
+  name: White Corners
+  campus: Jefferson East Falls
+  year_status: needs_check
+  wall: stucco
+  wall_source: https://commons.wikimedia.org/wiki/File:Phila_U_2021_(02)_White_Corners_jeh.jpg
+  wall_seen: white walls
+  use: institutional
+- bin: '1095585'
+  name: Archer Hall
+  campus: Jefferson East Falls
+  year_status: needs_check
+  wall: stucco
+  wall_source: https://commons.wikimedia.org/wiki/File:Phila_U_2021_(13)_uncut_jeh.jpg
+  wall_seen: white stucco
+  use: institutional
+  note: matched by the place recorded in the photograph
+- bin: '1085181'
+  name: Arlen Specter Center (Roxboro)
+  campus: Jefferson East Falls
+  wall: frame
+  wall_source: https://commons.wikimedia.org/wiki/File:Phila_U_2021_(03)_jeh.jpg
+  wall_seen: cream clapboard
+  # --- Chestnut Hill College
+- bin: '1087620'
+  name: St. Joseph Hall
+  campus: Chestnut Hill College
+  year_status: needs_check
+  wall: stone_schist
+  wall_source: https://commons.wikimedia.org/wiki/File:Chestnut_Hill_College_Entrance.jpg
+  wall_seen: brown-grey stone with pale bands and red roofs
+  use: institutional
+  note: one outline with Fournier Hall and Martino Hall
+- bin: '1087498'
+  name: Fontbonne Hall
+  campus: Chestnut Hill College
+  year: 1961
+  year_source: https://www.chc.edu/?p=706
+  wall_status: needs_check
+  use: apartment
+- bin: '1087494'
+  name: Fitzsimmons Hall
+  campus: Chestnut Hill College
+  year: 2006
+  year_source: https://www.chc.edu/?p=706
+  wall: stone_light
+  wall_source: https://www.chc.edu/?p=706
+  wall_seen: pale grey stone with a red roof
+  use: apartment
+- bin: '1087492'
+  name: Logue Library
+  campus: Chestnut Hill College
+  year_status: needs_check
+  wall_status: needs_check
+  use: institutional
+  # --- Community College of Philadelphia
+- bin: '1047381'
+  name: Mint Building
+  campus: Community College of Philadelphia
+  year: 1901
+  year_source: https://www.baldwinparkphilly.org/community-college-of-philadelphia
+  wall: stone_light
+  wall_source: https://commons.wikimedia.org/wiki/File:CCP_Mint_Building_with_Anniversary_Banners.jpg
+  tone:
+  - 190
+  - 189
+  - 183
+  wall_seen: pale grey granite
+  use: institutional
+- bin: '1552202'
+  name: Bonnell Building
+  campus: Community College of Philadelphia
+  year: 1983
+  year_source: https://en.wikipedia.org/wiki/Community_College_of_Philadelphia
+  wall: precast
+  wall_source: https://www.ccp.edu/about-ccp/mission-and-leadership/campus-locations/main-campus
+  wall_seen: pale grey masonry with bands of windows and a glass entrance
+  use: institutional
+  note: the assessor's year is 2008
+- bin: '1552200'
+  name: West Building
+  campus: Community College of Philadelphia
+  year: 1983
+  year_source: https://en.wikipedia.org/wiki/Community_College_of_Philadelphia
+  wall: curtain_wall
+  wall_source: https://www.ccp.edu/about-ccp/mission-and-leadership/campus-locations/main-campus
+  wall_seen: blue-grey glass between grey masonry bands
+  use: institutional
+- bin: '1075497'
+  name: Winnet Student Life Building
+  campus: Community College of Philadelphia
+  year: 1991
+  year_source: https://baldwinparkphilly.org/ccp-part-two
+  wall: precast
+  wall_source: https://www.ccp.edu/about-ccp/mission-and-leadership/campus-locations/main-campus
+  wall_seen: pale beige-grey masonry, a drum with small windows
+  use: institutional
+  note: one outline with the main garage
+- bin: '1552201'
+  name: Athletics Center
+  campus: Community College of Philadelphia
+  year: 1991
+  year_source: https://en.wikipedia.org/wiki/Community_College_of_Philadelphia
+  wall: precast
+  wall_source: https://www.ccp.edu/about-ccp/mission-and-leadership/campus-locations/main-campus
+  wall_seen: pale panels beside dark piers and glass, at the entrance
+  use: institutional
+  note: the assessor's year is 1950
+- bin: '1552203'
+  name: Pavilion Building
+  campus: Community College of Philadelphia
+  year: 2011
+  year_source: https://en.wikipedia.org/wiki/Community_College_of_Philadelphia
+  wall: precast
+  wall_source: https://www.ccp.edu/about-ccp/mission-and-leadership/campus-locations/main-campus
+  wall_seen: grey panels, probably metal, with glass
+  use: institutional
+  note: the college's campus page says it was completed in 2013
+- bin: '1014667'
+  name: Center for Business and Industry
+  campus: Community College of Philadelphia
+  year: 2003
+  year_source: https://en.wikipedia.org/wiki/Community_College_of_Philadelphia
+  wall: precast
+  wall_source: https://commons.wikimedia.org/wiki/File:Community_Coll_of_Phila_jeh.jpg
+  wall_seen: pale grey panels and piers with glass
+  use: institutional
+  # --- Holy Family
+- bin: '1330353'
+  name: Holy Family Hall
+  campus: Holy Family
+  year: 1955
+  year_source: https://www.holyfamily.edu/about/administrative-services/university-archives/university-history-timeline
+  wall: precast
+  wall_source: https://www.holyfamily.edu/about/administrative-services/university-archives/university-history
+  tone:
+  - 212
+  - 203
+  - 182
+  wall_seen: cream walls with bands of windows, from the air
+  use: institutional
+- bin: '1289808'
+  name: St. Joseph Hall
+  campus: Holy Family
+  year: 1959
+  year_source: https://www.holyfamily.edu/about/administrative-services/university-archives/university-history-timeline
+  wall: brick_buff
+  wall_source: https://www.holyfamily.edu/about/administrative-services/university-archives/university-history
+  wall_seen: pale tan walls, from the air
+  use: apartment
+- bin: '1321991'
+  name: University Library
+  campus: Holy Family
+  year: 1968
+  year_source: https://www.holyfamily.edu/about/administrative-services/university-archives/university-history-timeline
+  wall: brick_buff
+  wall_source: https://www.holyfamily.edu/about/administrative-services/university-archives/university-history
+  wall_seen: light orange-tan brick, from the air
+  use: institutional
+- bin: '1289805'
+  name: Nurse Education Building
+  campus: Holy Family
+  year: 1976
+  year_source: https://www.holyfamily.edu/about/leadership/past-presidents
+  wall: brick_modern
+  wall_source: https://www.holyfamily.edu/about/administrative-services/university-archives/university-history
+  wall_seen: dark red brick, from the air
+  use: institutional
+  note: dedicated in April 1977
+- bin: '1289803'
+  name: Campus Center
+  campus: Holy Family
+  year: 1988
+  year_source: https://www.holyfamily.edu/about/administrative-services/university-archives/university-history-timeline
+  wall_status: needs_check
+  use: institutional
+  note: the assessor's year is 1950
+- bin: '1330354'
+  name: Education and Technology Center
+  campus: Holy Family
+  year: 2005
+  year_source: https://www.holyfamily.edu/about/administrative-services/university-archives/university-history-timeline
+  wall: brick_modern
+  wall_source: https://www.holyfamily.edu/about/administrative-services/university-archives/university-history
+  tone:
+  - 156
+  - 92
+  - 76
+  wall_seen: red brick with pale bands and a curved glass corner, from the air
+  use: institutional
+- bin: '1330355'
+  name: Delaney Hall
+  campus: Holy Family
+  year: 2004
+  year_source: https://www.holyfamily.edu/about/administrative-services/university-archives/university-history-timeline
+  wall_status: needs_check
+  use: apartment
+- bin: '1324224'
+  name: Garden Residence
+  campus: Holy Family
+  year: 2007
+  year_source: https://www.holyfamily.edu/about/administrative-services/university-archives/university-history-timeline
+  wall_status: needs_check
+  use: apartment
+- bin: '1330173'
+  name: Stevenson Lane Residence
+  campus: Holy Family
+  year_status: needs_check
+  wall_status: needs_check
+  use: apartment
+  note: begun in May 2008; no page gives the year it opened
+  # --- PCOM
+- bin: '1381208'
+  name: Hassman Academic Center (Evans Hall)
+  campus: PCOM
+  year: 1973
+  year_source: https://www.pcom.edu/campuses/philadelphia-campus/history.html
+  wall_status: needs_check
+  use: institutional
+- bin: '1391332'
+  name: Rowland Hall
+  campus: PCOM
+  year_status: needs_check
+  wall: curtain_wall
+  wall_source: https://www.pcom.edu/campuses/philadelphia-campus/photo-gallery/
+  wall_seen: white bands with long bands of dark blue glass
+  use: institutional
+  note: one outline with the activities center (1999); an office building bought in 1977
+- bin: '1391331'
+  name: Parking garage
+  campus: PCOM
+  year_status: needs_check
+  wall: precast
+  wall_source: https://www.pcom.edu/campuses/philadelphia-campus/photo-gallery/
+  wall_seen: grey concrete
+  use: institutional
+  note: the only outline left on the campus for the garage in the photograph
+- bin: '1381207'
+  name: Levin Administration Building
+  campus: PCOM
+  year: 1910
+  year_source: https://www.pcom.edu/campuses/philadelphia-campus/photo-gallery/levin.html
+  wall: stone_schist
+  wall_source: https://www.pcom.edu/campuses/philadelphia-campus/photo-gallery/levin.html
+  wall_seen: brown-grey stone with half-timbered gables
+  use: institutional
+- bin: '1380644'
+  name: Meta Christy House
+  campus: PCOM
+  wall: brick_modern
+  wall_source: https://www.pcom.edu/campuses/philadelphia-campus/photo-gallery/
+  wall_seen: brown brick
+  use: apartment
+  note: renovated and renamed in 2021

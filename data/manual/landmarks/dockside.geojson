@@ -1,0 +1,3015 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "base, foot",
+    "height_m": 5.1,
+    "start_year": 2002.667,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "Dockside Associates/Pier 30, L.P. v. City of Philadelphia, No. 2258 C.D. 2014 (Pa. Commw. Ct., 15 January 2016)",
+      "url": "https://case-law.vlex.com/vid/dockside-associates-pier-30-894993053"
+     },
+     {
+      "title": "Compass, The Residences at Dockside (photograph of the land front)",
+      "url": "https://www.compass.com/building/the-residences-at-dockside-philadelphia-pa/900792272333720821/"
+     }
+    ],
+    "footprint_method": "rectangle or ring read from the 2025 LiDAR roof grid (tools/make_landmark_roofs.py)",
+    "roof_material": "membrane_grey",
+    "roof_material_source": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer",
+    "roof_material_note": "2025 aerial photo: a pale to mid grey roof; its covering is not known",
+    "material": "brick",
+    "material_source": "https://www.compass.com/building/the-residences-at-dockside-philadelphia-pa/900792272333720821/",
+    "material_note": "by eye on a photograph; the nearest class to the red brick foot of the base",
+    "height_source": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+    "notes": "Read from the points of the City's 2025 LiDAR. Where the brick foot ends is measured on Compass's photograph; the land front's is higher."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.14161174,
+       39.93899704
+      ],
+      [
+       -75.14005623,
+       39.93875219
+      ],
+      [
+       -75.1400312,
+       39.93875653
+      ],
+      [
+       -75.14001801,
+       39.93877468
+      ],
+      [
+       -75.14001689,
+       39.93905763
+      ],
+      [
+       -75.14001952,
+       39.93907919
+      ],
+      [
+       -75.14004216,
+       39.93909287
+      ],
+      [
+       -75.14162175,
+       39.9393415
+      ],
+      [
+       -75.14168222,
+       39.93911385
+      ],
+      [
+       -75.14158478,
+       39.93909851
+      ],
+      [
+       -75.14161174,
+       39.93899704
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "base",
+    "height_m": 14.4,
+    "start_year": 2002.667,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "Dockside Associates/Pier 30, L.P. v. City of Philadelphia, No. 2258 C.D. 2014 (Pa. Commw. Ct., 15 January 2016)",
+      "url": "https://case-law.vlex.com/vid/dockside-associates-pier-30-894993053"
+     },
+     {
+      "title": "Compass, The Residences at Dockside (photograph of the land front)",
+      "url": "https://www.compass.com/building/the-residences-at-dockside-philadelphia-pa/900792272333720821/"
+     }
+    ],
+    "footprint_method": "rectangle or ring read from the 2025 LiDAR roof grid (tools/make_landmark_roofs.py)",
+    "roof_material": "membrane_grey",
+    "roof_material_source": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer",
+    "roof_material_note": "2025 aerial photo: a pale to mid grey roof; its covering is not known",
+    "base_m": 5.1,
+    "base_source": "Read from the points of the City's 2025 LiDAR.",
+    "material": "stone_light",
+    "material_source": "https://www.compass.com/building/the-residences-at-dockside-philadelphia-pa/900792272333720821/",
+    "material_note": "by eye on a photograph; the nearest class to sand-coloured walls",
+    "windows": {
+     "bay_m": 3.9,
+     "rows": 2,
+     "width_m": 2.1,
+     "height_m": 2.0,
+     "basis": "Two rows, about 3.9 m apart, measured on Compass's photograph; drawn even"
+    },
+    "height_source": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+    "notes": "Read from the points of the City's 2025 LiDAR."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.14161174,
+       39.93899704
+      ],
+      [
+       -75.14005623,
+       39.93875219
+      ],
+      [
+       -75.1400312,
+       39.93875653
+      ],
+      [
+       -75.14001801,
+       39.93877468
+      ],
+      [
+       -75.14001689,
+       39.93905763
+      ],
+      [
+       -75.14001952,
+       39.93907919
+      ],
+      [
+       -75.14004216,
+       39.93909287
+      ],
+      [
+       -75.14162175,
+       39.9393415
+      ],
+      [
+       -75.14168222,
+       39.93911385
+      ],
+      [
+       -75.14158478,
+       39.93909851
+      ],
+      [
+       -75.14161174,
+       39.93899704
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "entrance",
+    "height_m": 6.2,
+    "start_year": 2002.667,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "Dockside Associates/Pier 30, L.P. v. City of Philadelphia, No. 2258 C.D. 2014 (Pa. Commw. Ct., 15 January 2016)",
+      "url": "https://case-law.vlex.com/vid/dockside-associates-pier-30-894993053"
+     },
+     {
+      "title": "Compass, The Residences at Dockside (photograph of the land front)",
+      "url": "https://www.compass.com/building/the-residences-at-dockside-philadelphia-pa/900792272333720821/"
+     }
+    ],
+    "footprint_method": "rectangle or ring read from the 2025 LiDAR roof grid (tools/make_landmark_roofs.py)",
+    "roof_material": "membrane_grey",
+    "roof_material_source": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer",
+    "roof_material_note": "2025 aerial photo: a pale to mid grey roof; its covering is not known",
+    "material": "brick",
+    "material_source": "https://www.compass.com/building/the-residences-at-dockside-philadelphia-pa/900792272333720821/",
+    "material_note": "by eye on a photograph; the nearest class to the red brick foot of the base",
+    "height_source": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+    "notes": "Read from the points of the City's 2025 LiDAR."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.14171462,
+       39.93906379
+      ],
+      [
+       -75.14159885,
+       39.93904557
+      ],
+      [
+       -75.14153439,
+       39.93928822
+      ],
+      [
+       -75.14165017,
+       39.93930645
+      ],
+      [
+       -75.14171462,
+       39.93906379
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "entrance tower",
+    "height_m": 15.2,
+    "start_year": 2002.667,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "Dockside Associates/Pier 30, L.P. v. City of Philadelphia, No. 2258 C.D. 2014 (Pa. Commw. Ct., 15 January 2016)",
+      "url": "https://case-law.vlex.com/vid/dockside-associates-pier-30-894993053"
+     },
+     {
+      "title": "Compass, The Residences at Dockside (photograph of the land front)",
+      "url": "https://www.compass.com/building/the-residences-at-dockside-philadelphia-pa/900792272333720821/"
+     }
+    ],
+    "footprint_method": "rectangle or ring read from the 2025 LiDAR roof grid (tools/make_landmark_roofs.py)",
+    "roof_material": "membrane_grey",
+    "roof_material_source": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer",
+    "roof_material_note": "2025 aerial photo: a pale to mid grey roof; its covering is not known",
+    "material": "copper_green",
+    "material_source": "https://www.compass.com/building/the-residences-at-dockside-philadelphia-pa/900792272333720821/",
+    "material_note": "by eye on a photograph; the nearest class to teal metal and paint",
+    "height_source": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+    "notes": "Read from the points of the City's 2025 LiDAR."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.1417055,
+       39.93901272
+      ],
+      [
+       -75.14163672,
+       39.93900189
+      ],
+      [
+       -75.14162782,
+       39.93903542
+      ],
+      [
+       -75.14169659,
+       39.93904625
+      ],
+      [
+       -75.1417055,
+       39.93901272
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "terrace 1",
+    "height_m": 26.12,
+    "start_year": 2002.667,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "Dockside Associates/Pier 30, L.P. v. City of Philadelphia, No. 2258 C.D. 2014 (Pa. Commw. Ct., 15 January 2016)",
+      "url": "https://case-law.vlex.com/vid/dockside-associates-pier-30-894993053"
+     },
+     {
+      "title": "Compass, The Residences at Dockside (photograph of the land front)",
+      "url": "https://www.compass.com/building/the-residences-at-dockside-philadelphia-pa/900792272333720821/"
+     }
+    ],
+    "footprint_method": "rectangle or ring read from the 2025 LiDAR roof grid (tools/make_landmark_roofs.py)",
+    "roof_material": "membrane_grey",
+    "roof_material_source": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer",
+    "roof_material_note": "2025 aerial photo: a pale to mid grey roof; its covering is not known",
+    "base_m": 14.4,
+    "base_source": "Read from the points of the City's 2025 LiDAR.",
+    "material": "stone_light",
+    "material_source": "https://www.compass.com/building/the-residences-at-dockside-philadelphia-pa/900792272333720821/",
+    "material_note": "by eye on a photograph; the nearest class to sand-coloured walls",
+    "windows": {
+     "bay_m": 3.3,
+     "rows": 4,
+     "width_m": 1.9,
+     "height_m": 1.5,
+     "basis": "Counted by storeys; the spacing is even (# heuristic)"
+    },
+    "height_source": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+    "notes": "Read from the points of the City's 2025 LiDAR."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.1416421,
+       39.93910753
+      ],
+      [
+       -75.14160886,
+       39.9391023
+      ],
+      [
+       -75.14155588,
+       39.93930172
+      ],
+      [
+       -75.14158913,
+       39.93930695
+      ],
+      [
+       -75.1416421,
+       39.93910753
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "terrace 2",
+    "height_m": 29.05,
+    "start_year": 2002.667,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "Dockside Associates/Pier 30, L.P. v. City of Philadelphia, No. 2258 C.D. 2014 (Pa. Commw. Ct., 15 January 2016)",
+      "url": "https://case-law.vlex.com/vid/dockside-associates-pier-30-894993053"
+     },
+     {
+      "title": "Compass, The Residences at Dockside (photograph of the land front)",
+      "url": "https://www.compass.com/building/the-residences-at-dockside-philadelphia-pa/900792272333720821/"
+     }
+    ],
+    "footprint_method": "rectangle or ring read from the 2025 LiDAR roof grid (tools/make_landmark_roofs.py)",
+    "roof_material": "membrane_grey",
+    "roof_material_source": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer",
+    "roof_material_note": "2025 aerial photo: a pale to mid grey roof; its covering is not known",
+    "base_m": 14.4,
+    "base_source": "Read from the points of the City's 2025 LiDAR.",
+    "material": "stone_light",
+    "material_source": "https://www.compass.com/building/the-residences-at-dockside-philadelphia-pa/900792272333720821/",
+    "material_note": "by eye on a photograph; the nearest class to sand-coloured walls",
+    "windows": {
+     "bay_m": 3.3,
+     "rows": 5,
+     "width_m": 1.9,
+     "height_m": 1.5,
+     "basis": "Counted by storeys; the spacing is even (# heuristic)"
+    },
+    "height_source": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+    "notes": "Read from the points of the City's 2025 LiDAR."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.14160886,
+       39.9391023
+      ],
+      [
+       -75.14154466,
+       39.9390922
+      ],
+      [
+       -75.14149169,
+       39.93929161
+      ],
+      [
+       -75.14155588,
+       39.93930172
+      ],
+      [
+       -75.14160886,
+       39.9391023
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "terrace 3",
+    "height_m": 31.98,
+    "start_year": 2002.667,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "Dockside Associates/Pier 30, L.P. v. City of Philadelphia, No. 2258 C.D. 2014 (Pa. Commw. Ct., 15 January 2016)",
+      "url": "https://case-law.vlex.com/vid/dockside-associates-pier-30-894993053"
+     },
+     {
+      "title": "Compass, The Residences at Dockside (photograph of the land front)",
+      "url": "https://www.compass.com/building/the-residences-at-dockside-philadelphia-pa/900792272333720821/"
+     }
+    ],
+    "footprint_method": "rectangle or ring read from the 2025 LiDAR roof grid (tools/make_landmark_roofs.py)",
+    "roof_material": "membrane_grey",
+    "roof_material_source": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer",
+    "roof_material_note": "2025 aerial photo: a pale to mid grey roof; its covering is not known",
+    "base_m": 14.4,
+    "base_source": "Read from the points of the City's 2025 LiDAR.",
+    "material": "stone_light",
+    "material_source": "https://www.compass.com/building/the-residences-at-dockside-philadelphia-pa/900792272333720821/",
+    "material_note": "by eye on a photograph; the nearest class to sand-coloured walls",
+    "windows": {
+     "bay_m": 3.3,
+     "rows": 6,
+     "width_m": 1.9,
+     "height_m": 1.5,
+     "basis": "Counted by storeys; the spacing is even (# heuristic)"
+    },
+    "height_source": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+    "notes": "Read from the points of the City's 2025 LiDAR."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.14154466,
+       39.9390922
+      ],
+      [
+       -75.14151142,
+       39.93908697
+      ],
+      [
+       -75.14145845,
+       39.93928638
+      ],
+      [
+       -75.14149169,
+       39.93929161
+      ],
+      [
+       -75.14154466,
+       39.9390922
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "terrace 4",
+    "height_m": 34.91,
+    "start_year": 2002.667,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "Dockside Associates/Pier 30, L.P. v. City of Philadelphia, No. 2258 C.D. 2014 (Pa. Commw. Ct., 15 January 2016)",
+      "url": "https://case-law.vlex.com/vid/dockside-associates-pier-30-894993053"
+     },
+     {
+      "title": "Compass, The Residences at Dockside (photograph of the land front)",
+      "url": "https://www.compass.com/building/the-residences-at-dockside-philadelphia-pa/900792272333720821/"
+     }
+    ],
+    "footprint_method": "rectangle or ring read from the 2025 LiDAR roof grid (tools/make_landmark_roofs.py)",
+    "roof_material": "membrane_grey",
+    "roof_material_source": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer",
+    "roof_material_note": "2025 aerial photo: a pale to mid grey roof; its covering is not known",
+    "base_m": 14.4,
+    "base_source": "Read from the points of the City's 2025 LiDAR.",
+    "material": "stone_light",
+    "material_source": "https://www.compass.com/building/the-residences-at-dockside-philadelphia-pa/900792272333720821/",
+    "material_note": "by eye on a photograph; the nearest class to sand-coloured walls",
+    "windows": {
+     "bay_m": 3.3,
+     "rows": 7,
+     "width_m": 1.9,
+     "height_m": 1.5,
+     "basis": "Counted by storeys; the spacing is even (# heuristic)"
+    },
+    "height_source": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+    "notes": "Read from the points of the City's 2025 LiDAR."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.14151142,
+       39.93908697
+      ],
+      [
+       -75.14144723,
+       39.93907686
+      ],
+      [
+       -75.14139426,
+       39.93927628
+      ],
+      [
+       -75.14145845,
+       39.93928638
+      ],
+      [
+       -75.14151142,
+       39.93908697
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "terrace 5",
+    "height_m": 37.84,
+    "start_year": 2002.667,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "Dockside Associates/Pier 30, L.P. v. City of Philadelphia, No. 2258 C.D. 2014 (Pa. Commw. Ct., 15 January 2016)",
+      "url": "https://case-law.vlex.com/vid/dockside-associates-pier-30-894993053"
+     },
+     {
+      "title": "Compass, The Residences at Dockside (photograph of the land front)",
+      "url": "https://www.compass.com/building/the-residences-at-dockside-philadelphia-pa/900792272333720821/"
+     }
+    ],
+    "footprint_method": "rectangle or ring read from the 2025 LiDAR roof grid (tools/make_landmark_roofs.py)",
+    "roof_material": "membrane_grey",
+    "roof_material_source": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer",
+    "roof_material_note": "2025 aerial photo: a pale to mid grey roof; its covering is not known",
+    "base_m": 14.4,
+    "base_source": "Read from the points of the City's 2025 LiDAR.",
+    "material": "stone_light",
+    "material_source": "https://www.compass.com/building/the-residences-at-dockside-philadelphia-pa/900792272333720821/",
+    "material_note": "by eye on a photograph; the nearest class to sand-coloured walls",
+    "windows": {
+     "bay_m": 3.3,
+     "rows": 8,
+     "width_m": 1.9,
+     "height_m": 1.5,
+     "basis": "Counted by storeys; the spacing is even (# heuristic)"
+    },
+    "height_source": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+    "notes": "Read from the points of the City's 2025 LiDAR."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.14144723,
+       39.93907686
+      ],
+      [
+       -75.14141399,
+       39.93907163
+      ],
+      [
+       -75.14136102,
+       39.93927105
+      ],
+      [
+       -75.14139426,
+       39.93927628
+      ],
+      [
+       -75.14144723,
+       39.93907686
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "terrace 6",
+    "height_m": 40.77,
+    "start_year": 2002.667,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "Dockside Associates/Pier 30, L.P. v. City of Philadelphia, No. 2258 C.D. 2014 (Pa. Commw. Ct., 15 January 2016)",
+      "url": "https://case-law.vlex.com/vid/dockside-associates-pier-30-894993053"
+     },
+     {
+      "title": "Compass, The Residences at Dockside (photograph of the land front)",
+      "url": "https://www.compass.com/building/the-residences-at-dockside-philadelphia-pa/900792272333720821/"
+     }
+    ],
+    "footprint_method": "rectangle or ring read from the 2025 LiDAR roof grid (tools/make_landmark_roofs.py)",
+    "roof_material": "membrane_grey",
+    "roof_material_source": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer",
+    "roof_material_note": "2025 aerial photo: a pale to mid grey roof; its covering is not known",
+    "base_m": 14.4,
+    "base_source": "Read from the points of the City's 2025 LiDAR.",
+    "material": "stone_light",
+    "material_source": "https://www.compass.com/building/the-residences-at-dockside-philadelphia-pa/900792272333720821/",
+    "material_note": "by eye on a photograph; the nearest class to sand-coloured walls",
+    "windows": {
+     "bay_m": 3.3,
+     "rows": 9,
+     "width_m": 1.9,
+     "height_m": 1.5,
+     "basis": "Counted by storeys; the spacing is even (# heuristic)"
+    },
+    "height_source": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+    "notes": "Read from the points of the City's 2025 LiDAR."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.14141399,
+       39.93907163
+      ],
+      [
+       -75.14135553,
+       39.93906243
+      ],
+      [
+       -75.14130255,
+       39.93926184
+      ],
+      [
+       -75.14136102,
+       39.93927105
+      ],
+      [
+       -75.14141399,
+       39.93907163
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "terrace 7",
+    "height_m": 43.7,
+    "start_year": 2002.667,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "Dockside Associates/Pier 30, L.P. v. City of Philadelphia, No. 2258 C.D. 2014 (Pa. Commw. Ct., 15 January 2016)",
+      "url": "https://case-law.vlex.com/vid/dockside-associates-pier-30-894993053"
+     },
+     {
+      "title": "Compass, The Residences at Dockside (photograph of the land front)",
+      "url": "https://www.compass.com/building/the-residences-at-dockside-philadelphia-pa/900792272333720821/"
+     }
+    ],
+    "footprint_method": "rectangle or ring read from the 2025 LiDAR roof grid (tools/make_landmark_roofs.py)",
+    "roof_material": "membrane_grey",
+    "roof_material_source": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer",
+    "roof_material_note": "2025 aerial photo: a pale to mid grey roof; its covering is not known",
+    "base_m": 14.4,
+    "base_source": "Read from the points of the City's 2025 LiDAR.",
+    "material": "stone_light",
+    "material_source": "https://www.compass.com/building/the-residences-at-dockside-philadelphia-pa/900792272333720821/",
+    "material_note": "by eye on a photograph; the nearest class to sand-coloured walls",
+    "windows": {
+     "bay_m": 3.3,
+     "rows": 10,
+     "width_m": 1.9,
+     "height_m": 1.5,
+     "basis": "Counted by storeys; the spacing is even (# heuristic)"
+    },
+    "height_source": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+    "notes": "Read from the points of the City's 2025 LiDAR."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.14135553,
+       39.93906243
+      ],
+      [
+       -75.14132228,
+       39.9390572
+      ],
+      [
+       -75.14126931,
+       39.93925661
+      ],
+      [
+       -75.14130255,
+       39.93926184
+      ],
+      [
+       -75.14135553,
+       39.93906243
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "terrace 8",
+    "height_m": 46.63,
+    "start_year": 2002.667,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "Dockside Associates/Pier 30, L.P. v. City of Philadelphia, No. 2258 C.D. 2014 (Pa. Commw. Ct., 15 January 2016)",
+      "url": "https://case-law.vlex.com/vid/dockside-associates-pier-30-894993053"
+     },
+     {
+      "title": "Compass, The Residences at Dockside (photograph of the land front)",
+      "url": "https://www.compass.com/building/the-residences-at-dockside-philadelphia-pa/900792272333720821/"
+     }
+    ],
+    "footprint_method": "rectangle or ring read from the 2025 LiDAR roof grid (tools/make_landmark_roofs.py)",
+    "roof_material": "membrane_grey",
+    "roof_material_source": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer",
+    "roof_material_note": "2025 aerial photo: a pale to mid grey roof; its covering is not known",
+    "base_m": 14.4,
+    "base_source": "Read from the points of the City's 2025 LiDAR.",
+    "material": "stone_light",
+    "material_source": "https://www.compass.com/building/the-residences-at-dockside-philadelphia-pa/900792272333720821/",
+    "material_note": "by eye on a photograph; the nearest class to sand-coloured walls",
+    "windows": {
+     "bay_m": 3.3,
+     "rows": 11,
+     "width_m": 1.9,
+     "height_m": 1.5,
+     "basis": "Counted by storeys; the spacing is even (# heuristic)"
+    },
+    "height_source": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+    "notes": "Read from the points of the City's 2025 LiDAR."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.14132228,
+       39.9390572
+      ],
+      [
+       -75.14125809,
+       39.93904709
+      ],
+      [
+       -75.14120512,
+       39.93924651
+      ],
+      [
+       -75.14126931,
+       39.93925661
+      ],
+      [
+       -75.14132228,
+       39.9390572
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "terrace 9",
+    "height_m": 49.56,
+    "start_year": 2002.667,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "Dockside Associates/Pier 30, L.P. v. City of Philadelphia, No. 2258 C.D. 2014 (Pa. Commw. Ct., 15 January 2016)",
+      "url": "https://case-law.vlex.com/vid/dockside-associates-pier-30-894993053"
+     },
+     {
+      "title": "Compass, The Residences at Dockside (photograph of the land front)",
+      "url": "https://www.compass.com/building/the-residences-at-dockside-philadelphia-pa/900792272333720821/"
+     }
+    ],
+    "footprint_method": "rectangle or ring read from the 2025 LiDAR roof grid (tools/make_landmark_roofs.py)",
+    "roof_material": "membrane_grey",
+    "roof_material_source": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer",
+    "roof_material_note": "2025 aerial photo: a pale to mid grey roof; its covering is not known",
+    "base_m": 14.4,
+    "base_source": "Read from the points of the City's 2025 LiDAR.",
+    "material": "stone_light",
+    "material_source": "https://www.compass.com/building/the-residences-at-dockside-philadelphia-pa/900792272333720821/",
+    "material_note": "by eye on a photograph; the nearest class to sand-coloured walls",
+    "windows": {
+     "bay_m": 3.3,
+     "rows": 12,
+     "width_m": 1.9,
+     "height_m": 1.5,
+     "basis": "Counted by storeys; the spacing is even (# heuristic)"
+    },
+    "height_source": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+    "notes": "Read from the points of the City's 2025 LiDAR."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.14125809,
+       39.93904709
+      ],
+      [
+       -75.14122485,
+       39.93904186
+      ],
+      [
+       -75.14117188,
+       39.93924128
+      ],
+      [
+       -75.14120512,
+       39.93924651
+      ],
+      [
+       -75.14125809,
+       39.93904709
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "land half",
+    "height_m": 53.6,
+    "start_year": 2002.667,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "Dockside Associates/Pier 30, L.P. v. City of Philadelphia, No. 2258 C.D. 2014 (Pa. Commw. Ct., 15 January 2016)",
+      "url": "https://case-law.vlex.com/vid/dockside-associates-pier-30-894993053"
+     },
+     {
+      "title": "Compass, The Residences at Dockside (photograph of the land front)",
+      "url": "https://www.compass.com/building/the-residences-at-dockside-philadelphia-pa/900792272333720821/"
+     }
+    ],
+    "footprint_method": "rectangle or ring read from the 2025 LiDAR roof grid (tools/make_landmark_roofs.py)",
+    "roof_material": "membrane_grey",
+    "roof_material_source": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer",
+    "roof_material_note": "2025 aerial photo: a pale to mid grey roof; its covering is not known",
+    "base_m": 14.4,
+    "base_source": "Read from the points of the City's 2025 LiDAR.",
+    "material": "stone_light",
+    "material_source": "https://www.compass.com/building/the-residences-at-dockside-philadelphia-pa/900792272333720821/",
+    "material_note": "by eye on a photograph; the nearest class to sand-coloured walls",
+    "windows": {
+     "bay_m": 3.3,
+     "rows": 13,
+     "width_m": 1.9,
+     "height_m": 1.5,
+     "basis": "Counted by storeys; the spacing is even (# heuristic)"
+    },
+    "height_source": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+    "notes": "Read from the points of the City's 2025 LiDAR."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.14122485,
+       39.93904186
+      ],
+      [
+       -75.14101737,
+       39.9390092
+      ],
+      [
+       -75.1409644,
+       39.93920862
+      ],
+      [
+       -75.14117188,
+       39.93924128
+      ],
+      [
+       -75.14122485,
+       39.93904186
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "middle",
+    "height_m": 53.6,
+    "start_year": 2002.667,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "Dockside Associates/Pier 30, L.P. v. City of Philadelphia, No. 2258 C.D. 2014 (Pa. Commw. Ct., 15 January 2016)",
+      "url": "https://case-law.vlex.com/vid/dockside-associates-pier-30-894993053"
+     },
+     {
+      "title": "Compass, The Residences at Dockside (photograph of the land front)",
+      "url": "https://www.compass.com/building/the-residences-at-dockside-philadelphia-pa/900792272333720821/"
+     }
+    ],
+    "footprint_method": "rectangle or ring read from the 2025 LiDAR roof grid (tools/make_landmark_roofs.py)",
+    "roof_material": "membrane_grey",
+    "roof_material_source": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer",
+    "roof_material_note": "2025 aerial photo: a pale to mid grey roof; its covering is not known",
+    "base_m": 14.4,
+    "base_source": "Read from the points of the City's 2025 LiDAR.",
+    "material": "stone_light",
+    "material_source": "https://www.compass.com/building/the-residences-at-dockside-philadelphia-pa/900792272333720821/",
+    "material_note": "by eye on a photograph; the nearest class to sand-coloured walls",
+    "windows": {
+     "bay_m": 3.3,
+     "rows": 13,
+     "width_m": 1.9,
+     "height_m": 1.5,
+     "basis": "Counted by storeys; the spacing is even (# heuristic)"
+    },
+    "height_source": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+    "notes": "Read from the points of the City's 2025 LiDAR."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.14103683,
+       39.93893596
+      ],
+      [
+       -75.14093366,
+       39.93891973
+      ],
+      [
+       -75.14086123,
+       39.93919238
+      ],
+      [
+       -75.1409644,
+       39.93920862
+      ],
+      [
+       -75.14103683,
+       39.93893596
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "river half",
+    "height_m": 53.6,
+    "start_year": 2002.667,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "Dockside Associates/Pier 30, L.P. v. City of Philadelphia, No. 2258 C.D. 2014 (Pa. Commw. Ct., 15 January 2016)",
+      "url": "https://case-law.vlex.com/vid/dockside-associates-pier-30-894993053"
+     },
+     {
+      "title": "Compass, The Residences at Dockside (photograph of the land front)",
+      "url": "https://www.compass.com/building/the-residences-at-dockside-philadelphia-pa/900792272333720821/"
+     }
+    ],
+    "footprint_method": "rectangle or ring read from the 2025 LiDAR roof grid (tools/make_landmark_roofs.py)",
+    "roof_material": "membrane_grey",
+    "roof_material_source": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer",
+    "roof_material_note": "2025 aerial photo: a pale to mid grey roof; its covering is not known",
+    "base_m": 14.4,
+    "base_source": "Read from the points of the City's 2025 LiDAR.",
+    "material": "stone_light",
+    "material_source": "https://www.compass.com/building/the-residences-at-dockside-philadelphia-pa/900792272333720821/",
+    "material_note": "by eye on a photograph; the nearest class to sand-coloured walls",
+    "windows": {
+     "bay_m": 3.3,
+     "rows": 13,
+     "width_m": 1.9,
+     "height_m": 1.5,
+     "basis": "Counted by storeys; the spacing is even (# heuristic)"
+    },
+    "height_source": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+    "notes": "Read from the points of the City's 2025 LiDAR."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.14093366,
+       39.93891973
+      ],
+      [
+       -75.14014731,
+       39.93879595
+      ],
+      [
+       -75.14009433,
+       39.93899536
+      ],
+      [
+       -75.14088069,
+       39.93911914
+      ],
+      [
+       -75.14093366,
+       39.93891973
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "river balconies",
+    "height_m": 49.56,
+    "start_year": 2002.667,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "Dockside Associates/Pier 30, L.P. v. City of Philadelphia, No. 2258 C.D. 2014 (Pa. Commw. Ct., 15 January 2016)",
+      "url": "https://case-law.vlex.com/vid/dockside-associates-pier-30-894993053"
+     },
+     {
+      "title": "Compass, The Residences at Dockside (photograph of the land front)",
+      "url": "https://www.compass.com/building/the-residences-at-dockside-philadelphia-pa/900792272333720821/"
+     }
+    ],
+    "footprint_method": "rectangle or ring read from the 2025 LiDAR roof grid (tools/make_landmark_roofs.py)",
+    "roof_material": "membrane_grey",
+    "roof_material_source": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer",
+    "roof_material_note": "2025 aerial photo: a pale to mid grey roof; its covering is not known",
+    "base_m": 14.4,
+    "base_source": "Read from the points of the City's 2025 LiDAR.",
+    "material": "stone_light",
+    "material_source": "https://www.compass.com/building/the-residences-at-dockside-philadelphia-pa/900792272333720821/",
+    "material_note": "by eye on a photograph; the nearest class to sand-coloured walls",
+    "windows": {
+     "bay_m": 3.3,
+     "rows": 12,
+     "width_m": 1.9,
+     "height_m": 1.5,
+     "basis": "Counted by storeys; the spacing is even (# heuristic)"
+    },
+    "height_source": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+    "notes": "Read from the points of the City's 2025 LiDAR."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.14014731,
+       39.93879595
+      ],
+      [
+       -75.1401198,
+       39.93879162
+      ],
+      [
+       -75.14006682,
+       39.93899103
+      ],
+      [
+       -75.14009433,
+       39.93899536
+      ],
+      [
+       -75.14014731,
+       39.93879595
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "spine 1",
+    "height_m": 31.52,
+    "start_year": 2002.667,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "Dockside Associates/Pier 30, L.P. v. City of Philadelphia, No. 2258 C.D. 2014 (Pa. Commw. Ct., 15 January 2016)",
+      "url": "https://case-law.vlex.com/vid/dockside-associates-pier-30-894993053"
+     },
+     {
+      "title": "Compass, The Residences at Dockside (photograph of the land front)",
+      "url": "https://www.compass.com/building/the-residences-at-dockside-philadelphia-pa/900792272333720821/"
+     }
+    ],
+    "footprint_method": "rectangle or ring read from the 2025 LiDAR roof grid (tools/make_landmark_roofs.py)",
+    "roof_material": "membrane_grey",
+    "roof_material_source": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer",
+    "roof_material_note": "2025 aerial photo: a pale to mid grey roof; its covering is not known",
+    "form": "loft",
+    "eave_m": 28.42,
+    "top": [
+     [
+      -75.14162028,
+      39.93919419,
+      28.52
+     ],
+     [
+      -75.14158933,
+      39.93918932,
+      28.92
+     ],
+     [
+      -75.14156181,
+      39.93918499,
+      31.42
+     ],
+     [
+      -75.14152284,
+      39.93917885,
+      31.52
+     ],
+     [
+      -75.14151557,
+      39.93920621,
+      31.52
+     ],
+     [
+      -75.14155455,
+      39.93921234,
+      31.42
+     ],
+     [
+      -75.14158206,
+      39.93921667,
+      28.92
+     ],
+     [
+      -75.14161301,
+      39.93922154,
+      28.52
+     ]
+    ],
+    "top_faces": [
+     [
+      0,
+      1,
+      6
+     ],
+     [
+      0,
+      6,
+      7
+     ],
+     [
+      1,
+      2,
+      5
+     ],
+     [
+      1,
+      5,
+      6
+     ],
+     [
+      2,
+      3,
+      4
+     ],
+     [
+      2,
+      4,
+      5
+     ]
+    ],
+    "base_m": 14.4,
+    "base_source": "Read from the points of the City's 2025 LiDAR.",
+    "material": "copper_green",
+    "material_source": "https://www.compass.com/building/the-residences-at-dockside-philadelphia-pa/900792272333720821/",
+    "material_note": "by eye on a photograph; the nearest class to teal metal and paint",
+    "height_source": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+    "notes": "Read from the points of the City's 2025 LiDAR."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.14162028,
+       39.93919419
+      ],
+      [
+       -75.14158933,
+       39.93918932
+      ],
+      [
+       -75.14156181,
+       39.93918499
+      ],
+      [
+       -75.14152284,
+       39.93917885
+      ],
+      [
+       -75.14151557,
+       39.93920621
+      ],
+      [
+       -75.14155455,
+       39.93921234
+      ],
+      [
+       -75.14158206,
+       39.93921667
+      ],
+      [
+       -75.14161301,
+       39.93922154
+      ],
+      [
+       -75.14162028,
+       39.93919419
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "spine 2",
+    "height_m": 37.38,
+    "start_year": 2002.667,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "Dockside Associates/Pier 30, L.P. v. City of Philadelphia, No. 2258 C.D. 2014 (Pa. Commw. Ct., 15 January 2016)",
+      "url": "https://case-law.vlex.com/vid/dockside-associates-pier-30-894993053"
+     },
+     {
+      "title": "Compass, The Residences at Dockside (photograph of the land front)",
+      "url": "https://www.compass.com/building/the-residences-at-dockside-philadelphia-pa/900792272333720821/"
+     }
+    ],
+    "footprint_method": "rectangle or ring read from the 2025 LiDAR roof grid (tools/make_landmark_roofs.py)",
+    "roof_material": "membrane_grey",
+    "roof_material_source": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer",
+    "roof_material_note": "2025 aerial photo: a pale to mid grey roof; its covering is not known",
+    "form": "loft",
+    "eave_m": 34.28,
+    "top": [
+     [
+      -75.14152284,
+      39.93917885,
+      34.38
+     ],
+     [
+      -75.14149189,
+      39.93917398,
+      34.78
+     ],
+     [
+      -75.14146438,
+      39.93916965,
+      37.28
+     ],
+     [
+      -75.14142541,
+      39.93916352,
+      37.38
+     ],
+     [
+      -75.14141814,
+      39.93919087,
+      37.38
+     ],
+     [
+      -75.14145711,
+      39.939197,
+      37.28
+     ],
+     [
+      -75.14148462,
+      39.93920133,
+      34.78
+     ],
+     [
+      -75.14151557,
+      39.93920621,
+      34.38
+     ]
+    ],
+    "top_faces": [
+     [
+      0,
+      1,
+      6
+     ],
+     [
+      0,
+      6,
+      7
+     ],
+     [
+      1,
+      2,
+      5
+     ],
+     [
+      1,
+      5,
+      6
+     ],
+     [
+      2,
+      3,
+      4
+     ],
+     [
+      2,
+      4,
+      5
+     ]
+    ],
+    "base_m": 14.4,
+    "base_source": "Read from the points of the City's 2025 LiDAR.",
+    "material": "copper_green",
+    "material_source": "https://www.compass.com/building/the-residences-at-dockside-philadelphia-pa/900792272333720821/",
+    "material_note": "by eye on a photograph; the nearest class to teal metal and paint",
+    "height_source": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+    "notes": "Read from the points of the City's 2025 LiDAR."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.14152284,
+       39.93917885
+      ],
+      [
+       -75.14149189,
+       39.93917398
+      ],
+      [
+       -75.14146438,
+       39.93916965
+      ],
+      [
+       -75.14142541,
+       39.93916352
+      ],
+      [
+       -75.14141814,
+       39.93919087
+      ],
+      [
+       -75.14145711,
+       39.939197
+      ],
+      [
+       -75.14148462,
+       39.93920133
+      ],
+      [
+       -75.14151557,
+       39.93920621
+      ],
+      [
+       -75.14152284,
+       39.93917885
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "spine 3",
+    "height_m": 43.24,
+    "start_year": 2002.667,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "Dockside Associates/Pier 30, L.P. v. City of Philadelphia, No. 2258 C.D. 2014 (Pa. Commw. Ct., 15 January 2016)",
+      "url": "https://case-law.vlex.com/vid/dockside-associates-pier-30-894993053"
+     },
+     {
+      "title": "Compass, The Residences at Dockside (photograph of the land front)",
+      "url": "https://www.compass.com/building/the-residences-at-dockside-philadelphia-pa/900792272333720821/"
+     }
+    ],
+    "footprint_method": "rectangle or ring read from the 2025 LiDAR roof grid (tools/make_landmark_roofs.py)",
+    "roof_material": "membrane_grey",
+    "roof_material_source": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer",
+    "roof_material_note": "2025 aerial photo: a pale to mid grey roof; its covering is not known",
+    "form": "loft",
+    "eave_m": 40.14,
+    "top": [
+     [
+      -75.14142541,
+      39.93916352,
+      40.24
+     ],
+     [
+      -75.14139446,
+      39.93915864,
+      40.64
+     ],
+     [
+      -75.14136695,
+      39.93915431,
+      43.14
+     ],
+     [
+      -75.1413337,
+      39.93914908,
+      43.24
+     ],
+     [
+      -75.14132644,
+      39.93917643,
+      43.24
+     ],
+     [
+      -75.14135968,
+      39.93918167,
+      43.14
+     ],
+     [
+      -75.14138719,
+      39.939186,
+      40.64
+     ],
+     [
+      -75.14141814,
+      39.93919087,
+      40.24
+     ]
+    ],
+    "top_faces": [
+     [
+      0,
+      1,
+      6
+     ],
+     [
+      0,
+      6,
+      7
+     ],
+     [
+      1,
+      2,
+      5
+     ],
+     [
+      1,
+      5,
+      6
+     ],
+     [
+      2,
+      3,
+      4
+     ],
+     [
+      2,
+      4,
+      5
+     ]
+    ],
+    "base_m": 14.4,
+    "base_source": "Read from the points of the City's 2025 LiDAR.",
+    "material": "copper_green",
+    "material_source": "https://www.compass.com/building/the-residences-at-dockside-philadelphia-pa/900792272333720821/",
+    "material_note": "by eye on a photograph; the nearest class to teal metal and paint",
+    "height_source": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+    "notes": "Read from the points of the City's 2025 LiDAR."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.14142541,
+       39.93916352
+      ],
+      [
+       -75.14139446,
+       39.93915864
+      ],
+      [
+       -75.14136695,
+       39.93915431
+      ],
+      [
+       -75.1413337,
+       39.93914908
+      ],
+      [
+       -75.14132644,
+       39.93917643
+      ],
+      [
+       -75.14135968,
+       39.93918167
+      ],
+      [
+       -75.14138719,
+       39.939186
+      ],
+      [
+       -75.14141814,
+       39.93919087
+      ],
+      [
+       -75.14142541,
+       39.93916352
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "spine 4",
+    "height_m": 49.1,
+    "start_year": 2002.667,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "Dockside Associates/Pier 30, L.P. v. City of Philadelphia, No. 2258 C.D. 2014 (Pa. Commw. Ct., 15 January 2016)",
+      "url": "https://case-law.vlex.com/vid/dockside-associates-pier-30-894993053"
+     },
+     {
+      "title": "Compass, The Residences at Dockside (photograph of the land front)",
+      "url": "https://www.compass.com/building/the-residences-at-dockside-philadelphia-pa/900792272333720821/"
+     }
+    ],
+    "footprint_method": "rectangle or ring read from the 2025 LiDAR roof grid (tools/make_landmark_roofs.py)",
+    "roof_material": "membrane_grey",
+    "roof_material_source": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer",
+    "roof_material_note": "2025 aerial photo: a pale to mid grey roof; its covering is not known",
+    "form": "loft",
+    "eave_m": 46.0,
+    "top": [
+     [
+      -75.1413337,
+      39.93914908,
+      46.1
+     ],
+     [
+      -75.14130275,
+      39.93914421,
+      46.5
+     ],
+     [
+      -75.14127524,
+      39.93913988,
+      49.0
+     ],
+     [
+      -75.14123627,
+      39.93913374,
+      49.1
+     ],
+     [
+      -75.141229,
+      39.9391611,
+      49.1
+     ],
+     [
+      -75.14126798,
+      39.93916723,
+      49.0
+     ],
+     [
+      -75.14129549,
+      39.93917156,
+      46.5
+     ],
+     [
+      -75.14132644,
+      39.93917643,
+      46.1
+     ]
+    ],
+    "top_faces": [
+     [
+      0,
+      1,
+      6
+     ],
+     [
+      0,
+      6,
+      7
+     ],
+     [
+      1,
+      2,
+      5
+     ],
+     [
+      1,
+      5,
+      6
+     ],
+     [
+      2,
+      3,
+      4
+     ],
+     [
+      2,
+      4,
+      5
+     ]
+    ],
+    "base_m": 14.4,
+    "base_source": "Read from the points of the City's 2025 LiDAR.",
+    "material": "copper_green",
+    "material_source": "https://www.compass.com/building/the-residences-at-dockside-philadelphia-pa/900792272333720821/",
+    "material_note": "by eye on a photograph; the nearest class to teal metal and paint",
+    "height_source": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+    "notes": "Read from the points of the City's 2025 LiDAR."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.1413337,
+       39.93914908
+      ],
+      [
+       -75.14130275,
+       39.93914421
+      ],
+      [
+       -75.14127524,
+       39.93913988
+      ],
+      [
+       -75.14123627,
+       39.93913374
+      ],
+      [
+       -75.141229,
+       39.9391611
+      ],
+      [
+       -75.14126798,
+       39.93916723
+      ],
+      [
+       -75.14129549,
+       39.93917156
+      ],
+      [
+       -75.14132644,
+       39.93917643
+      ],
+      [
+       -75.1413337,
+       39.93914908
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "spine 5",
+    "height_m": 54.96,
+    "start_year": 2002.667,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "Dockside Associates/Pier 30, L.P. v. City of Philadelphia, No. 2258 C.D. 2014 (Pa. Commw. Ct., 15 January 2016)",
+      "url": "https://case-law.vlex.com/vid/dockside-associates-pier-30-894993053"
+     },
+     {
+      "title": "Compass, The Residences at Dockside (photograph of the land front)",
+      "url": "https://www.compass.com/building/the-residences-at-dockside-philadelphia-pa/900792272333720821/"
+     }
+    ],
+    "footprint_method": "rectangle or ring read from the 2025 LiDAR roof grid (tools/make_landmark_roofs.py)",
+    "roof_material": "membrane_grey",
+    "roof_material_source": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer",
+    "roof_material_note": "2025 aerial photo: a pale to mid grey roof; its covering is not known",
+    "form": "loft",
+    "eave_m": 51.86,
+    "top": [
+     [
+      -75.14123627,
+      39.93913374,
+      51.96
+     ],
+     [
+      -75.14120532,
+      39.93912887,
+      52.36
+     ],
+     [
+      -75.14117781,
+      39.93912454,
+      54.86
+     ],
+     [
+      -75.1411331,
+      39.93911751,
+      54.96
+     ],
+     [
+      -75.14112584,
+      39.93914486,
+      54.96
+     ],
+     [
+      -75.14117054,
+      39.9391519,
+      54.86
+     ],
+     [
+      -75.14119805,
+      39.93915623,
+      52.36
+     ],
+     [
+      -75.141229,
+      39.9391611,
+      51.96
+     ]
+    ],
+    "top_faces": [
+     [
+      0,
+      1,
+      6
+     ],
+     [
+      0,
+      6,
+      7
+     ],
+     [
+      1,
+      2,
+      5
+     ],
+     [
+      1,
+      5,
+      6
+     ],
+     [
+      2,
+      3,
+      4
+     ],
+     [
+      2,
+      4,
+      5
+     ]
+    ],
+    "base_m": 14.4,
+    "base_source": "Read from the points of the City's 2025 LiDAR.",
+    "material": "copper_green",
+    "material_source": "https://www.compass.com/building/the-residences-at-dockside-philadelphia-pa/900792272333720821/",
+    "material_note": "by eye on a photograph; the nearest class to teal metal and paint",
+    "height_source": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+    "notes": "Read from the points of the City's 2025 LiDAR."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.14123627,
+       39.93913374
+      ],
+      [
+       -75.14120532,
+       39.93912887
+      ],
+      [
+       -75.14117781,
+       39.93912454
+      ],
+      [
+       -75.1411331,
+       39.93911751
+      ],
+      [
+       -75.14112584,
+       39.93914486
+      ],
+      [
+       -75.14117054,
+       39.9391519
+      ],
+      [
+       -75.14119805,
+       39.93915623
+      ],
+      [
+       -75.141229,
+       39.9391611
+      ],
+      [
+       -75.14123627,
+       39.93913374
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "river strip",
+    "height_m": 57.0,
+    "start_year": 2002.667,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "Dockside Associates/Pier 30, L.P. v. City of Philadelphia, No. 2258 C.D. 2014 (Pa. Commw. Ct., 15 January 2016)",
+      "url": "https://case-law.vlex.com/vid/dockside-associates-pier-30-894993053"
+     },
+     {
+      "title": "Compass, The Residences at Dockside (photograph of the land front)",
+      "url": "https://www.compass.com/building/the-residences-at-dockside-philadelphia-pa/900792272333720821/"
+     }
+    ],
+    "footprint_method": "rectangle or ring read from the 2025 LiDAR roof grid (tools/make_landmark_roofs.py)",
+    "roof_material": "membrane_grey",
+    "roof_material_source": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer",
+    "roof_material_note": "2025 aerial photo: a pale to mid grey roof; its covering is not known",
+    "base_m": 14.4,
+    "base_source": "Read from the points of the City's 2025 LiDAR.",
+    "material": "stone_light",
+    "material_source": "https://www.compass.com/building/the-residences-at-dockside-philadelphia-pa/900792272333720821/",
+    "material_note": "by eye on a photograph; the nearest class to sand-coloured walls",
+    "height_source": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+    "notes": "Read from the points of the City's 2025 LiDAR."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.1401959,
+       39.93888725
+      ],
+      [
+       -75.14010305,
+       39.93887263
+      ],
+      [
+       -75.14009485,
+       39.93890352
+      ],
+      [
+       -75.1401877,
+       39.93891813
+      ],
+      [
+       -75.1401959,
+       39.93888725
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "roof house 1",
+    "height_m": 59.9,
+    "start_year": 2002.667,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "Dockside Associates/Pier 30, L.P. v. City of Philadelphia, No. 2258 C.D. 2014 (Pa. Commw. Ct., 15 January 2016)",
+      "url": "https://case-law.vlex.com/vid/dockside-associates-pier-30-894993053"
+     },
+     {
+      "title": "Compass, The Residences at Dockside (photograph of the land front)",
+      "url": "https://www.compass.com/building/the-residences-at-dockside-philadelphia-pa/900792272333720821/"
+     }
+    ],
+    "footprint_method": "rectangle or ring read from the 2025 LiDAR roof grid (tools/make_landmark_roofs.py)",
+    "roof_material": "membrane_grey",
+    "roof_material_source": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer",
+    "roof_material_note": "2025 aerial photo: a pale to mid grey roof; its covering is not known",
+    "base_m": 53.6,
+    "base_source": "Read from the points of the City's 2025 LiDAR.",
+    "material": "metal_dark",
+    "material_source": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer",
+    "material_note": "2025 aerial photo: grey roof houses; what their walls are is not known",
+    "height_source": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+    "notes": "Read from the points of the City's 2025 LiDAR."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.141008,
+       39.9390445
+      ],
+      [
+       -75.14090483,
+       39.93902826
+      ],
+      [
+       -75.14088467,
+       39.93910414
+      ],
+      [
+       -75.14098784,
+       39.93912038
+      ],
+      [
+       -75.141008,
+       39.9390445
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "roof house 2",
+    "height_m": 63.2,
+    "start_year": 2002.667,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "Dockside Associates/Pier 30, L.P. v. City of Philadelphia, No. 2258 C.D. 2014 (Pa. Commw. Ct., 15 January 2016)",
+      "url": "https://case-law.vlex.com/vid/dockside-associates-pier-30-894993053"
+     },
+     {
+      "title": "Compass, The Residences at Dockside (photograph of the land front)",
+      "url": "https://www.compass.com/building/the-residences-at-dockside-philadelphia-pa/900792272333720821/"
+     }
+    ],
+    "footprint_method": "rectangle or ring read from the 2025 LiDAR roof grid (tools/make_landmark_roofs.py)",
+    "roof_material": "membrane_grey",
+    "roof_material_source": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer",
+    "roof_material_note": "2025 aerial photo: a pale to mid grey roof; its covering is not known",
+    "base_m": 53.6,
+    "base_source": "Read from the points of the City's 2025 LiDAR.",
+    "material": "metal_dark",
+    "material_source": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer",
+    "material_note": "2025 aerial photo: grey roof houses; what their walls are is not known",
+    "height_source": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+    "notes": "Read from the points of the City's 2025 LiDAR."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.14101821,
+       39.93906449
+      ],
+      [
+       -75.14097465,
+       39.93905763
+      ],
+      [
+       -75.14096387,
+       39.93909822
+      ],
+      [
+       -75.14100743,
+       39.93910508
+      ],
+      [
+       -75.14101821,
+       39.93906449
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "roof house 3",
+    "height_m": 60.9,
+    "start_year": 2002.667,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "Dockside Associates/Pier 30, L.P. v. City of Philadelphia, No. 2258 C.D. 2014 (Pa. Commw. Ct., 15 January 2016)",
+      "url": "https://case-law.vlex.com/vid/dockside-associates-pier-30-894993053"
+     },
+     {
+      "title": "Compass, The Residences at Dockside (photograph of the land front)",
+      "url": "https://www.compass.com/building/the-residences-at-dockside-philadelphia-pa/900792272333720821/"
+     }
+    ],
+    "footprint_method": "rectangle or ring read from the 2025 LiDAR roof grid (tools/make_landmark_roofs.py)",
+    "roof_material": "membrane_grey",
+    "roof_material_source": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer",
+    "roof_material_note": "2025 aerial photo: a pale to mid grey roof; its covering is not known",
+    "base_m": 53.6,
+    "base_source": "Read from the points of the City's 2025 LiDAR.",
+    "material": "metal_dark",
+    "material_source": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer",
+    "material_note": "2025 aerial photo: grey roof houses; what their walls are is not known",
+    "height_source": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+    "notes": "Read from the points of the City's 2025 LiDAR."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.14090483,
+       39.93902826
+      ],
+      [
+       -75.14070996,
+       39.93899758
+      ],
+      [
+       -75.14069496,
+       39.93905406
+      ],
+      [
+       -75.14088983,
+       39.93908473
+      ],
+      [
+       -75.14090483,
+       39.93902826
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "roof house 4",
+    "height_m": 57.4,
+    "start_year": 2002.667,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "Dockside Associates/Pier 30, L.P. v. City of Philadelphia, No. 2258 C.D. 2014 (Pa. Commw. Ct., 15 January 2016)",
+      "url": "https://case-law.vlex.com/vid/dockside-associates-pier-30-894993053"
+     },
+     {
+      "title": "Compass, The Residences at Dockside (photograph of the land front)",
+      "url": "https://www.compass.com/building/the-residences-at-dockside-philadelphia-pa/900792272333720821/"
+     }
+    ],
+    "footprint_method": "rectangle or ring read from the 2025 LiDAR roof grid (tools/make_landmark_roofs.py)",
+    "roof_material": "membrane_grey",
+    "roof_material_source": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer",
+    "roof_material_note": "2025 aerial photo: a pale to mid grey roof; its covering is not known",
+    "base_m": 53.6,
+    "base_source": "Read from the points of the City's 2025 LiDAR.",
+    "material": "metal_dark",
+    "material_source": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer",
+    "material_note": "2025 aerial photo: grey roof houses; what their walls are is not known",
+    "height_source": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+    "notes": "Read from the points of the City's 2025 LiDAR."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.14092332,
+       39.93900359
+      ],
+      [
+       -75.14072616,
+       39.93897256
+      ],
+      [
+       -75.14071913,
+       39.93899903
+      ],
+      [
+       -75.14091629,
+       39.93903006
+      ],
+      [
+       -75.14092332,
+       39.93900359
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "lift house",
+    "height_m": 56.5,
+    "start_year": 2002.667,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "Dockside Associates/Pier 30, L.P. v. City of Philadelphia, No. 2258 C.D. 2014 (Pa. Commw. Ct., 15 January 2016)",
+      "url": "https://case-law.vlex.com/vid/dockside-associates-pier-30-894993053"
+     },
+     {
+      "title": "Compass, The Residences at Dockside (photograph of the land front)",
+      "url": "https://www.compass.com/building/the-residences-at-dockside-philadelphia-pa/900792272333720821/"
+     }
+    ],
+    "footprint_method": "rectangle or ring read from the 2025 LiDAR roof grid (tools/make_landmark_roofs.py)",
+    "roof_material": "membrane_grey",
+    "roof_material_source": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer",
+    "roof_material_note": "2025 aerial photo: a pale to mid grey roof; its covering is not known",
+    "base_m": 53.6,
+    "base_source": "Read from the points of the City's 2025 LiDAR.",
+    "material": "stone_light",
+    "material_source": "https://www.compass.com/building/the-residences-at-dockside-philadelphia-pa/900792272333720821/",
+    "material_note": "by eye on a photograph; the nearest class to sand-coloured walls",
+    "height_source": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+    "notes": "Read from the points of the City's 2025 LiDAR."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.14111315,
+       39.9391162
+      ],
+      [
+       -75.14099393,
+       39.93909744
+      ],
+      [
+       -75.14098596,
+       39.93912744
+      ],
+      [
+       -75.14110518,
+       39.9391462
+      ],
+      [
+       -75.14111315,
+       39.9391162
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "machine yard",
+    "height_m": 56.5,
+    "start_year": 2002.667,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "Dockside Associates/Pier 30, L.P. v. City of Philadelphia, No. 2258 C.D. 2014 (Pa. Commw. Ct., 15 January 2016)",
+      "url": "https://case-law.vlex.com/vid/dockside-associates-pier-30-894993053"
+     },
+     {
+      "title": "Compass, The Residences at Dockside (photograph of the land front)",
+      "url": "https://www.compass.com/building/the-residences-at-dockside-philadelphia-pa/900792272333720821/"
+     }
+    ],
+    "footprint_method": "rectangle or ring read from the 2025 LiDAR roof grid (tools/make_landmark_roofs.py)",
+    "roof_material": "membrane_grey",
+    "roof_material_source": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer",
+    "roof_material_note": "2025 aerial photo: a pale to mid grey roof; its covering is not known",
+    "base_m": 53.6,
+    "base_source": "Read from the points of the City's 2025 LiDAR.",
+    "material": "metal_dark",
+    "material_source": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer",
+    "material_note": "2025 aerial photo: grey roof houses; what their walls are is not known",
+    "height_source": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+    "notes": "Read from the points of the City's 2025 LiDAR. Its walls stand about its machines; drawn closed."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.14070251,
+       39.93893574
+      ],
+      [
+       -75.14041593,
+       39.93889063
+      ],
+      [
+       -75.14039062,
+       39.93898593
+      ],
+      [
+       -75.14067719,
+       39.93903104
+      ],
+      [
+       -75.14070251,
+       39.93893574
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "funnel 1",
+    "height_m": 65.9,
+    "start_year": 2002.667,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "Dockside Associates/Pier 30, L.P. v. City of Philadelphia, No. 2258 C.D. 2014 (Pa. Commw. Ct., 15 January 2016)",
+      "url": "https://case-law.vlex.com/vid/dockside-associates-pier-30-894993053"
+     },
+     {
+      "title": "Compass, The Residences at Dockside (photograph of the land front)",
+      "url": "https://www.compass.com/building/the-residences-at-dockside-philadelphia-pa/900792272333720821/"
+     }
+    ],
+    "footprint_method": "rectangle or ring read from the 2025 LiDAR roof grid (tools/make_landmark_roofs.py)",
+    "roof_material": "membrane_grey",
+    "roof_material_source": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer",
+    "roof_material_note": "2025 aerial photo: a pale to mid grey roof; its covering is not known",
+    "form": "loft",
+    "eave_m": 61.0,
+    "top": [
+     [
+      -75.14086243,
+      39.93905973,
+      62.1
+     ],
+     [
+      -75.14086563,
+      39.93907131,
+      62.46
+     ],
+     [
+      -75.14087964,
+      39.93908037,
+      63.41
+     ],
+     [
+      -75.14089913,
+      39.93908343,
+      64.59
+     ],
+     [
+      -75.14091663,
+      39.93907934,
+      65.54
+     ],
+     [
+      -75.14092548,
+      39.93906966,
+      65.9
+     ],
+     [
+      -75.14092228,
+      39.93905808,
+      65.54
+     ],
+     [
+      -75.14090827,
+      39.93904903,
+      64.59
+     ],
+     [
+      -75.14088878,
+      39.93904596,
+      63.41
+     ],
+     [
+      -75.14087128,
+      39.93905005,
+      62.46
+     ]
+    ],
+    "base_m": 60.9,
+    "base_source": "Read from the points of the City's 2025 LiDAR.",
+    "material": "metal_dark",
+    "material_source": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer",
+    "material_note": "2025 aerial photo: grey roof houses; what their walls are is not known",
+    "height_source": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+    "notes": "Read from the points of the City's 2025 LiDAR."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.14086243,
+       39.93905973
+      ],
+      [
+       -75.14086563,
+       39.93907131
+      ],
+      [
+       -75.14087964,
+       39.93908037
+      ],
+      [
+       -75.14089913,
+       39.93908343
+      ],
+      [
+       -75.14091663,
+       39.93907934
+      ],
+      [
+       -75.14092548,
+       39.93906966
+      ],
+      [
+       -75.14092228,
+       39.93905808
+      ],
+      [
+       -75.14090827,
+       39.93904903
+      ],
+      [
+       -75.14088878,
+       39.93904596
+      ],
+      [
+       -75.14087128,
+       39.93905005
+      ],
+      [
+       -75.14086243,
+       39.93905973
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "funnel 2",
+    "height_m": 65.9,
+    "start_year": 2002.667,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "Dockside Associates/Pier 30, L.P. v. City of Philadelphia, No. 2258 C.D. 2014 (Pa. Commw. Ct., 15 January 2016)",
+      "url": "https://case-law.vlex.com/vid/dockside-associates-pier-30-894993053"
+     },
+     {
+      "title": "Compass, The Residences at Dockside (photograph of the land front)",
+      "url": "https://www.compass.com/building/the-residences-at-dockside-philadelphia-pa/900792272333720821/"
+     }
+    ],
+    "footprint_method": "rectangle or ring read from the 2025 LiDAR roof grid (tools/make_landmark_roofs.py)",
+    "roof_material": "membrane_grey",
+    "roof_material_source": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer",
+    "roof_material_note": "2025 aerial photo: a pale to mid grey roof; its covering is not known",
+    "form": "loft",
+    "eave_m": 61.0,
+    "top": [
+     [
+      -75.14079136,
+      39.93904855,
+      62.1
+     ],
+     [
+      -75.14079456,
+      39.93906013,
+      62.46
+     ],
+     [
+      -75.14080858,
+      39.93906918,
+      63.41
+     ],
+     [
+      -75.14082806,
+      39.93907225,
+      64.59
+     ],
+     [
+      -75.14084556,
+      39.93906816,
+      65.54
+     ],
+     [
+      -75.14085441,
+      39.93905847,
+      65.9
+     ],
+     [
+      -75.14085121,
+      39.93904689,
+      65.54
+     ],
+     [
+      -75.1408372,
+      39.93903784,
+      64.59
+     ],
+     [
+      -75.14081772,
+      39.93903477,
+      63.41
+     ],
+     [
+      -75.14080021,
+      39.93903886,
+      62.46
+     ]
+    ],
+    "base_m": 60.9,
+    "base_source": "Read from the points of the City's 2025 LiDAR.",
+    "material": "metal_dark",
+    "material_source": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer",
+    "material_note": "2025 aerial photo: grey roof houses; what their walls are is not known",
+    "height_source": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+    "notes": "Read from the points of the City's 2025 LiDAR."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.14079136,
+       39.93904855
+      ],
+      [
+       -75.14079456,
+       39.93906013
+      ],
+      [
+       -75.14080858,
+       39.93906918
+      ],
+      [
+       -75.14082806,
+       39.93907225
+      ],
+      [
+       -75.14084556,
+       39.93906816
+      ],
+      [
+       -75.14085441,
+       39.93905847
+      ],
+      [
+       -75.14085121,
+       39.93904689
+      ],
+      [
+       -75.1408372,
+       39.93903784
+      ],
+      [
+       -75.14081772,
+       39.93903477
+      ],
+      [
+       -75.14080021,
+       39.93903886
+      ],
+      [
+       -75.14079136,
+       39.93904855
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "funnel 3",
+    "height_m": 65.9,
+    "start_year": 2002.667,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "Dockside Associates/Pier 30, L.P. v. City of Philadelphia, No. 2258 C.D. 2014 (Pa. Commw. Ct., 15 January 2016)",
+      "url": "https://case-law.vlex.com/vid/dockside-associates-pier-30-894993053"
+     },
+     {
+      "title": "Compass, The Residences at Dockside (photograph of the land front)",
+      "url": "https://www.compass.com/building/the-residences-at-dockside-philadelphia-pa/900792272333720821/"
+     }
+    ],
+    "footprint_method": "rectangle or ring read from the 2025 LiDAR roof grid (tools/make_landmark_roofs.py)",
+    "roof_material": "membrane_grey",
+    "roof_material_source": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer",
+    "roof_material_note": "2025 aerial photo: a pale to mid grey roof; its covering is not known",
+    "form": "loft",
+    "eave_m": 61.0,
+    "top": [
+     [
+      -75.14071915,
+      39.93903718,
+      62.1
+     ],
+     [
+      -75.14072234,
+      39.93904876,
+      62.46
+     ],
+     [
+      -75.14073636,
+      39.93905781,
+      63.41
+     ],
+     [
+      -75.14075584,
+      39.93906088,
+      64.59
+     ],
+     [
+      -75.14077335,
+      39.93905679,
+      65.54
+     ],
+     [
+      -75.14078219,
+      39.9390471,
+      65.9
+     ],
+     [
+      -75.140779,
+      39.93903552,
+      65.54
+     ],
+     [
+      -75.14076498,
+      39.93902647,
+      64.59
+     ],
+     [
+      -75.1407455,
+      39.9390234,
+      63.41
+     ],
+     [
+      -75.14072799,
+      39.9390275,
+      62.46
+     ]
+    ],
+    "base_m": 60.9,
+    "base_source": "Read from the points of the City's 2025 LiDAR.",
+    "material": "metal_dark",
+    "material_source": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer",
+    "material_note": "2025 aerial photo: grey roof houses; what their walls are is not known",
+    "height_source": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+    "notes": "Read from the points of the City's 2025 LiDAR."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.14071915,
+       39.93903718
+      ],
+      [
+       -75.14072234,
+       39.93904876
+      ],
+      [
+       -75.14073636,
+       39.93905781
+      ],
+      [
+       -75.14075584,
+       39.93906088
+      ],
+      [
+       -75.14077335,
+       39.93905679
+      ],
+      [
+       -75.14078219,
+       39.9390471
+      ],
+      [
+       -75.140779,
+       39.93903552
+      ],
+      [
+       -75.14076498,
+       39.93902647
+      ],
+      [
+       -75.1407455,
+       39.9390234
+      ],
+      [
+       -75.14072799,
+       39.9390275
+      ],
+      [
+       -75.14071915,
+       39.93903718
+      ]
+     ]
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,330 @@
+{
+ "type": "FeatureCollection",
+ "_note": "Written by tools/make_bridge_landmarks.py parts (do not edit by hand); figures and sources in data/manual/landmarks/bridges.yaml; positions from the City's 2025 LiDAR",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "arch rib south",
+    "form": "bridge_arch",
+    "start_year": 1929.619,
+    "end_year": 9999.0,
+    "level": 0,
+    "height_m": 58.33,
+    "height_source": "the rib's top fitted to the survey's points; the crown stays true over the water",
+    "footprint_method": "between the two piers the survey sees in the river (their centres); the rib's outer face as the survey sees it",
+    "position_error_m": 2.0,
+    "confidence": 1,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "PennDOT open data, Pennsylvania bridges (National Bridge Inventory fields), queried 2026-12-09",
+      "url": "https://gis.penndot.pa.gov/gis/rest/services/opendata/pennsylvaniabridges/MapServer/0",
+      "note": "arch_span: 551 ft; 'BRKEY 39272 MAXSPAN: 551.0'"
+     },
+     {
+      "title": "Historical Society of Tacony, 'The Tacony-Palmyra Bridge'",
+      "url": "https://www.historicalsocietyoftacony.org/archive/?id=33%2FThe-Tacony-Palmyra-Bridge",
+      "note": "opened: 1929.619; 'A date was set for August 14, 1929 to hold a grand dedication'"
+     },
+     {
+      "title": "City of Philadelphia LiDAR, April 2025 (classified LAS, PASDA), measured by tools/make_bridge_landmarks.py measure",
+      "url": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7158",
+      "note": "rib tops fitted to the survey's points (rms 0.21 m), crown 57.5 m NAVD88; piers at -59 and 109 m along the deck"
+     }
+    ],
+    "spring": [
+     {
+      "ref": "deck",
+      "h": 0.0
+     },
+     {
+      "ref": "deck",
+      "h": 0.0
+     }
+    ],
+    "crown": {
+     "ref": "water",
+     "h": 56.82
+    },
+    "rib_w_m": 1.2,
+    "rib_d_m": 3.0,
+    "links": "hangers",
+    "link_stations": [
+     15.0,
+     30.0,
+     45.0,
+     60.0,
+     75.0,
+     90.0,
+     105.0,
+     120.0,
+     135.0,
+     150.0
+    ],
+    "link_w_m": 0.4,
+    "link_level": 2,
+    "link_top": {
+     "ref": "deck",
+     "h": 0.0
+    },
+    "bridge_material": "steel",
+    "material_note": "rib width and depth, and hangers every 15 m, by rule (config.BRIDGE_HEURISTICS): the survey sees the ribs' tops only",
+    "bridge_axis": [
+     [
+      -75.0428137,
+      40.0118157
+     ],
+     [
+      -75.0440282,
+      40.0134366
+     ]
+    ],
+    "deck_layer": 2,
+    "deck_near_m": 25.0
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -75.0428657,
+      40.0120005
+     ],
+     [
+      -75.0438463,
+      40.0133092
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "arch rib north",
+    "form": "bridge_arch",
+    "start_year": 1929.619,
+    "end_year": 9999.0,
+    "level": 0,
+    "height_m": 58.33,
+    "height_source": "the rib's top fitted to the survey's points; the crown stays true over the water",
+    "footprint_method": "between the two piers the survey sees in the river (their centres); the rib's outer face as the survey sees it",
+    "position_error_m": 2.0,
+    "confidence": 1,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "PennDOT open data, Pennsylvania bridges (National Bridge Inventory fields), queried 2026-12-09",
+      "url": "https://gis.penndot.pa.gov/gis/rest/services/opendata/pennsylvaniabridges/MapServer/0",
+      "note": "arch_span: 551 ft; 'BRKEY 39272 MAXSPAN: 551.0'"
+     },
+     {
+      "title": "Historical Society of Tacony, 'The Tacony-Palmyra Bridge'",
+      "url": "https://www.historicalsocietyoftacony.org/archive/?id=33%2FThe-Tacony-Palmyra-Bridge",
+      "note": "opened: 1929.619; 'A date was set for August 14, 1929 to hold a grand dedication'"
+     },
+     {
+      "title": "City of Philadelphia LiDAR, April 2025 (classified LAS, PASDA), measured by tools/make_bridge_landmarks.py measure",
+      "url": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7158",
+      "note": "rib tops fitted to the survey's points (rms 0.21 m), crown 57.5 m NAVD88; piers at -59 and 109 m along the deck"
+     }
+    ],
+    "spring": [
+     {
+      "ref": "deck",
+      "h": 0.0
+     },
+     {
+      "ref": "deck",
+      "h": 0.0
+     }
+    ],
+    "crown": {
+     "ref": "water",
+     "h": 56.73
+    },
+    "rib_w_m": 1.2,
+    "rib_d_m": 3.0,
+    "links": "hangers",
+    "link_stations": [
+     15.0,
+     30.0,
+     45.0,
+     60.0,
+     75.0,
+     90.0,
+     105.0,
+     120.0,
+     135.0,
+     150.0
+    ],
+    "link_w_m": 0.4,
+    "link_level": 2,
+    "link_top": {
+     "ref": "deck",
+     "h": 0.0
+    },
+    "bridge_material": "steel",
+    "material_note": "rib width and depth, and hangers every 15 m, by rule (config.BRIDGE_HEURISTICS): the survey sees the ribs' tops only",
+    "bridge_axis": [
+     [
+      -75.0428137,
+      40.0118157
+     ],
+     [
+      -75.0440282,
+      40.0134366
+     ]
+    ],
+    "deck_layer": 2,
+    "deck_near_m": 25.0
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -75.0429944,
+      40.0119435
+     ],
+     [
+      -75.043975,
+      40.0132522
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "arch pier 1",
+    "form": "bridge_block",
+    "start_year": 1929.619,
+    "end_year": 9999.0,
+    "level": 0,
+    "height_m": 22.77,
+    "height_source": "from the river bed to the drawn deck: the survey sees the pier to about 3 m over the water, and under the deck nothing; the ribs' feet below the deck are drawn as part of the pier",
+    "footprint_method": "the pier's faces as the survey sees them over the water (2nd to 98th percentile)",
+    "position_error_m": 2.0,
+    "confidence": 1,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "PennDOT open data, Pennsylvania bridges (National Bridge Inventory fields), queried 2026-12-09",
+      "url": "https://gis.penndot.pa.gov/gis/rest/services/opendata/pennsylvaniabridges/MapServer/0",
+      "note": "arch_span: 551 ft; 'BRKEY 39272 MAXSPAN: 551.0'"
+     },
+     {
+      "title": "City of Philadelphia LiDAR, April 2025 (classified LAS, PASDA), measured by tools/make_bridge_landmarks.py measure",
+      "url": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7158",
+      "note": "986 points of the pier between -63.5 and -54.6 m along the deck"
+     }
+    ],
+    "bottom": {
+     "ref": "ground",
+     "h": 0.0
+    },
+    "top": {
+     "ref": "deck",
+     "h": -1.2
+    },
+    "bridge_material": "stone",
+    "material_note": "drawn in the stone tone: concrete or masonry, not sourced",
+    "suppress": true,
+    "suppress_m": 4.0
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.0426909,
+       40.0120317
+      ],
+      [
+       -75.042743,
+       40.0121012
+      ],
+      [
+       -75.0431422,
+       40.0119243
+      ],
+      [
+       -75.0430901,
+       40.0118549
+      ],
+      [
+       -75.0426909,
+       40.0120317
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "arch pier 2",
+    "form": "bridge_block",
+    "start_year": 1929.619,
+    "end_year": 9999.0,
+    "level": 0,
+    "height_m": 22.91,
+    "height_source": "from the river bed to the drawn deck: the survey sees the pier to about 3 m over the water, and under the deck nothing; the ribs' feet below the deck are drawn as part of the pier",
+    "footprint_method": "the pier's faces as the survey sees them over the water (2nd to 98th percentile)",
+    "position_error_m": 2.0,
+    "confidence": 1,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "PennDOT open data, Pennsylvania bridges (National Bridge Inventory fields), queried 2026-12-09",
+      "url": "https://gis.penndot.pa.gov/gis/rest/services/opendata/pennsylvaniabridges/MapServer/0",
+      "note": "arch_span: 551 ft; 'BRKEY 39272 MAXSPAN: 551.0'"
+     },
+     {
+      "title": "City of Philadelphia LiDAR, April 2025 (classified LAS, PASDA), measured by tools/make_bridge_landmarks.py measure",
+      "url": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7158",
+      "note": "125 points of the pier between 105.6 and 111.7 m along the deck"
+     }
+    ],
+    "bottom": {
+     "ref": "ground",
+     "h": 0.0
+    },
+    "top": {
+     "ref": "deck",
+     "h": -1.2
+    },
+    "bridge_material": "stone",
+    "material_note": "drawn in the stone tone: concrete or masonry, not sourced",
+    "suppress": true,
+    "suppress_m": 4.0
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.0437268,
+       40.0133305
+      ],
+      [
+       -75.0437625,
+       40.0133781
+      ],
+      [
+       -75.0440939,
+       40.0132313
+      ],
+      [
+       -75.0440582,
+       40.0131837
+      ],
+      [
+       -75.0437268,
+       40.0133305
+      ]
+     ]
+    ]
+   }
+  }
+ ]
+}

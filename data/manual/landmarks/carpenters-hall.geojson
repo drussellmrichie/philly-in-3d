@@ -1,0 +1,264 @@
+{
+ "type": "FeatureCollection",
+ "name": "carpenters-hall",
+ "landmark": "Carpenters' Hall",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "building, long arms",
+    "height_m": 13.0,
+    "start_year": 1774.0,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 1,
+    "status": "needs_url",
+    "sources": [
+     {
+      "title": "NPS, Carpenters' Hall",
+      "url": ""
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     }
+    ],
+    "material": "brick",
+    "material_source": "https://npgallery.nps.gov/NRHP/GetAsset/NHLS/70000552_text",
+    "material_note": "The brick walls are laid in Flemish bond with dark glazed headers.",
+    "form": "gable",
+    "eave_m": 9.7,
+    "roof_material": "shingle_brown",
+    "roof_material_source": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer",
+    "roof_material_note": "2025 aerial photo: grey-brown shingled roofs, four gables that meet under the cupola",
+    "windows": {
+     "bay_m": 2.8,
+     "rows": 2,
+     "width_m": 1.0,
+     "height_m": 1.8,
+     "basis": "a rule for the building's age and height, not its own windows (# heuristic)"
+    },
+    "footprint_method": "rectangle or ring read from the 2025 LiDAR roof grid (tools/make_landmark_roofs.py)",
+    "height_source": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+    "notes": "Eave and ridge are read from the roof grid."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.14717667,
+       39.94806243
+      ],
+      [
+       -75.14714384,
+       39.94821344
+      ],
+      [
+       -75.1472604,
+       39.94822845
+      ],
+      [
+       -75.14729324,
+       39.94807745
+      ],
+      [
+       -75.14717667,
+       39.94806243
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "building, cross arms",
+    "height_m": 13.0,
+    "start_year": 1774.0,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 1,
+    "status": "needs_url",
+    "sources": [
+     {
+      "title": "NPS, Carpenters' Hall",
+      "url": ""
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     }
+    ],
+    "material": "brick",
+    "material_source": "https://npgallery.nps.gov/NRHP/GetAsset/NHLS/70000552_text",
+    "material_note": "The brick walls are laid in Flemish bond with dark glazed headers.",
+    "form": "gable",
+    "eave_m": 9.7,
+    "roof_material": "shingle_brown",
+    "roof_material_source": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer",
+    "roof_material_note": "2025 aerial photo: grey-brown shingled roofs, four gables that meet under the cupola",
+    "windows": {
+     "bay_m": 2.8,
+     "rows": 2,
+     "width_m": 1.0,
+     "height_m": 1.8,
+     "basis": "a rule for the building's age and height, not its own windows (# heuristic)"
+    },
+    "footprint_method": "rectangle or ring read from the 2025 LiDAR roof grid (tools/make_landmark_roofs.py)",
+    "height_source": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+    "notes": "Eave and ridge are read from the roof grid."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.14713182,
+       39.94808862
+      ],
+      [
+       -75.14711174,
+       39.948181
+      ],
+      [
+       -75.14730448,
+       39.94820582
+      ],
+      [
+       -75.14732456,
+       39.94811344
+      ],
+      [
+       -75.14713182,
+       39.94808862
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.1471984,
+       39.9481372
+      ],
+      [
+       -75.1471959,
+       39.9481426
+      ],
+      [
+       -75.1471959,
+       39.9481483
+      ],
+      [
+       -75.1471983,
+       39.9481537
+      ],
+      [
+       -75.147203,
+       39.9481582
+      ],
+      [
+       -75.1472092,
+       39.9481613
+      ],
+      [
+       -75.1472165,
+       39.9481626
+      ],
+      [
+       -75.1472239,
+       39.948162
+      ],
+      [
+       -75.1472307,
+       39.9481596
+      ],
+      [
+       -75.1472359,
+       39.9481558
+      ],
+      [
+       -75.1472392,
+       39.9481508
+      ],
+      [
+       -75.1472404,
+       39.9481453
+      ],
+      [
+       -75.1472391,
+       39.9481398
+      ],
+      [
+       -75.1472356,
+       39.9481349
+      ],
+      [
+       -75.1472303,
+       39.9481312
+      ],
+      [
+       -75.1472237,
+       39.9481289
+      ],
+      [
+       -75.1472164,
+       39.9481284
+      ],
+      [
+       -75.1472094,
+       39.9481297
+      ],
+      [
+       -75.1472031,
+       39.9481327
+      ],
+      [
+       -75.1471984,
+       39.9481372
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "part": "cupola",
+    "start_year": 1774.0,
+    "end_year": 9999.0,
+    "height_m": 18.4,
+    "height_source": "LiDAR max_hgt 60.5 ft (City of Philadelphia, LI_BUILDING_FOOTPRINTS, bin 1530865): the highest point of the building, the cupola",
+    "footprint_method": "OpenStreetMap building:part way 335689522 (roof:shape dome)",
+    "position_error_m": 1,
+    "confidence": 1,
+    "status": "needs_url",
+    "sources": [
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "OpenStreetMap contributors, building:part way 335689522 (ODbL)",
+      "url": "https://www.openstreetmap.org/way/335689522"
+     }
+    ],
+    "notes": "Massing (DESIGN.md 6.5). Today's cupola; HABS dimensions, if found, replace the LiDAR height.",
+    "material": "painted_wood_white",
+    "material_source": "https://commons.wikimedia.org/wiki/File:Carpenters'_Hall_(53586569876).jpg",
+    "material_note": "The cupola is painted white on the photograph; its small dome, blue-grey there, is part of the same part"
+   }
+  }
+ ]
+}

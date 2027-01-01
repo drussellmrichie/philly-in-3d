@@ -1,0 +1,1658 @@
+{
+ "type": "FeatureCollection",
+ "_note": "Written by tools/make_bridge_landmarks.py parts (do not edit by hand); figures and sources in data/manual/landmarks/bridges.yaml; positions from the City's 2025 LiDAR",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "truss north-west",
+    "form": "bridge_truss",
+    "start_year": 1976.25,
+    "end_year": 9999.0,
+    "level": 0,
+    "height_m": 61.25,
+    "height_source": "the top chord's height over the lower chord along the survey's grids; the lower chord at the drawn deck",
+    "footprint_method": "the piers' stations from the survey's grids; across the bridge, just outside the two roads as drawn side by side, a few metres wider than the bridge",
+    "position_error_m": 5.0,
+    "confidence": 1,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "Wikipedia, 'Girard Point Bridge' (read 2026-12-23)",
+      "url": "https://en.wikipedia.org/wiki/Girard_Point_Bridge",
+      "note": "type: double-decked through cantilevered truss; 'Double-decked through cantilevered truss bridge'"
+     },
+     {
+      "title": "PennDOT open data, Pennsylvania bridges (National Bridge Inventory fields), queried 2026-12-09",
+      "url": "https://gis.penndot.pa.gov/gis/rest/services/opendata/pennsylvaniabridges/MapServer/0",
+      "note": "type: double-decked through cantilevered truss; BRKEY 38530, 'I-95 DOUBLE DECKER': design 10 (truss, through), material 4 (steel, continuous)"
+     },
+     {
+      "title": "Bridges and Tunnels, 'Girard Point Bridge' (read 2026-12-23)",
+      "url": "https://bridgestunnels.com/location/girard-point-bridge/",
+      "note": "type: double-decked through cantilevered truss; 'Through Truss'"
+     },
+     {
+      "title": "City of Philadelphia LiDAR, April 2025 (PASDA), as 1 m grids of its high-vegetation and building points (tools/make_tree_heights.py)",
+      "url": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7158",
+      "note": "the piers' caps, 30 stations of the top chord"
+     }
+    ],
+    "bottom": {
+     "ref": "deck",
+     "h": 0.0
+    },
+    "depth_profile": [
+     [
+      0.0,
+      8.38
+     ],
+     [
+      0.0278,
+      8.38
+     ],
+     [
+      0.0556,
+      8.48
+     ],
+     [
+      0.0833,
+      8.58
+     ],
+     [
+      0.1111,
+      8.64
+     ],
+     [
+      0.1389,
+      9.91
+     ],
+     [
+      0.1667,
+      11.05
+     ],
+     [
+      0.1944,
+      12.4
+     ],
+     [
+      0.2222,
+      13.88
+     ],
+     [
+      0.25,
+      14.65
+     ],
+     [
+      0.2778,
+      15.15
+     ],
+     [
+      0.3056,
+      15.4
+     ],
+     [
+      0.3333,
+      15.4
+     ],
+     [
+      0.3611,
+      15.0
+     ],
+     [
+      0.3889,
+      14.9
+     ],
+     [
+      0.4167,
+      14.93
+     ],
+     [
+      0.4444,
+      14.93
+     ],
+     [
+      0.4722,
+      14.96
+     ],
+     [
+      0.5,
+      14.99
+     ],
+     [
+      0.5278,
+      15.03
+     ],
+     [
+      0.5556,
+      15.06
+     ],
+     [
+      0.5833,
+      15.09
+     ],
+     [
+      0.6111,
+      15.12
+     ],
+     [
+      0.6389,
+      15.15
+     ],
+     [
+      0.6667,
+      15.15
+     ],
+     [
+      0.6944,
+      15.25
+     ],
+     [
+      0.7222,
+      15.25
+     ],
+     [
+      0.75,
+      14.66
+     ],
+     [
+      0.7778,
+      13.85
+     ],
+     [
+      0.8056,
+      12.47
+     ],
+     [
+      0.8333,
+      11.19
+     ],
+     [
+      0.8611,
+      9.76
+     ],
+     [
+      0.8889,
+      8.8
+     ],
+     [
+      0.9167,
+      8.8
+     ],
+     [
+      0.9444,
+      9.66
+     ],
+     [
+      0.9722,
+      9.68
+     ],
+     [
+      1.0,
+      9.72
+     ]
+    ],
+    "panels": 36,
+    "pattern": "warren_verticals",
+    "chord_m": 1.2,
+    "web_m": 0.8,
+    "web_level": 1,
+    "bridge_material": "steel",
+    "material_note": "PennDOT's inventory gives a truss (design 10) of steel (material 4, steel continuous). Members' sections and the panels of about 12 m by rule (config.BRIDGE_HEURISTICS); the Warren pattern with verticals is the photographs'",
+    "suppress": true,
+    "suppress_m": 21.43,
+    "bridge_axis": [
+     [
+      -75.1990354,
+      39.8912852
+     ],
+     [
+      -75.1949091,
+      39.8943371
+     ]
+    ],
+    "deck_layer": 0,
+    "deck_near_m": 30.0
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -75.1989335,
+      39.8915921
+     ],
+     [
+      -75.1953017,
+      39.8942606
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "haunch north-west, pier 2",
+    "form": "bridge_truss",
+    "start_year": 1976.25,
+    "end_year": 9999.0,
+    "level": 1,
+    "height_m": 45.75,
+    "height_source": "down to the pier's cap in the survey's grids",
+    "footprint_method": "the piers' stations from the survey's grids; across the bridge, just outside the two roads as drawn side by side, a few metres wider than the bridge; its reach either side of the pier by eye from the photographs",
+    "position_error_m": 5.0,
+    "confidence": 0,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "Wikipedia, 'Girard Point Bridge' (read 2026-12-23)",
+      "url": "https://en.wikipedia.org/wiki/Girard_Point_Bridge",
+      "note": "type: double-decked through cantilevered truss; 'Double-decked through cantilevered truss bridge'"
+     },
+     {
+      "title": "PennDOT open data, Pennsylvania bridges (National Bridge Inventory fields), queried 2026-12-09",
+      "url": "https://gis.penndot.pa.gov/gis/rest/services/opendata/pennsylvaniabridges/MapServer/0",
+      "note": "type: double-decked through cantilevered truss; BRKEY 38530, 'I-95 DOUBLE DECKER': design 10 (truss, through), material 4 (steel, continuous)"
+     },
+     {
+      "title": "Bridges and Tunnels, 'Girard Point Bridge' (read 2026-12-23)",
+      "url": "https://bridgestunnels.com/location/girard-point-bridge/",
+      "note": "type: double-decked through cantilevered truss; 'Through Truss'"
+     },
+     {
+      "title": "Photographs of the Girard Point Bridge on Wikimedia Commons (docs/sources.md)",
+      "url": "https://commons.wikimedia.org/wiki/Category:Girard_Point_Bridge",
+      "note": "haunch: a haunched lower chord at the two river piers; piers of two shafts; seen in 'Girard Point Bridge from Platt Bridge' and 'Phila Girard Point Bridge01'"
+     },
+     {
+      "title": "City of Philadelphia LiDAR, April 2025 (PASDA), as 1 m grids of its high-vegetation and building points (tools/make_tree_heights.py)",
+      "url": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7158",
+      "note": "the piers' caps"
+     }
+    ],
+    "bottom": {
+     "ref": "deck",
+     "h": 0.0
+    },
+    "depth_profile": [
+     [
+      0.0,
+      -1.0
+     ],
+     [
+      0.25,
+      -6.41
+     ],
+     [
+      0.5,
+      -16.03
+     ],
+     [
+      0.75,
+      -6.41
+     ],
+     [
+      1.0,
+      -1.0
+     ]
+    ],
+    "panels": 8,
+    "pattern": "warren_verticals",
+    "chord_m": 1.2,
+    "web_m": 0.8,
+    "web_level": 1,
+    "bridge_material": "steel",
+    "material_note": "PennDOT's inventory gives a truss (design 10) of steel (material 4, steel continuous). Members' sections and the panels of about 12 m by rule (config.BRIDGE_HEURISTICS); the Warren pattern with verticals is the photographs'"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -75.1984035,
+      39.8919815
+     ],
+     [
+      -75.1980228,
+      39.8922613
+     ],
+     [
+      -75.1976421,
+      39.892541
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "haunch north-west, pier 3",
+    "form": "bridge_truss",
+    "start_year": 1976.25,
+    "end_year": 9999.0,
+    "level": 1,
+    "height_m": 45.75,
+    "height_source": "down to the pier's cap in the survey's grids",
+    "footprint_method": "the piers' stations from the survey's grids; across the bridge, just outside the two roads as drawn side by side, a few metres wider than the bridge; its reach either side of the pier by eye from the photographs",
+    "position_error_m": 5.0,
+    "confidence": 0,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "Wikipedia, 'Girard Point Bridge' (read 2026-12-23)",
+      "url": "https://en.wikipedia.org/wiki/Girard_Point_Bridge",
+      "note": "type: double-decked through cantilevered truss; 'Double-decked through cantilevered truss bridge'"
+     },
+     {
+      "title": "PennDOT open data, Pennsylvania bridges (National Bridge Inventory fields), queried 2026-12-09",
+      "url": "https://gis.penndot.pa.gov/gis/rest/services/opendata/pennsylvaniabridges/MapServer/0",
+      "note": "type: double-decked through cantilevered truss; BRKEY 38530, 'I-95 DOUBLE DECKER': design 10 (truss, through), material 4 (steel, continuous)"
+     },
+     {
+      "title": "Bridges and Tunnels, 'Girard Point Bridge' (read 2026-12-23)",
+      "url": "https://bridgestunnels.com/location/girard-point-bridge/",
+      "note": "type: double-decked through cantilevered truss; 'Through Truss'"
+     },
+     {
+      "title": "Photographs of the Girard Point Bridge on Wikimedia Commons (docs/sources.md)",
+      "url": "https://commons.wikimedia.org/wiki/Category:Girard_Point_Bridge",
+      "note": "haunch: a haunched lower chord at the two river piers; piers of two shafts; seen in 'Girard Point Bridge from Platt Bridge' and 'Phila Girard Point Bridge01'"
+     },
+     {
+      "title": "City of Philadelphia LiDAR, April 2025 (PASDA), as 1 m grids of its high-vegetation and building points (tools/make_tree_heights.py)",
+      "url": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7158",
+      "note": "the piers' caps"
+     }
+    ],
+    "bottom": {
+     "ref": "deck",
+     "h": 0.0
+    },
+    "depth_profile": [
+     [
+      0.0,
+      -1.0
+     ],
+     [
+      0.25,
+      -6.54
+     ],
+     [
+      0.5,
+      -16.35
+     ],
+     [
+      0.75,
+      -6.54
+     ],
+     [
+      1.0,
+      -1.0
+     ]
+    ],
+    "panels": 8,
+    "pattern": "warren_verticals",
+    "chord_m": 1.2,
+    "web_m": 0.8,
+    "web_level": 1,
+    "bridge_material": "steel",
+    "material_note": "PennDOT's inventory gives a truss (design 10) of steel (material 4, steel continuous). Members' sections and the panels of about 12 m by rule (config.BRIDGE_HEURISTICS); the Warren pattern with verticals is the photographs'"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -75.1965914,
+      39.893313
+     ],
+     [
+      -75.1962107,
+      39.8935928
+     ],
+     [
+      -75.1958299,
+      39.8938725
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "truss south-east",
+    "form": "bridge_truss",
+    "start_year": 1976.25,
+    "end_year": 9999.0,
+    "level": 0,
+    "height_m": 61.25,
+    "height_source": "the top chord's height over the lower chord along the survey's grids; the lower chord at the drawn deck",
+    "footprint_method": "the piers' stations from the survey's grids; across the bridge, just outside the two roads as drawn side by side, a few metres wider than the bridge",
+    "position_error_m": 5.0,
+    "confidence": 1,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "Wikipedia, 'Girard Point Bridge' (read 2026-12-23)",
+      "url": "https://en.wikipedia.org/wiki/Girard_Point_Bridge",
+      "note": "type: double-decked through cantilevered truss; 'Double-decked through cantilevered truss bridge'"
+     },
+     {
+      "title": "PennDOT open data, Pennsylvania bridges (National Bridge Inventory fields), queried 2026-12-09",
+      "url": "https://gis.penndot.pa.gov/gis/rest/services/opendata/pennsylvaniabridges/MapServer/0",
+      "note": "type: double-decked through cantilevered truss; BRKEY 38530, 'I-95 DOUBLE DECKER': design 10 (truss, through), material 4 (steel, continuous)"
+     },
+     {
+      "title": "Bridges and Tunnels, 'Girard Point Bridge' (read 2026-12-23)",
+      "url": "https://bridgestunnels.com/location/girard-point-bridge/",
+      "note": "type: double-decked through cantilevered truss; 'Through Truss'"
+     },
+     {
+      "title": "City of Philadelphia LiDAR, April 2025 (PASDA), as 1 m grids of its high-vegetation and building points (tools/make_tree_heights.py)",
+      "url": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7158",
+      "note": "the piers' caps, 30 stations of the top chord"
+     }
+    ],
+    "bottom": {
+     "ref": "deck",
+     "h": 0.0
+    },
+    "depth_profile": [
+     [
+      0.0,
+      8.38
+     ],
+     [
+      0.0278,
+      8.38
+     ],
+     [
+      0.0556,
+      8.48
+     ],
+     [
+      0.0833,
+      8.58
+     ],
+     [
+      0.1111,
+      8.64
+     ],
+     [
+      0.1389,
+      9.91
+     ],
+     [
+      0.1667,
+      11.05
+     ],
+     [
+      0.1944,
+      12.4
+     ],
+     [
+      0.2222,
+      13.88
+     ],
+     [
+      0.25,
+      14.65
+     ],
+     [
+      0.2778,
+      15.15
+     ],
+     [
+      0.3056,
+      15.4
+     ],
+     [
+      0.3333,
+      15.4
+     ],
+     [
+      0.3611,
+      15.0
+     ],
+     [
+      0.3889,
+      14.9
+     ],
+     [
+      0.4167,
+      14.93
+     ],
+     [
+      0.4444,
+      14.93
+     ],
+     [
+      0.4722,
+      14.96
+     ],
+     [
+      0.5,
+      14.99
+     ],
+     [
+      0.5278,
+      15.03
+     ],
+     [
+      0.5556,
+      15.06
+     ],
+     [
+      0.5833,
+      15.09
+     ],
+     [
+      0.6111,
+      15.12
+     ],
+     [
+      0.6389,
+      15.15
+     ],
+     [
+      0.6667,
+      15.15
+     ],
+     [
+      0.6944,
+      15.25
+     ],
+     [
+      0.7222,
+      15.25
+     ],
+     [
+      0.75,
+      14.66
+     ],
+     [
+      0.7778,
+      13.85
+     ],
+     [
+      0.8056,
+      12.47
+     ],
+     [
+      0.8333,
+      11.19
+     ],
+     [
+      0.8611,
+      9.76
+     ],
+     [
+      0.8889,
+      8.8
+     ],
+     [
+      0.9167,
+      8.8
+     ],
+     [
+      0.9444,
+      9.66
+     ],
+     [
+      0.9722,
+      9.68
+     ],
+     [
+      1.0,
+      9.72
+     ]
+    ],
+    "panels": 36,
+    "pattern": "warren_verticals",
+    "chord_m": 1.2,
+    "web_m": 0.8,
+    "web_level": 1,
+    "bridge_material": "steel",
+    "material_note": "PennDOT's inventory gives a truss (design 10) of steel (material 4, steel continuous). Members' sections and the panels of about 12 m by rule (config.BRIDGE_HEURISTICS); the Warren pattern with verticals is the photographs'",
+    "suppress": true,
+    "suppress_m": 21.43
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -75.198682,
+      39.8913928
+     ],
+     [
+      -75.1950501,
+      39.8940612
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "haunch south-east, pier 2",
+    "form": "bridge_truss",
+    "start_year": 1976.25,
+    "end_year": 9999.0,
+    "level": 1,
+    "height_m": 45.75,
+    "height_source": "down to the pier's cap in the survey's grids",
+    "footprint_method": "the piers' stations from the survey's grids; across the bridge, just outside the two roads as drawn side by side, a few metres wider than the bridge; its reach either side of the pier by eye from the photographs",
+    "position_error_m": 5.0,
+    "confidence": 0,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "Wikipedia, 'Girard Point Bridge' (read 2026-12-23)",
+      "url": "https://en.wikipedia.org/wiki/Girard_Point_Bridge",
+      "note": "type: double-decked through cantilevered truss; 'Double-decked through cantilevered truss bridge'"
+     },
+     {
+      "title": "PennDOT open data, Pennsylvania bridges (National Bridge Inventory fields), queried 2026-12-09",
+      "url": "https://gis.penndot.pa.gov/gis/rest/services/opendata/pennsylvaniabridges/MapServer/0",
+      "note": "type: double-decked through cantilevered truss; BRKEY 38530, 'I-95 DOUBLE DECKER': design 10 (truss, through), material 4 (steel, continuous)"
+     },
+     {
+      "title": "Bridges and Tunnels, 'Girard Point Bridge' (read 2026-12-23)",
+      "url": "https://bridgestunnels.com/location/girard-point-bridge/",
+      "note": "type: double-decked through cantilevered truss; 'Through Truss'"
+     },
+     {
+      "title": "Photographs of the Girard Point Bridge on Wikimedia Commons (docs/sources.md)",
+      "url": "https://commons.wikimedia.org/wiki/Category:Girard_Point_Bridge",
+      "note": "haunch: a haunched lower chord at the two river piers; piers of two shafts; seen in 'Girard Point Bridge from Platt Bridge' and 'Phila Girard Point Bridge01'"
+     },
+     {
+      "title": "City of Philadelphia LiDAR, April 2025 (PASDA), as 1 m grids of its high-vegetation and building points (tools/make_tree_heights.py)",
+      "url": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7158",
+      "note": "the piers' caps"
+     }
+    ],
+    "bottom": {
+     "ref": "deck",
+     "h": 0.0
+    },
+    "depth_profile": [
+     [
+      0.0,
+      -1.0
+     ],
+     [
+      0.25,
+      -6.41
+     ],
+     [
+      0.5,
+      -16.03
+     ],
+     [
+      0.75,
+      -6.41
+     ],
+     [
+      1.0,
+      -1.0
+     ]
+    ],
+    "panels": 8,
+    "pattern": "warren_verticals",
+    "chord_m": 1.2,
+    "web_m": 0.8,
+    "web_level": 1,
+    "bridge_material": "steel",
+    "material_note": "PennDOT's inventory gives a truss (design 10) of steel (material 4, steel continuous). Members' sections and the panels of about 12 m by rule (config.BRIDGE_HEURISTICS); the Warren pattern with verticals is the photographs'"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -75.198152,
+      39.8917822
+     ],
+     [
+      -75.1977712,
+      39.8920619
+     ],
+     [
+      -75.1973905,
+      39.8923417
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "haunch south-east, pier 3",
+    "form": "bridge_truss",
+    "start_year": 1976.25,
+    "end_year": 9999.0,
+    "level": 1,
+    "height_m": 45.75,
+    "height_source": "down to the pier's cap in the survey's grids",
+    "footprint_method": "the piers' stations from the survey's grids; across the bridge, just outside the two roads as drawn side by side, a few metres wider than the bridge; its reach either side of the pier by eye from the photographs",
+    "position_error_m": 5.0,
+    "confidence": 0,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "Wikipedia, 'Girard Point Bridge' (read 2026-12-23)",
+      "url": "https://en.wikipedia.org/wiki/Girard_Point_Bridge",
+      "note": "type: double-decked through cantilevered truss; 'Double-decked through cantilevered truss bridge'"
+     },
+     {
+      "title": "PennDOT open data, Pennsylvania bridges (National Bridge Inventory fields), queried 2026-12-09",
+      "url": "https://gis.penndot.pa.gov/gis/rest/services/opendata/pennsylvaniabridges/MapServer/0",
+      "note": "type: double-decked through cantilevered truss; BRKEY 38530, 'I-95 DOUBLE DECKER': design 10 (truss, through), material 4 (steel, continuous)"
+     },
+     {
+      "title": "Bridges and Tunnels, 'Girard Point Bridge' (read 2026-12-23)",
+      "url": "https://bridgestunnels.com/location/girard-point-bridge/",
+      "note": "type: double-decked through cantilevered truss; 'Through Truss'"
+     },
+     {
+      "title": "Photographs of the Girard Point Bridge on Wikimedia Commons (docs/sources.md)",
+      "url": "https://commons.wikimedia.org/wiki/Category:Girard_Point_Bridge",
+      "note": "haunch: a haunched lower chord at the two river piers; piers of two shafts; seen in 'Girard Point Bridge from Platt Bridge' and 'Phila Girard Point Bridge01'"
+     },
+     {
+      "title": "City of Philadelphia LiDAR, April 2025 (PASDA), as 1 m grids of its high-vegetation and building points (tools/make_tree_heights.py)",
+      "url": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7158",
+      "note": "the piers' caps"
+     }
+    ],
+    "bottom": {
+     "ref": "deck",
+     "h": 0.0
+    },
+    "depth_profile": [
+     [
+      0.0,
+      -1.0
+     ],
+     [
+      0.25,
+      -6.54
+     ],
+     [
+      0.5,
+      -16.35
+     ],
+     [
+      0.75,
+      -6.54
+     ],
+     [
+      1.0,
+      -1.0
+     ]
+    ],
+    "panels": 8,
+    "pattern": "warren_verticals",
+    "chord_m": 1.2,
+    "web_m": 0.8,
+    "web_level": 1,
+    "bridge_material": "steel",
+    "material_note": "PennDOT's inventory gives a truss (design 10) of steel (material 4, steel continuous). Members' sections and the panels of about 12 m by rule (config.BRIDGE_HEURISTICS); the Warren pattern with verticals is the photographs'"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -75.1963398,
+      39.8931136
+     ],
+     [
+      -75.1959591,
+      39.8933934
+     ],
+     [
+      -75.1955783,
+      39.8936731
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "pier 1 shaft south-east",
+    "form": "bridge_block",
+    "start_year": 1976.25,
+    "end_year": 9999.0,
+    "level": 0,
+    "height_m": 41.05,
+    "height_source": "up to the lower chord, or to the haunch over a river pier",
+    "footprint_method": "its station from the survey's grids, under the drawn truss line; its size by eye from the photographs",
+    "position_error_m": 5.0,
+    "confidence": 1,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "PennDOT open data, Pennsylvania bridges (National Bridge Inventory fields), queried 2026-12-09",
+      "url": "https://gis.penndot.pa.gov/gis/rest/services/opendata/pennsylvaniabridges/MapServer/0",
+      "note": "main_spans: 3; 'BRKEY 38530 MAINSPANS: 3'"
+     },
+     {
+      "title": "Photographs of the Girard Point Bridge on Wikimedia Commons (docs/sources.md)",
+      "url": "https://commons.wikimedia.org/wiki/Category:Girard_Point_Bridge",
+      "note": "haunch: a haunched lower chord at the two river piers; piers of two shafts; seen in 'Girard Point Bridge from Platt Bridge' and 'Phila Girard Point Bridge01'"
+     },
+     {
+      "title": "City of Philadelphia LiDAR, April 2025 (PASDA), as 1 m grids of its high-vegetation and building points (tools/make_tree_heights.py)",
+      "url": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7158",
+      "note": "the pier's cap under the lower chord"
+     }
+    ],
+    "bottom": {
+     "ref": "ground",
+     "h": 0.0
+    },
+    "top": {
+     "ref": "deck",
+     "h": -1.2
+    },
+    "bridge_material": "concrete",
+    "material_note": "the photographs show pale piers of two shafts and a beam between; that they are concrete is by eye"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.1986846,
+       39.8913625
+      ],
+      [
+       -75.1986427,
+       39.8913939
+      ],
+      [
+       -75.1986794,
+       39.891423
+      ],
+      [
+       -75.1987213,
+       39.8913916
+      ],
+      [
+       -75.1986846,
+       39.8913625
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "pier 1 shaft north-west",
+    "form": "bridge_block",
+    "start_year": 1976.25,
+    "end_year": 9999.0,
+    "level": 0,
+    "height_m": 41.05,
+    "height_source": "up to the lower chord, or to the haunch over a river pier",
+    "footprint_method": "its station from the survey's grids, under the drawn truss line; its size by eye from the photographs",
+    "position_error_m": 5.0,
+    "confidence": 1,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "PennDOT open data, Pennsylvania bridges (National Bridge Inventory fields), queried 2026-12-09",
+      "url": "https://gis.penndot.pa.gov/gis/rest/services/opendata/pennsylvaniabridges/MapServer/0",
+      "note": "main_spans: 3; 'BRKEY 38530 MAINSPANS: 3'"
+     },
+     {
+      "title": "Photographs of the Girard Point Bridge on Wikimedia Commons (docs/sources.md)",
+      "url": "https://commons.wikimedia.org/wiki/Category:Girard_Point_Bridge",
+      "note": "haunch: a haunched lower chord at the two river piers; piers of two shafts; seen in 'Girard Point Bridge from Platt Bridge' and 'Phila Girard Point Bridge01'"
+     },
+     {
+      "title": "City of Philadelphia LiDAR, April 2025 (PASDA), as 1 m grids of its high-vegetation and building points (tools/make_tree_heights.py)",
+      "url": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7158",
+      "note": "the pier's cap under the lower chord"
+     }
+    ],
+    "bottom": {
+     "ref": "ground",
+     "h": 0.0
+    },
+    "top": {
+     "ref": "deck",
+     "h": -1.2
+    },
+    "bridge_material": "concrete",
+    "material_note": "the photographs show pale piers of two shafts and a beam between; that they are concrete is by eye"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.1989361,
+       39.8915618
+      ],
+      [
+       -75.1988942,
+       39.8915932
+      ],
+      [
+       -75.1989309,
+       39.8916223
+      ],
+      [
+       -75.1989728,
+       39.8915909
+      ],
+      [
+       -75.1989361,
+       39.8915618
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "pier 1 beam",
+    "form": "bridge_block",
+    "start_year": 1976.25,
+    "end_year": 9999.0,
+    "level": 0,
+    "height_m": 34.01,
+    "height_source": "its top at the cap in the survey's grids; its depth by eye",
+    "footprint_method": "between the pier's shafts",
+    "position_error_m": 5.0,
+    "confidence": 1,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "PennDOT open data, Pennsylvania bridges (National Bridge Inventory fields), queried 2026-12-09",
+      "url": "https://gis.penndot.pa.gov/gis/rest/services/opendata/pennsylvaniabridges/MapServer/0",
+      "note": "main_spans: 3; 'BRKEY 38530 MAINSPANS: 3'"
+     },
+     {
+      "title": "Photographs of the Girard Point Bridge on Wikimedia Commons (docs/sources.md)",
+      "url": "https://commons.wikimedia.org/wiki/Category:Girard_Point_Bridge",
+      "note": "haunch: a haunched lower chord at the two river piers; piers of two shafts; seen in 'Girard Point Bridge from Platt Bridge' and 'Phila Girard Point Bridge01'"
+     },
+     {
+      "title": "City of Philadelphia LiDAR, April 2025 (PASDA), as 1 m grids of its high-vegetation and building points (tools/make_tree_heights.py)",
+      "url": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7158",
+      "note": "the pier's cap under the lower chord"
+     }
+    ],
+    "bottom": {
+     "ref": "deck",
+     "h": -11.24
+    },
+    "top": {
+     "ref": "deck",
+     "h": -8.24
+    },
+    "bridge_material": "concrete",
+    "material_note": "the photographs show pale piers of two shafts and a beam between; that they are concrete is by eye"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.1987171,
+       39.8913947
+      ],
+      [
+       -75.1986836,
+       39.8914198
+      ],
+      [
+       -75.1988984,
+       39.8915901
+      ],
+      [
+       -75.1989319,
+       39.891565
+      ],
+      [
+       -75.1987171,
+       39.8913947
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "pier 2 shaft south-east",
+    "form": "bridge_block",
+    "start_year": 1976.25,
+    "end_year": 9999.0,
+    "level": 0,
+    "height_m": 28.48,
+    "height_source": "up to the lower chord, or to the haunch over a river pier",
+    "footprint_method": "its station from the survey's grids, under the drawn truss line; its size by eye from the photographs",
+    "position_error_m": 5.0,
+    "confidence": 1,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "PennDOT open data, Pennsylvania bridges (National Bridge Inventory fields), queried 2026-12-09",
+      "url": "https://gis.penndot.pa.gov/gis/rest/services/opendata/pennsylvaniabridges/MapServer/0",
+      "note": "main_spans: 3; 'BRKEY 38530 MAINSPANS: 3'"
+     },
+     {
+      "title": "Photographs of the Girard Point Bridge on Wikimedia Commons (docs/sources.md)",
+      "url": "https://commons.wikimedia.org/wiki/Category:Girard_Point_Bridge",
+      "note": "haunch: a haunched lower chord at the two river piers; piers of two shafts; seen in 'Girard Point Bridge from Platt Bridge' and 'Phila Girard Point Bridge01'"
+     },
+     {
+      "title": "City of Philadelphia LiDAR, April 2025 (PASDA), as 1 m grids of its high-vegetation and building points (tools/make_tree_heights.py)",
+      "url": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7158",
+      "note": "the pier's cap under the lower chord"
+     }
+    ],
+    "bottom": {
+     "ref": "ground",
+     "h": 0.0
+    },
+    "top": {
+     "ref": "deck",
+     "h": -16.03
+    },
+    "bridge_material": "concrete",
+    "material_note": "the photographs show pale piers of two shafts and a beam between; that they are concrete is by eye"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.1977864,
+       39.8920223
+      ],
+      [
+       -75.1977194,
+       39.8920725
+      ],
+      [
+       -75.197756,
+       39.8921016
+      ],
+      [
+       -75.1978231,
+       39.8920514
+      ],
+      [
+       -75.1977864,
+       39.8920223
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "pier 2 shaft north-west",
+    "form": "bridge_block",
+    "start_year": 1976.25,
+    "end_year": 9999.0,
+    "level": 0,
+    "height_m": 28.48,
+    "height_source": "up to the lower chord, or to the haunch over a river pier",
+    "footprint_method": "its station from the survey's grids, under the drawn truss line; its size by eye from the photographs",
+    "position_error_m": 5.0,
+    "confidence": 1,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "PennDOT open data, Pennsylvania bridges (National Bridge Inventory fields), queried 2026-12-09",
+      "url": "https://gis.penndot.pa.gov/gis/rest/services/opendata/pennsylvaniabridges/MapServer/0",
+      "note": "main_spans: 3; 'BRKEY 38530 MAINSPANS: 3'"
+     },
+     {
+      "title": "Photographs of the Girard Point Bridge on Wikimedia Commons (docs/sources.md)",
+      "url": "https://commons.wikimedia.org/wiki/Category:Girard_Point_Bridge",
+      "note": "haunch: a haunched lower chord at the two river piers; piers of two shafts; seen in 'Girard Point Bridge from Platt Bridge' and 'Phila Girard Point Bridge01'"
+     },
+     {
+      "title": "City of Philadelphia LiDAR, April 2025 (PASDA), as 1 m grids of its high-vegetation and building points (tools/make_tree_heights.py)",
+      "url": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7158",
+      "note": "the pier's cap under the lower chord"
+     }
+    ],
+    "bottom": {
+     "ref": "ground",
+     "h": 0.0
+    },
+    "top": {
+     "ref": "deck",
+     "h": -16.03
+    },
+    "bridge_material": "concrete",
+    "material_note": "the photographs show pale piers of two shafts and a beam between; that they are concrete is by eye"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.198038,
+       39.8922216
+      ],
+      [
+       -75.1979709,
+       39.8922718
+      ],
+      [
+       -75.1980076,
+       39.8923009
+      ],
+      [
+       -75.1980747,
+       39.8922507
+      ],
+      [
+       -75.198038,
+       39.8922216
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "pier 2 beam",
+    "form": "bridge_block",
+    "start_year": 1976.25,
+    "end_year": 9999.0,
+    "level": 0,
+    "height_m": 28.48,
+    "height_source": "its top at the cap in the survey's grids; its depth by eye",
+    "footprint_method": "between the pier's shafts",
+    "position_error_m": 5.0,
+    "confidence": 1,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "PennDOT open data, Pennsylvania bridges (National Bridge Inventory fields), queried 2026-12-09",
+      "url": "https://gis.penndot.pa.gov/gis/rest/services/opendata/pennsylvaniabridges/MapServer/0",
+      "note": "main_spans: 3; 'BRKEY 38530 MAINSPANS: 3'"
+     },
+     {
+      "title": "Photographs of the Girard Point Bridge on Wikimedia Commons (docs/sources.md)",
+      "url": "https://commons.wikimedia.org/wiki/Category:Girard_Point_Bridge",
+      "note": "haunch: a haunched lower chord at the two river piers; piers of two shafts; seen in 'Girard Point Bridge from Platt Bridge' and 'Phila Girard Point Bridge01'"
+     },
+     {
+      "title": "City of Philadelphia LiDAR, April 2025 (PASDA), as 1 m grids of its high-vegetation and building points (tools/make_tree_heights.py)",
+      "url": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7158",
+      "note": "the pier's cap under the lower chord"
+     }
+    ],
+    "bottom": {
+     "ref": "deck",
+     "h": -19.03
+    },
+    "top": {
+     "ref": "deck",
+     "h": -16.03
+    },
+    "bridge_material": "concrete",
+    "material_note": "the photographs show pale piers of two shafts and a beam between; that they are concrete is by eye"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.1978189,
+       39.8920545
+      ],
+      [
+       -75.1977602,
+       39.8920984
+      ],
+      [
+       -75.1979751,
+       39.8922687
+      ],
+      [
+       -75.1980338,
+       39.8922248
+      ],
+      [
+       -75.1978189,
+       39.8920545
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "pier 3 shaft south-east",
+    "form": "bridge_block",
+    "start_year": 1976.25,
+    "end_year": 9999.0,
+    "level": 0,
+    "height_m": 28.73,
+    "height_source": "up to the lower chord, or to the haunch over a river pier",
+    "footprint_method": "its station from the survey's grids, under the drawn truss line; its size by eye from the photographs",
+    "position_error_m": 5.0,
+    "confidence": 1,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "PennDOT open data, Pennsylvania bridges (National Bridge Inventory fields), queried 2026-12-09",
+      "url": "https://gis.penndot.pa.gov/gis/rest/services/opendata/pennsylvaniabridges/MapServer/0",
+      "note": "main_spans: 3; 'BRKEY 38530 MAINSPANS: 3'"
+     },
+     {
+      "title": "Photographs of the Girard Point Bridge on Wikimedia Commons (docs/sources.md)",
+      "url": "https://commons.wikimedia.org/wiki/Category:Girard_Point_Bridge",
+      "note": "haunch: a haunched lower chord at the two river piers; piers of two shafts; seen in 'Girard Point Bridge from Platt Bridge' and 'Phila Girard Point Bridge01'"
+     },
+     {
+      "title": "City of Philadelphia LiDAR, April 2025 (PASDA), as 1 m grids of its high-vegetation and building points (tools/make_tree_heights.py)",
+      "url": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7158",
+      "note": "the pier's cap under the lower chord"
+     }
+    ],
+    "bottom": {
+     "ref": "ground",
+     "h": 0.0
+    },
+    "top": {
+     "ref": "deck",
+     "h": -16.35
+    },
+    "bridge_material": "concrete",
+    "material_note": "the photographs show pale piers of two shafts and a beam between; that they are concrete is by eye"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.1959743,
+       39.8933537
+      ],
+      [
+       -75.1959072,
+       39.8934039
+      ],
+      [
+       -75.1959439,
+       39.893433
+      ],
+      [
+       -75.1960109,
+       39.8933828
+      ],
+      [
+       -75.1959743,
+       39.8933537
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "pier 3 shaft north-west",
+    "form": "bridge_block",
+    "start_year": 1976.25,
+    "end_year": 9999.0,
+    "level": 0,
+    "height_m": 28.73,
+    "height_source": "up to the lower chord, or to the haunch over a river pier",
+    "footprint_method": "its station from the survey's grids, under the drawn truss line; its size by eye from the photographs",
+    "position_error_m": 5.0,
+    "confidence": 1,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "PennDOT open data, Pennsylvania bridges (National Bridge Inventory fields), queried 2026-12-09",
+      "url": "https://gis.penndot.pa.gov/gis/rest/services/opendata/pennsylvaniabridges/MapServer/0",
+      "note": "main_spans: 3; 'BRKEY 38530 MAINSPANS: 3'"
+     },
+     {
+      "title": "Photographs of the Girard Point Bridge on Wikimedia Commons (docs/sources.md)",
+      "url": "https://commons.wikimedia.org/wiki/Category:Girard_Point_Bridge",
+      "note": "haunch: a haunched lower chord at the two river piers; piers of two shafts; seen in 'Girard Point Bridge from Platt Bridge' and 'Phila Girard Point Bridge01'"
+     },
+     {
+      "title": "City of Philadelphia LiDAR, April 2025 (PASDA), as 1 m grids of its high-vegetation and building points (tools/make_tree_heights.py)",
+      "url": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7158",
+      "note": "the pier's cap under the lower chord"
+     }
+    ],
+    "bottom": {
+     "ref": "ground",
+     "h": 0.0
+    },
+    "top": {
+     "ref": "deck",
+     "h": -16.35
+    },
+    "bridge_material": "concrete",
+    "material_note": "the photographs show pale piers of two shafts and a beam between; that they are concrete is by eye"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.1962259,
+       39.8935531
+      ],
+      [
+       -75.1961588,
+       39.8936033
+      ],
+      [
+       -75.1961955,
+       39.8936324
+      ],
+      [
+       -75.1962626,
+       39.8935822
+      ],
+      [
+       -75.1962259,
+       39.8935531
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "pier 3 beam",
+    "form": "bridge_block",
+    "start_year": 1976.25,
+    "end_year": 9999.0,
+    "level": 0,
+    "height_m": 28.73,
+    "height_source": "its top at the cap in the survey's grids; its depth by eye",
+    "footprint_method": "between the pier's shafts",
+    "position_error_m": 5.0,
+    "confidence": 1,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "PennDOT open data, Pennsylvania bridges (National Bridge Inventory fields), queried 2026-12-09",
+      "url": "https://gis.penndot.pa.gov/gis/rest/services/opendata/pennsylvaniabridges/MapServer/0",
+      "note": "main_spans: 3; 'BRKEY 38530 MAINSPANS: 3'"
+     },
+     {
+      "title": "Photographs of the Girard Point Bridge on Wikimedia Commons (docs/sources.md)",
+      "url": "https://commons.wikimedia.org/wiki/Category:Girard_Point_Bridge",
+      "note": "haunch: a haunched lower chord at the two river piers; piers of two shafts; seen in 'Girard Point Bridge from Platt Bridge' and 'Phila Girard Point Bridge01'"
+     },
+     {
+      "title": "City of Philadelphia LiDAR, April 2025 (PASDA), as 1 m grids of its high-vegetation and building points (tools/make_tree_heights.py)",
+      "url": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7158",
+      "note": "the pier's cap under the lower chord"
+     }
+    ],
+    "bottom": {
+     "ref": "deck",
+     "h": -19.35
+    },
+    "top": {
+     "ref": "deck",
+     "h": -16.35
+    },
+    "bridge_material": "concrete",
+    "material_note": "the photographs show pale piers of two shafts and a beam between; that they are concrete is by eye"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.1960068,
+       39.8933859
+      ],
+      [
+       -75.1959481,
+       39.8934299
+      ],
+      [
+       -75.196163,
+       39.8936002
+      ],
+      [
+       -75.1962217,
+       39.8935563
+      ],
+      [
+       -75.1960068,
+       39.8933859
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "pier 4 shaft south-east",
+    "form": "bridge_block",
+    "start_year": 1976.25,
+    "end_year": 9999.0,
+    "level": 0,
+    "height_m": 41.0,
+    "height_source": "up to the lower chord, or to the haunch over a river pier",
+    "footprint_method": "its station from the survey's grids, under the drawn truss line; its size by eye from the photographs",
+    "position_error_m": 5.0,
+    "confidence": 1,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "PennDOT open data, Pennsylvania bridges (National Bridge Inventory fields), queried 2026-12-09",
+      "url": "https://gis.penndot.pa.gov/gis/rest/services/opendata/pennsylvaniabridges/MapServer/0",
+      "note": "main_spans: 3; 'BRKEY 38530 MAINSPANS: 3'"
+     },
+     {
+      "title": "Photographs of the Girard Point Bridge on Wikimedia Commons (docs/sources.md)",
+      "url": "https://commons.wikimedia.org/wiki/Category:Girard_Point_Bridge",
+      "note": "haunch: a haunched lower chord at the two river piers; piers of two shafts; seen in 'Girard Point Bridge from Platt Bridge' and 'Phila Girard Point Bridge01'"
+     },
+     {
+      "title": "City of Philadelphia LiDAR, April 2025 (PASDA), as 1 m grids of its high-vegetation and building points (tools/make_tree_heights.py)",
+      "url": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7158",
+      "note": "the pier's cap under the lower chord"
+     }
+    ],
+    "bottom": {
+     "ref": "ground",
+     "h": 0.0
+    },
+    "top": {
+     "ref": "deck",
+     "h": -1.2
+    },
+    "bridge_material": "concrete",
+    "material_note": "the photographs show pale piers of two shafts and a beam between; that they are concrete is by eye"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.1950527,
+       39.8940309
+      ],
+      [
+       -75.1950108,
+       39.8940623
+      ],
+      [
+       -75.1950475,
+       39.8940914
+      ],
+      [
+       -75.1950894,
+       39.89406
+      ],
+      [
+       -75.1950527,
+       39.8940309
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "pier 4 shaft north-west",
+    "form": "bridge_block",
+    "start_year": 1976.25,
+    "end_year": 9999.0,
+    "level": 0,
+    "height_m": 41.0,
+    "height_source": "up to the lower chord, or to the haunch over a river pier",
+    "footprint_method": "its station from the survey's grids, under the drawn truss line; its size by eye from the photographs",
+    "position_error_m": 5.0,
+    "confidence": 1,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "PennDOT open data, Pennsylvania bridges (National Bridge Inventory fields), queried 2026-12-09",
+      "url": "https://gis.penndot.pa.gov/gis/rest/services/opendata/pennsylvaniabridges/MapServer/0",
+      "note": "main_spans: 3; 'BRKEY 38530 MAINSPANS: 3'"
+     },
+     {
+      "title": "Photographs of the Girard Point Bridge on Wikimedia Commons (docs/sources.md)",
+      "url": "https://commons.wikimedia.org/wiki/Category:Girard_Point_Bridge",
+      "note": "haunch: a haunched lower chord at the two river piers; piers of two shafts; seen in 'Girard Point Bridge from Platt Bridge' and 'Phila Girard Point Bridge01'"
+     },
+     {
+      "title": "City of Philadelphia LiDAR, April 2025 (PASDA), as 1 m grids of its high-vegetation and building points (tools/make_tree_heights.py)",
+      "url": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7158",
+      "note": "the pier's cap under the lower chord"
+     }
+    ],
+    "bottom": {
+     "ref": "ground",
+     "h": 0.0
+    },
+    "top": {
+     "ref": "deck",
+     "h": -1.2
+    },
+    "bridge_material": "concrete",
+    "material_note": "the photographs show pale piers of two shafts and a beam between; that they are concrete is by eye"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.1953044,
+       39.8942304
+      ],
+      [
+       -75.1952625,
+       39.8942617
+      ],
+      [
+       -75.1952991,
+       39.8942908
+      ],
+      [
+       -75.195341,
+       39.8942594
+      ],
+      [
+       -75.1953044,
+       39.8942304
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "pier 4 beam",
+    "form": "bridge_block",
+    "start_year": 1976.25,
+    "end_year": 9999.0,
+    "level": 0,
+    "height_m": 31.88,
+    "height_source": "its top at the cap in the survey's grids; its depth by eye",
+    "footprint_method": "between the pier's shafts",
+    "position_error_m": 5.0,
+    "confidence": 1,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "PennDOT open data, Pennsylvania bridges (National Bridge Inventory fields), queried 2026-12-09",
+      "url": "https://gis.penndot.pa.gov/gis/rest/services/opendata/pennsylvaniabridges/MapServer/0",
+      "note": "main_spans: 3; 'BRKEY 38530 MAINSPANS: 3'"
+     },
+     {
+      "title": "Photographs of the Girard Point Bridge on Wikimedia Commons (docs/sources.md)",
+      "url": "https://commons.wikimedia.org/wiki/Category:Girard_Point_Bridge",
+      "note": "haunch: a haunched lower chord at the two river piers; piers of two shafts; seen in 'Girard Point Bridge from Platt Bridge' and 'Phila Girard Point Bridge01'"
+     },
+     {
+      "title": "City of Philadelphia LiDAR, April 2025 (PASDA), as 1 m grids of its high-vegetation and building points (tools/make_tree_heights.py)",
+      "url": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7158",
+      "note": "the pier's cap under the lower chord"
+     }
+    ],
+    "bottom": {
+     "ref": "deck",
+     "h": -13.33
+    },
+    "top": {
+     "ref": "deck",
+     "h": -10.33
+    },
+    "bridge_material": "concrete",
+    "material_note": "the photographs show pale piers of two shafts and a beam between; that they are concrete is by eye"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.1950852,
+       39.8940631
+      ],
+      [
+       -75.1950517,
+       39.8940883
+      ],
+      [
+       -75.1952666,
+       39.8942586
+      ],
+      [
+       -75.1953002,
+       39.8942335
+      ],
+      [
+       -75.1950852,
+       39.8940631
+      ]
+     ]
+    ]
+   }
+  }
+ ]
+}

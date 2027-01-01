@@ -1,0 +1,521 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Open Philly: methodology</title>
+<link rel="icon" type="image/svg+xml" href="favicon.svg" />
+<style>
+  body { font-family: Georgia, serif; max-width: 760px; margin: 40px auto; padding: 0 20px; line-height: 1.5; color: #222; }
+  h1, h2, h3 { font-weight: normal; }
+  code { font-family: ui-monospace, monospace; font-size: .9em; }
+  li { margin-bottom: .4em; }
+  table.glance { border-collapse: collapse; font-size: .92em; margin: .6em 0 1em; width: min(1040px, 94vw); margin-left: calc((100% - min(1040px, 94vw)) / 2); }
+  table.glance th, table.glance td { text-align: left; vertical-align: top; padding: 4px 8px; border-top: 1px solid #ddd; }
+  table.glance th { font-weight: bold; border-top: none; }
+  /* a phone: the wide table scrolls in its own box, and long file names break */
+  @media (max-width: 700px) { body { margin: 20px auto; } table { display: block; overflow-x: auto; } table.glance { width: auto; margin-left: 0; } code { overflow-wrap: anywhere; }
+    /* the summary table's rows become short blocks, one part under another */
+    table.glance tbody, table.glance tr, table.glance td { display: block; } table.glance tr:first-child { display: none; }
+    table.glance tr { border-top: 1px solid #ddd; padding: 8px 0; } table.glance td { border: 0; padding: 1px 0; } table.glance td:first-child { font-weight: bold; } }
+  .toc { background: #f6f4ee; border-radius: 6px; padding: 10px 16px; margin: 1.4em 0; font-size: .95em; }
+  .toc ul { list-style: none; margin: .4em 0 0; padding: 0; } .toc ul ul { margin: .2em 0 .4em; padding-left: 14px; font-size: .94em; }
+  .toc li { margin: .25em 0; } .toc a { color: #2a4d69; text-decoration: none; } .toc a:hover { text-decoration: underline; }
+  summary { cursor: pointer; } .toc summary { font-weight: bold; }
+  details.more > summary { color: #2a4d69; } li > details.more > summary { color: inherit; }
+  details.more[open] { border-left: 3px solid #ddd6c6; padding-left: 14px; margin-bottom: 1em; } li > details.more[open] { padding-left: 10px; }
+  h2 { margin-top: 2em; padding-top: .6em; border-top: 1px solid #ddd; } h3 { margin-bottom: .3em; } h3 + p { margin-top: .2em; }
+  h2, h3 { scroll-margin-top: 12px; }
+  @media (max-width: 1239px) { .toc ul ul { display: none; } .toc > details > ul { columns: 2 220px; } }
+  /* a wide window: the contents stay beside the text */
+  @media (min-width: 1240px) { body { margin-left: max(320px, calc(50% - 300px)); }
+    .toc { position: fixed; left: max(20px, calc(50% - 620px)); top: 24px; width: 250px; max-height: calc(100vh - 48px); overflow-y: auto; box-sizing: border-box; margin: 0; }
+    table.glance { width: auto; margin-left: 0; } }
+  @media print { .toc { position: static; width: auto; max-height: none; } }
+  .warn { background: #fff4e0; border-left: 4px solid #d08060; padding: 8px 12px; }
+</style>
+</head>
+<body>
+<h1>How this scene was made</h1>
+<p>This page describes a model of Philadelphia as it stands in 2026: what is measured, what is inferred from records, and what is drawn by rule. The sources are listed at the end. For a short introduction, see <a href="about.html">About Open Philly</a>. Russell Richie built this with Claude, an AI coding tool, which wrote the code. The building outlines, heights, and dates come from public records, not from the AI.</p>
+
+<nav class="toc" aria-label="On this page"><details open><summary>On this page</summary>
+<ul>
+<li><a href="#at-a-glance">At a glance</a></li>
+<li><a href="#measured">What is measured</a><ul><li><a href="#buildings">Buildings</a></li><li><a href="#landmarks">Landmarks</a></li><li><a href="#art-museum">The Museum of Art</a></li><li><a href="#city-hall">City Hall</a></li><li><a href="#dilworth-park">Dilworth Park</a></li><li><a href="#streets">Streets</a></li><li><a href="#parks">Parks</a></li><li><a href="#trees">Trees</a></li><li><a href="#water-and-rail">Water, rail, and stations</a></li><li><a href="#parking-lots">Parking lots</a></li><li><a href="#airports">Airports</a></li><li><a href="#ground">The ground and its height</a></li></ul></li>
+<li><a href="#year-built">The year each building was built</a><ul><li><a href="#beyond">Beyond the city limits</a></li></ul></li>
+<li><a href="#illustrative">Illustrative detail</a><ul><li><a href="#d-buildings">Walls, windows, and roofs</a></li><li><a href="#d-land">Land, streets, and water</a></li><li><a href="#railways">Rail and bridges</a></li><li><a href="#traffic">Traffic</a></li><li><a href="#street-scale">Street layout and parking</a></li></ul></li>
+
+
+
+
+<li><a href="#look">The look</a></li>
+<li><a href="#building-card">The card on a building</a></li>
+<li><a href="#title-card">The title card</a></li>
+<li><a href="#feedback">Feedback and privacy</a></li>
+
+<li><a href="#licenses">Licenses</a></li>
+<li><a href="#sources">Sources</a></li>
+</ul>
+</details></nav>
+
+<h2 id="at-a-glance">At a glance</h2>
+<p><b>Measured</b>: from a survey or record of that object. <b>By rule</b>: drawn from a stated rule of what is typical, never a record of the one object; the "illustrative detail" switch turns off what is drawn only for looks, such as windows, roof forms, and parked cars. <b>Modeled</b>: a computer model's reading of photographs. Each row links to its section below.</p>
+<table class="glance">
+<tr><th>On screen</th><th>From</th><th>How far to trust it</th></tr>
+<tr><td><a href="#buildings">Buildings</a></td><td>Measured: the City's LiDAR footprints and heights</td><td>The outline and nearly every height are measured; the <a href="#year-built">year built</a> is from a record, or an estimate, or not known; most roofs' shapes are measured, simplified to a few flat and sloping pieces; walls, windows, and the other roofs' forms are by rule.</td></tr>
+<tr><td><a href="#trees">Trees</a></td><td>Measured up close; by rule farther off</td><td>Up close, each tree is a treetop the City's LiDAR found; farther off, the canopy's density is measured but each crown is placed by rule.</td></tr>
+<tr><td><a href="#streets">Streets and lanes</a></td><td>Measured: the City's centerlines and curbs</td><td>Bike lanes, bus lanes, and most crosswalks are recorded; crosswalks at some signals, other paint, and where parking lanes lie are by rule.</td></tr>
+<tr><td><a href="#railways">Bridges and expressways</a></td><td>Measured routes; structure by rule</td><td>The main parts of the named landmark bridges follow engineering records and surveys; their small members, and other decks, columns, and piers, are typical forms.</td></tr>
+<tr><td><a href="#railways">Rail</a></td><td>Measured: OpenHistoricalMap and OpenStreetMap</td><td>Routes are mapped; the track count on some lines, and rails and ties up close, are by rule.</td></tr>
+<tr><td><a href="#parking-lots">Parking lots</a></td><td>Modeled from the City's 2025 aerial photographs</td><td>Right in pattern, not lot by lot: it misses empty or shaded lots and takes some yards and roofs for lots.</td></tr>
+<tr><td><a href="#airports">Airports</a></td><td>Mapped: OpenStreetMap, at published runway widths</td><td>Runways, taxiways, and aprons are mapped; taxiway widths are typical of each airport; the grass and the runway paint are by rule.</td></tr>
+<tr><td><a href="#traffic">Parked cars</a></td><td>By rule</td><td>Only where the measured curb leaves room for a legal parking lane; no car is a record.</td></tr>
+<tr><td><a href="#traffic">Moving traffic</a></td><td>By rule</td><td>Routes come from mapped data; each vehicle, and how many there are, are illustrative.</td></tr>
+<tr><td><a href="#ground">The ground</a></td><td>Measured: the USGS bare-earth LiDAR</td><td>The heights are measured; the hills are drawn twice as tall as they are, so they show from above.</td></tr>
+
+</table>
+
+
+<h2 id="measured">What is measured</h2>
+<h3 id="buildings">Buildings</h3>
+<p>Outlines and heights are the City's own building footprints, measured by laser survey (LiDAR), about half a million of them. Buildings that records or a later survey show are gone are left out, and some it leaves out are added.</p>
+<details class="more"><summary>The details</summary>
+<p>Building footprints and heights are the City of Philadelphia's LiDAR-derived building footprints, about half a million polygons; how old each building is, which sets how it is drawn, is in the next section. About two thousand buildings that the City's footprints leave out, most of them put up since 2015, are traced from its LiDAR survey of April 2025, which also gives their heights. Nearly all were found by rule: a roof the survey saw is added where a building permit, a property record, OpenStreetMap, or an earlier survey of the city also shows a building, or where it is too large to be anything else. A small share will be wrong.</p>
+<p>Roofs. The same survey, as a grid of roof heights 1 m apart, gives most buildings under 30 m the shape of their roof: a flat height, or up to four pieces (twelve on a large roof), each flat, sloping, or a gable, that part along straight lines where the roof steps by about a meter or more. A lower back wing, a porch roof, and a house's gable are drawn where the survey found them. It is a simplified shape: dormers, chimneys, hips, valleys, and small steps are not drawn: those under a meter, and between two flat levels any whose wall would be under 10 m² (on a rowhouse, a drop of about 2 m). A narrow rowhouse is given a slope only toward its street or its yard, and only where enough of it was surveyed to tell and the slope fits the survey closely, and a building whose walls are not square to each other takes flat pieces only. Where the survey found too little of a roof (often under trees), and on buildings with a courtyard or finished after the survey, the building keeps the City's one height, and its roof form is by rule; but where that height is more than 3 m from the survey over much of a large building, the building is drawn as blocks at the levels the survey found. Landmarks, the buildings beside them, and taller buildings are measured in other ways, described below. From far off, a building is drawn at its roof's average height.</p>
+<p>The City's footprints keep some outlines after their building is demolished, so an outline is not drawn when the Department of Licenses and Inspections records a completed demolition of it and the City's LiDAR survey of April 2025 shows no roof over most of it, or when that survey shows no roof over it, few trees, and roofs on the buildings around it. A large outline is left out this way only when the City's property records also show no building on the lot, since the survey's processing can take a large, low, flat roof for the ground, or when we looked at it in the City's 2025 aerial photograph and saw no building there. A few outlines that take in open ground beside their building are cut back to the building in the same way.</p>
+<p>An outline is kept, and listed in a report rather than left out, when the evidence is mixed: when it lies mostly under trees, which can hide a small building as well as grow over a cleared lot; when the survey shows a roof over part of it; when the assessor records a building on the lot built since 2015, which the outline may be; when it is too small to measure or lies in a gap of the survey; in a cemetery, whose vaults the survey often misses; and for piers. A shed or garage whose roof the survey found stands like any building.</p>
+<p>A few buildings stand over a street: a college building over 17th Street, a shopping mall over 9th Street, and the stations of the Market-Frankford El. The part over the street is drawn from its underside up, so the street runs through. Only the underside over 9th Street was measured, at 5 m; the others are drawn at that height by assumption.</p>
+<p>A small outline (under 200 m²) that stands mostly (80% or more) in the river is taken to be a bridge pier, a dolphin, or a light that the City mapped as a building, and is not drawn as one; larger outlines over the water are pier sheds and stand.</p>
+</details>
+
+<h3 id="landmarks">Landmarks</h3>
+<p>Well-known buildings are drawn from architectural surveys, OpenStreetMap, and laser surveys. Tall buildings are split into their real steps and setbacks. Some landmarks are drawn in more detail when you come near; that detail is illustrative.</p>
+<details class="more"><summary>The details</summary>
+<p>Landmarks are drawn from Historic American Buildings Survey records, OpenStreetMap building parts, and the sources each part cites. Some landmarks with no recorded parts are split by roof height measured in the USGS 3D Elevation Program's LiDAR survey of 2024; each part's height is the median of its roof, and the parts show the building as it stands now. Buildings of 30 m and more are split the same way from the City of Philadelphia's own LiDAR survey of April 2025, so podiums, setbacks, and penthouses take their measured heights.</p>
+<p>Seen from nearby, about forty landmarks are drawn as models of their own. Their outlines and main heights are measured; their windows, columns, and ornament follow photographs or measured drawings in kind and are illustrative. With illustrative detail off, or from farther away, the plainer forms described here are drawn instead.</p>
+<p>A roof that slopes or rises in a narrow tower has no such step, so the domes, crowns, and church towers of a named list of landmarks are drawn instead in bands of roof height, most of them 3 m each, from the same survey's 1 m grid of roof heights: each band is a part at the median height of its cells.</p>
+<p>Franklin Field, Lincoln Financial Field, and Citizens Bank Park are drawn from plans read by hand off the same survey, with the City's 2025 aerial photograph beside it: each bank of seats rises in even steps of about 2.2 m from its measured front to its measured back, and the field stays open. Each part stands on the ground, so an upper deck's overhang is drawn as a wall down to the rows below it.</p>
+<p>The Pennsylvania Convention Center's vaults, gallery, glass front, truck deck, and bridge over Arch Street are laid out from the City's 2025 survey and its 2015 building outlines. The survey has gaps over the middle of the halls, so each vault is carried on between its measured ends. No survey sees under a roof, so the height of the passages for 12th and 13th Streets, and of the bridge's underside, is a judgment, not a measurement.</p>
+<p>In its plainer form, 30th Street Station's two porticos are open: each has ten columns, six across the front and two down each side, as photographs show, each placed and sized by a circle fitted to the survey's points on its shaft and drawn as a 16-sided column to the 71 ft that a published account of the station gives (the cornice's shadow hides their tops from the survey). Over the open bay, the entablature and attic stand on the columns at their measured heights, and the cornice projects as far as the survey measures; how much of the entablature's height the cornice takes is a rule from classical proportions, not a measurement.</p>
+</details>
+
+<h3 id="art-museum">The Museum of Art</h3>
+<p>The roofs, terrace, and great stair are measured from the federal laser survey of 2024.</p>
+<details class="more"><summary>The details</summary>
+<p>The Philadelphia Museum of Art is drawn from the U.S. Geological Survey's LiDAR survey of 2024: six pitched roofs (the center block, the range behind it, the two wings, and the two pavilions), each with its wall lines, eave, and ridge measured from the survey; the terrace it stands on, in two levels; and the stair down to the Parkway. The terrace is a platform of its measured height above the foot of the stair, and the building's heights, its roofs', and its stair's are taken from the same point; on the scene's ground the whole museum stands on the lowest ground under it, at the foot of the stair.</p>
+<p>The stair is drawn as seven slabs that follow the measured slope; they are not a count of its steps. The terrace and stair are drawn in a plain pale tone, since no source for their stone is recorded here; the fountain and planting in its forecourt are traced from the City's 2025 aerial photograph, and colonnades and pediment sculpture are not drawn in this form. Seen from nearby, a more detailed model adds the columns, pediment figures, windows, and terrace walls, which follow photographs in kind and are illustrative.</p>
+</details>
+
+<h3 id="city-hall">City Hall</h3>
+<p>The plan and heights are measured, and the tower follows the building's 1888 plans. Carving, windows, and other fine detail follow photographs in kind, not piece by piece.</p>
+<details class="more"><summary>The details</summary>
+<p>City Hall is drawn from OpenStreetMap's outline of it and its parts, each part's height from the City's LiDAR survey of 2025. Its tower above the masonry shaft (the clock stage, the dome, its dormers, the lantern, and the cupola) is drawn from the section through the tower in the 1888 plans of the building, copied by the Historic American Buildings Survey (HABS PA-1530), scaled to the 548 ft HABS gives, and checked stage by stage against the survey: most stages' tops are within about half a meter of the survey's highest point at that level. The top step of the dome and the cupola under the statue stand about a meter and a half above it, and one step of the dome has no survey points.</p>
+<p>The statue of William Penn on top, 37 ft tall, is drawn as a figure of a few dozen blocks: its outstretched right arm and the charter at its left hip reach to the survey's farthest points from the tower's axis; it faces northeast, as written sources say; and the proportions of its body, legs, coat, and broad-brimmed hat are read from photographs of the statue on Wikimedia Commons. Those proportions are estimates, not measurements, and the figure has no face, folds, or other detail.</p>
+<p>Seen from nearby, City Hall is drawn in more detail, as a model of its own. Its plan, the heights of its roofs, stories, and tower stages, and the reach of its cornices are measured, from the LiDAR survey and the HABS records. Its columns, windows, dormers, carving, arched portals, courtyard walls, and rooftop figures, and the face and dress of the statue, follow photographs in kind, not one by one: how many there are and exactly where each stands are illustrative, and the clock always shows ten past ten. The illustrative detail switch turns this model off and leaves the measured blocks.</p>
+</details>
+
+<h3 id="dilworth-park">Dilworth Park</h3>
+<p>The park is shown as it is in winter, with its ice rink. The rink is seasonal, and the skaters and passersby are illustrative.</p>
+<details class="more"><summary>The details</summary>
+<p>Dilworth Park, beside City Hall, is drawn as it is in winter, when an ice rink takes the place of its fountain. The rink is seasonal: in the winter of 2026 to 2027 it is open from 13 November to 21 February, and for the rest of the year it is not there. Its size, 60 by 120 feet, is what was announced when it first opened. That a cabin with fire pits stands beside it, and that a garden of lit trees fills the lawn, comes from Visit Philadelphia and the Center City District.</p>
+<p>The look of the boards, tents, lights, and garden follows photographs of the rink's earlier seasons. The holiday market is not drawn, since it closes on 1 January.</p>
+<p>Three granite benches north of the garden, three picnic tables in the grove, two round planters, and the slate blue of the chairs are as the City's aerial photograph of April 2025 shows them. Where everything else stands is illustrative, and so are the other tables and benches, the height of the stone seats round the planted beds, the trees wound with lights, the potted evergreens, the lampposts and their plain banners, the skaters, and everyone else in the park: how many there are, who they are, and where they go come from a rule, not from a count.</p>
+<p>The park's two glass subway entrances have the plan and height of the map's own record, and their curve follows the architect's drawing; their panes, handrails, and stairs are illustrative. The aerial survey saw through the glass into the stairwells, so the pavement round the two entrances is drawn level with the plaza beside them. The roof of the cafe north of the rink is measured, and its glass walls are a guess, since no source we opened shows them.</p>
+<p>The illustrative detail switch turns the whole scene off. The trees round the rink are in leaf because the map has one season everywhere else.</p>
+</details>
+
+<h3 id="streets">Streets</h3>
+<p>Streets follow the City's centerlines and are as wide as its curb lines measure. Expressways and ramps, which the curb lines mostly do not reach, take their width from their number of lanes.</p>
+<details class="more"><summary>The details</summary>
+<p>Streets are the city's street centerlines, each drawn as wide as the City's curb lines measure it and between those curbs, where the centerline does not run down the middle of the street; where two pieces of one street are moved by different amounts, both blend to meet where they join, over a distance of our choosing, and a narrow loop street is moved only as far as it can go without folding over itself.</p>
+<p>Expressways and ramps, which the curb lines mostly do not reach, are drawn as wide as OpenStreetMap's count of their lanes at 12 feet a lane, plus a shoulder each side whose width is ours (where it has no count, at a width by rule); where an expressway's two directions would overlap, the shoulders give way and then the two are moved apart until they meet, and where the City draws both directions on one line, each is drawn on its own side of it; where one of them forks, each branch leaves from its own side of the road it parts from and turns back to its own line over a distance of our choosing; where a ramp at street level leaves or joins a street and the two centerlines run side by side, the ramp is drawn beside the street, on the side it turns off to, its lane against the street's edge, and that side of the street has no parked cars.</p>
+</details>
+
+<h3 id="parks">Parks</h3>
+<p>Trees stand where the City's survey found them. Lawns, fields, and courts come from federal land cover, and paths, plazas, and ponds from OpenStreetMap.</p>
+<details class="more"><summary>The details</summary>
+<p>The rear alleys and the drives inside private grounds are OpenStreetMap's service roads, drawn where the City's 2025 aerial photograph or the EPA's 2022 land cover shows paving. Driveways to a single door are left out. Most drives are drawn 6 m wide by assumption; most alleys are as wide as the land cover shows. The drives and paving round 30th Street Station are traced from the photograph, which shows the south plaza while it was being rebuilt.</p>
+<p>Parks are Parks &amp; Recreation properties. Inside them the trees stand where the City's LiDAR survey of April 2025 found them, the lawns, ball fields, and courts between them are the EPA's 2022 land cover and OpenStreetMap's pitches (a pitch is drawn as a court where its sport is played on a hard surface, else as a field; a court OpenStreetMap does not map is drawn as paving), and the paths, plazas, pools, ponds, fountains, playgrounds, parking lots, and monuments are OpenStreetMap's, at their mapped lines and widths (a paved path OpenStreetMap gives no width is drawn as wide as the City's 2025 aerial photograph shows it where the photograph is clear, and otherwise, like any other path, at a typical width for its kind; a monument is a small stone disc). Sand, meadows, wetlands, and planting beds are OpenStreetMap's. Meadows and wetlands fade in over a loose edge, because no source says exactly where they end, and their lighter and darker patches are where the photograph shows them. The bare ground at FDR Park, where sports fields are being built, and the channels of its tidal wetland are traced from the photograph. Washington Square is laid out from a plan measured on a laser survey of 2024 and the same photograph: its walks, brick walls, fountain, tomb, flagpoles, hedges, benches, and trees stand where they were measured, and its lamps are placed by rule. The shapes of its tomb, statue, fountain, and guard houses follow photographs by eye, and its flags are shown as colors only. Franklin Square is laid out the same way: its walks, fountain, carousel, golf course, playgrounds, memorial, station house, pavilion, and trees stand where they were measured, while its lamps and the benches along its walks are placed by rule. Its restroom was read from the photograph of 2025, and its height from a drawing. The shapes and colors of its buildings, carousel, and small golf landmarks follow photographs by eye, its fountain is shown running, and its playgrounds are shown as they were in 2025. Logan Circle's lawns, beds, walks, fountain, hedges, benches, and trees stand where the same survey measured them, and most of its lamps; the forms of the fountain's three river figures and its small animals follow photographs by eye, and its fountain is shown running. Rittenhouse Square is laid out from a plan measured on laser surveys of 2024 and 2025 and the same photograph: its walks, beds, walls, pool, benches, statues, and the trees round its plaza stand where they were measured. The survey lacks the square's southern edge, so the two southern gates and the benches there are placed to match the northern ones, and the lamps are placed by rule. The shapes of its walls, urns, hedges, guardhouse, fountain, and statues follow photographs by eye; they go off with the illustrative detail. The pool beside Memorial Hall has lane lines evenly spaced, and the north and east sides of its deck are drawn like the other two.</p>
+<p>Outside the parks, the walks, plazas, playgrounds, fountains, and statues OpenStreetMap maps off the streets, on campuses, hospital and school grounds, cemeteries, housing estates, and along the rivers, are drawn the same way, leaving out any that run along a street (the street's sidewalk is drawn instead), and on college, hospital, school, church, and other institutional grounds the lawn they cross is the EPA's 2022 land cover.</p>
+<p>Benches, lamps, picnic tables, play equipment, and statues stand where OpenStreetMap has them, and many parks have none mapped. A bench, lamp, or table mapped a few meters off its walk, or on it, is moved to the walk's edge, and a bench is turned to the walk, or to the playground or ball field it stands by, unless the map says which way it faces; a bench with nothing near it to face is left out. Their shapes are typical, the same for every one of a kind, and a statue is a figure on a plinth and not a likeness; the illustrative detail switch turns them off.</p>
+<p>The land cover's paving is used only where OpenStreetMap maps nothing and away from the roads, whose verges and shadows it often counts as paving.</p>
+</details>
+
+<h3 id="trees">Trees</h3>
+<p>Near the camera, nearly every tree is one the City's 2025 survey found, at or close to its measured place, with its measured height and width. Its shape is typical; where the City's tree inventory or aerial photograph tells its kind, its color and outline follow the kind.</p>
+<details class="more"><summary>The details</summary>
+<p>The tree survey was flown with the leaves off, so small holes in a crown are closed, and where it has a gap the land cover's canopy stands in. Near the camera, citywide, each tree the survey found stands in 3D: its place is the highest point of its crown, its height the survey's, and its crown as wide as the canopy that lies nearer to it than to any other treetop.</p>
+<p>The trunk, and the lobes and clumps of leaves its crown is broken into, are by rule, turned a little differently from tree to tree, and are not a record of its form. Some trees have a known kind: the City's 2022 tree inventory names a species within 3 meters, or the City's aerial photograph of 2025, taken before the leaves were out, shows an evergreen. Those take a green and an outline typical of the kind, such as a dark cone for a pine or spruce; the rest take one of four greens by rule. A match to the inventory can be to a neighboring tree. With illustrative detail off the crown is plain and round.</p>
+<p>A treetop found over the river is taken to be part of a bridge and left out. A tall treetop with a very narrow crown, or one with almost nothing at half its height in the few meters around it, is taken to be an overhead wire, a pole, a crane, or the face of a tower beside it, and left out; a real crown fills the ground around its top. One found on a building's roof is a skylight or a rooftop unit that the survey took for leaves, and is left out too, as are the containers and cranes on a working pier.</p>
+<p>A treetop found over a street is usually the crown of a sidewalk tree leaning out, so its trunk is moved to just behind the curb; one in the middle of the street where the land cover shows open road, or beside an elevated railway or bridge, is taken to be a wire, pole, or the structure and left out.</p>
+<p>A treetop found on a rail line or yard track where the land cover shows no canopy is taken to be a catenary pole, a wire, or a parked car and left out; one under canopy at the edge of the line is kept.</p>
+</details>
+
+<h3 id="water-and-rail">Water, rail, and stations</h3>
+<p>Rivers come from the Census Bureau, main rail lines from OpenHistoricalMap, and yards, trolley tracks, and station entrances from OpenStreetMap.</p>
+<details class="more"><summary>The details</summary>
+<p>Water is Census TIGER hydrography.</p>
+<p>Rail lines come from OpenHistoricalMap. It lacks the elevated lines, so the Market Street and Frankford Els and the Reading Railroad's viaduct into Reading Terminal are added from OpenStreetMap; the El's subway is not drawn.</p>
+<p>Rail yards, sidings, and industrial spurs are today's tracks as OpenStreetMap maps them, since OpenHistoricalMap, the source of the main lines, carries only the main lines. Where OpenStreetMap maps one of these tracks on a bridge, it is drawn straight from bank to bank, on a deck of its own.</p>
+<p>Small islands in the middle of a street (a planted circle, a tree the road divides round) have the outlines of the City's curb map. Each is drawn as a low curbed patch, with the street's own pavement round it where the street widens, green where the City's 2025 aerial photo shows soil or grass and gray where it shows pavement. A tree stands on one where the City's 2025 laser survey shows a crown over it.</p>
+<p>Trolley track in the streets, cemeteries, and subway and El entrances are today's, as OpenStreetMap maps them (© OpenStreetMap contributors). The trolley track is drawn in close views as two rails in the road surface at the track's gauge; track in the subway-surface tunnel and in depots is not drawn, and lane lines drawn by rule stop where a trolley car passes.</p>
+<p>A subway entrance whose stair would stand in a roadway, a building, or another stair is moved to the nearest clear place, at most 8 m away, and is left out if there is none. One inside a building is the building's door and is not drawn.</p>
+<p>Playing fields, courts, and running tracks outside the city's parks, at schools, colleges, and clubs, are OpenStreetMap's outlines in plain tones, as in the parks.</p>
+<p>The playing fields inside Franklin Field, Lincoln Financial Field, and Citizens Bank Park, and Franklin Field's running track, are OpenStreetMap's outlines in plain tones. Seen from nearby, the painted lines and the ballpark's infield are drawn as illustrative detail.</p>
+</details>
+
+<h3 id="parking-lots">Parking lots</h3>
+<p>A computer model picked these out of the City's 2025 aerial photographs. The pattern is right, but it misses some lots and marks some yards and roofs by mistake.</p>
+<details class="more"><summary>The details</summary>
+<p>Surface parking lots across the city are drawn in one pale asphalt tone. They are a model's reading of the City's 2025 aerial photographs, not a survey: the parking-lot segmentation model of the University of Illinois's UTEL lab (SegFormer-large-parking; Qiam, Devunuri, and Lehe, "A Pipeline and NIR-Enhanced Dataset for Parking Lot Segmentation", WACV 2025) marked each half-meter pixel it judged more likely than not to be parking.</p>
+<p>The marks were cut by the buildings standing in 2025 and by the City's curb lines, and pieces under 175 m² were dropped; in the scene they are cut again by the streets with their sidewalks, the parks (whose own lots are OpenStreetMap's), the water, and the airports' pavement.</p>
+<p>The model is not exact. Run on the City's 2015 photographs and checked against the City's own map of 2015 parking lots, 63% of the area it marked lay on a mapped lot, and it marked 68% of the lots' area: it misses lots empty of cars or in shade, and takes some yards, plazas, and flat roofs with no footprint for parking. A lot built on since the photograph is still drawn. The stall lines painted in the lots are illustrative detail (below).</p>
+</details>
+
+<h3 id="airports">Airports</h3>
+<p>Runways, taxiways, and aprons are OpenStreetMap's, with runways at their published widths.</p>
+<details class="more"><summary>The details</summary>
+<p>The runways, taxiways, and aprons of Philadelphia International and Northeast Philadelphia airports are OpenStreetMap's (© OpenStreetMap contributors), the part of Philadelphia International in Tinicum Township included. Each runway is as wide as the federal airport data publishes, but for Northeast's runway 6/24, drawn as wide as its pavement shows in the EPA's 2022 land cover. OpenStreetMap gives no width for a taxiway, so all of an airport's taxiways take one width, read from the same land cover where a taxiway stands alone.</p>
+<p>The creeks that the 1842 survey shows on the airports' land are left out unless OpenStreetMap maps one running there today. The grass and the paint on the runways are illustrative detail (below).</p>
+</details>
+
+<h3 id="ground">The ground and its height</h3>
+<p>The land's shape is a federal laser survey. Hills are drawn twice as tall as they are, because most would not show otherwise. Buildings stand at their real heights.</p>
+<details class="more"><summary>The details</summary>
+<p>The ground is the U.S. Geological Survey's bare-earth elevation (3D Elevation Program), from its 1 m survey of 2024 and 2025, on a 5 m grid. Along each expressway, ramp, and rail line, ground that stands well above or below the surrounding grade on a steep slope is taken to be the line's cut or embankment. Inside Lincoln Financial Field and Citizens Bank Park the ground is made level under the field; the ballpark's field, dug about 6.7 m below its street, is shown at that depth not doubled as the relief around it is.</p>
+<p>Buildings stand on the lowest ground under them, and a landmark's parts stand together on the lowest ground under them, leaving out a corner that hangs over a bank. The Museum of Art climbs its hill by its own terrace and stair.</p>
+<p>Expressways, ramps, and rail lines follow heights of their own: OpenStreetMap's bridge and tunnel tags say where they leave the ground, and where it tags nothing, a narrow dip under a line is taken to be a bridge and a narrow rise over it a cut or a tunnel. City streets take OpenStreetMap's bridge tags too, and where it tags nothing, a dip at least 5 m deep and at most 200 m across, with a steep bank, under a street is taken to be a bridge, and a street that crosses the river is always on a bridge, straight between the tops of its banks.</p>
+<p>Where a ramp crosses an expressway or another ramp with no room between them, the one OpenStreetMap puts on the higher level goes over, else the ramp, and no ramp runs in a tunnel that no record shows; where an expressway's or a ramp's height steps where its centerline is split, it comes down from the higher side at 6% instead.</p>
+<p>An expressway on a viaduct holds its deck level between the streets it crosses rather than dipping between them, both directions together, and a city street that runs beside an expressway's viaduct, which OpenStreetMap does not map as on the viaduct itself, is drawn at grade beside it. These are rules, not records of each structure.</p>
+<p>Where the City's 2025 LiDAR survey has points on a street bridge's deck, the street follows the deck it measured. Where a bridge OpenStreetMap tags ends on a valley's side, its deck is carried on to the tops of the banks.</p>
+<p>The four Delaware River bridges' decks rise to the vertical clearance the U.S. Coast Pilot gives for each over the channel, plus a 3 m deck, up a 4% grade from their banks.</p>
+<p>Steep made ground is drawn in a concrete tone, as a retaining wall: a convention, not a record of any wall. A street crosses a cut at street level, as on a bridge; town ground, parks, and other areas are not drawn over a cut, so the cut's floor and walls show.</p>
+<p>An elevated railway stands on a deck under its track at its height over the street (about 30 ft for an El and 20 ft for a railroad viaduct, a rule where no source gives a height). Other raised lines get a deck and supports as illustrative detail (below).</p>
+<p>The ground's heights, with its cuts and fills, are drawn at twice their true value, as the label at the top left says: most of the city's relief is a few meters, which does not read at true scale from the camera's height. Buildings and landmarks stand at their real heights, and so does what a structure adds over the ground under it: a deck's height over a street, a bridge's clearance over the water, a tunnel's depth. With <code>?tgx=1</code> in the address the ground is drawn at true scale, and with <code>?terrain=0</code> the scene is drawn flat.</p>
+</details>
+
+<h2 id="year-built">The year each building was built</h2>
+<p>Each of today's buildings carries the year it was built. The year sets how the building is drawn (its wall and roof materials, its windows, and its roof form follow what was typical where and when it went up; see <a href="#illustrative">illustrative detail</a>), and the <a href="#building-card">building card</a> gives it with how certain it is. Where the year is a record, it is the Office of Property Assessment's, the Skyscraper Center's for most tall buildings, or another source's that the card links to.</p>
+<p>Most assessor years are estimates rounded to five-year bins, so each estimate is spread over a window (15 years before to 10 years after) and never placed before its block was first built up. Where the assessor has no year, the building's year is inferred: it takes the year its block was first built up, which only sets how it is drawn; the card says the year is not recorded.</p>
+<details class="more"><summary>How an inferred year is narrowed</summary>
+<p>Other records narrow an inferred year. The City's building outlines drawn from aerial photographs of 1996, 2004, and 2015 bound late buildings: a building of 40 m² or more whose outline first appears in a later layer was built after the photographs of the last layer that does not show it, and by those of the first that does, unless the assessor recorded its year.</p>
+<p>Buildings of more than 1,000 m² with no assessor year that the 1996 outlines already show, and that the rule had put before 1900, were looked at, one by one, in the City's aerial photographs of 1928, 1959, 1975, 1996, and 2025; where the photos settle it, the building is given a year between the last photo that does not show it and the first that does.</p>
+<p>Where a building's construction date is written down (a campus history, a historic-register nomination), that date is used instead. A building traced from the City's 2025 LiDAR survey takes the year the assessor or its owner gives or, for a few, the year its building permit was completed. Where none gives a year of 2024 or earlier, it is dated from the survey that shows it, and that date is marked as not certain.</p>
+<p>When each block was first built up comes from documented street lines, drawn as a few outlines for dates from 1700 to 1970. For the 1940s on, the USGS topographic maps, which tint built-up areas, correct the dates block by block. An inferred year says roughly how old a building is, not when it went up.</p>
+</details>
+<h3 id="beyond">Beyond the city limits</h3>
+<p>Beyond the city limits the scene draws towns as built-up ground only, in the pale tint a map gives built-up areas and with no buildings, from the USGS topographic maps read on a 100 m grid. Where the maps show no town the land keeps its fields. The maps leave industry, rail yards, cemeteries, parks, and some suburbs untinted, so those places keep their fields too: untinted does not mean unbuilt.</p>
+
+<h2 id="illustrative">Illustrative detail</h2>
+<p>Some of what makes the scene look like a place is not recorded for any single building, field, or vehicle. Such detail is drawn by a documented rule from what is typical of the building's period and place. It never changes a date, a footprint, a height, a position, or a count that the data gives; it is the same every time the scene is drawn; and nothing on screen uses it as evidence. All of it is switched off by the "illustrative detail" toggle in the interactive scene, which leaves the measured geometry in flat tones by kind. Every kind:</p>
+<h3 id="d-buildings">Walls, windows, and roofs</h3>
+<ul>
+  <li><details class="more"><summary><b>Wall and roof materials.</b> A building's recorded material is used where there is one. Otherwise it is drawn from what was typical for its age and district.</summary>
+  <p>Wall and roof materials drawn by share. Where a building has a record of its exterior (a sheet of the 1916 to 1922 Sanborn insurance atlas that shows it, the assessor's exterior finish, or another named source), that record sets its wall class. A garage or other small building with no record of its own, on the same lot as one recorded detached house, is given that house's walls. Where there is no such record, the class is drawn by a hash of its position against shares by the building's year and district: frame against brick from the assessor's records of the houses of that age still standing, the 1894 fire limits, and, for houses of 1900 on, a sample of the 1916 to 1922 Sanborn atlas by planning district; hand-made brick before 1850 and pressed brick after, from the Historical Commission's district inventories; brownstone on a share of taller houses. Which house is the frame one is not known.</p></details></li>
+  <li><details class="more"><summary><b>College campuses.</b> Many buildings at Penn, Drexel, Temple, and the city's other colleges take their walls, year, and use from a named page. The others on college grounds follow a rule.</summary>
+  <p>College campuses. A sourced building's wall is what its page says or what the photograph on it shows. Any other institutional building on ground mapped as a college takes a wall by a hash, against shares by its year counted among the sourced buildings (brick and stone before 1940, brick and concrete after, and glass from 1980). A building of no recorded use and at least 300 m² there is taken to be institutional. Which building is the glass or the concrete one is not known.</p></details></li>
+  <li><b>Tone variants.</b> Each class has a few tones, and a building takes one by a hash, so a row is not one slab. Houses that stand side by side mostly share one, as houses built together do; which houses make a row is worked out from how close they stand, not from a record. Some street fronts are drawn as painted, stuccoed, cleaned, or faced with stone since they were built, and some rows of the 1900s to 1920s with a pale upper storey, by a hash against shares by the year built, more of them where more siding and stucco is recorded nearby. The shares and colors were set by eye against street photographs; which house is painted, and in what color, is not known. Most rows of a few neighboring streets share a brick too, as one builder's would; no record of builders is used. Pale stone, stucco, and concrete are drawn paler on buildings of 25 m and more than on low ones.</li>
+  <li><b>Later surfaces.</b> Siding, stucco, and white or coated roofs. Today's roof of each building under 20 m is read from the City's orthophotos (2004, 2015, and 2025): its class, which of its class's tones it takes, and whether it is white. Siding and stucco follow the assessor's record where there is one, and a hash where there is none.</li>
+  <li><details class="more"><summary><b>Walls.</b> Windows, stories, shopfronts, and plain side walls are placed by rule from each wall's size, age, and use.</summary>
+  <p>Walls. Stories and windows, a cornice on flat-roofed masonry buildings built before 1950 and a lighter parapet line on later ones, shop windows and a sign band on the ground floor of commercial buildings over 6 m tall and of houses and flats the Office of Property Assessment records as mixed use (on any wall tall enough for the sign band, over 4 m, so a one-story shop gets one too) (a shop or office below, homes above; only the ground floor changes, and the floors above keep the house's windows; the shop is drawn by that record alone, so its position along the front and its width are ours), a darker foot, and a soft weathering mottle, drawn from each wall's own length and height.</p>
+  <p>Which walls face a street is worked out from the City's curb lines and the building footprints: shop windows and doors are drawn only on those, and a wall another building stands against (a party wall), or a rowhouse's side wall that faces no street, is drawn blank. Where a tower stands on a lower base that wraps most of it, its walls are blank only up to the base's roof. Window glass reflects the sky and the city below, more at a glancing view. Shown only in close views, where a window is several pixels across; farther off, a wall takes the average tone of its pattern.</p>
+  <p>An industrial building begun before 1945 and at least 11 m tall is taken for a factory or warehouse of several floors and has high floors with wide windows; other industrial buildings, and the long sheds on the piers and railroads, are drawn as sheds, with a strip of windows under the roof.</p>
+  <p>Places of worship and stadiums, as the Office of Property Assessment describes them ("house of worship", "stadium"), are drawn with plain walls in their wall color and no windows, except the few drawn as models of their own from nearby, since the rows of windows drawn on other buildings are not what churches, temples, and stadiums look like; a parish building whose City name says it is a school or convent keeps its windows, as does an office or apartment tower on a parish's or diocese's land. A stadium the rules class as glass is drawn in concrete gray instead, since the glass color alone, without its reflections, reads as paint. A round building with no recorded use is taken for a storage tank and drawn with plain walls in the colors of pale sheet metal, since most of the city's tanks are painted white, and so is a long, narrow one with rounded ends, which is taken for a tank lying on its side and drawn as high as it is wide where the City has no height for it; a round outline with no height in the City's data and no roof in the survey is a tank's empty base or an open basin, and no building is drawn on it.</p></details></li>
+  <li><details class="more"><summary><b>What the fronts carry.</b> Window frames, door colors, cornices, awnings, and steps are typical ones, not a record of the building.</summary>
+  <p>What the fronts carry. Window frames, sashes, and blinds; the color of doors, trim, and painted cornices; brackets; the piers, stone bases, and belts of larger masonry buildings; a shop's panes, door, sign, and awning (the marks on a sign are not words); from farther off, where windows are too small to draw, bands for the stories, lighter piers, and a darker ground floor; and the parapet around a flat roof, whose deck is drawn a little below the top of the walls, while the walls keep the measured height. All are drawn by rule from a hash of each building or of its row, in sizes typical of such fronts. A building of 30 m and more has windows above 18 m on its lot-line walls too. None is a record of the building it is on. Near the camera, cornices, awnings, and two front steps at a house's door stand out from the wall. Bay windows, porches, and chimneys are not drawn, since they would add to a measured outline or height.</p></details></li>
+  <li><details class="more"><summary><b>Fronts of postwar tall buildings.</b> Glass, concrete, or masonry is chosen by the decade a tower was built.</summary>
+  <p>Fronts of postwar tall buildings. Commercial buildings, towers, and apartment blocks of 25 m and more built from 1950 mostly have no record of their fronts here (the assessor records "common brick" for most towers); a few take their material from a named source. Each of the rest is drawn as a glass curtain wall, precast concrete, or masonry by a hash against shares by decade built that move from concrete and masonry toward glass; the shares are a rule, not a count. A tall building with no recorded year is never given glass this way: unless a source says what its walls are, it is drawn in pale precast concrete. A glass front reflects the sky and the city, with its floor slabs and mullions, in one of three patterns by hash: narrow panes over deep floor bands, wide floor-to-ceiling panes, or narrow panes between deeper fins.</p></details></li>
+  <li><details class="more"><summary><b>Rooftop structures.</b> Penthouses, stair heads, and equipment are placed by rule; none is a record of what stands on that roof.</summary>
+  <p>Rooftop structures. On the flat roofs of larger buildings: a penthouse on buildings of 20 m and more built from 1890, a stair bulkhead on lower ones, and mechanical plant scattered over the roof. Placed by hash; no structure is a record. Where the roof's shape was measured, they stand on the roof at its measured height, and so rise a few meters over it; a roof measured in several levels gets equipment only, on each large flat level. On other roofs the measured height is taken as the top of the tallest structure, and the roof around them is drawn lower. Tall buildings split by the LiDAR get none, since their rooftop structures were measured. Flat roofs show broad sheets of newer and older covering, about 9 by 22 m and square to the building, with seams and faint stains; some pitched roofs show courses. The sheets are a pattern, not a record of any roof's repairs.</p></details></li>
+  <li><details class="more"><summary><b>Landmark walls.</b> Most colors come from sources, and some are read by eye from photographs. The size of stone blocks and panes, and most window patterns, are typical.</summary>
+  <p>Landmark walls. A landmark's wall and roof colors come from sources that state them, except in the models drawn from nearby, whose colors are partly read by eye from photographs; on top of the wall color, stone is drawn in courses of blocks, glass in a grid of mullions and floor bands, reflecting the sky and the city as other glass does (on sloping glass too, as on the Kimmel Center's vault and Cira Centre), and dark metal in ribs. The sizes of the courses, blocks, and panels are typical values, not measurements of each building. A landmark's flat roof covered in sheets has sheets a little newer or older than their neighbors and faint joints between them; their spacing was read once, off the Convention Center's hall of 1993 in the City's 2025 aerial photos, and is used on every such roof. From farther off, some landmarks (Independence Hall, Carpenters' Hall, the First and Second Banks, the Merchants' Exchange, the Academy of Music, the Academy of the Fine Arts, Memorial Hall, Boathouse Row, the Parkway Central Library, the PSFS Building, the Bellevue, and the Fairmount Water Works) have windows in even bays and rows; most are typical for a building's age and height, not its own windows. The others have none until they are drawn as models of their own, from nearby (<a href="#landmarks">landmarks</a>). The number of the Bellevue's dormers is typical, not counted, and the shapes of the cruiser Olympia, the submarine Becuna, and the Moshulu at Penn's Landing are read by eye from photographs; where each ship lies and how long it is are measured. A landmark part whose material no source states is drawn in one neutral warm gray, as an unpainted part of a model is. Some small parts are read by eye from photographs: the box office and the cube of video screens at the Kimmel Center's corner, drawn with blank posters and dark screens because what they show changes, and the glass and underside of the footbridge between Cira Centre and 30th Street Station. The wing behind the First Bank follows its published design, not a photograph of it as built.</p></details></li>
+  <li><b>Gable roofs by rule.</b> Where a house's roof was not measured (see <a href="#buildings">buildings</a>), older houses take a pitched roof with its ridge parallel to the street, as the City's <i>Rowhouse Manual</i> describes, if they were built before the date the Historical Commission's district inventories show gables giving way to flat roofs; the ridge is at the measured height, so no building stands taller than the data says. Detached houses of any age take one too, with the ridge along the house's long side. The year and the pitch are rules, not records.</li>
+  <li><details class="more"><summary><b>Walls at street scale.</b> In close views, windows are set back and brick houses get lintels and sills, most of them stone.</summary>
+  <p>Walls at street scale. In the closest views walls are drawn a little grayer and darker, so brick is not the brightest color in the frame; this stays with illustrative detail off. In close views, windows are set back in the wall, so the head of each opening, and the jamb on the sun's side, throw a narrow shadow into it; and brick houses have a lintel over each window and a sill under it, most of them light stone or brownstone and the rest a course of brick. The Philadelphia <i>Rowhouse Manual</i> names stone window and door surrounds; their sizes, the depth of the set-back, and the stone's tone are typical values, not measurements, and which house has which surround is not known. Each part is drawn only where it covers a few pixels.</p></details></li>
+  <li><b>Front steps.</b> Near the camera, each house door has two steps up to it, in paler or darker stone. The <i>Rowhouse Manual</i> says most rowhouses are a few steps up from the street; the number of steps, their size, and the stone are the common Philadelphia form, not a record of any house. Which bay of a house's front has the door is a rule, so its steps are too.</li>
+</ul>
+<h3 id="d-land">Land, streets, and water</h3>
+<ul>
+  <li><b>Woodland, fields, and marsh.</b> Beyond the city, land that is not town, park, or water is drawn as woodland, fields in long rows, or tidal marsh and meadow. Inside the city no farm field is drawn: open land is paved or bare ground, grass, or woods, whichever the EPA's 2022 land cover finds most of on each 20 m cell, and marsh where OpenStreetMap maps a wetland. The few working farms in the city are drawn as grass. Woodland beyond the city starts from today's tree canopy and statewide forest cover; the share of cleared fields follows the 1850 agricultural census of the neighboring counties; the marsh outline there is a draft from elevation. No field boundary is a record. Where the City's LiDAR survey of April 2025 found no trees, no woods or street trees are drawn.</li>
+  <li><b>Tree crowns.</b> Woods and parks are drawn as crowns seen from above, placed by hash. In today's parks the crowns fill the outline of the trees the City's LiDAR measured (above); the crowns inside it are a rule, not a record of each tree. With this detail off, parks keep their measured trees, paths, fields, and courts in flat tones.</li>
+  <li><b>Street and yard trees.</b> In the neighborhoods, crowns are drawn at the density of today's tree canopy in the EPA's 2022 land cover, cell by 10 m cell, placed by hash and seen from a few meters up, where there is town. No crown marks a tree that stands there.</li>
+  <li><b>Tree colors.</b> Trees whose kind is known take a green typical of it (see Trees). The rest take one of four greens by a fixed rule that looks random, and the 3D trees near the camera are also a little lighter or darker from one to the next. No source here records the color of a tree's leaves. With this detail off, the 3D trees are all one green.</li>
+  <li><b>Trees at street scale.</b> Near the camera the painted crowns above give way to the trees the City's LiDAR found. The one street drawn at street scale (below) adds trees from the City's tree inventory.</li>
+  <li><details class="more"><summary><b>Parking stalls.</b> Faint stall lines at typical sizes. They do not show where any stall is.</summary>
+  <p>Parking stalls. The parking lots (above) carry faint stall lines, laid by a rule: rows along each lot's long side, two rows of stalls 2.7 m wide and 5.5 m deep back to back, then a 6.5 m aisle, repeated across the lot. These are typical sizes, not taken from any one lot; no lot's striping is recorded, so the lines do not show where any stall is, and they run across a lot's islands and planted strips. A lot too narrow or too small for a row has none. With this detail off, the lots are plain asphalt.</p></details></li>
+  <li><details class="more"><summary><b>Airfields.</b> Mown grass and runway paint at typical sizes. Runway numbers are recorded.</summary>
+  <p>Airfields. Airport land within 150 m of a runway or taxiway is drawn as mown grass, except where there is water or, in the 2022 land cover, woods. The runways carry white paint at typical sizes: stripes down the center, a row of stripes at each threshold, the runway's number, and two bars that mark where to aim. The number, and the distance of a threshold set back from the runway's end, are recorded; where each stripe lies is not. Taxiway paint is not drawn. With this detail off, the pavement is plain and the ground round it is drawn as open country.</p></details></li>
+  <li><b>Soft park edges.</b> A park's pattern runs a dozen meters or more past its boundary and fades out, so a park does not end in a ruled line. With this detail off, a park ends at its exact boundary.</li>
+  <li><details class="more"><summary><b>Soft land edges.</b> Edges between woods, fields, and town wander a little instead of following a grid.</summary>
+  <p>Soft land edges. The land cover and the town ground near buildings are kept on a 20 m grid. Where woodland, marsh, fields, or town ground meet, the edge is drawn wandering and rounded instead of along the grid's steps: the grid is read at points moved by a smooth noise, by up to about half a cell, and averaged over half a cell round each point. No such edge is a record of where a wood or a yard ends. With this detail off, the edges follow the grid.</p></details></li>
+  <li><details class="more"><summary><b>Yards and sidewalks.</b> Earth-toned yards and a sidewalk band are drawn wherever there is town.</summary>
+  <p>Yards and sidewalks. Inside a built block the ground is drawn as yards, an earth tone that varies from yard to yard toward a paved gray, and a lighter sidewalk band runs along each street wherever there is town, its width a share of the street's. Both are drawn by rule: no yard or sidewalk is recorded, and neither changes a date or a count. With this detail off, the ground of a block is one plain tone, and there are no sidewalks.</p></details></li>
+  <li><details class="more"><summary><b>Road markings.</b> Bike lanes, bus lanes, and mapped crosswalks are recorded. Center lines, lane lines, and the rest are by rule.</summary>
+  <p>Road markings. In close views only, the streets carry their paint. Some of it is recorded: bike lanes and their buffers where the City's bike network has them, on the side it gives, or on the side the 2025 aerial photos, OpenStreetMap, or a City announcement shows where the record is wrong; their widths are the City's minimums (5 ft, or 10 ft for a two-way track); bus lanes where OpenStreetMap maps them (© OpenStreetMap contributors), red where the City and PennDOT announced the red paint, on Chestnut Street (2022) and Market Street (2023); and crosswalks where OpenStreetMap records a marked crossing, in its style (bars, two lines, or both), along the line OpenStreetMap maps for the crossing where it maps one, else square across the street at the corner (which is ours). The rest is drawn by rule: a double yellow center line on two-way streets wide enough for one, unless the City's 2025 aerial photographs show the street without one, and lane lines. How many lanes run each way, where there is a middle turning lane, and which lanes turn at a corner come from OpenStreetMap; where it has no count, from the Pennsylvania Department of Transportation's record of state roads (March 2024), which also says where a median is painted; and elsewhere from the street's width. (The lines are this project's own work from that record. They are not a Pennsylvania Department of Transportation approved file; the Department retains the master files.) Every lane is then drawn as wide as the next, so a line can stand a few feet from the real one. On parts of the main streets of a trial the lines are read from the City's 2025 aerial photographs instead, wherever the reading accounts for the block. Turn arrows, the solid lines before a signal, the stripes in a painted median, and the yellow line beside a divided road's median are placed by rule too, as are a line along the parking lane of arterials, two-line crosswalks at the City's signals that OpenStreetMap does not record, and stop bars where the City records a signal or a stop. In the recorded bike lanes, the bike symbols (about every 250 ft) and the posts in the buffers are placed by rule: the City's record does not say where each symbol is, or whether a buffer has posts, concrete, or planters. The sharrows, bike symbols with chevrons in a lane shared with cars, are placed by rule on the streets the City lists as having them. Green paint is left out, because no record we found says where it is.</p>
+  <p>Where a street is too narrow for its bike lane and parked cars on both sides, the bike lane is drawn against the curb and its side has no parking, unless the 2025 aerial photos show cars along that curb. Where a street goes on at another width with no cross street between, the wider roadway is drawn easing into the narrower one: the two widths are measured, the length of the change is ours.</p>
+  <p>Expressways and ramps carry a solid white right edge line, a solid yellow left edge line beside the median or on a one-way ramp (a double yellow center line where the road is two-way), and dashed lane lines, all along the road's own height on its bridges and in its cuts. The edge lines on expressways are as the national manual requires them there; on ramps they are drawn by rule. Lane lines follow OpenStreetMap's lane count where it has one, and otherwise divide the drawn width into 12-foot lanes by rule. Where a ramp runs beside a street, one solid line divides its lane from the street's, and where it parts, the gore between them is striped; both are drawn by rule. So are the white chevrons where a ramp leaves an expressway or joins it. With illustrative detail off, only the recorded markings stay.</p></details></li>
+  <li><details class="more"><summary><b>Cemeteries.</b> Lawns with rows of headstones at a typical spacing, not a record of any grave.</summary>
+  <p>Cemeteries. Each cemetery is drawn as a mown lawn with rows of headstones, which stand up when you are close: rows about 3 m apart, with a stone at most places about 1.3 m apart, and fewer, less even stones in small old grounds. The spacing, shapes, sizes, and colors are ours, from a typical grave plot, not a record of any grave. The rows run the way they do on the City's 2025 aerial photo where it shows them clearly, and otherwise along the cemetery's long side. No stones are drawn on paths, by buildings, in water, or in woods; some may stand on ground that has no graves yet. The walls at Old Trinity Church, Oxford, and Gloria Dei follow photographs; Gloria Dei's are as high as the City's 2025 laser survey shows, and the rest are read by eye. The drives and paths OpenStreetMap maps inside are drawn in gravel. Far away the rows blend to an even tone. With this detail off, cemeteries are not tinted.</p></details></li>
+  <li><b>Rows of seats.</b> In close views only, the stands of Franklin Field, Lincoln Financial Field, and Citizens Bank Park are lined with rows of seats and aisles. Where the stands are and how they slope is measured by the City's LiDAR; the rows, 0.85 m apart, and the aisles, 10 m apart, are our assumptions, not a record of any row or aisle. From nearby, each stadium's own model draws its rows instead. With this detail off, the stands are plain steps.</li>
+  <li><b>Ripples and glitter on water.</b> In close views only: small ripples, and the sun's glitter where they catch it. From farther off the water is flat, and paler along the shore.</li>
+  <li><b>Planted banks of cuts.</b> The sloped bank of a cut, where town ground and parks are not drawn, is drawn in a grass tone, as a highway's or railway's banks usually are; no record of any one bank was used. Steep banks are drawn as walls instead. With this detail off, a bank takes the land cover's tone.</li>
+</ul>
+<h3 id="railways">Rail and bridges</h3>
+<ul>
+  <li><b>Ballast in the rail yards.</b> Under the tracks of each rail yard, and under sidings and crossovers, a band of stone gray 2.5 m either side of each track, which joins into one bed where tracks lie side by side. No record of any yard's ballast was used: the width and the tone are ours, and the ballast changes no track, date, or count. With this detail off, the yards' tracks lie on the bare ground.</li>
+  <li><details class="more"><summary><b>Rails and ties.</b> Rails, ties, and ballast at standard sizes. Whether a line has one track or two is worked out by rule.</summary>
+  <p>Rails and ties. In close views, each rail line and yard track is drawn as track: two rails at the track's gauge (standard gauge, 1,435 mm, on the railroads; 1,581 mm, Pennsylvania trolley gauge, on the transit lines, though the Broad Street and Norristown lines are standard gauge), a tie 8 ft 6 in long every 0.61 m, and ballast under them. OpenHistoricalMap draws some lines one way per track and others one way for the whole line, so the number of tracks is a rule: a line with another beside it, 2.5 to 6.5 m away and near parallel, for at least half its length, is one track, and any other line is drawn as two tracks 4 m apart. A line drawn as two tracks is drawn wider, to hold them. No record of any track was used: the count, the spacing, the sizes, and the tones are ours, and the rails and ties move no line and change no date. Farther off they fade into the plain line. Street trolley track is drawn as described above. With this detail off, a line is a plain band 5 m wide and a yard track a band as wide as its ties.</p></details></li>
+  <li><details class="more"><summary><b>Subway and El entrances.</b> Each entrance is a typical stair at its mapped place.</summary>
+  <p>Subway and El entrances. In close views, each entrance is drawn as a stair going down from the sidewalk, 6 ft by 15 ft, between side walls with handrails to a dark doorway, with a guard 42 in high on three sides, its long side along the nearest street; an entrance to an El station is three rising steps instead. The sizes, the steps, the colors, and which end is open are ours, not a record of any stair. With this detail off, the entrances are not drawn.</p></details></li>
+  <li><details class="more"><summary><b>Structures under raised lines.</b> Decks, columns, and piers are typical forms at the line's own height.</summary>
+  <p>Structures under raised lines. Under the deck of an elevated railway, a pair of columns every 15 m, steel for an El and masonry piers for a railroad viaduct, and a solid side where a ramp comes down near the ground. Every other stretch of expressway, ramp, or rail line that stands more than 3 m over the ground, and the four Delaware River bridges, get a deck of their own as well: a box under the line, 2 m deep under a road and as wide as the road is drawn and as deep as an El's under a rail line, with concrete columns every 30 m under a road and the rail's columns every 15 m. The Delaware bridges get a deck and piers every 60 m on land; their river spans are drawn as landmark bridges (below).</p>
+  <p>No column stands on a drawn road or track, or through a lower deck: a pair of columns that would moves along the line, by up to half its spacing, to where it is clear, or else the column is left out and the span is drawn without it (the El's columns on Market Street stand in the street, as they do). Columns are drawn only in closer views, where they are wider than a pixel. No record of each bent, deck, or pier was used: the spacing and the sizes are ours, and none changes where a line runs or how high.</p>
+  <p>A city street that stands more than 2 m over the ground (over an expressway's or a railway's cut, over a valley) is drawn on a deck slab 1 m deep at its width, at every setting, since its height is recorded; its parapets, 1 m high, and columns every 25 m under it are illustrative detail.</p>
+  <p>Footbridges, stairs, and boardwalks that OpenStreetMap maps as bridges (© OpenStreetMap contributors) are drawn as a slab at the walk's height: the deck the City's 2025 LiDAR measured where it has points over the walk (the Schuylkill Banks Boardwalk), else by rule 5 m over the ground, reached over 20 m from each end; their railings and the columns under them are illustrative detail.</p>
+  <p>With this detail off, the decks of the elevated railways, the raised streets, and the footbridges stay, and so do the measured parts of the bridges described below. An expressway or ramp is raised only where OpenStreetMap maps a bridge, the City's LiDAR measured a deck, or another line crosses beneath it, and on the slope up to one of these; a short bridge's deck runs straight between the ground at its ends and the clearance it needs over what it crosses. A few ramps are traced from the City's 2025 aerial photographs where its street centerline lies off the pavement.</p></details></li>
+  <li><details class="more"><summary><b>Rail bridges over water.</b> Piers, trusses, and arches follow engineering records where there are any, and a rule where there are none.</summary>
+  <p>Rail bridges over water. A rail line that crosses today's river for 25 m or more is drawn as a bridge, not a trestle: over the water it stands on masonry piers, one at each bank and one between each span, 50 m apart unless a source gives the bridge's spans, and its approaches on land keep their columns. Two tracks side by side are one bridge: one deck, centered between them and wide enough for both, on one set of piers. Where a source names a through truss (the Delair Bridge, after HAER PA-545; the Grays Ferry swing bridge of 1902, after HAER PA-547), a truss is drawn over the river spans (at Grays Ferry, over the swing span) at the source's depth or 9 m, its panels, diagonals, and members by our rule.</p>
+  <p>The Columbia Railroad Bridge (Wagner, 1923) and the Reading's Falls Bridge (HAER PA-39) stand on piers at their sourced arch spans over water and land, with an arch from each pier to the next: a ring whose rise is about a third of the span (by our rule), and over it open spandrel posts (the Columbia Bridge, whose spandrels our source does not describe) or a solid stone wall (the Falls Bridge, a stone arch). The Grays Ferry bridge is drawn with its swing span of 1902, though a lighter one for a trail, opened in November 2026, has replaced it on the old piers.</p>
+  <p>The Delair Bridge is drawn span by span from HAER PA-545's table of its spans and piers since 1959: Petit trusses with a polygonal top chord at their sourced depth at mid-span (the depth at their ends is ours), the lift span a Warren truss (its depth and panels ours), and two open steel lift towers at the height and plan of the Pennsylvania tower that the City's building outlines record, which is drawn as a tower and not as a building. Its rust-red tone is ours. Spans, trusses, arches, and piers move no line, date, or height, and go off with illustrative detail.</p></details></li>
+  <li><details class="more"><summary><b>Landmark bridges.</b> The big bridges follow their engineering records and the City's survey. Small parts, such as hangers and the diagonals of trusses, are mostly by rule.</summary>
+  <p>Landmark bridges. The Ben Franklin, Walt Whitman, Betsy Ross, Tacony-Palmyra, Walnut Lane, Strawberry Mansion, Connecting Railway, Manayunk, and Girard Point bridges are drawn from their own records: spans, towers, truss depths, and arch ribs from engineering reports and the Historic American Engineering Record, placed on the City's 2025 LiDAR, which also measures the towers, cables, and piers. What the records do not give is drawn by rule and is illustrative: the hangers between cable and deck, every 15 m where no source gives their spacing; the posts and diagonals of trusses (and the Betsy Ross Bridge's panels, about 12 m, which no source gives); the width and depth of the Tacony-Palmyra Bridge's arch ribs, whose tops the survey measures; the rise of an arch no source gives (a third of its span); the posts over the approach arches of the Walnut Lane Bridge; and the Manayunk Bridge's steel approaches, the balconies on its piers, and the members of the steel frames over it (the shape of its arches is scaled from a drawing of one of the 150-foot spans, and the smaller spans take the same proportions). The bracing between the Ben Franklin Bridge's tower legs is measured over the deck and drawn by eye from photographs under it. Its blue and the Walt Whitman Bridge's green are named by a news report; their exact tones are ours. Most hangers, truss webs, and posts are drawn only in close views. None of these changes a bridge's height, span, position, or dates; with this detail off, the measured and sourced parts stay, and so do the Tacony-Palmyra Bridge's ribs.</p></details></li>
+  <li><details class="more"><summary><b>Street bridges.</b> Size and place are measured, and the number of spans is from the state's inventory. Where each pier stands is by rule.</summary>
+  <p>Street bridges. About twenty other bridges that carry a city street over the Schuylkill, a creek's valley, or a railroad are drawn with a deck of their depth, piers, and abutments. Where each stands and how long and wide its deck is come from the City's 2025 LiDAR; how many spans it has and the longest, from PennDOT's bridge inventory; its kind (a stone-faced arch, an open-spandrel arch, a truss), from the inventory and the sources listed for each in <code>data/manual/street_bridges.yaml</code>.</p>
+  <p>Where along the deck each pier stands is a rule (the main spans divide the river equally, the approaches into shorter spans, and a pier that would stand on a road or track under the bridge moves along the deck, by up to half a span, to stand at least 1 m clear of it, or is left out), and so are a girder's depth, the size of arch ribs and truss members, and an arch's rise. The parapets, lamp standards, spandrel columns, and truss webs are illustrative. The street over a bridge is drawn to the deck's measured width. With this detail off, the deck, the piers, the abutments, and the arches or truss chords stay.</p></details></li>
+</ul>
+<h3 id="traffic">Traffic</h3>
+<ul>
+  <li><details class="more"><summary><b>Ships.</b> The kinds of ship follow sources. No single ship is a real one.</summary>
+  <p>Ships at today's wharves, and on a line through the middle of the river, drawn from today's water (not the dredged channel): container ships, tankers, tugs pushing barges, and a few cargo ships. Which kinds go where follows sources, river by river. Container ships run only on the Delaware, from the scene's south edge to the Delair bridge, a reach that takes in the Packer Avenue and Tioga terminals; no source puts one on the Schuylkill. Above the Delair bridge the Delaware carries tankers, tugs and barges, and some cargo ships. On the Schuylkill only tugs with barges could run: no tankers, since the refinery there closed in 2019, and above the Passyunk Avenue bridge only barges, as the Coast Guard found in 2015. Each reach's share of tankers and of tugs with barges follows the U.S. Army Corps of Engineers' count of trips by vessel type for 2006, and the Schuylkill's ships are cut to its 2023 tonnage over its 2006 tonnage, about one-eighth. Above the Passyunk Avenue bridge they are cut again to a fifth of that, a rule of ours. So little is left that there may be no ship on the Schuylkill at all.</p></details></li>
+  <li><b>Trains</b> on today's rail lines.</li>
+  <li><b>Road vehicles</b> on expressways and major roads, in numbers set by a rule of ours. Shown only in close views.</li>
+  <li><details class="more"><summary><b>Parked cars.</b> Cars fill the legal parking lanes to a typical share. None is a real car.</summary>
+  <p>Parked cars along the curbs near the camera, citywide, shown only in close views. They stand where the street's cross-section (below, "Street layout and parking") puts a legal parking lane: off the corners' 20 ft, the 30 ft before a stop sign or signal, SEPTA's bus stops, hydrants and driveways placed by our rules, and curb lanes a bike lane takes; none stands along a major arterial with no buildings beside it, on a road through a park, or along the median of a divided road, unless the City's 2025 aerial photos show cars parked at that median. Where we looked at those photos and saw a side with no parked cars, it has none here.</p>
+  <p>They stand bumper to bumper, a share of the spaces left empty by our rule (90% of spaces taken on residential blocks, 80% on commercial blocks, 55% where no buildings front the street; a City count on Washington Avenue in 2023 found 59 to 85% on most days), and on about three in ten corners a car stands in the corner's clearance, as is common today. None of them stands on a painted crosswalk. Their kinds (sedans, SUVs, hatchbacks, a few vans) and paint are ours, by a share.</p>
+</details></li>
+</ul>
+<p>Where each vessel, train, or car is, and how many there are, is illustrative: their routes come from mapped data and sources; the objects do not.</p>
+<h3 id="street-scale">Street layout and parking</h3>
+
+
+<p>The cars parked along the curbs citywide (above) stand on a cross-section worked out by rule for each street. The curbs are the City's; each side of a street gets a parking lane where its measured width leaves room for one next to the travel lanes (a 7 ft parking lane and a 9 ft travel lane, from the City's <i>Streets Engineering Standards</i> and <i>Complete Streets Design Handbook</i>), and each corner keeps the 20 ft that state law clears of parking, measured from the crosswalk, taken as the cross street's sidewalk carried across the street (and at least the marked band's width where the crossing is drawn marked); the curb rounds the corner on a 10 ft radius, from the same handbook. The sidewalk is as wide as the measured distance from the curb to the buildings.</p>
+<p>Cars park only where the law allows: off the 30 ft before a stop sign or signal (which corners have one is our guess from the street's class), off SEPTA's bus stops, off the curb lane where a bike lane of the City's bike network leaves no room for it, and off driveways and hydrants, which are placed by rules of our own (a front garage built after 1945 stands for a driveway; hydrants are placed at a typical spacing) because no record of each was used.</p>
+
+<p>Indego bike share stations stand where Indego's own station feed puts them, each with its real number of docks (fewer where a drawn tree stands in the row), and with a kiosk where Indego lists one. The feed gives a point and no direction, so where each row stands and which way it runs were read, station by station, from the City's aerial photographs of 2025. Stations the photographs do not show, mostly because they opened later, are set at the curb by rule. The shape of the bikes, how many are docked, and which docks hold them are illustrative, and the illustrative detail switch turns the stations off.</p>
+
+
+<h2 id="look">The look</h2>
+<p>The scene is lit by one fixed sun from the south, a little east, with drop shadows, shading at the foot of walls, and a haze that grows with distance. Water is drawn as a map draws it: one flat tone, a paler band along the shore, and a shore line. The band is a convention, not a depth. A buried stream is a line that widens downstream by the length of stream above it; the width is a convention too, not a measurement. These are ways of drawing, not claims about any building, and they stay on when illustrative detail is off.</p>
+<p>Weather, seasons, and night are not drawn. People, animals, street furniture, and flags are drawn only in a few places: mapped benches, lamps, tables, and statues in parks; Indego stations; some landmarks and squares seen from nearby; and Dilworth Park, with its winter ice rink, skaters, and passersby.</p>
+<p id="page-speed">On the interactive page, distant parts of the city are drawn with less work, so the page keeps its speed on a laptop. Where a pixel covers 8 m or more of ground (5 m while the camera moves), buildings under 15 m are drawn as their flat roof in one tone, with outlines simplified to within 1 m, and once that part of the city is ready they are painted into the ground instead: each building's tone is laid on the ground under it, in cells of about 8 m. A cell shared by two buildings shows one of them. Buildings of 15 m and more keep their full form at every distance. None of this changes a building's dates, outline, height, or place. While the camera moves, the page leaves out shadows and draws at a slightly lower resolution. When its frames take too long for a few seconds, it lowers the resolution in steps, and raises it again after a long stretch of fast frames. If the page is still slow, it turns off shadows, then draws fewer pixels, then turns off windows, trees, and small parts; a note says so and offers full detail back. Scripted stills and checks are drawn at full resolution with every building in full.</p>
+
+<h2 id="building-card">The card on a building</h2>
+<p>Click a building, or search for an address, and a card says what this project has on it. The address and kind come from the City's property records, or, where no property record's point lies inside the building's outline, the address the City gives the outline; a card that says "Near" has neither and gives the closest. The year is marked as the City's record, the City's estimate, from the Skyscraper Center or another source checked for the building, or not certain; where there is no record, the card says so (see <a href="#year-built">the year each building was built</a>). Stories are the City's count, left out where the measured height rules it out. Heights are measured by LiDAR; a landmark's card gives the height and the years from this project's list of landmarks, and its source. The link to a street photo opens Google Street View at the building, in a new tab; the photo is Google's, may be some years old, and is not a source for anything drawn here.</p>
+<p>Nothing on the card is about who owns or lives in a building, or what it is worth.</p>
+
+<h2 id="title-card">The title card</h2>
+<p>While the scene loads, a card shows a picture of the city drawn by this project's own scene, the load's progress as the page measures it, and short stories about Philadelphia places, one at a time. Each story names its source on the card, and every source is a page that was opened, or a full citation; a story whose facts have not been found in a source is not shown. The stories are about the places, not evidence for anything in the scene. Stills, checks, and scripted views never show the card.</p>
+
+<h2 id="feedback">Feedback and privacy</h2>
+<p>The page needs no account and sets no cookies of its own. Two choices, whether the locator map is folded and whether to keep full detail, are remembered in the browser. The page also keeps a note there of whether the map made the browser crash last time. None of this is sent anywhere. An address typed into the search box is looked up in the browser and is not sent anywhere. Following a building card's link to a street photo, or the link to the same view in Google Earth, opens Google's site and gives it that place or view; nothing goes to Google before that. Google's pictures are there to compare: nothing on this map is traced or measured from them.</p>
+<p>The Feedback box sends nothing itself. It opens an email, or <a href="https://github.com/openphilly/openphilly/issues">this project's page on GitHub</a> in a new tab, with the note, a link to the view on the screen, the name of the browser and system, and the window's size filled in. Nothing is sent until the visitor sends it there. The code is public, on that same GitHub page.</p>
+<p>An email goes to the person who made this map, and shows the sender's address as any email does. Posting on GitHub takes an account. What is posted is public, under the visitor's GitHub name, and <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub's own privacy terms</a> apply. Please leave names, contact details, and other personal information out of a public note.</p>
+
+
+
+<h2 id="licenses">Licenses</h2>
+<h3>OpenStreetMap</h3>
+<p>Some of what this page draws comes from <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>, © OpenStreetMap contributors, which is made available under the <a href="https://opendatacommons.org/licenses/odbl/1-0/">Open Database License 1.0</a>. The parts of at least the files below that were taken from OpenStreetMap, or worked out from it, are available under that same license. The files also hold records from other sources, which have their own terms; the <a href="#sources">sources</a> say what each was used for.</p>
+<ul>
+  <li><code>addresses</code>: the names in the search box's list of places</li>
+  <li><code>bridges</code>: bridge decks</li>
+  <li><code>buildings</code>: a few outlines and landmark parts</li>
+  <li><code>building_cards</code>: the source of a few landmarks' outlines</li>
+  <li><code>cemeteries</code>: burial grounds</li>
+  <li><code>entrances</code>: subway entrances</li>
+  <li><code>footbridges</code>: footbridges and covered walks</li>
+  <li><code>ground_drives</code>: rear alleys, and drives inside private grounds</li>
+  <li><code>indego</code> and <code>parked_cars</code>: where the bike stations and cars keep clear of mapped things</li>
+  <li><code>landmarks</code> and <code>landmark_roofs</code>: some landmark outlines and roofs</li>
+  <li><code>markings</code>: lane counts, bus lanes, crossings, and trolley track</li>
+  <li><code>landcover</code>: where marsh is drawn inside the city, from its wetlands, and its parks and golf courses</li>
+  <li><code>airfields</code>: the runways, taxiways, and aprons of the two airports</li>
+  <li><code>park_areas</code>, <code>park_map</code>, <code>park_marks</code>, <code>park_furniture</code>, <code>park_paths</code>, and <code>parks</code>: paths, courts, pools, and other ground inside parks, and one park outline</li>
+
+  <li><code>rail</code>, <code>rail_yards</code>, and <code>rail_yard_ground</code>: the elevated lines and the yards</li>
+  <li><code>roads</code>: the widths of some highways, and some bridges</li>
+  <li><code>stadium_seats</code>: where the seats and fields are</li>
+  <li><code>traffic</code>: the routes of the cars and trains</li>
+  <li><code>terrain_profiles</code> and <code>tunnel_portals</code>: bridges, ramps, and tunnel mouths</li>
+</ul>
+<p>Each name is a file on this site, at <code>scene/<i>name</i>.json</code>. It lists the layer's arrays, with the type, the length, and the file of each; the arrays are plain numbers, compressed with gzip where the list says so. Positions are in meters east and north of longitude -75.16, latitude 39.98.</p>
+
+<h3>City of Philadelphia and SEPTA</h3>
+<p>City records are used under the City's <a href="https://metadata.phila.gov/#help/help-faqs/what-are-the-terms-of-use/">terms of use</a>, and SEPTA's schedule data under its <a href="https://www.septa.org/license-agreement/">license agreement</a>. Both are provided "as is", with no promise that they are accurate. Neither the City nor SEPTA made or endorsed this page.</p>
+<h3>Software</h3>
+<p>Open Philly's code is under the <a href="https://github.com/openphilly/openphilly/blob/main/LICENSE">Apache License 2.0</a>. The map data this project made itself is under the <a href="https://opendatacommons.org/licenses/odbl/1-0/">Open Database License 1.0</a>. The site's words, pictures, and videos are under <a href="https://creativecommons.org/licenses/by/4.0/">Creative Commons Attribution 4.0</a>. Records from the City, OpenStreetMap, and others keep their own terms: see the <a href="https://github.com/openphilly/openphilly/blob/main/DATA_NOTICE.md">data notice</a>.</p>
+<p>The page's scripts include open-source packages. Their names and full licenses are in the <a href="third_party_notices.txt">third-party notices</a>.</p>
+
+<h2 id="sources">Sources</h2>
+<!--AUTOGEN:sources-->
+<p>The sources behind what you see, by subject. Where a license asks for a credit line, it follows the source in parentheses. OpenStreetMap data is available under the Open Database License (<a href="https://www.openstreetmap.org/copyright">openstreetmap.org/copyright</a>).</p>
+<h3>Geodata</h3>
+<ul>
+  <li>City of Philadelphia, Dept. of Licenses and Inspections, Building Footprints</li>
+  <li>City of Philadelphia, Office of Property Assessment, Property Assessments</li>
+  <li>City of Philadelphia, Dept. of Licenses and Inspections, Permits</li>
+  <li>University of Pennsylvania, Facilities and Real Estate Services, building pages</li>
+  <li>City of Philadelphia, L&amp;I Building Demolitions</li>
+  <li>City of Philadelphia, Streets Dept., Street Centerline</li>
+  <li>U.S. Census Bureau, 2023 Gazetteer Files, ZIP Code Tabulation Areas</li>
+  <li>City of Philadelphia, Hydrographic Features (polygons)</li>
+  <li>City of Philadelphia, Curbs</li>
+  <li>City of Philadelphia, Parks &amp; Recreation, PPR Properties</li>
+  <li>City of Philadelphia, City Limits</li>
+  <li>U.S. Census Bureau, TIGER/Line 2024 Area Hydrography</li>
+  <li>NOAA National Geodetic Survey, shoreline surveys (T-sheets), digitized vectors</li>
+  <li>U.S. Geological Survey, Historical Topographic Map Collection</li>
+  <li>OpenHistoricalMap</li>
+  <li>OpenStreetMap</li>
+  <li>Council on Vertical Urbanism (formerly CTBUH), The Skyscraper Center</li>
+  <li>U.S. Geological Survey, 3D Elevation Program (3DEP), Lidar Point Cloud</li>
+  <li>City of Philadelphia, Office of Innovation and Technology, LiDAR LAS files 2025</li>
+  <li>U.S. Geological Survey, 3D Elevation Program (3DEP)</li>
+  <li>OpenStreetMap (© OpenStreetMap contributors)</li>
+  <li>AirNav.com</li>
+  <li>Boldmethod, &quot;Runway Stripes&quot;</li>
+  <li>NOAA Office of Coast Survey, U.S. Coast Pilot 3</li>
+  <li>PennDOT open data, Pennsylvania bridges</li>
+  <li>City of Philadelphia, building footprints of 1996, 2004, and 2015</li>
+  <li>City of Philadelphia, DVRPC, and PhilaGeoHistory Network, aerial photographs, 1928 to 2025</li>
+  <li>City of Philadelphia, aerial photographs, 2025</li>
+  <li>Pages on Rittenhouse Square</li>
+  <li>Wikimedia Commons</li>
+  <li>Pages on Washington Square</li>
+  <li>Pages on Franklin Square</li>
+  <li>Pages on Logan Circle</li>
+  <li>City of Philadelphia, Parks &amp; Recreation, Philadelphia Tree Inventory, 2022</li>
+  <li>City of Philadelphia, aerial photographs, 2025 and 2015</li>
+  <li>City of Philadelphia, Water Department, Historic Streams</li>
+  <li>UTEL-UIUC, SegFormer-large-parking</li>
+</ul>
+<h3>Place stories</h3>
+<ul>
+  <li>Each story names its source on the card, and tells it in one or two sentences of this project&#x27;s own words</li>
+</ul>
+
+<h3>Dates</h3>
+<ul>
+  <li>The Encyclopedia of Greater Philadelphia</li>
+  <li>National Park Service</li>
+  <li>Delaware River Port Authority</li>
+  <li>SEPTA</li>
+  <li>Bridges and Tunnels</li>
+  <li>The Philadelphia Inquirer</li>
+  <li>Mass Transit</li>
+  <li>Philadelphia&#x27;s Rapid Transit</li>
+</ul>
+<h3>Landmarks</h3>
+<ul>
+  <li>Historic American Buildings Survey / Historic American Engineering Record</li>
+  <li>Landmark bridges</li>
+  <li>The Manayunk Bridge</li>
+  <li>Engineering papers on the landmark bridges: Webster and Quimby, &quot;Walnut Lane Bridge, Philadelphia&quot;</li>
+  <li>Rail bridges over water</li>
+  <li>Delaware River Port Authority, owner&#x27;s pages for the Ben Franklin, Walt Whitman, and Betsy Ross bridges; PennDOT open data, Pennsylvania bridges; Historical Society of Tacony, &quot;The Tacony-Palmyra Bridge&quot;</li>
+  <li>CBS Philadelphia, &quot;The Walt&#x27;s Facelift&quot;</li>
+  <li>PennDOT open data, Pennsylvania bridges, Philadelphia County; for the street bridges&#x27; dates: HAER PA-35 (Falls Bridge), HAER PA-503 (University Avenue Bridge), the Encyclopedia of Greater Philadelphia&#x27;s &quot;Bridges&quot;</li>
+  <li>Pages on the landmark buildings, read December 2026: Wikipedia (Second Bank of the United States, Cira Centre, United States Custom House (Philadelphia), Love Park, Eakins Oval); cultureNOW and Visit Philadelphia (First Bank); Rafael Vinoly Architects (Kimmel Center); Baldwin Park Philadelphia (Parkway Central Library); Philadelphia Historical Commission, 400 N. Broad St</li>
+  <li>Pages that date the landmarks, read December 2026: National Park Service, USHistory.org, City of Philadelphia, Encyclopedia of Greater Philadelphia, and Wikipedia</li>
+  <li>Pages on other landmarks drawn from the survey, read December 2026: National Park Service and Daniel J. Keating Company, National Park Service and Lost New England, Encyclopedia of Greater Philadelphia, Pennsylvania Academy of the Fine Arts, Liacouras Center, Global Philadelphia Association, Wikipedia, Global Philadelphia and Pennsylvania Historic Preservation, WHYY, gooood, Barnes Foundation, Penn Museum, and KieranTimberlake</li>
+  <li>Pages on tall buildings, read 27 December 2026: Enclos, Perkins&amp;Will, University of Pennsylvania Facilities, Drexel University, Homes.com, Big-D Construction, Philadelphia YIMBY, Thornton Tomasetti, Wikipedia, BSR, and Wikimedia Commons</li>
+  <li>OpenStreetMap (© OpenStreetMap contributors)</li>
+  <li>KieranTimberlake, &quot;Dilworth Park&quot;</li>
+  <li>National Park Service, &quot;Independence Hall: Change over Time&quot;</li>
+  <li>Building pages of the city&#x27;s colleges</li>
+  <li>American Philosophical Society, &quot;History&quot;</li>
+  <li>National Park Service, Independence National Historical Park, &quot;Finding Aid: Independence Mall Records&quot;</li>
+  <li>Building Design+Construction</li>
+  <li>ASCE, Historic Civil Engineering Landmark: Philadelphia City Hall</li>
+  <li>Philadelphia YIMBY, &quot;Looking at the Construction of Philadelphia City Hall&#x27;s Clock Tower&quot;</li>
+  <li>Pennsylvania Convention Center Authority, &quot;Facility&quot;</li>
+  <li>Exterior materials of landmark parts: HABS data pages and drawings (Independence Hall PA-1430 sheets 4, 5, and 22; Christ Church PA-1071; City Hall PA-1530; Girard College; Gloria Dei); National Register and NHL nominations (Carpenters&#x27; Hall, PSFS, Reading Terminal, Memorial Hall) on NPGallery; NPS, Independence Hall; ASCE, City Hall; Christ Church, &quot;The Steeple&quot;</li>
+  <li>30th Street Station&#x27;s porticos: A. Burns, &quot;30th Street Station&quot;</li>
+</ul>
+<h3>Illustrative detail</h3>
+<ul>
+  <li>U.S. Environmental Protection Agency</li>
+  <li>Pennsylvania Historical and Museum Commission</li>
+  <li>Wikipedia, on track gauges and ties</li>
+  <li>Philadelphia City Planning Commission, Philadelphia Rowhouse Manual: A Practical Guide for Homeowners</li>
+  <li>City of Philadelphia, Office of Property Assessment</li>
+  <li>Office of Property Assessment</li>
+  <li>Philadelphia Historical Commission</li>
+  <li>Bureau of Building Inspection</li>
+  <li>City of Philadelphia</li>
+  <li>City of Philadelphia, City Planning Commission</li>
+  <li>Sanborn Map Company</li>
+  <li>Maritime Reporter</li>
+  <li>NOAA, U.S. Coast Pilot 3</li>
+  <li>USACE, Waterborne Commerce of the United States, Calendar Year 2006, Part 1: Atlantic Coast</li>
+  <li>USACE, &quot;Pennsylvania, 2023 State Quick Facts&quot;</li>
+  <li>U.S. Coast Guard, final rule USCG-2015-0094, Safety Zone, Schuylkill River, p. 5</li>
+  <li>U.S. Coast Guard, temporary interim rule, Safety Zone, Point Breeze</li>
+  <li>Reuters</li>
+</ul>
+<h3>Street layout and parking</h3>
+<ul>
+  <li>City of Philadelphia, Curbs</li>
+
+
+  <li>City of Philadelphia, Philadelphia Streets Engineering Standards</li>
+
+
+
+  <li>City of Philadelphia Streets Department, Complete Streets Design Handbook</li>
+  <li>Pennsylvania Vehicle Code, 75 Pa.C.S. section 3353</li>
+
+
+
+  <li>SEPTA GTFS release v202611010</li>
+  <li>City of Philadelphia, Office of Property Assessment, property records</li>
+
+  <li>City of Philadelphia, Bike Network</li>
+
+
+  <li>Indego</li>
+  <li>City of Philadelphia, aerial photographs, 2025</li>
+
+  <li>Philadelphia Parking Authority occupancy survey reports, 2019 to 2024</li>
+
+</ul>
+<h3>Road markings</h3>
+<ul>
+  <li>City of Philadelphia, Intersection Controls</li>
+  <li>OpenStreetMap</li>
+  <li>Pennsylvania Department of Transportation, state roads</li>
+  <li>Manual on Uniform Traffic Control Devices</li>
+  <li>City of Philadelphia, aerial photographs, 2025</li>
+  <li>FHWA, Manual on Uniform Traffic Control Devices</li>
+  <li>City of Philadelphia, press releases of 23 June 2022 and 16 August 2023</li>
+  <li>Maryland Manual on Uniform Traffic Control Devices</li>
+  <li>City of Philadelphia Streets Department, Complete Streets Design Handbook</li>
+  <li>City of Philadelphia, press releases of 8 August 2025, June 2026, and 10 December 2026</li>
+</ul>
+<h3>Parked cars</h3>
+<ul>
+  <li>City of Philadelphia, Washington Avenue Post-Installation Study, Grays Ferry Avenue to 4th Street</li>
+</ul>
+<h3>Raised rail</h3>
+<ul>
+  <li>S. T. Wagner, &quot;The Elevation of the Tracks of the Philadelphia, Germantown and Norristown Railroad&quot;</li>
+  <li>&quot;Reading Completes Grade Separation Work at Manayunk, Pa.&quot;</li>
+</ul>
+<h3>Software</h3>
+<ul>
+  <li>deck.gl, Vite, Playwright, GeoPandas/Shapely/pyogrio, DuckDB, mapbox-earcut, mapbox-vector-tile</li>
+</ul>
+<!--/AUTOGEN:sources-->
+</body>
+</html>

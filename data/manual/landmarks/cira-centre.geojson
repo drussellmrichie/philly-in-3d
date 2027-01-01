@@ -1,0 +1,128 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "tower",
+    "height_m": 133.8,
+    "start_year": 2005.0,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "Wikipedia, Cira Centre",
+      "url": "https://en.wikipedia.org/wiki/Cira_Centre"
+     }
+    ],
+    "form": "loft",
+    "eave_m": 0,
+    "top": [
+     [
+      -75.18291402,
+      39.95721993,
+      110.0
+     ],
+     [
+      -75.18289089,
+      39.95734571,
+      118.7
+     ],
+     [
+      -75.18274028,
+      39.95753243,
+      111.9
+     ],
+     [
+      -75.18197597,
+      39.95743484,
+      125.8
+     ],
+     [
+      -75.18199958,
+      39.95729084,
+      133.8
+     ],
+     [
+      -75.18227411,
+      39.95713958,
+      121.0
+     ]
+    ],
+    "top_faces": [
+     [
+      2,
+      3,
+      4
+     ],
+     [
+      2,
+      4,
+      1
+     ],
+     [
+      1,
+      4,
+      5
+     ],
+     [
+      1,
+      5,
+      0
+     ]
+    ],
+    "material": "glass_light",
+    "material_source": "https://en.wikipedia.org/wiki/Cira_Centre",
+    "material_note": "a 29-story, 437-foot silver glass curtain wall skyscraper ... with the northwest and southeast corners removed",
+    "height_source": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+    "footprint_method": "rectangle or ring read from the 2025 LiDAR roof grid (tools/make_landmark_details.py)",
+    "notes": "Two corners are cut away from the ground up, and the top is four tilted planes. The roof's corners are from planes fitted to the survey's points, over Arch Street's level; the foot's are the City outline's, as the survey sees no wall."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.18291402,
+       39.95721993
+      ],
+      [
+       -75.18284122,
+       39.95754841
+      ],
+      [
+       -75.18284122,
+       39.95754841
+      ],
+      [
+       -75.18197597,
+       39.95743484
+      ],
+      [
+       -75.18204031,
+       39.95710706
+      ],
+      [
+       -75.18204031,
+       39.95710706
+      ],
+      [
+       -75.18291402,
+       39.95721993
+      ]
+     ]
+    ]
+   }
+  }
+ ]
+}

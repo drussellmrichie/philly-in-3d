@@ -1,0 +1,141 @@
+{
+ "type": "FeatureCollection",
+ "name": "comcast-technology-center",
+ "landmark": "Comcast Technology Center",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "building",
+    "start_year": 2018.0,
+    "end_year": 9999.0,
+    "height_m": 278.6,
+    "height_source": "LiDAR approx_hgt 914 ft (City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly), bin 1545503); max_hgt 1128 ft",
+    "footprint_method": "LiDAR footprint, City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly), bin 1545503",
+    "position_error_m": 1,
+    "confidence": 1,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "CTBUH Skyscraper Center, 'Comcast Technology Center' (completed 2018; height 339.1 m)",
+      "url": "https://www.skyscrapercenter.com/building/comcast-technology-center/16192"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     }
+    ],
+    "notes": "OPA year_built 2016. The body stands at the LiDAR typical roof height; the top is the crown part.",
+    "material": "glass",
+    "material_source": "https://www.dezeen.com/2019/10/24/comcast-technology-center-foster-partners-philadelphia-pennsylvannia/",
+    "material_note": "three stepped glass structures with a central glass spine"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.1697713,
+       39.9547237
+      ],
+      [
+       -75.1710736,
+       39.9548858
+      ],
+      [
+       -75.1709938,
+       39.9552654
+      ],
+      [
+       -75.1708044,
+       39.9552398
+      ],
+      [
+       -75.1707849,
+       39.955337
+      ],
+      [
+       -75.1699423,
+       39.9552326
+      ],
+      [
+       -75.1699532,
+       39.9551535
+      ],
+      [
+       -75.1697046,
+       39.955122
+      ],
+      [
+       -75.1697713,
+       39.9547237
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.1709354,
+       39.9551309
+      ],
+      [
+       -75.1709743,
+       39.9551357
+      ],
+      [
+       -75.1710562,
+       39.9551454
+      ],
+      [
+       -75.1710711,
+       39.9550715
+      ],
+      [
+       -75.1709908,
+       39.955062
+      ],
+      [
+       -75.1709509,
+       39.9550571
+      ],
+      [
+       -75.1709354,
+       39.9551309
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "part": "crown",
+    "start_year": 2018.0,
+    "end_year": 9999.0,
+    "height_m": 339.05,
+    "height_source": "CTBUH architectural height 339.05 m (LiDAR max_hgt of the building 1128 ft = 343.7 m)",
+    "footprint_method": "OpenStreetMap building:part way 749649286 (tagged height 341), drawn inside the LiDAR footprint",
+    "position_error_m": 3,
+    "confidence": 1,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "CTBUH Skyscraper Center, 'Comcast Technology Center'",
+      "url": "https://www.skyscrapercenter.com/building/comcast-technology-center/16192"
+     },
+     {
+      "title": "OpenStreetMap contributors, building:part way 749649286 (ODbL)",
+      "url": "https://www.openstreetmap.org/way/749649286"
+     }
+    ],
+    "notes": "Massing (DESIGN.md 6.5): the highest part, so the tower's top on screen matches the caption's 1,112 ft.",
+    "material": "glass_light",
+    "material_source": "https://www.gooood.cn/comcast-technology-center-and-four-seasons-hotel-by-foster-partners.htm",
+    "material_note": "This central spine is articulated at the top of the building as an illuminated blade of glass"
+   }
+  }
+ ]
+}

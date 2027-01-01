@@ -1,0 +1,3209 @@
+{
+ "type": "FeatureCollection",
+ "name": "girard-college",
+ "landmark": "Girard College, Founder's Hall",
+ "lidar_footprint": {
+  "type": "Polygon",
+  "coordinates": [
+   [
+    [
+     -75.1703088,
+     39.9744006
+    ],
+    [
+     -75.1697174,
+     39.9743271
+    ],
+    [
+     -75.1698448,
+     39.9737166
+    ],
+    [
+     -75.1704322,
+     39.9737917
+    ],
+    [
+     -75.1703088,
+     39.9744006
+    ]
+   ]
+  ]
+ },
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "steps",
+    "height_m": 2.6,
+    "start_year": 1847.87,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "HABS PA-1731, data pages (keys turned over 13 November 1847; first students 1 January 1848)",
+      "url": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa0700/pa0731/data/pa0731data.pdf"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "USGS 3D Elevation Program, Lidar Point Cloud PA_17County_D24 (flown 2024), public domain",
+      "url": "https://www.usgs.gov/3d-elevation-program"
+     },
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     },
+     {
+      "title": "Global Philadelphia, Founder's Hall at Girard College",
+      "url": "https://globalphiladelphia.org/organizations/founders-hall-girard-college"
+     },
+     {
+      "title": "Pennsylvania Historic Preservation, Visiting Founder's Hall",
+      "url": "https://pahistoricpreservation.com/architectural-masterpiece-visiting-founders-hall/"
+     }
+    ],
+    "material": "stone_light",
+    "material_source": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa0700/pa0731/data/pa0731data.pdf",
+    "material_note": "All of the exterior stone is marble, much of it locally quarried.",
+    "footprint_method": "rectangle or ring read from the 2025 LiDAR roof grid (tools/make_landmark_roofs.py)",
+    "height_source": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+    "notes": "The floor under the columns; its height is what 55 ft columns and the entablature leave (# heuristic)."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.16984747,
+       39.97372014
+      ],
+      [
+       -75.16972129,
+       39.97432482
+      ],
+      [
+       -75.17030613,
+       39.97439706
+      ],
+      [
+       -75.17043231,
+       39.97379238
+      ],
+      [
+       -75.16984747,
+       39.97372014
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "peristyle column 1",
+    "height_m": 19.4,
+    "start_year": 1847.87,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "HABS PA-1731, data pages (keys turned over 13 November 1847; first students 1 January 1848)",
+      "url": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa0700/pa0731/data/pa0731data.pdf"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "USGS 3D Elevation Program, Lidar Point Cloud PA_17County_D24 (flown 2024), public domain",
+      "url": "https://www.usgs.gov/3d-elevation-program"
+     },
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     },
+     {
+      "title": "Global Philadelphia, Founder's Hall at Girard College",
+      "url": "https://globalphiladelphia.org/organizations/founders-hall-girard-college"
+     },
+     {
+      "title": "Pennsylvania Historic Preservation, Visiting Founder's Hall",
+      "url": "https://pahistoricpreservation.com/architectural-masterpiece-visiting-founders-hall/"
+     }
+    ],
+    "material": "stone_light",
+    "material_source": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa0700/pa0731/data/pa0731data.pdf",
+    "material_note": "All of the exterior stone is marble, much of it locally quarried.",
+    "height_source": "https://globalphiladelphia.org/organizations/founders-hall-girard-college",
+    "footprint_method": "rectangle or ring read from the 2025 LiDAR roof grid (tools/make_landmark_roofs.py)",
+    "notes": "Surrounded by a full Corinthian peristyle, of 55-foot columns (the sources); eight by eleven, evenly spaced, and their thickness are rules of proportion (# heuristic)."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.16986252,
+       39.97374144
+      ],
+      [
+       -75.16986906,
+       39.9737378
+      ],
+      [
+       -75.16987033,
+       39.97373168
+      ],
+      [
+       -75.16986561,
+       39.97372665
+      ],
+      [
+       -75.16985765,
+       39.97372567
+      ],
+      [
+       -75.16985111,
+       39.9737293
+      ],
+      [
+       -75.16984984,
+       39.97373543
+      ],
+      [
+       -75.16985456,
+       39.97374046
+      ],
+      [
+       -75.16986252,
+       39.97374144
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "peristyle column 2",
+    "height_m": 19.4,
+    "start_year": 1847.87,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "HABS PA-1731, data pages (keys turned over 13 November 1847; first students 1 January 1848)",
+      "url": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa0700/pa0731/data/pa0731data.pdf"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "USGS 3D Elevation Program, Lidar Point Cloud PA_17County_D24 (flown 2024), public domain",
+      "url": "https://www.usgs.gov/3d-elevation-program"
+     },
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     },
+     {
+      "title": "Global Philadelphia, Founder's Hall at Girard College",
+      "url": "https://globalphiladelphia.org/organizations/founders-hall-girard-college"
+     },
+     {
+      "title": "Pennsylvania Historic Preservation, Visiting Founder's Hall",
+      "url": "https://pahistoricpreservation.com/architectural-masterpiece-visiting-founders-hall/"
+     }
+    ],
+    "material": "stone_light",
+    "material_source": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa0700/pa0731/data/pa0731data.pdf",
+    "material_note": "All of the exterior stone is marble, much of it locally quarried.",
+    "height_source": "https://globalphiladelphia.org/organizations/founders-hall-girard-college",
+    "footprint_method": "rectangle or ring read from the 2025 LiDAR roof grid (tools/make_landmark_roofs.py)",
+    "notes": "Surrounded by a full Corinthian peristyle, of 55-foot columns (the sources); eight by eleven, evenly spaced, and their thickness are rules of proportion (# heuristic)."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.16985039,
+       39.9737996
+      ],
+      [
+       -75.16985692,
+       39.97379596
+      ],
+      [
+       -75.1698582,
+       39.97378983
+      ],
+      [
+       -75.16985347,
+       39.97378481
+      ],
+      [
+       -75.16984551,
+       39.97378382
+      ],
+      [
+       -75.16983898,
+       39.97378746
+      ],
+      [
+       -75.1698377,
+       39.97379359
+      ],
+      [
+       -75.16984243,
+       39.97379861
+      ],
+      [
+       -75.16985039,
+       39.9737996
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "peristyle column 3",
+    "height_m": 19.4,
+    "start_year": 1847.87,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "HABS PA-1731, data pages (keys turned over 13 November 1847; first students 1 January 1848)",
+      "url": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa0700/pa0731/data/pa0731data.pdf"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "USGS 3D Elevation Program, Lidar Point Cloud PA_17County_D24 (flown 2024), public domain",
+      "url": "https://www.usgs.gov/3d-elevation-program"
+     },
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     },
+     {
+      "title": "Global Philadelphia, Founder's Hall at Girard College",
+      "url": "https://globalphiladelphia.org/organizations/founders-hall-girard-college"
+     },
+     {
+      "title": "Pennsylvania Historic Preservation, Visiting Founder's Hall",
+      "url": "https://pahistoricpreservation.com/architectural-masterpiece-visiting-founders-hall/"
+     }
+    ],
+    "material": "stone_light",
+    "material_source": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa0700/pa0731/data/pa0731data.pdf",
+    "material_note": "All of the exterior stone is marble, much of it locally quarried.",
+    "height_source": "https://globalphiladelphia.org/organizations/founders-hall-girard-college",
+    "footprint_method": "rectangle or ring read from the 2025 LiDAR roof grid (tools/make_landmark_roofs.py)",
+    "notes": "Surrounded by a full Corinthian peristyle, of 55-foot columns (the sources); eight by eleven, evenly spaced, and their thickness are rules of proportion (# heuristic)."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.16983825,
+       39.97385775
+      ],
+      [
+       -75.16984478,
+       39.97385412
+      ],
+      [
+       -75.16984606,
+       39.97384799
+      ],
+      [
+       -75.16984134,
+       39.97384296
+      ],
+      [
+       -75.16983338,
+       39.97384198
+      ],
+      [
+       -75.16982684,
+       39.97384562
+      ],
+      [
+       -75.16982556,
+       39.97385174
+      ],
+      [
+       -75.16983029,
+       39.97385677
+      ],
+      [
+       -75.16983825,
+       39.97385775
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "peristyle column 4",
+    "height_m": 19.4,
+    "start_year": 1847.87,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "HABS PA-1731, data pages (keys turned over 13 November 1847; first students 1 January 1848)",
+      "url": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa0700/pa0731/data/pa0731data.pdf"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "USGS 3D Elevation Program, Lidar Point Cloud PA_17County_D24 (flown 2024), public domain",
+      "url": "https://www.usgs.gov/3d-elevation-program"
+     },
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     },
+     {
+      "title": "Global Philadelphia, Founder's Hall at Girard College",
+      "url": "https://globalphiladelphia.org/organizations/founders-hall-girard-college"
+     },
+     {
+      "title": "Pennsylvania Historic Preservation, Visiting Founder's Hall",
+      "url": "https://pahistoricpreservation.com/architectural-masterpiece-visiting-founders-hall/"
+     }
+    ],
+    "material": "stone_light",
+    "material_source": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa0700/pa0731/data/pa0731data.pdf",
+    "material_note": "All of the exterior stone is marble, much of it locally quarried.",
+    "height_source": "https://globalphiladelphia.org/organizations/founders-hall-girard-college",
+    "footprint_method": "rectangle or ring read from the 2025 LiDAR roof grid (tools/make_landmark_roofs.py)",
+    "notes": "Surrounded by a full Corinthian peristyle, of 55-foot columns (the sources); eight by eleven, evenly spaced, and their thickness are rules of proportion (# heuristic)."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.16982611,
+       39.97391591
+      ],
+      [
+       -75.16983265,
+       39.97391227
+      ],
+      [
+       -75.16983393,
+       39.97390615
+      ],
+      [
+       -75.1698292,
+       39.97390112
+      ],
+      [
+       -75.16982124,
+       39.97390014
+      ],
+      [
+       -75.16981471,
+       39.97390377
+      ],
+      [
+       -75.16981343,
+       39.9739099
+      ],
+      [
+       -75.16981815,
+       39.97391493
+      ],
+      [
+       -75.16982611,
+       39.97391591
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "peristyle column 5",
+    "height_m": 19.4,
+    "start_year": 1847.87,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "HABS PA-1731, data pages (keys turned over 13 November 1847; first students 1 January 1848)",
+      "url": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa0700/pa0731/data/pa0731data.pdf"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "USGS 3D Elevation Program, Lidar Point Cloud PA_17County_D24 (flown 2024), public domain",
+      "url": "https://www.usgs.gov/3d-elevation-program"
+     },
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     },
+     {
+      "title": "Global Philadelphia, Founder's Hall at Girard College",
+      "url": "https://globalphiladelphia.org/organizations/founders-hall-girard-college"
+     },
+     {
+      "title": "Pennsylvania Historic Preservation, Visiting Founder's Hall",
+      "url": "https://pahistoricpreservation.com/architectural-masterpiece-visiting-founders-hall/"
+     }
+    ],
+    "material": "stone_light",
+    "material_source": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa0700/pa0731/data/pa0731data.pdf",
+    "material_note": "All of the exterior stone is marble, much of it locally quarried.",
+    "height_source": "https://globalphiladelphia.org/organizations/founders-hall-girard-college",
+    "footprint_method": "rectangle or ring read from the 2025 LiDAR roof grid (tools/make_landmark_roofs.py)",
+    "notes": "Surrounded by a full Corinthian peristyle, of 55-foot columns (the sources); eight by eleven, evenly spaced, and their thickness are rules of proportion (# heuristic)."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.16981398,
+       39.97397406
+      ],
+      [
+       -75.16982051,
+       39.97397043
+      ],
+      [
+       -75.16982179,
+       39.9739643
+      ],
+      [
+       -75.16981706,
+       39.97395928
+      ],
+      [
+       -75.1698091,
+       39.97395829
+      ],
+      [
+       -75.16980257,
+       39.97396193
+      ],
+      [
+       -75.16980129,
+       39.97396805
+      ],
+      [
+       -75.16980602,
+       39.97397308
+      ],
+      [
+       -75.16981398,
+       39.97397406
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "peristyle column 6",
+    "height_m": 19.4,
+    "start_year": 1847.87,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "HABS PA-1731, data pages (keys turned over 13 November 1847; first students 1 January 1848)",
+      "url": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa0700/pa0731/data/pa0731data.pdf"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "USGS 3D Elevation Program, Lidar Point Cloud PA_17County_D24 (flown 2024), public domain",
+      "url": "https://www.usgs.gov/3d-elevation-program"
+     },
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     },
+     {
+      "title": "Global Philadelphia, Founder's Hall at Girard College",
+      "url": "https://globalphiladelphia.org/organizations/founders-hall-girard-college"
+     },
+     {
+      "title": "Pennsylvania Historic Preservation, Visiting Founder's Hall",
+      "url": "https://pahistoricpreservation.com/architectural-masterpiece-visiting-founders-hall/"
+     }
+    ],
+    "material": "stone_light",
+    "material_source": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa0700/pa0731/data/pa0731data.pdf",
+    "material_note": "All of the exterior stone is marble, much of it locally quarried.",
+    "height_source": "https://globalphiladelphia.org/organizations/founders-hall-girard-college",
+    "footprint_method": "rectangle or ring read from the 2025 LiDAR roof grid (tools/make_landmark_roofs.py)",
+    "notes": "Surrounded by a full Corinthian peristyle, of 55-foot columns (the sources); eight by eleven, evenly spaced, and their thickness are rules of proportion (# heuristic)."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.16980184,
+       39.97403222
+      ],
+      [
+       -75.16980838,
+       39.97402859
+      ],
+      [
+       -75.16980965,
+       39.97402246
+      ],
+      [
+       -75.16980493,
+       39.97401743
+      ],
+      [
+       -75.16979697,
+       39.97401645
+      ],
+      [
+       -75.16979043,
+       39.97402009
+      ],
+      [
+       -75.16978916,
+       39.97402621
+      ],
+      [
+       -75.16979388,
+       39.97403124
+      ],
+      [
+       -75.16980184,
+       39.97403222
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "peristyle column 7",
+    "height_m": 19.4,
+    "start_year": 1847.87,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "HABS PA-1731, data pages (keys turned over 13 November 1847; first students 1 January 1848)",
+      "url": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa0700/pa0731/data/pa0731data.pdf"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "USGS 3D Elevation Program, Lidar Point Cloud PA_17County_D24 (flown 2024), public domain",
+      "url": "https://www.usgs.gov/3d-elevation-program"
+     },
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     },
+     {
+      "title": "Global Philadelphia, Founder's Hall at Girard College",
+      "url": "https://globalphiladelphia.org/organizations/founders-hall-girard-college"
+     },
+     {
+      "title": "Pennsylvania Historic Preservation, Visiting Founder's Hall",
+      "url": "https://pahistoricpreservation.com/architectural-masterpiece-visiting-founders-hall/"
+     }
+    ],
+    "material": "stone_light",
+    "material_source": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa0700/pa0731/data/pa0731data.pdf",
+    "material_note": "All of the exterior stone is marble, much of it locally quarried.",
+    "height_source": "https://globalphiladelphia.org/organizations/founders-hall-girard-college",
+    "footprint_method": "rectangle or ring read from the 2025 LiDAR roof grid (tools/make_landmark_roofs.py)",
+    "notes": "Surrounded by a full Corinthian peristyle, of 55-foot columns (the sources); eight by eleven, evenly spaced, and their thickness are rules of proportion (# heuristic)."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.16978971,
+       39.97409038
+      ],
+      [
+       -75.16979624,
+       39.97408674
+      ],
+      [
+       -75.16979752,
+       39.97408062
+      ],
+      [
+       -75.16979279,
+       39.97407559
+      ],
+      [
+       -75.16978483,
+       39.97407461
+      ],
+      [
+       -75.1697783,
+       39.97407824
+      ],
+      [
+       -75.16977702,
+       39.97408437
+      ],
+      [
+       -75.16978174,
+       39.97408939
+      ],
+      [
+       -75.16978971,
+       39.97409038
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "peristyle column 8",
+    "height_m": 19.4,
+    "start_year": 1847.87,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "HABS PA-1731, data pages (keys turned over 13 November 1847; first students 1 January 1848)",
+      "url": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa0700/pa0731/data/pa0731data.pdf"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "USGS 3D Elevation Program, Lidar Point Cloud PA_17County_D24 (flown 2024), public domain",
+      "url": "https://www.usgs.gov/3d-elevation-program"
+     },
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     },
+     {
+      "title": "Global Philadelphia, Founder's Hall at Girard College",
+      "url": "https://globalphiladelphia.org/organizations/founders-hall-girard-college"
+     },
+     {
+      "title": "Pennsylvania Historic Preservation, Visiting Founder's Hall",
+      "url": "https://pahistoricpreservation.com/architectural-masterpiece-visiting-founders-hall/"
+     }
+    ],
+    "material": "stone_light",
+    "material_source": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa0700/pa0731/data/pa0731data.pdf",
+    "material_note": "All of the exterior stone is marble, much of it locally quarried.",
+    "height_source": "https://globalphiladelphia.org/organizations/founders-hall-girard-college",
+    "footprint_method": "rectangle or ring read from the 2025 LiDAR roof grid (tools/make_landmark_roofs.py)",
+    "notes": "Surrounded by a full Corinthian peristyle, of 55-foot columns (the sources); eight by eleven, evenly spaced, and their thickness are rules of proportion (# heuristic)."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.16977757,
+       39.97414853
+      ],
+      [
+       -75.1697841,
+       39.9741449
+      ],
+      [
+       -75.16978538,
+       39.97413877
+      ],
+      [
+       -75.16978066,
+       39.97413375
+      ],
+      [
+       -75.16977269,
+       39.97413276
+      ],
+      [
+       -75.16976616,
+       39.9741364
+      ],
+      [
+       -75.16976488,
+       39.97414252
+      ],
+      [
+       -75.16976961,
+       39.97414755
+      ],
+      [
+       -75.16977757,
+       39.97414853
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "peristyle column 9",
+    "height_m": 19.4,
+    "start_year": 1847.87,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "HABS PA-1731, data pages (keys turned over 13 November 1847; first students 1 January 1848)",
+      "url": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa0700/pa0731/data/pa0731data.pdf"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "USGS 3D Elevation Program, Lidar Point Cloud PA_17County_D24 (flown 2024), public domain",
+      "url": "https://www.usgs.gov/3d-elevation-program"
+     },
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     },
+     {
+      "title": "Global Philadelphia, Founder's Hall at Girard College",
+      "url": "https://globalphiladelphia.org/organizations/founders-hall-girard-college"
+     },
+     {
+      "title": "Pennsylvania Historic Preservation, Visiting Founder's Hall",
+      "url": "https://pahistoricpreservation.com/architectural-masterpiece-visiting-founders-hall/"
+     }
+    ],
+    "material": "stone_light",
+    "material_source": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa0700/pa0731/data/pa0731data.pdf",
+    "material_note": "All of the exterior stone is marble, much of it locally quarried.",
+    "height_source": "https://globalphiladelphia.org/organizations/founders-hall-girard-college",
+    "footprint_method": "rectangle or ring read from the 2025 LiDAR roof grid (tools/make_landmark_roofs.py)",
+    "notes": "Surrounded by a full Corinthian peristyle, of 55-foot columns (the sources); eight by eleven, evenly spaced, and their thickness are rules of proportion (# heuristic)."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.16976543,
+       39.97420669
+      ],
+      [
+       -75.16977197,
+       39.97420306
+      ],
+      [
+       -75.16977325,
+       39.97419693
+      ],
+      [
+       -75.16976852,
+       39.9741919
+      ],
+      [
+       -75.16976056,
+       39.97419092
+      ],
+      [
+       -75.16975402,
+       39.97419456
+      ],
+      [
+       -75.16975275,
+       39.97420068
+      ],
+      [
+       -75.16975747,
+       39.97420571
+      ],
+      [
+       -75.16976543,
+       39.97420669
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "peristyle column 10",
+    "height_m": 19.4,
+    "start_year": 1847.87,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "HABS PA-1731, data pages (keys turned over 13 November 1847; first students 1 January 1848)",
+      "url": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa0700/pa0731/data/pa0731data.pdf"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "USGS 3D Elevation Program, Lidar Point Cloud PA_17County_D24 (flown 2024), public domain",
+      "url": "https://www.usgs.gov/3d-elevation-program"
+     },
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     },
+     {
+      "title": "Global Philadelphia, Founder's Hall at Girard College",
+      "url": "https://globalphiladelphia.org/organizations/founders-hall-girard-college"
+     },
+     {
+      "title": "Pennsylvania Historic Preservation, Visiting Founder's Hall",
+      "url": "https://pahistoricpreservation.com/architectural-masterpiece-visiting-founders-hall/"
+     }
+    ],
+    "material": "stone_light",
+    "material_source": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa0700/pa0731/data/pa0731data.pdf",
+    "material_note": "All of the exterior stone is marble, much of it locally quarried.",
+    "height_source": "https://globalphiladelphia.org/organizations/founders-hall-girard-college",
+    "footprint_method": "rectangle or ring read from the 2025 LiDAR roof grid (tools/make_landmark_roofs.py)",
+    "notes": "Surrounded by a full Corinthian peristyle, of 55-foot columns (the sources); eight by eleven, evenly spaced, and their thickness are rules of proportion (# heuristic)."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.1697533,
+       39.97426485
+      ],
+      [
+       -75.16975983,
+       39.97426121
+      ],
+      [
+       -75.16976111,
+       39.97425509
+      ],
+      [
+       -75.16975638,
+       39.97425006
+      ],
+      [
+       -75.16974842,
+       39.97424908
+      ],
+      [
+       -75.16974189,
+       39.97425271
+      ],
+      [
+       -75.16974061,
+       39.97425884
+      ],
+      [
+       -75.16974534,
+       39.97426386
+      ],
+      [
+       -75.1697533,
+       39.97426485
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "peristyle column 11",
+    "height_m": 19.4,
+    "start_year": 1847.87,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "HABS PA-1731, data pages (keys turned over 13 November 1847; first students 1 January 1848)",
+      "url": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa0700/pa0731/data/pa0731data.pdf"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "USGS 3D Elevation Program, Lidar Point Cloud PA_17County_D24 (flown 2024), public domain",
+      "url": "https://www.usgs.gov/3d-elevation-program"
+     },
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     },
+     {
+      "title": "Global Philadelphia, Founder's Hall at Girard College",
+      "url": "https://globalphiladelphia.org/organizations/founders-hall-girard-college"
+     },
+     {
+      "title": "Pennsylvania Historic Preservation, Visiting Founder's Hall",
+      "url": "https://pahistoricpreservation.com/architectural-masterpiece-visiting-founders-hall/"
+     }
+    ],
+    "material": "stone_light",
+    "material_source": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa0700/pa0731/data/pa0731data.pdf",
+    "material_note": "All of the exterior stone is marble, much of it locally quarried.",
+    "height_source": "https://globalphiladelphia.org/organizations/founders-hall-girard-college",
+    "footprint_method": "rectangle or ring read from the 2025 LiDAR roof grid (tools/make_landmark_roofs.py)",
+    "notes": "Surrounded by a full Corinthian peristyle, of 55-foot columns (the sources); eight by eleven, evenly spaced, and their thickness are rules of proportion (# heuristic)."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.16974116,
+       39.974323
+      ],
+      [
+       -75.1697477,
+       39.97431937
+      ],
+      [
+       -75.16974897,
+       39.97431324
+      ],
+      [
+       -75.16974425,
+       39.97430822
+      ],
+      [
+       -75.16973629,
+       39.97430723
+      ],
+      [
+       -75.16972975,
+       39.97431087
+      ],
+      [
+       -75.16972847,
+       39.97431699
+      ],
+      [
+       -75.1697332,
+       39.97432202
+      ],
+      [
+       -75.16974116,
+       39.974323
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "peristyle column 12",
+    "height_m": 19.4,
+    "start_year": 1847.87,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "HABS PA-1731, data pages (keys turned over 13 November 1847; first students 1 January 1848)",
+      "url": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa0700/pa0731/data/pa0731data.pdf"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "USGS 3D Elevation Program, Lidar Point Cloud PA_17County_D24 (flown 2024), public domain",
+      "url": "https://www.usgs.gov/3d-elevation-program"
+     },
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     },
+     {
+      "title": "Global Philadelphia, Founder's Hall at Girard College",
+      "url": "https://globalphiladelphia.org/organizations/founders-hall-girard-college"
+     },
+     {
+      "title": "Pennsylvania Historic Preservation, Visiting Founder's Hall",
+      "url": "https://pahistoricpreservation.com/architectural-masterpiece-visiting-founders-hall/"
+     }
+    ],
+    "material": "stone_light",
+    "material_source": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa0700/pa0731/data/pa0731data.pdf",
+    "material_note": "All of the exterior stone is marble, much of it locally quarried.",
+    "height_source": "https://globalphiladelphia.org/organizations/founders-hall-girard-college",
+    "footprint_method": "rectangle or ring read from the 2025 LiDAR roof grid (tools/make_landmark_roofs.py)",
+    "notes": "Surrounded by a full Corinthian peristyle, of 55-foot columns (the sources); eight by eleven, evenly spaced, and their thickness are rules of proportion (# heuristic)."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.17041731,
+       39.97380997
+      ],
+      [
+       -75.17042384,
+       39.97380633
+      ],
+      [
+       -75.17042512,
+       39.97380021
+      ],
+      [
+       -75.1704204,
+       39.97379518
+      ],
+      [
+       -75.17041243,
+       39.9737942
+      ],
+      [
+       -75.1704059,
+       39.97379783
+      ],
+      [
+       -75.17040462,
+       39.97380396
+      ],
+      [
+       -75.17040935,
+       39.97380898
+      ],
+      [
+       -75.17041731,
+       39.97380997
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "peristyle column 13",
+    "height_m": 19.4,
+    "start_year": 1847.87,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "HABS PA-1731, data pages (keys turned over 13 November 1847; first students 1 January 1848)",
+      "url": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa0700/pa0731/data/pa0731data.pdf"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "USGS 3D Elevation Program, Lidar Point Cloud PA_17County_D24 (flown 2024), public domain",
+      "url": "https://www.usgs.gov/3d-elevation-program"
+     },
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     },
+     {
+      "title": "Global Philadelphia, Founder's Hall at Girard College",
+      "url": "https://globalphiladelphia.org/organizations/founders-hall-girard-college"
+     },
+     {
+      "title": "Pennsylvania Historic Preservation, Visiting Founder's Hall",
+      "url": "https://pahistoricpreservation.com/architectural-masterpiece-visiting-founders-hall/"
+     }
+    ],
+    "material": "stone_light",
+    "material_source": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa0700/pa0731/data/pa0731data.pdf",
+    "material_note": "All of the exterior stone is marble, much of it locally quarried.",
+    "height_source": "https://globalphiladelphia.org/organizations/founders-hall-girard-college",
+    "footprint_method": "rectangle or ring read from the 2025 LiDAR roof grid (tools/make_landmark_roofs.py)",
+    "notes": "Surrounded by a full Corinthian peristyle, of 55-foot columns (the sources); eight by eleven, evenly spaced, and their thickness are rules of proportion (# heuristic)."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.17040517,
+       39.97386812
+      ],
+      [
+       -75.17041171,
+       39.97386449
+      ],
+      [
+       -75.17041299,
+       39.97385836
+      ],
+      [
+       -75.17040826,
+       39.97385334
+      ],
+      [
+       -75.1704003,
+       39.97385235
+      ],
+      [
+       -75.17039376,
+       39.97385599
+      ],
+      [
+       -75.17039249,
+       39.97386211
+      ],
+      [
+       -75.17039721,
+       39.97386714
+      ],
+      [
+       -75.17040517,
+       39.97386812
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "peristyle column 14",
+    "height_m": 19.4,
+    "start_year": 1847.87,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "HABS PA-1731, data pages (keys turned over 13 November 1847; first students 1 January 1848)",
+      "url": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa0700/pa0731/data/pa0731data.pdf"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "USGS 3D Elevation Program, Lidar Point Cloud PA_17County_D24 (flown 2024), public domain",
+      "url": "https://www.usgs.gov/3d-elevation-program"
+     },
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     },
+     {
+      "title": "Global Philadelphia, Founder's Hall at Girard College",
+      "url": "https://globalphiladelphia.org/organizations/founders-hall-girard-college"
+     },
+     {
+      "title": "Pennsylvania Historic Preservation, Visiting Founder's Hall",
+      "url": "https://pahistoricpreservation.com/architectural-masterpiece-visiting-founders-hall/"
+     }
+    ],
+    "material": "stone_light",
+    "material_source": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa0700/pa0731/data/pa0731data.pdf",
+    "material_note": "All of the exterior stone is marble, much of it locally quarried.",
+    "height_source": "https://globalphiladelphia.org/organizations/founders-hall-girard-college",
+    "footprint_method": "rectangle or ring read from the 2025 LiDAR roof grid (tools/make_landmark_roofs.py)",
+    "notes": "Surrounded by a full Corinthian peristyle, of 55-foot columns (the sources); eight by eleven, evenly spaced, and their thickness are rules of proportion (# heuristic)."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.17039304,
+       39.97392628
+      ],
+      [
+       -75.17039957,
+       39.97392264
+      ],
+      [
+       -75.17040085,
+       39.97391652
+      ],
+      [
+       -75.17039612,
+       39.97391149
+      ],
+      [
+       -75.17038816,
+       39.97391051
+      ],
+      [
+       -75.17038163,
+       39.97391414
+      ],
+      [
+       -75.17038035,
+       39.97392027
+      ],
+      [
+       -75.17038508,
+       39.9739253
+      ],
+      [
+       -75.17039304,
+       39.97392628
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "peristyle column 15",
+    "height_m": 19.4,
+    "start_year": 1847.87,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "HABS PA-1731, data pages (keys turned over 13 November 1847; first students 1 January 1848)",
+      "url": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa0700/pa0731/data/pa0731data.pdf"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "USGS 3D Elevation Program, Lidar Point Cloud PA_17County_D24 (flown 2024), public domain",
+      "url": "https://www.usgs.gov/3d-elevation-program"
+     },
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     },
+     {
+      "title": "Global Philadelphia, Founder's Hall at Girard College",
+      "url": "https://globalphiladelphia.org/organizations/founders-hall-girard-college"
+     },
+     {
+      "title": "Pennsylvania Historic Preservation, Visiting Founder's Hall",
+      "url": "https://pahistoricpreservation.com/architectural-masterpiece-visiting-founders-hall/"
+     }
+    ],
+    "material": "stone_light",
+    "material_source": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa0700/pa0731/data/pa0731data.pdf",
+    "material_note": "All of the exterior stone is marble, much of it locally quarried.",
+    "height_source": "https://globalphiladelphia.org/organizations/founders-hall-girard-college",
+    "footprint_method": "rectangle or ring read from the 2025 LiDAR roof grid (tools/make_landmark_roofs.py)",
+    "notes": "Surrounded by a full Corinthian peristyle, of 55-foot columns (the sources); eight by eleven, evenly spaced, and their thickness are rules of proportion (# heuristic)."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.1703809,
+       39.97398444
+      ],
+      [
+       -75.17038744,
+       39.9739808
+      ],
+      [
+       -75.17038871,
+       39.97397468
+      ],
+      [
+       -75.17038399,
+       39.97396965
+      ],
+      [
+       -75.17037603,
+       39.97396867
+      ],
+      [
+       -75.17036949,
+       39.9739723
+      ],
+      [
+       -75.17036822,
+       39.97397843
+      ],
+      [
+       -75.17037294,
+       39.97398345
+      ],
+      [
+       -75.1703809,
+       39.97398444
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "peristyle column 16",
+    "height_m": 19.4,
+    "start_year": 1847.87,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "HABS PA-1731, data pages (keys turned over 13 November 1847; first students 1 January 1848)",
+      "url": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa0700/pa0731/data/pa0731data.pdf"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "USGS 3D Elevation Program, Lidar Point Cloud PA_17County_D24 (flown 2024), public domain",
+      "url": "https://www.usgs.gov/3d-elevation-program"
+     },
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     },
+     {
+      "title": "Global Philadelphia, Founder's Hall at Girard College",
+      "url": "https://globalphiladelphia.org/organizations/founders-hall-girard-college"
+     },
+     {
+      "title": "Pennsylvania Historic Preservation, Visiting Founder's Hall",
+      "url": "https://pahistoricpreservation.com/architectural-masterpiece-visiting-founders-hall/"
+     }
+    ],
+    "material": "stone_light",
+    "material_source": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa0700/pa0731/data/pa0731data.pdf",
+    "material_note": "All of the exterior stone is marble, much of it locally quarried.",
+    "height_source": "https://globalphiladelphia.org/organizations/founders-hall-girard-college",
+    "footprint_method": "rectangle or ring read from the 2025 LiDAR roof grid (tools/make_landmark_roofs.py)",
+    "notes": "Surrounded by a full Corinthian peristyle, of 55-foot columns (the sources); eight by eleven, evenly spaced, and their thickness are rules of proportion (# heuristic)."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.17036877,
+       39.97404259
+      ],
+      [
+       -75.1703753,
+       39.97403896
+      ],
+      [
+       -75.17037658,
+       39.97403283
+      ],
+      [
+       -75.17037185,
+       39.97402781
+      ],
+      [
+       -75.17036389,
+       39.97402682
+      ],
+      [
+       -75.17035736,
+       39.97403046
+      ],
+      [
+       -75.17035608,
+       39.97403658
+      ],
+      [
+       -75.17036081,
+       39.97404161
+      ],
+      [
+       -75.17036877,
+       39.97404259
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "peristyle column 17",
+    "height_m": 19.4,
+    "start_year": 1847.87,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "HABS PA-1731, data pages (keys turned over 13 November 1847; first students 1 January 1848)",
+      "url": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa0700/pa0731/data/pa0731data.pdf"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "USGS 3D Elevation Program, Lidar Point Cloud PA_17County_D24 (flown 2024), public domain",
+      "url": "https://www.usgs.gov/3d-elevation-program"
+     },
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     },
+     {
+      "title": "Global Philadelphia, Founder's Hall at Girard College",
+      "url": "https://globalphiladelphia.org/organizations/founders-hall-girard-college"
+     },
+     {
+      "title": "Pennsylvania Historic Preservation, Visiting Founder's Hall",
+      "url": "https://pahistoricpreservation.com/architectural-masterpiece-visiting-founders-hall/"
+     }
+    ],
+    "material": "stone_light",
+    "material_source": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa0700/pa0731/data/pa0731data.pdf",
+    "material_note": "All of the exterior stone is marble, much of it locally quarried.",
+    "height_source": "https://globalphiladelphia.org/organizations/founders-hall-girard-college",
+    "footprint_method": "rectangle or ring read from the 2025 LiDAR roof grid (tools/make_landmark_roofs.py)",
+    "notes": "Surrounded by a full Corinthian peristyle, of 55-foot columns (the sources); eight by eleven, evenly spaced, and their thickness are rules of proportion (# heuristic)."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.17035663,
+       39.97410075
+      ],
+      [
+       -75.17036316,
+       39.97409711
+      ],
+      [
+       -75.17036444,
+       39.97409099
+      ],
+      [
+       -75.17035972,
+       39.97408596
+      ],
+      [
+       -75.17035176,
+       39.97408498
+      ],
+      [
+       -75.17034522,
+       39.97408861
+      ],
+      [
+       -75.17034394,
+       39.97409474
+      ],
+      [
+       -75.17034867,
+       39.97409977
+      ],
+      [
+       -75.17035663,
+       39.97410075
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "peristyle column 18",
+    "height_m": 19.4,
+    "start_year": 1847.87,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "HABS PA-1731, data pages (keys turned over 13 November 1847; first students 1 January 1848)",
+      "url": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa0700/pa0731/data/pa0731data.pdf"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "USGS 3D Elevation Program, Lidar Point Cloud PA_17County_D24 (flown 2024), public domain",
+      "url": "https://www.usgs.gov/3d-elevation-program"
+     },
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     },
+     {
+      "title": "Global Philadelphia, Founder's Hall at Girard College",
+      "url": "https://globalphiladelphia.org/organizations/founders-hall-girard-college"
+     },
+     {
+      "title": "Pennsylvania Historic Preservation, Visiting Founder's Hall",
+      "url": "https://pahistoricpreservation.com/architectural-masterpiece-visiting-founders-hall/"
+     }
+    ],
+    "material": "stone_light",
+    "material_source": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa0700/pa0731/data/pa0731data.pdf",
+    "material_note": "All of the exterior stone is marble, much of it locally quarried.",
+    "height_source": "https://globalphiladelphia.org/organizations/founders-hall-girard-college",
+    "footprint_method": "rectangle or ring read from the 2025 LiDAR roof grid (tools/make_landmark_roofs.py)",
+    "notes": "Surrounded by a full Corinthian peristyle, of 55-foot columns (the sources); eight by eleven, evenly spaced, and their thickness are rules of proportion (# heuristic)."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.1703445,
+       39.97415891
+      ],
+      [
+       -75.17035103,
+       39.97415527
+      ],
+      [
+       -75.17035231,
+       39.97414915
+      ],
+      [
+       -75.17034758,
+       39.97414412
+      ],
+      [
+       -75.17033962,
+       39.97414314
+      ],
+      [
+       -75.17033309,
+       39.97414677
+      ],
+      [
+       -75.17033181,
+       39.9741529
+      ],
+      [
+       -75.17033653,
+       39.97415792
+      ],
+      [
+       -75.1703445,
+       39.97415891
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "peristyle column 19",
+    "height_m": 19.4,
+    "start_year": 1847.87,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "HABS PA-1731, data pages (keys turned over 13 November 1847; first students 1 January 1848)",
+      "url": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa0700/pa0731/data/pa0731data.pdf"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "USGS 3D Elevation Program, Lidar Point Cloud PA_17County_D24 (flown 2024), public domain",
+      "url": "https://www.usgs.gov/3d-elevation-program"
+     },
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     },
+     {
+      "title": "Global Philadelphia, Founder's Hall at Girard College",
+      "url": "https://globalphiladelphia.org/organizations/founders-hall-girard-college"
+     },
+     {
+      "title": "Pennsylvania Historic Preservation, Visiting Founder's Hall",
+      "url": "https://pahistoricpreservation.com/architectural-masterpiece-visiting-founders-hall/"
+     }
+    ],
+    "material": "stone_light",
+    "material_source": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa0700/pa0731/data/pa0731data.pdf",
+    "material_note": "All of the exterior stone is marble, much of it locally quarried.",
+    "height_source": "https://globalphiladelphia.org/organizations/founders-hall-girard-college",
+    "footprint_method": "rectangle or ring read from the 2025 LiDAR roof grid (tools/make_landmark_roofs.py)",
+    "notes": "Surrounded by a full Corinthian peristyle, of 55-foot columns (the sources); eight by eleven, evenly spaced, and their thickness are rules of proportion (# heuristic)."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.17033236,
+       39.97421706
+      ],
+      [
+       -75.17033889,
+       39.97421343
+      ],
+      [
+       -75.17034017,
+       39.9742073
+      ],
+      [
+       -75.17033545,
+       39.97420228
+      ],
+      [
+       -75.17032748,
+       39.97420129
+      ],
+      [
+       -75.17032095,
+       39.97420493
+      ],
+      [
+       -75.17031967,
+       39.97421105
+      ],
+      [
+       -75.1703244,
+       39.97421608
+      ],
+      [
+       -75.17033236,
+       39.97421706
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "peristyle column 20",
+    "height_m": 19.4,
+    "start_year": 1847.87,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "HABS PA-1731, data pages (keys turned over 13 November 1847; first students 1 January 1848)",
+      "url": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa0700/pa0731/data/pa0731data.pdf"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "USGS 3D Elevation Program, Lidar Point Cloud PA_17County_D24 (flown 2024), public domain",
+      "url": "https://www.usgs.gov/3d-elevation-program"
+     },
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     },
+     {
+      "title": "Global Philadelphia, Founder's Hall at Girard College",
+      "url": "https://globalphiladelphia.org/organizations/founders-hall-girard-college"
+     },
+     {
+      "title": "Pennsylvania Historic Preservation, Visiting Founder's Hall",
+      "url": "https://pahistoricpreservation.com/architectural-masterpiece-visiting-founders-hall/"
+     }
+    ],
+    "material": "stone_light",
+    "material_source": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa0700/pa0731/data/pa0731data.pdf",
+    "material_note": "All of the exterior stone is marble, much of it locally quarried.",
+    "height_source": "https://globalphiladelphia.org/organizations/founders-hall-girard-college",
+    "footprint_method": "rectangle or ring read from the 2025 LiDAR roof grid (tools/make_landmark_roofs.py)",
+    "notes": "Surrounded by a full Corinthian peristyle, of 55-foot columns (the sources); eight by eleven, evenly spaced, and their thickness are rules of proportion (# heuristic)."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.17032022,
+       39.97427522
+      ],
+      [
+       -75.17032676,
+       39.97427158
+      ],
+      [
+       -75.17032804,
+       39.97426546
+      ],
+      [
+       -75.17032331,
+       39.97426043
+      ],
+      [
+       -75.17031535,
+       39.97425945
+      ],
+      [
+       -75.17030881,
+       39.97426308
+      ],
+      [
+       -75.17030754,
+       39.97426921
+      ],
+      [
+       -75.17031226,
+       39.97427424
+      ],
+      [
+       -75.17032022,
+       39.97427522
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "peristyle column 21",
+    "height_m": 19.4,
+    "start_year": 1847.87,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "HABS PA-1731, data pages (keys turned over 13 November 1847; first students 1 January 1848)",
+      "url": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa0700/pa0731/data/pa0731data.pdf"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "USGS 3D Elevation Program, Lidar Point Cloud PA_17County_D24 (flown 2024), public domain",
+      "url": "https://www.usgs.gov/3d-elevation-program"
+     },
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     },
+     {
+      "title": "Global Philadelphia, Founder's Hall at Girard College",
+      "url": "https://globalphiladelphia.org/organizations/founders-hall-girard-college"
+     },
+     {
+      "title": "Pennsylvania Historic Preservation, Visiting Founder's Hall",
+      "url": "https://pahistoricpreservation.com/architectural-masterpiece-visiting-founders-hall/"
+     }
+    ],
+    "material": "stone_light",
+    "material_source": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa0700/pa0731/data/pa0731data.pdf",
+    "material_note": "All of the exterior stone is marble, much of it locally quarried.",
+    "height_source": "https://globalphiladelphia.org/organizations/founders-hall-girard-college",
+    "footprint_method": "rectangle or ring read from the 2025 LiDAR roof grid (tools/make_landmark_roofs.py)",
+    "notes": "Surrounded by a full Corinthian peristyle, of 55-foot columns (the sources); eight by eleven, evenly spaced, and their thickness are rules of proportion (# heuristic)."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.17030809,
+       39.97433338
+      ],
+      [
+       -75.17031462,
+       39.97432974
+      ],
+      [
+       -75.1703159,
+       39.97432361
+      ],
+      [
+       -75.17031117,
+       39.97431859
+      ],
+      [
+       -75.17030321,
+       39.9743176
+      ],
+      [
+       -75.17029668,
+       39.97432124
+      ],
+      [
+       -75.1702954,
+       39.97432737
+      ],
+      [
+       -75.17030013,
+       39.97433239
+      ],
+      [
+       -75.17030809,
+       39.97433338
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "peristyle column 22",
+    "height_m": 19.4,
+    "start_year": 1847.87,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "HABS PA-1731, data pages (keys turned over 13 November 1847; first students 1 January 1848)",
+      "url": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa0700/pa0731/data/pa0731data.pdf"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "USGS 3D Elevation Program, Lidar Point Cloud PA_17County_D24 (flown 2024), public domain",
+      "url": "https://www.usgs.gov/3d-elevation-program"
+     },
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     },
+     {
+      "title": "Global Philadelphia, Founder's Hall at Girard College",
+      "url": "https://globalphiladelphia.org/organizations/founders-hall-girard-college"
+     },
+     {
+      "title": "Pennsylvania Historic Preservation, Visiting Founder's Hall",
+      "url": "https://pahistoricpreservation.com/architectural-masterpiece-visiting-founders-hall/"
+     }
+    ],
+    "material": "stone_light",
+    "material_source": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa0700/pa0731/data/pa0731data.pdf",
+    "material_note": "All of the exterior stone is marble, much of it locally quarried.",
+    "height_source": "https://globalphiladelphia.org/organizations/founders-hall-girard-college",
+    "footprint_method": "rectangle or ring read from the 2025 LiDAR roof grid (tools/make_landmark_roofs.py)",
+    "notes": "Surrounded by a full Corinthian peristyle, of 55-foot columns (the sources); eight by eleven, evenly spaced, and their thickness are rules of proportion (# heuristic)."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.17029595,
+       39.97439153
+      ],
+      [
+       -75.17030249,
+       39.9743879
+      ],
+      [
+       -75.17030376,
+       39.97438177
+      ],
+      [
+       -75.17029904,
+       39.97437674
+      ],
+      [
+       -75.17029108,
+       39.97437576
+      ],
+      [
+       -75.17028454,
+       39.9743794
+      ],
+      [
+       -75.17028327,
+       39.97438552
+      ],
+      [
+       -75.17028799,
+       39.97439055
+      ],
+      [
+       -75.17029595,
+       39.97439153
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "peristyle column 23",
+    "height_m": 19.4,
+    "start_year": 1847.87,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "HABS PA-1731, data pages (keys turned over 13 November 1847; first students 1 January 1848)",
+      "url": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa0700/pa0731/data/pa0731data.pdf"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "USGS 3D Elevation Program, Lidar Point Cloud PA_17County_D24 (flown 2024), public domain",
+      "url": "https://www.usgs.gov/3d-elevation-program"
+     },
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     },
+     {
+      "title": "Global Philadelphia, Founder's Hall at Girard College",
+      "url": "https://globalphiladelphia.org/organizations/founders-hall-girard-college"
+     },
+     {
+      "title": "Pennsylvania Historic Preservation, Visiting Founder's Hall",
+      "url": "https://pahistoricpreservation.com/architectural-masterpiece-visiting-founders-hall/"
+     }
+    ],
+    "material": "stone_light",
+    "material_source": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa0700/pa0731/data/pa0731data.pdf",
+    "material_note": "All of the exterior stone is marble, much of it locally quarried.",
+    "height_source": "https://globalphiladelphia.org/organizations/founders-hall-girard-college",
+    "footprint_method": "rectangle or ring read from the 2025 LiDAR roof grid (tools/make_landmark_roofs.py)",
+    "notes": "Surrounded by a full Corinthian peristyle, of 55-foot columns (the sources); eight by eleven, evenly spaced, and their thickness are rules of proportion (# heuristic)."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.16994178,
+       39.97375123
+      ],
+      [
+       -75.16994831,
+       39.97374759
+      ],
+      [
+       -75.16994959,
+       39.97374147
+      ],
+      [
+       -75.16994486,
+       39.97373644
+      ],
+      [
+       -75.1699369,
+       39.97373546
+      ],
+      [
+       -75.16993037,
+       39.97373909
+      ],
+      [
+       -75.16992909,
+       39.97374522
+      ],
+      [
+       -75.16993382,
+       39.97375025
+      ],
+      [
+       -75.16994178,
+       39.97375123
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "peristyle column 24",
+    "height_m": 19.4,
+    "start_year": 1847.87,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "HABS PA-1731, data pages (keys turned over 13 November 1847; first students 1 January 1848)",
+      "url": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa0700/pa0731/data/pa0731data.pdf"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "USGS 3D Elevation Program, Lidar Point Cloud PA_17County_D24 (flown 2024), public domain",
+      "url": "https://www.usgs.gov/3d-elevation-program"
+     },
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     },
+     {
+      "title": "Global Philadelphia, Founder's Hall at Girard College",
+      "url": "https://globalphiladelphia.org/organizations/founders-hall-girard-college"
+     },
+     {
+      "title": "Pennsylvania Historic Preservation, Visiting Founder's Hall",
+      "url": "https://pahistoricpreservation.com/architectural-masterpiece-visiting-founders-hall/"
+     }
+    ],
+    "material": "stone_light",
+    "material_source": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa0700/pa0731/data/pa0731data.pdf",
+    "material_note": "All of the exterior stone is marble, much of it locally quarried.",
+    "height_source": "https://globalphiladelphia.org/organizations/founders-hall-girard-college",
+    "footprint_method": "rectangle or ring read from the 2025 LiDAR roof grid (tools/make_landmark_roofs.py)",
+    "notes": "Surrounded by a full Corinthian peristyle, of 55-foot columns (the sources); eight by eleven, evenly spaced, and their thickness are rules of proportion (# heuristic)."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.17002103,
+       39.97376102
+      ],
+      [
+       -75.17002757,
+       39.97375738
+      ],
+      [
+       -75.17002884,
+       39.97375126
+      ],
+      [
+       -75.17002412,
+       39.97374623
+      ],
+      [
+       -75.17001616,
+       39.97374525
+      ],
+      [
+       -75.17000962,
+       39.97374888
+      ],
+      [
+       -75.17000835,
+       39.97375501
+      ],
+      [
+       -75.17001307,
+       39.97376004
+      ],
+      [
+       -75.17002103,
+       39.97376102
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "peristyle column 25",
+    "height_m": 19.4,
+    "start_year": 1847.87,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "HABS PA-1731, data pages (keys turned over 13 November 1847; first students 1 January 1848)",
+      "url": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa0700/pa0731/data/pa0731data.pdf"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "USGS 3D Elevation Program, Lidar Point Cloud PA_17County_D24 (flown 2024), public domain",
+      "url": "https://www.usgs.gov/3d-elevation-program"
+     },
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     },
+     {
+      "title": "Global Philadelphia, Founder's Hall at Girard College",
+      "url": "https://globalphiladelphia.org/organizations/founders-hall-girard-college"
+     },
+     {
+      "title": "Pennsylvania Historic Preservation, Visiting Founder's Hall",
+      "url": "https://pahistoricpreservation.com/architectural-masterpiece-visiting-founders-hall/"
+     }
+    ],
+    "material": "stone_light",
+    "material_source": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa0700/pa0731/data/pa0731data.pdf",
+    "material_note": "All of the exterior stone is marble, much of it locally quarried.",
+    "height_source": "https://globalphiladelphia.org/organizations/founders-hall-girard-college",
+    "footprint_method": "rectangle or ring read from the 2025 LiDAR roof grid (tools/make_landmark_roofs.py)",
+    "notes": "Surrounded by a full Corinthian peristyle, of 55-foot columns (the sources); eight by eleven, evenly spaced, and their thickness are rules of proportion (# heuristic)."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.17010029,
+       39.97377081
+      ],
+      [
+       -75.17010682,
+       39.97376717
+      ],
+      [
+       -75.1701081,
+       39.97376105
+      ],
+      [
+       -75.17010337,
+       39.97375602
+      ],
+      [
+       -75.17009541,
+       39.97375504
+      ],
+      [
+       -75.17008888,
+       39.97375867
+      ],
+      [
+       -75.1700876,
+       39.9737648
+      ],
+      [
+       -75.17009233,
+       39.97376983
+      ],
+      [
+       -75.17010029,
+       39.97377081
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "peristyle column 26",
+    "height_m": 19.4,
+    "start_year": 1847.87,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "HABS PA-1731, data pages (keys turned over 13 November 1847; first students 1 January 1848)",
+      "url": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa0700/pa0731/data/pa0731data.pdf"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "USGS 3D Elevation Program, Lidar Point Cloud PA_17County_D24 (flown 2024), public domain",
+      "url": "https://www.usgs.gov/3d-elevation-program"
+     },
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     },
+     {
+      "title": "Global Philadelphia, Founder's Hall at Girard College",
+      "url": "https://globalphiladelphia.org/organizations/founders-hall-girard-college"
+     },
+     {
+      "title": "Pennsylvania Historic Preservation, Visiting Founder's Hall",
+      "url": "https://pahistoricpreservation.com/architectural-masterpiece-visiting-founders-hall/"
+     }
+    ],
+    "material": "stone_light",
+    "material_source": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa0700/pa0731/data/pa0731data.pdf",
+    "material_note": "All of the exterior stone is marble, much of it locally quarried.",
+    "height_source": "https://globalphiladelphia.org/organizations/founders-hall-girard-college",
+    "footprint_method": "rectangle or ring read from the 2025 LiDAR roof grid (tools/make_landmark_roofs.py)",
+    "notes": "Surrounded by a full Corinthian peristyle, of 55-foot columns (the sources); eight by eleven, evenly spaced, and their thickness are rules of proportion (# heuristic)."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.17017954,
+       39.9737806
+      ],
+      [
+       -75.17018608,
+       39.97377696
+      ],
+      [
+       -75.17018736,
+       39.97377084
+      ],
+      [
+       -75.17018263,
+       39.97376581
+      ],
+      [
+       -75.17017467,
+       39.97376483
+      ],
+      [
+       -75.17016813,
+       39.97376846
+      ],
+      [
+       -75.17016686,
+       39.97377459
+      ],
+      [
+       -75.17017158,
+       39.97377961
+      ],
+      [
+       -75.17017954,
+       39.9737806
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "peristyle column 27",
+    "height_m": 19.4,
+    "start_year": 1847.87,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "HABS PA-1731, data pages (keys turned over 13 November 1847; first students 1 January 1848)",
+      "url": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa0700/pa0731/data/pa0731data.pdf"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "USGS 3D Elevation Program, Lidar Point Cloud PA_17County_D24 (flown 2024), public domain",
+      "url": "https://www.usgs.gov/3d-elevation-program"
+     },
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     },
+     {
+      "title": "Global Philadelphia, Founder's Hall at Girard College",
+      "url": "https://globalphiladelphia.org/organizations/founders-hall-girard-college"
+     },
+     {
+      "title": "Pennsylvania Historic Preservation, Visiting Founder's Hall",
+      "url": "https://pahistoricpreservation.com/architectural-masterpiece-visiting-founders-hall/"
+     }
+    ],
+    "material": "stone_light",
+    "material_source": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa0700/pa0731/data/pa0731data.pdf",
+    "material_note": "All of the exterior stone is marble, much of it locally quarried.",
+    "height_source": "https://globalphiladelphia.org/organizations/founders-hall-girard-college",
+    "footprint_method": "rectangle or ring read from the 2025 LiDAR roof grid (tools/make_landmark_roofs.py)",
+    "notes": "Surrounded by a full Corinthian peristyle, of 55-foot columns (the sources); eight by eleven, evenly spaced, and their thickness are rules of proportion (# heuristic)."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.1702588,
+       39.97379039
+      ],
+      [
+       -75.17026533,
+       39.97378675
+      ],
+      [
+       -75.17026661,
+       39.97378063
+      ],
+      [
+       -75.17026188,
+       39.9737756
+      ],
+      [
+       -75.17025392,
+       39.97377462
+      ],
+      [
+       -75.17024739,
+       39.97377825
+      ],
+      [
+       -75.17024611,
+       39.97378438
+      ],
+      [
+       -75.17025084,
+       39.9737894
+      ],
+      [
+       -75.1702588,
+       39.97379039
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "peristyle column 28",
+    "height_m": 19.4,
+    "start_year": 1847.87,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "HABS PA-1731, data pages (keys turned over 13 November 1847; first students 1 January 1848)",
+      "url": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa0700/pa0731/data/pa0731data.pdf"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "USGS 3D Elevation Program, Lidar Point Cloud PA_17County_D24 (flown 2024), public domain",
+      "url": "https://www.usgs.gov/3d-elevation-program"
+     },
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     },
+     {
+      "title": "Global Philadelphia, Founder's Hall at Girard College",
+      "url": "https://globalphiladelphia.org/organizations/founders-hall-girard-college"
+     },
+     {
+      "title": "Pennsylvania Historic Preservation, Visiting Founder's Hall",
+      "url": "https://pahistoricpreservation.com/architectural-masterpiece-visiting-founders-hall/"
+     }
+    ],
+    "material": "stone_light",
+    "material_source": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa0700/pa0731/data/pa0731data.pdf",
+    "material_note": "All of the exterior stone is marble, much of it locally quarried.",
+    "height_source": "https://globalphiladelphia.org/organizations/founders-hall-girard-college",
+    "footprint_method": "rectangle or ring read from the 2025 LiDAR roof grid (tools/make_landmark_roofs.py)",
+    "notes": "Surrounded by a full Corinthian peristyle, of 55-foot columns (the sources); eight by eleven, evenly spaced, and their thickness are rules of proportion (# heuristic)."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.17033805,
+       39.97380018
+      ],
+      [
+       -75.17034459,
+       39.97379654
+      ],
+      [
+       -75.17034587,
+       39.97379042
+      ],
+      [
+       -75.17034114,
+       39.97378539
+      ],
+      [
+       -75.17033318,
+       39.97378441
+      ],
+      [
+       -75.17032664,
+       39.97378804
+      ],
+      [
+       -75.17032537,
+       39.97379417
+      ],
+      [
+       -75.17033009,
+       39.97379919
+      ],
+      [
+       -75.17033805,
+       39.97380018
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "peristyle column 29",
+    "height_m": 19.4,
+    "start_year": 1847.87,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "HABS PA-1731, data pages (keys turned over 13 November 1847; first students 1 January 1848)",
+      "url": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa0700/pa0731/data/pa0731data.pdf"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "USGS 3D Elevation Program, Lidar Point Cloud PA_17County_D24 (flown 2024), public domain",
+      "url": "https://www.usgs.gov/3d-elevation-program"
+     },
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     },
+     {
+      "title": "Global Philadelphia, Founder's Hall at Girard College",
+      "url": "https://globalphiladelphia.org/organizations/founders-hall-girard-college"
+     },
+     {
+      "title": "Pennsylvania Historic Preservation, Visiting Founder's Hall",
+      "url": "https://pahistoricpreservation.com/architectural-masterpiece-visiting-founders-hall/"
+     }
+    ],
+    "material": "stone_light",
+    "material_source": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa0700/pa0731/data/pa0731data.pdf",
+    "material_note": "All of the exterior stone is marble, much of it locally quarried.",
+    "height_source": "https://globalphiladelphia.org/organizations/founders-hall-girard-college",
+    "footprint_method": "rectangle or ring read from the 2025 LiDAR roof grid (tools/make_landmark_roofs.py)",
+    "notes": "Surrounded by a full Corinthian peristyle, of 55-foot columns (the sources); eight by eleven, evenly spaced, and their thickness are rules of proportion (# heuristic)."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.16982042,
+       39.97433279
+      ],
+      [
+       -75.16982695,
+       39.97432916
+      ],
+      [
+       -75.16982823,
+       39.97432303
+      ],
+      [
+       -75.1698235,
+       39.97431801
+      ],
+      [
+       -75.16981554,
+       39.97431702
+      ],
+      [
+       -75.16980901,
+       39.97432066
+      ],
+      [
+       -75.16980773,
+       39.97432678
+      ],
+      [
+       -75.16981246,
+       39.97433181
+      ],
+      [
+       -75.16982042,
+       39.97433279
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "peristyle column 30",
+    "height_m": 19.4,
+    "start_year": 1847.87,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "HABS PA-1731, data pages (keys turned over 13 November 1847; first students 1 January 1848)",
+      "url": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa0700/pa0731/data/pa0731data.pdf"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "USGS 3D Elevation Program, Lidar Point Cloud PA_17County_D24 (flown 2024), public domain",
+      "url": "https://www.usgs.gov/3d-elevation-program"
+     },
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     },
+     {
+      "title": "Global Philadelphia, Founder's Hall at Girard College",
+      "url": "https://globalphiladelphia.org/organizations/founders-hall-girard-college"
+     },
+     {
+      "title": "Pennsylvania Historic Preservation, Visiting Founder's Hall",
+      "url": "https://pahistoricpreservation.com/architectural-masterpiece-visiting-founders-hall/"
+     }
+    ],
+    "material": "stone_light",
+    "material_source": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa0700/pa0731/data/pa0731data.pdf",
+    "material_note": "All of the exterior stone is marble, much of it locally quarried.",
+    "height_source": "https://globalphiladelphia.org/organizations/founders-hall-girard-college",
+    "footprint_method": "rectangle or ring read from the 2025 LiDAR roof grid (tools/make_landmark_roofs.py)",
+    "notes": "Surrounded by a full Corinthian peristyle, of 55-foot columns (the sources); eight by eleven, evenly spaced, and their thickness are rules of proportion (# heuristic)."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.16989967,
+       39.97434258
+      ],
+      [
+       -75.16990621,
+       39.97433895
+      ],
+      [
+       -75.16990748,
+       39.97433282
+      ],
+      [
+       -75.16990276,
+       39.9743278
+      ],
+      [
+       -75.1698948,
+       39.97432681
+      ],
+      [
+       -75.16988826,
+       39.97433045
+      ],
+      [
+       -75.16988699,
+       39.97433657
+      ],
+      [
+       -75.16989171,
+       39.9743416
+      ],
+      [
+       -75.16989967,
+       39.97434258
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "peristyle column 31",
+    "height_m": 19.4,
+    "start_year": 1847.87,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "HABS PA-1731, data pages (keys turned over 13 November 1847; first students 1 January 1848)",
+      "url": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa0700/pa0731/data/pa0731data.pdf"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "USGS 3D Elevation Program, Lidar Point Cloud PA_17County_D24 (flown 2024), public domain",
+      "url": "https://www.usgs.gov/3d-elevation-program"
+     },
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     },
+     {
+      "title": "Global Philadelphia, Founder's Hall at Girard College",
+      "url": "https://globalphiladelphia.org/organizations/founders-hall-girard-college"
+     },
+     {
+      "title": "Pennsylvania Historic Preservation, Visiting Founder's Hall",
+      "url": "https://pahistoricpreservation.com/architectural-masterpiece-visiting-founders-hall/"
+     }
+    ],
+    "material": "stone_light",
+    "material_source": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa0700/pa0731/data/pa0731data.pdf",
+    "material_note": "All of the exterior stone is marble, much of it locally quarried.",
+    "height_source": "https://globalphiladelphia.org/organizations/founders-hall-girard-college",
+    "footprint_method": "rectangle or ring read from the 2025 LiDAR roof grid (tools/make_landmark_roofs.py)",
+    "notes": "Surrounded by a full Corinthian peristyle, of 55-foot columns (the sources); eight by eleven, evenly spaced, and their thickness are rules of proportion (# heuristic)."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.16997893,
+       39.97435237
+      ],
+      [
+       -75.16998546,
+       39.97434874
+      ],
+      [
+       -75.16998674,
+       39.97434261
+      ],
+      [
+       -75.16998201,
+       39.97433759
+      ],
+      [
+       -75.16997405,
+       39.9743366
+      ],
+      [
+       -75.16996752,
+       39.97434024
+      ],
+      [
+       -75.16996624,
+       39.97434636
+      ],
+      [
+       -75.16997097,
+       39.97435139
+      ],
+      [
+       -75.16997893,
+       39.97435237
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "peristyle column 32",
+    "height_m": 19.4,
+    "start_year": 1847.87,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "HABS PA-1731, data pages (keys turned over 13 November 1847; first students 1 January 1848)",
+      "url": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa0700/pa0731/data/pa0731data.pdf"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "USGS 3D Elevation Program, Lidar Point Cloud PA_17County_D24 (flown 2024), public domain",
+      "url": "https://www.usgs.gov/3d-elevation-program"
+     },
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     },
+     {
+      "title": "Global Philadelphia, Founder's Hall at Girard College",
+      "url": "https://globalphiladelphia.org/organizations/founders-hall-girard-college"
+     },
+     {
+      "title": "Pennsylvania Historic Preservation, Visiting Founder's Hall",
+      "url": "https://pahistoricpreservation.com/architectural-masterpiece-visiting-founders-hall/"
+     }
+    ],
+    "material": "stone_light",
+    "material_source": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa0700/pa0731/data/pa0731data.pdf",
+    "material_note": "All of the exterior stone is marble, much of it locally quarried.",
+    "height_source": "https://globalphiladelphia.org/organizations/founders-hall-girard-college",
+    "footprint_method": "rectangle or ring read from the 2025 LiDAR roof grid (tools/make_landmark_roofs.py)",
+    "notes": "Surrounded by a full Corinthian peristyle, of 55-foot columns (the sources); eight by eleven, evenly spaced, and their thickness are rules of proportion (# heuristic)."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.17005818,
+       39.97436216
+      ],
+      [
+       -75.17006472,
+       39.97435853
+      ],
+      [
+       -75.170066,
+       39.9743524
+      ],
+      [
+       -75.17006127,
+       39.97434738
+      ],
+      [
+       -75.17005331,
+       39.97434639
+      ],
+      [
+       -75.17004678,
+       39.97435003
+      ],
+      [
+       -75.1700455,
+       39.97435615
+      ],
+      [
+       -75.17005022,
+       39.97436118
+      ],
+      [
+       -75.17005818,
+       39.97436216
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "peristyle column 33",
+    "height_m": 19.4,
+    "start_year": 1847.87,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "HABS PA-1731, data pages (keys turned over 13 November 1847; first students 1 January 1848)",
+      "url": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa0700/pa0731/data/pa0731data.pdf"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "USGS 3D Elevation Program, Lidar Point Cloud PA_17County_D24 (flown 2024), public domain",
+      "url": "https://www.usgs.gov/3d-elevation-program"
+     },
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     },
+     {
+      "title": "Global Philadelphia, Founder's Hall at Girard College",
+      "url": "https://globalphiladelphia.org/organizations/founders-hall-girard-college"
+     },
+     {
+      "title": "Pennsylvania Historic Preservation, Visiting Founder's Hall",
+      "url": "https://pahistoricpreservation.com/architectural-masterpiece-visiting-founders-hall/"
+     }
+    ],
+    "material": "stone_light",
+    "material_source": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa0700/pa0731/data/pa0731data.pdf",
+    "material_note": "All of the exterior stone is marble, much of it locally quarried.",
+    "height_source": "https://globalphiladelphia.org/organizations/founders-hall-girard-college",
+    "footprint_method": "rectangle or ring read from the 2025 LiDAR roof grid (tools/make_landmark_roofs.py)",
+    "notes": "Surrounded by a full Corinthian peristyle, of 55-foot columns (the sources); eight by eleven, evenly spaced, and their thickness are rules of proportion (# heuristic)."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.17013744,
+       39.97437195
+      ],
+      [
+       -75.17014397,
+       39.97436832
+      ],
+      [
+       -75.17014525,
+       39.97436219
+      ],
+      [
+       -75.17014053,
+       39.97435717
+      ],
+      [
+       -75.17013256,
+       39.97435618
+      ],
+      [
+       -75.17012603,
+       39.97435982
+      ],
+      [
+       -75.17012475,
+       39.97436594
+      ],
+      [
+       -75.17012948,
+       39.97437097
+      ],
+      [
+       -75.17013744,
+       39.97437195
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "peristyle column 34",
+    "height_m": 19.4,
+    "start_year": 1847.87,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "HABS PA-1731, data pages (keys turned over 13 November 1847; first students 1 January 1848)",
+      "url": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa0700/pa0731/data/pa0731data.pdf"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "USGS 3D Elevation Program, Lidar Point Cloud PA_17County_D24 (flown 2024), public domain",
+      "url": "https://www.usgs.gov/3d-elevation-program"
+     },
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     },
+     {
+      "title": "Global Philadelphia, Founder's Hall at Girard College",
+      "url": "https://globalphiladelphia.org/organizations/founders-hall-girard-college"
+     },
+     {
+      "title": "Pennsylvania Historic Preservation, Visiting Founder's Hall",
+      "url": "https://pahistoricpreservation.com/architectural-masterpiece-visiting-founders-hall/"
+     }
+    ],
+    "material": "stone_light",
+    "material_source": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa0700/pa0731/data/pa0731data.pdf",
+    "material_note": "All of the exterior stone is marble, much of it locally quarried.",
+    "height_source": "https://globalphiladelphia.org/organizations/founders-hall-girard-college",
+    "footprint_method": "rectangle or ring read from the 2025 LiDAR roof grid (tools/make_landmark_roofs.py)",
+    "notes": "Surrounded by a full Corinthian peristyle, of 55-foot columns (the sources); eight by eleven, evenly spaced, and their thickness are rules of proportion (# heuristic)."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.1702167,
+       39.97438174
+      ],
+      [
+       -75.17022323,
+       39.97437811
+      ],
+      [
+       -75.17022451,
+       39.97437198
+      ],
+      [
+       -75.17021978,
+       39.97436696
+      ],
+      [
+       -75.17021182,
+       39.97436597
+      ],
+      [
+       -75.17020529,
+       39.97436961
+      ],
+      [
+       -75.17020401,
+       39.97437573
+      ],
+      [
+       -75.17020873,
+       39.97438076
+      ],
+      [
+       -75.1702167,
+       39.97438174
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "hall",
+    "height_m": 19.9,
+    "start_year": 1847.87,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "HABS PA-1731, data pages (keys turned over 13 November 1847; first students 1 January 1848)",
+      "url": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa0700/pa0731/data/pa0731data.pdf"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "USGS 3D Elevation Program, Lidar Point Cloud PA_17County_D24 (flown 2024), public domain",
+      "url": "https://www.usgs.gov/3d-elevation-program"
+     },
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     },
+     {
+      "title": "Global Philadelphia, Founder's Hall at Girard College",
+      "url": "https://globalphiladelphia.org/organizations/founders-hall-girard-college"
+     },
+     {
+      "title": "Pennsylvania Historic Preservation, Visiting Founder's Hall",
+      "url": "https://pahistoricpreservation.com/architectural-masterpiece-visiting-founders-hall/"
+     }
+    ],
+    "material": "stone_light",
+    "material_source": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa0700/pa0731/data/pa0731data.pdf",
+    "material_note": "All of the exterior stone is marble, much of it locally quarried.",
+    "footprint_method": "rectangle or ring read from the 2025 LiDAR roof grid (tools/make_landmark_roofs.py)",
+    "height_source": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+    "notes": "The walls behind the columns, set in by a bay (# heuristic)."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.16989607,
+       39.97378269
+      ],
+      [
+       -75.16979289,
+       39.97427711
+      ],
+      [
+       -75.17025753,
+       39.97433451
+      ],
+      [
+       -75.1703607,
+       39.97384009
+      ],
+      [
+       -75.16989607,
+       39.97378269
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "entablature and roof",
+    "height_m": 28.2,
+    "start_year": 1847.87,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "HABS PA-1731, data pages (keys turned over 13 November 1847; first students 1 January 1848)",
+      "url": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa0700/pa0731/data/pa0731data.pdf"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "USGS 3D Elevation Program, Lidar Point Cloud PA_17County_D24 (flown 2024), public domain",
+      "url": "https://www.usgs.gov/3d-elevation-program"
+     },
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     },
+     {
+      "title": "Global Philadelphia, Founder's Hall at Girard College",
+      "url": "https://globalphiladelphia.org/organizations/founders-hall-girard-college"
+     },
+     {
+      "title": "Pennsylvania Historic Preservation, Visiting Founder's Hall",
+      "url": "https://pahistoricpreservation.com/architectural-masterpiece-visiting-founders-hall/"
+     }
+    ],
+    "material": "stone_light",
+    "material_source": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa0700/pa0731/data/pa0731data.pdf",
+    "material_note": "All of the exterior stone is marble, much of it locally quarried.",
+    "form": "gable",
+    "eave_m": 22.8,
+    "base_m": 19.4,
+    "base_source": "the top of its 55 ft columns (Global Philadelphia)",
+    "footprint_method": "rectangle or ring read from the 2025 LiDAR roof grid (tools/make_landmark_roofs.py)",
+    "height_source": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+    "notes": "Eave and ridge are read from the roof grid."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.16984747,
+       39.97372014
+      ],
+      [
+       -75.16972129,
+       39.97432482
+      ],
+      [
+       -75.17030613,
+       39.97439706
+      ],
+      [
+       -75.17043231,
+       39.97379238
+      ],
+      [
+       -75.16984747,
+       39.97372014
+      ]
+     ]
+    ]
+   }
+  }
+ ]
+}

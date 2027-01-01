@@ -1,0 +1,464 @@
+# The city streets' bridges (DESIGN.md 6.5, "Street bridges"). tools/make_street_bridges.py `parts` reads this and
+# writes data/manual/street_bridges/<id>.geojson, which pipeline/bridges.py draws. Each crossing gives:
+#   at: a lon/lat on the bridge (the raised street nearest it is the bridge)
+#   nbi: its PennDOT bridge-inventory key (BRKEY): spans, longest span, material, deck width where the LiDAR has none
+#   present: the year the present bridge opened, with sources
+#   earlier: the years earlier bridges stood on this crossing's line (`periods`, from the first bridge's opening),
+#     with sources; they are drawn as a plain deck on piers by rule (illustrative), since their forms are not
+#     modelled. An earlier bridge on another line (a ferry road, a street a block away) is not drawn here.
+#   spans / piers_s / form / material: where a source gives more than the inventory
+#   parapets: where each parapet runs, metres along the deck from its west or north end (`left`, `right`: [from, to]),
+#     with its `basis`, where the deck ends in a street at grade
+# A source entry has a verbatim `quote` (under 25 words), or a `summary` where the passage is paraphrased.
+sources:
+  PENNDOT_NBI:
+    title: PennDOT open data, Pennsylvania bridges (National Bridge Inventory fields), queried 2026-12-10
+    url: https://gis.penndot.pa.gov/gis/rest/services/opendata/pennsylvaniabridges/MapServer/0
+  PH_MARKET:
+    title: PhillyHistory blog, 'Sculptural Meaning vs. Carved Ornament' (2017)
+    url: https://blog.phillyhistory.org/index.php/2017/09/sculptural-meaning-vs-carved-ornament/
+  WP_MARKET:
+    title: Wikipedia, 'Market Street Bridge (Philadelphia)'
+    url: https://en.wikipedia.org/wiki/Market_Street_Bridge_(Philadelphia)
+  EGP_BRIDGES:
+    title: Encyclopedia of Greater Philadelphia, 'Bridges'
+    url: https://philadelphiaencyclopedia.org/essays/bridges/
+  WP_CHESTNUT:
+    title: Wikipedia, 'Chestnut Street Bridge (Philadelphia)'
+    url: https://en.wikipedia.org/wiki/Chestnut_Street_Bridge_(Philadelphia)
+  SB_CHESTNUT:
+    title: Schuylkill Banks, 'The first Chestnut Street Bridge'
+    url: https://www.schuylkillbanks.org/blog/first-chestnut-street-bridge
+  WP_WALNUT:
+    title: Wikipedia, 'Walnut Street Bridge (Philadelphia)'
+    url: https://en.wikipedia.org/wiki/Walnut_Street_Bridge_(Philadelphia)
+  DP_SOUTH:
+    title: Daily Pennsylvanian, 'South Street Bridge reopens after 23 months' (Nov. 2010)
+    url: https://www.thedp.com/article/2010/11/south_street_bridge_reopens_after_23_months
+  INQ_SOUTH:
+    title: Philadelphia Inquirer, 'South Street Bridge closed for demolition', 9 Dec. 2008
+    url: https://inquirer.com/philly/news/local/20081209_South_Street_Bridge_closed_for_demolition.html
+  PH_SOUTH:
+    title: PhillyHistory blog, post 3260 (the 1876 South Street Bridge)
+    url: https://blog.phillyhistory.org/index.php/wp-json/wp/v2/posts/3260
+  WP_SOUTH:
+    title: Wikipedia, 'South Street Bridge (Philadelphia)'
+    url: https://en.wikipedia.org/wiki/South_Street_Bridge
+  WP_JFK:
+    title: Wikipedia, 'John F. Kennedy Boulevard Bridge'
+    url: https://en.wikipedia.org/wiki/John_F._Kennedy_Boulevard_Bridge
+  WP_SPRING:
+    title: Wikipedia, 'Spring Garden Street Bridge'
+    url: https://en.wikipedia.org/wiki/Spring_Garden_Street_Bridge
+  HAER_503:
+    title: HAER PA-503, University Avenue Bridge, data pages (Library of Congress); the record's page was refused, the data pages were read
+  WP_GRAYS:
+    title: Wikipedia, 'Grays Ferry Bridge'
+    url: https://en.wikipedia.org/wiki/Grays_Ferry_Bridge
+  WP_PASSYUNK:
+    title: Wikipedia, 'Passyunk Avenue Bridge'
+    url: https://en.wikipedia.org/wiki/Passyunk_Avenue_Bridge
+  BT_PLATT:
+    title: Bridges and Tunnels, 'George C. Platt Bridge'
+    url: https://bridgestunnels.com/location/george-c-platt-bridge
+  GN_PLATT:
+    title: Gribblenation, 'Pennsylvania Route 291 over George C. Platt Bridge' (2022)
+    url: https://www.gribblenation.org/2022/09/pennsylvania-route-291-over-george-c.html
+  HAER_35:
+    title: HAER PA-35, Falls Bridge (historicbridges.org copy of the Library of Congress record)
+    url: https://historicbridges.org/pennsylvania/falls/pa0840.pdf
+  WP_CITYAVE:
+    title: Wikipedia, 'City Avenue Bridges'
+    url: https://en.wikipedia.org/wiki/City_Avenue_Bridges
+  WP_PENCOYD:
+    title: Wikipedia, 'Pencoyd (Bala Cynwyd, Pennsylvania)', citing Massey, 'Pencoyd Farm', HABS PA-1087, p. 20
+    url: https://en.wikipedia.org/wiki/Pencoyd_(Bala_Cynwyd,_Pennsylvania)
+  WP_GREENLANE:
+    title: Wikipedia, 'Green Lane Bridge'
+    url: https://en.wikipedia.org/wiki/Green_Lane_Bridge
+  LMHS_GREENLANE:
+    title: Lower Merion Historical Society collections, Green Lane Bridge photograph (c. 1931)
+    url: https://collections.lowermerionhistory.org/?p=143169
+  WP_HENRY:
+    title: Wikipedia, 'Henry Avenue Bridge', citing HAER (Gruen, 1997)
+    url: https://en.wikipedia.org/wiki/Henry_Avenue_Bridge
+  EGP_LINCOLN:
+    title: Encyclopedia of Greater Philadelphia, 'Lincoln Drive'
+    url: https://philadelphiaencyclopedia.org/essays/lincoln-drive/
+crossings:
+  market-street:
+    form: arch
+    material: stone
+    material_note: "Wikipedia (digest): concrete-encased steel arches with limestone spandrels and balustrades; drawn in stone"
+    form_sources: [{ref: PENNDOT_NBI, summary: "BRKEY 38378: main span steel, design 11 (arch, deck); the arches are concrete-encased with stone spandrels (WP_MARKET)"}]
+    name: Market Street Bridge
+    at:
+    - -75.1801
+    - 39.9545
+    nbi: 38378
+    present:
+      year: 1932.875
+      sources:
+      - ref: PH_MARKET
+        summary: opened November 1932 (month only; read as a digest)
+      - ref: EGP_BRIDGES
+        summary: arch bridge, City of Philadelphia, opened 1932 (digest)
+    earlier:
+      bridges:
+      - periods: [[1805.0, 1875.0]]
+        form: covered
+        spans_ft: [150, 195, 150]
+        sources:
+        - ref: WP_MARKET
+          summary: 'the Permanent Bridge: trusswork sufficiently completed on 1 January 1805; the first covered bridge in America; a
+            195 ft centre span and two side spans of 150 ft on two piers in the water; rebuilt after the 1850 fire, it lasted until
+            1875, when another fire destroyed it (that date marked citation needed) (digest)'
+        - ref: EGP_BRIDGES
+          summary: the Permanent Bridge was finished in 1805 (digest)
+      - periods: [[1875.0, 1888.0]]
+        sources:
+        - ref: WP_MARKET
+          summary: 'the third bridge, a wooden structure, 1875-88 (digest); its spans are not given: a plain deck by rule'
+      - periods: [[1888.0, 1932.875]]
+        form: cantilever_truss
+        spans_ft: [98, 215, 98]
+        material: steel
+        material_note: 'Wikipedia (digest): wrought iron, drawn in the steel colour'
+        sources:
+        - ref: WP_MARKET
+          summary: 'the fourth bridge, of 1888: three spans, a wrought-iron cantilever; side spans of 98 ft, a centre span of 215 ft,
+            on the Permanent Bridge''s pier foundations; replaced by the bridge of 1932 (digest)'
+  jfk-boulevard:
+    name: John F. Kennedy Boulevard Bridge
+    at:
+    - -75.1797
+    - 39.9554
+    nbi: 39017
+    present:
+      year: 1959.0
+      sources:
+      - ref: WP_JFK
+        summary: opened 1959, reconstructed 2009; Pennsylvania Boulevard until 1963 (digest)
+      - ref: PENNDOT_NBI
+        summary: 'BRKEY 39017: year built 1959, reconstructed 2009'
+  chestnut-street:
+    name: Chestnut Street Bridge
+    at:
+    - -75.18182
+    - 39.95288
+    nbi: 38938
+    parapets:
+      left: [13.0, 999.0]
+      right: [10.0, 999.0]
+      basis: the City's April 2025 LiDAR along each edge of the deck, which stays at the road's height to there (the
+        corner of Schuylkill Avenue West) and stands 0.4 to 0.6 m over it beyond
+    present:
+      year: 1957.0
+      sources:
+      - ref: WP_CHESTNUT
+        summary: opened 1957, on the central granite pier of the 1866 bridge (digest)
+      - ref: EGP_BRIDGES
+        summary: the 1957 spans replaced the cast-iron arches (digest)
+    earlier:
+      bridges:
+      - periods: [[1866.475, 1957.0]]
+        form: open_arch
+        n_spans: 2
+        ribs: 6
+        material: steel
+        material_note: 'Schuylkill Banks (digest): cast iron, drawn in the steel colour'
+        sources:
+        - ref: SB_CHESTNUT
+          summary: 'Strickland Kneass''s bridge: two granite abutments and a central granite pier, two arched spans each of six cast
+            iron ribs; completed 1866 (digest; span lengths not given: equal spans by rule)'
+        - ref: WP_CHESTNUT
+          summary: cast iron, with approaches and piers of granite; formally opened 23 June 1866; main spans replaced in 1957 (digest)
+  walnut-street:
+    name: Walnut Street Bridge
+    at:
+    - -75.18111
+    - 39.95145
+    nbi: 38921
+    present:
+      year: 1990.0
+      sources:
+      - ref: WP_WALNUT
+        summary: 'the 1893 bridge was demolished in 1988 and rebuilt in 1990 on its piers (infobox: construction ended 1991) (digest)'
+    earlier:
+      bridges:
+      - periods: [[1893.0, 1988.0]]
+        form: truss
+        n_spans: 3
+        material: steel
+        material_note: 'Wikipedia (digest): steel Pratt trusses'
+        sources:
+        - ref: WP_WALNUT
+          summary: 'built 1893, demolished 1988: three steel Pratt trusses on four heavy concrete abutments and piers (digest; span
+            lengths not given: equal spans by rule; whether the trusses ran above or below the deck is not given: drawn through)'
+        - ref: EGP_BRIDGES
+          summary: truss bridge, City of Philadelphia, opened 1893 (digest)
+  south-street:
+    name: South Street Bridge
+    at:
+    - -75.18698
+    - 39.947
+    nbi: 46462
+    present:
+      year: 2010.849
+      sources:
+      - ref: DP_SOUTH
+        summary: reopened 6 November 2010, 23 months after closing (digest)
+    earlier:
+      periods:
+      - - 1876.0
+        - 1878.1
+      - - 1880.0
+        - 2008.938
+      sources:
+      - ref: PH_SOUTH
+        summary: the first bridge opened in 1876 and its western approach collapsed in February 1878 (digest)
+      - ref: WP_SOUTH
+        summary: a replacement bridge of 1880, rebuilt 1923 (digest)
+      - ref: INQ_SOUTH
+        summary: closed to traffic 9 December 2008 for demolition (digest)
+  spring-garden-street:
+    name: Spring Garden Street Bridge
+    at:
+    - -75.1839
+    - 39.96424
+    nbi: 38972
+    present:
+      year: 1965.0
+      sources:
+      - ref: EGP_BRIDGES
+        summary: girder bridge, City of Philadelphia, opened 1965 (digest)
+      - ref: WP_SPRING
+        summary: opened 1965; it replaced the Callowhill Street bridge (digest)
+      - ref: PENNDOT_NBI
+        summary: 'BRKEY 38972: year built 1966'
+    note: The Upper Ferry bridges (1813 to 1964) crossed at Callowhill Street, a block south, and are not drawn here.
+  mlk-drive:
+    name: Martin Luther King Jr. Drive Bridge
+    at:
+    - -75.18293
+    - 39.96427
+    nbi: 39256
+    present:
+      year: 1966.0
+      sources:
+      - ref: PENNDOT_NBI
+        summary: 'BRKEY 39256: MLK Jr. Drive over the Schuylkill River, year built 1966'
+  university-avenue:
+    name: University Avenue Bridge
+    at:
+    - -75.19671
+    - 39.94303
+    nbi: 38906
+    present:
+      year: 1933.355
+      sources:
+      - ref: HAER_503
+        summary: river structure completed December 1928; formal dedication 10 May 1933 (read as OCR in an earlier pass; drawn from
+          the dedication)
+  grays-ferry-avenue:
+    name: Grays Ferry Avenue Bridge
+    at:
+    - -75.20661
+    - 39.94125
+    nbi: 38999
+    present:
+      year: 1976.0
+      sources:
+      - ref: WP_GRAYS
+        summary: the new Grays Ferry Bridge opened in 1976 (digest)
+      - ref: EGP_BRIDGES
+        summary: opened 1976 (digest)
+    earlier:
+      periods:
+      - - 1838.0
+        - 1976.0
+      sources:
+      - ref: WP_GRAYS
+        summary: the first fixed bridge, the Newkirk Viaduct, opened in 1838; a city highway swing bridge opened 9 March 1901 (digest)
+      - ref: EGP_BRIDGES
+        summary: in 1838 Gray's Ferry finally got a proper bridge (digest)
+  passyunk-avenue:
+    name: Passyunk Avenue Bridge
+    at:
+    - -75.20401
+    - 39.91942
+    nbi: 38987
+    present:
+      year: 1983.0
+      sources:
+      - ref: WP_PASSYUNK
+        summary: the current bridge was completed in 1983, slightly north of the old one (digest)
+      - ref: PENNDOT_NBI
+        summary: 'BRKEY 38987: year built 1983'
+    earlier:
+      periods:
+      - - 1911.0
+        - 1983.0
+      sources:
+      - ref: WP_PASSYUNK
+        summary: the earlier two-lane double-leaf bascule bridge dated to 1911 (digest); no earlier crossing found
+  penrose-avenue:
+    form: cantilever_truss
+    form_sources: [{ref: BT_PLATT, summary: "a fixed cantilever through truss (digest); PennDOT BRKEY 38666: design 10 (truss, through), 3 main spans, longest 680 ft"}]
+    name: George C. Platt Memorial Bridge
+    at:
+    - -75.20555
+    - 39.90054
+    nbi: 38666
+    present:
+      year: 1951.699
+      sources:
+      - ref: BT_PLATT
+        summary: dedicated and opened to traffic on 12 September 1951 (digest)
+      - ref: GN_PLATT
+        summary: opened 12 September 1951 as part of an extended Route 291 (digest)
+    note: The Penrose Ferry bridges (1853 to 1951) carried Penrose Ferry Road to the south and are not drawn here.
+  girard-avenue:
+    name: Girard Avenue Bridge
+    at:
+    - -75.19237
+    - 39.97544
+    nbi: 38389
+    present:
+      year: 1972.0
+      sources:
+      - ref: EGP_BRIDGES
+        summary: girder bridge, City of Philadelphia, opened 1972 (digest)
+      - ref: PENNDOT_NBI
+        summary: 'BRKEY 38389: year built 1972'
+  falls-bridge:
+    form: truss
+    form_sources: [{ref: PENNDOT_NBI, summary: "BRKEY 39140: design 10 (truss, through), 3 main spans; HAER PA-35 calls it a steel truss"}]
+    name: Falls Bridge
+    at:
+    - -75.19763
+    - 40.00804
+    nbi: 39140
+    present:
+      year: 1895.45
+      sources:
+      - ref: HAER_35
+        quote: The new bridge opened to the public in June 1895, four months behind schedule
+    earlier:
+      periods:
+      - - 1809.0
+        - 1816.0
+      - - 1817.0
+        - 1822.0
+      - - 1829.0
+        - 1893.6
+      sources:
+      - ref: HAER_35
+        quote: The earliest span to cross the Falls was the 1808-09 chain suspension bridge
+      - ref: HAER_35
+        quote: Rebuilt in 1811, the bridge survived until it was destroyed by a heavy snowfall in 1816.
+      - ref: HAER_35
+        summary: an 1817 covered bridge washed away in 1822; others completed 1829 and 1847, and a city bridge about 1861 whose middle
+          and west spans blew off on 6 August 1893
+  city-avenue:
+    name: City Avenue Bridge
+    at:
+    - -75.20608
+    - 40.01165
+    nbi: 39060
+    present:
+      year: 1955.0
+      sources:
+      - ref: WP_CITYAVE
+        summary: twin bridges opened in 1955 (digest)
+      - ref: PENNDOT_NBI
+        summary: 'BRKEY 39060: year built 1955'
+    earlier:
+      periods:
+      - - 1890.37
+        - 1955.0
+      sources:
+      - ref: WP_PENCOYD
+        summary: a new bridge carrying City Avenue over the Schuylkill was completed in May 1890 (digest); no earlier date found
+  green-lane:
+    form: arch
+    form_sources: [{ref: WP_GREENLANE, summary: "a concrete arch bridge (digest); PennDOT BRKEY 39141: design 11 (arch, deck), 4 main spans"}]
+    name: Green Lane Bridge
+    at:
+    - -75.22774
+    - 40.02641
+    nbi: 39141
+    present:
+      year: 1928.0
+      sources:
+      - ref: WP_GREENLANE
+        summary: a concrete arch bridge opened to traffic in 1928 (digest)
+      - ref: PENNDOT_NBI
+        summary: 'BRKEY 39141: year built 1928'
+    earlier:
+      periods:
+      - - 1833.0
+        - 1928.0
+      sources:
+      - ref: LMHS_GREENLANE
+        summary: 'caption: built in 1833 and rebuilt in 1928 (digest; another caption gives a bridge of 1810 to 1850)'
+  henry-avenue-wissahickon:
+    form: open_arch
+    form_sources: [{ref: WP_HENRY, summary: "two-ribbed open-spandrel reinforced concrete arch, 288 ft main span (digest)"}]
+    name: Henry Avenue Bridge (Wissahickon)
+    at:
+    - -75.1964
+    - 40.0246
+    nbi: 39033
+    present:
+      year: 1932.37
+      sources:
+      - ref: WP_HENRY
+        summary: completed in May 1932; two-ribbed open-spandrel concrete arch, 288 ft main span (digest)
+      - ref: EGP_LINCOLN
+        summary: '1932: the Wissahickon Memorial Bridge was completed (digest)'
+  henry-avenue-east-falls:
+    name: Henry Avenue Bridge (East Falls)
+    at:
+    - -75.17948
+    - 40.00733
+    nbi: 39030
+    present:
+      year: 1930.0
+      sources:
+      - ref: PENNDOT_NBI
+        summary: 'BRKEY 39030: Henry Avenue over SEPTA, CSX and the creek, year built 1930'
+  henry-avenue-roxborough:
+    name: Henry Avenue Bridge (Roxborough)
+    at:
+    - -75.2175
+    - 40.04315
+    nbi: 39035
+    present:
+      year: 1958.0
+      sources:
+      - ref: PENNDOT_NBI
+        summary: 'BRKEY 39035: Henry Avenue over the Wissahickon bike path, year built 1958'
+  wayne-avenue:
+    name: Wayne Avenue Bridge
+    at:
+    - -75.18828
+    - 40.03719
+    nbi: 39077
+    present:
+      year: 1894.0
+      sources:
+      - ref: PENNDOT_NBI
+        summary: 'BRKEY 39077: Wayne Avenue over SEPTA (Chestnut Hill), year built 1894, reconstructed 1983'
+  north-34th-street:
+    name: 34th Street Bridge
+    at:
+    - -75.19231
+    - 39.96774
+    nbi: 39261
+    present:
+      year: 1994.0
+      sources:
+      - ref: PENNDOT_NBI
+        summary: 'BRKEY 39261: 34th Street over Amtrak, SEPTA and CSX, year built 1994'
+    note: No source found for an earlier bridge on this line.

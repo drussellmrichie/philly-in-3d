@@ -1,0 +1,563 @@
+{
+ "type": "FeatureCollection",
+ "name": "shoreline_changes",
+ "about": "Dated water that the NOAA survey states miss (DESIGN.md 7). body 'river' joins the river's shore; 'pond' is standing water with its own shore.",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "hog-island-river-1894",
+    "start": 1600.0,
+    "end": 1918.0,
+    "body": "river",
+    "what": "The Delaware up to Hog Island's shore of the 1894 survey, where the shipyard's and then the airport's fill stand",
+    "method": "Shore traced on the 1894 sheet from the channel's mouth to beside Fort Mifflin; the polygon is closed through open river, and the pipeline keeps only what is not already water",
+    "position_error_m": 40,
+    "sources": [
+     {
+      "title": "USGS 15-minute Philadelphia sheet, surveyed 1894 (map dated 1896), public domain",
+      "url": "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/GeoTIFF/PA/PA_Philadelphia_169918_1896_62500_geo.tif"
+     },
+     {
+      "title": "Encyclopedia of Greater Philadelphia, 'Hog Island'",
+      "url": "https://philadelphiaencyclopedia.org/essays/hog-island/",
+      "note": "'Hog Island became connected to the adjacent landmass through massive in-filling with dredge spoils from the river'; 'Additional filling was required to provide an adequate platform on which to erect the yard'; 'In March 1930, the City of Philadelphia purchased the abandoned shipyard'; airport work began in 1937"
+     },
+     {
+      "title": "PhillyHistory blog, 'From Shipways to Runways: The Transformation of Hog Island', parts one and two (2008)",
+      "url": "https://blog.phillyhistory.org/index.php/2008/11/from-shipways-to-runways-the-transformation-of-hog-island-part-one/",
+      "note": "'Ceaselessly throughout the summer and fall of 1917, the dredges bolstered the flat island with millions of tons of Delaware River spoil'; part two: in February 1918 'only 12 of the planned 50 shipways completed'"
+     },
+     {
+      "title": "W. C. Mattox, Building the Emergency Fleet (1920), pp. 215, 223, 258",
+      "url": "https://archive.org/details/buildingemergenc00matt",
+      "note": "'laid out on marshy ground just south of Philadelphia'; in September 1917 'covered with underbrush and was a muddy tract'; 'At Hog Island, 6,244,752 cubic yards of earth were removed and deposited'; plate: 'View down long sweep of 50 ways at Hog Island showing forest of derrick masts'"
+     }
+    ],
+    "status": "verified"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.23895,
+       39.864735
+      ],
+      [
+       -75.2375,
+       39.86462
+      ],
+      [
+       -75.23375,
+       39.864582
+      ],
+      [
+       -75.233,
+       39.865004
+      ],
+      [
+       -75.2315,
+       39.865867
+      ],
+      [
+       -75.231375,
+       39.866251
+      ],
+      [
+       -75.23,
+       39.866731
+      ],
+      [
+       -75.22825,
+       39.866347
+      ],
+      [
+       -75.22625,
+       39.867019
+      ],
+      [
+       -75.2225,
+       39.868266
+      ],
+      [
+       -75.22,
+       39.869417
+      ],
+      [
+       -75.2175,
+       39.870568
+      ],
+      [
+       -75.21525,
+       39.872199
+      ],
+      [
+       -75.214,
+       39.873255
+      ],
+      [
+       -75.2125,
+       39.874406
+      ],
+      [
+       -75.211,
+       39.875557
+      ],
+      [
+       -75.205,
+       39.87172
+      ],
+      [
+       -75.205,
+       39.858
+      ],
+      [
+       -75.23895,
+       39.858
+      ],
+      [
+       -75.23895,
+       39.864735
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "hog-island-channels-1894",
+    "start": 1600.0,
+    "end": 1918.0,
+    "body": "river",
+    "what": "Bow Creek and the channel from Cobbs Creek to the river, which made Hog Island an island",
+    "method": "Centre line traced on the 1894 sheet, 30 m wide as drawn; where Bow Creek met the river beside Fort Mifflin is not clear on the sheet. Open on the 1894 sheet, not seen on the 1928 photograph, gone on the 1940 one",
+    "position_error_m": 40,
+    "sources": [
+     {
+      "title": "USGS 15-minute Philadelphia sheet, surveyed 1894 (map dated 1896), public domain",
+      "url": "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/GeoTIFF/PA/PA_Philadelphia_169918_1896_62500_geo.tif"
+     },
+     {
+      "title": "Regional Planning Federation aerial survey, 1928 (City of Philadelphia, PhilaGeoHistory Network), tile cache CityImagery_1928_RPF",
+      "url": "https://tiles.arcgis.com/tiles/fLeGjb7u4uXqeF9q/arcgis/rest/services/CityImagery_1928_RPF/MapServer"
+     },
+     {
+      "title": "USGS 15-minute Philadelphia sheet, 1943, from aerial photographs of 1940 (airport runways; no Bow Creek)",
+      "url": "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/GeoTIFF/PA/PA_Philadelphia_221349_1943_62500_geo.tif"
+     },
+     {
+      "title": "Encyclopedia of Greater Philadelphia, 'Hog Island'",
+      "url": "https://philadelphiaencyclopedia.org/essays/hog-island/",
+      "note": "'Hog Island became connected to the adjacent landmass through massive in-filling with dredge spoils from the river'; 'Additional filling was required to provide an adequate platform on which to erect the yard'; 'In March 1930, the City of Philadelphia purchased the abandoned shipyard'; airport work began in 1937"
+     }
+    ],
+    "status": "verified"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.23867,
+       39.866189
+      ],
+      [
+       -75.2386681,
+       39.8661942
+      ],
+      [
+       -75.2379181,
+       39.8681132
+      ],
+      [
+       -75.2379174,
+       39.8681149
+      ],
+      [
+       -75.2373695,
+       39.8694527
+      ],
+      [
+       -75.2369733,
+       39.8707829
+      ],
+      [
+       -75.2367502,
+       39.8723049
+      ],
+      [
+       -75.2366755,
+       39.874026
+      ],
+      [
+       -75.2366255,
+       39.8755604
+      ],
+      [
+       -75.2366213,
+       39.8755866
+      ],
+      [
+       -75.2363713,
+       39.8764506
+      ],
+      [
+       -75.2363512,
+       39.8764899
+      ],
+      [
+       -75.2363164,
+       39.8765226
+      ],
+      [
+       -75.2356164,
+       39.8770016
+      ],
+      [
+       -75.2355408,
+       39.8770319
+      ],
+      [
+       -75.2342908,
+       39.8772629
+      ],
+      [
+       -75.2342624,
+       39.8772663
+      ],
+      [
+       -75.2325124,
+       39.8773623
+      ],
+      [
+       -75.2324792,
+       39.8773617
+      ],
+      [
+       -75.2299792,
+       39.8771307
+      ],
+      [
+       -75.2299708,
+       39.8771298
+      ],
+      [
+       -75.2274716,
+       39.8768039
+      ],
+      [
+       -75.2249742,
+       39.8764972
+      ],
+      [
+       -75.2224767,
+       39.8762295
+      ],
+      [
+       -75.2199887,
+       39.8759807
+      ],
+      [
+       -75.2180162,
+       39.8759807
+      ],
+      [
+       -75.2160322,
+       39.8762664
+      ],
+      [
+       -75.2160109,
+       39.8762684
+      ],
+      [
+       -75.2140109,
+       39.8763644
+      ],
+      [
+       -75.2139836,
+       39.8763641
+      ],
+      [
+       -75.2121336,
+       39.8762301
+      ],
+      [
+       -75.2121289,
+       39.8762297
+      ],
+      [
+       -75.2104789,
+       39.8760757
+      ],
+      [
+       -75.2105211,
+       39.8758063
+      ],
+      [
+       -75.2121687,
+       39.8759601
+      ],
+      [
+       -75.2140028,
+       39.8760929
+      ],
+      [
+       -75.2159784,
+       39.8759981
+      ],
+      [
+       -75.2179678,
+       39.8757116
+      ],
+      [
+       -75.218,
+       39.8757093
+      ],
+      [
+       -75.22,
+       39.8757093
+      ],
+      [
+       -75.2200225,
+       39.8757105
+      ],
+      [
+       -75.2225225,
+       39.8759605
+      ],
+      [
+       -75.2225241,
+       39.8759606
+      ],
+      [
+       -75.2250241,
+       39.8762286
+      ],
+      [
+       -75.2250276,
+       39.876229
+      ],
+      [
+       -75.2275276,
+       39.876536
+      ],
+      [
+       -75.2275292,
+       39.8765362
+      ],
+      [
+       -75.230025,
+       39.8768617
+      ],
+      [
+       -75.2325042,
+       39.8770908
+      ],
+      [
+       -75.2342232,
+       39.8769965
+      ],
+      [
+       -75.2354165,
+       39.876776
+      ],
+      [
+       -75.2360411,
+       39.8763486
+      ],
+      [
+       -75.2362749,
+       39.8755403
+      ],
+      [
+       -75.2363245,
+       39.8740186
+      ],
+      [
+       -75.2363245,
+       39.8740175
+      ],
+      [
+       -75.2363995,
+       39.8722905
+      ],
+      [
+       -75.2364005,
+       39.8722797
+      ],
+      [
+       -75.2366255,
+       39.8707447
+      ],
+      [
+       -75.2366289,
+       39.8707296
+      ],
+      [
+       -75.2370289,
+       39.8693866
+      ],
+      [
+       -75.2370326,
+       39.8693761
+      ],
+      [
+       -75.2375823,
+       39.8680339
+      ],
+      [
+       -75.2383309,
+       39.8661184
+      ],
+      [
+       -75.23878,
+       39.864778
+      ],
+      [
+       -75.23912,
+       39.864846
+      ],
+      [
+       -75.23867,
+       39.866189
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "fairmount-dam-pool",
+    "start": 1600.0,
+    "end": 9999.0,
+    "body": "river",
+    "what": "The Schuylkill above and across the Fairmount Dam, which the surveys of 1889-1890 and 1915 leave as land",
+    "method": "The part of TIGER 2024's river that the 1890 survey state leaves as land between the dam and the mill race, and that the 1947 and 1976 survey states both show as water; the pipeline keeps only what a state does not already hold as river",
+    "position_error_m": 5,
+    "sources": [
+     {
+      "title": "HAER PA-51, Fairmount Waterworks, written data pages (Library of Congress)",
+      "url": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa0800/pa0837/data/pa0837data.pdf",
+      "note": "p. 26: 'The dam was designed as an over-fall and was 1,204 feet long'; 'Cooley started work on April 18, 1819 to build the dam, canal and locks, head arches and mill race'; p. 27: 'The last crib of the dam was put in place June 25, 1821 and the first water flowed over it Sunday morning, July 23, 1821'; 'The mill race, running parallel to the river, and the foundation of the mill house were blasted out of solid rock'"
+     },
+     {
+      "title": "Walter Graf, 'Fairmount Water Powered Water Works (1822)' (1931), Philadelphia water history site",
+      "url": "https://waterhistoryphl.org/articles/graf-philadelphia-water-works-history/fairmount-water-powered-water-works-1822",
+      "note": "'Work was commenced April 19, 1819 and water flowed over the dam July 25, 1821.'"
+     },
+     {
+      "title": "NOAA shoreline surveys T-01852 and others (1889-1890), T-03521 (1915), T-08748A and others (1946-1950), TP-00241 and others (1975-1976), as digitised by NOAA (public domain)",
+      "url": "https://nsde.ngs.noaa.gov/downloads/T-01852.zip"
+     },
+     {
+      "title": "Census TIGER/Line 2024 area hydrography, Philadelphia County (public domain)",
+      "url": "https://www2.census.gov/geo/tiger/TIGER2024/AREAWATER/tl_2024_42101_areawater.zip"
+     }
+    ],
+    "status": "verified"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.18896,
+       39.968109
+      ],
+      [
+       -75.188965,
+       39.968129
+      ],
+      [
+       -75.188901,
+       39.968199
+      ],
+      [
+       -75.188805,
+       39.968269
+      ],
+      [
+       -75.188802,
+       39.968287
+      ],
+      [
+       -75.188225,
+       39.968695
+      ],
+      [
+       -75.186744,
+       39.968291
+      ],
+      [
+       -75.186732,
+       39.968277
+      ],
+      [
+       -75.185963,
+       39.96808
+      ],
+      [
+       -75.185475,
+       39.967834
+      ],
+      [
+       -75.185215,
+       39.967664
+      ],
+      [
+       -75.185035,
+       39.967484
+      ],
+      [
+       -75.184924,
+       39.967445
+      ],
+      [
+       -75.184907,
+       39.967471
+      ],
+      [
+       -75.184906,
+       39.967541
+      ],
+      [
+       -75.184885,
+       39.967551
+      ],
+      [
+       -75.184741,
+       39.967447
+      ],
+      [
+       -75.184693,
+       39.967397
+      ],
+      [
+       -75.184694,
+       39.966994
+      ],
+      [
+       -75.184718,
+       39.966985
+      ],
+      [
+       -75.186566,
+       39.96746
+      ],
+      [
+       -75.188883,
+       39.968067
+      ],
+      [
+       -75.18896,
+       39.968109
+      ]
+     ]
+    ]
+   }
+  }
+ ]
+}

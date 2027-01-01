@@ -1,0 +1,355 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "exhibit hall",
+    "height_m": 8.6,
+    "start_year": 2003.0,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "National Park Service, Displaying the Liberty Bell",
+      "url": "https://www.nps.gov/articles/000/independence-displayingthebell.htm"
+     },
+     {
+      "title": "Daniel J. Keating Company, The Liberty Bell Center",
+      "url": "https://djkeating.com/portfolio/the-liberty-bell-center/"
+     }
+    ],
+    "material": "glass",
+    "material_source": "https://djkeating.com/portfolio/the-liberty-bell-center/",
+    "material_note": "Glass walls and a metal-clad wood roof",
+    "roof_material": "metal_grey_green",
+    "roof_material_source": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer",
+    "roof_material_note": "2025 aerial photo: grey-green metal with standing seams",
+    "form": "loft",
+    "eave_m": 6.1,
+    "top": [
+     [
+      -75.15005106,
+      39.95026985,
+      7.2
+     ],
+     [
+      -75.15013992,
+      39.95028132,
+      8.6
+     ],
+     [
+      -75.15023456,
+      39.95029353,
+      7.0
+     ],
+     [
+      -75.15037289,
+      39.94965844,
+      6.2
+     ],
+     [
+      -75.15027826,
+      39.94964623,
+      7.7
+     ],
+     [
+      -75.15018939,
+      39.94963476,
+      6.2
+     ]
+    ],
+    "top_faces": [
+     [
+      0,
+      1,
+      4
+     ],
+     [
+      0,
+      4,
+      5
+     ],
+     [
+      1,
+      2,
+      3
+     ],
+     [
+      1,
+      3,
+      4
+     ]
+    ],
+    "footprint_method": "rectangle or ring read from the 2025 LiDAR roof grid (tools/make_landmark_roofs.py)",
+    "height_source": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+    "notes": "The roof's section is read from the roof grid."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.15005106,
+       39.95026985
+      ],
+      [
+       -75.15013992,
+       39.95028132
+      ],
+      [
+       -75.15023456,
+       39.95029353
+      ],
+      [
+       -75.15037289,
+       39.94965844
+      ],
+      [
+       -75.15027826,
+       39.94964623
+      ],
+      [
+       -75.15018939,
+       39.94963476
+      ],
+      [
+       -75.15005106,
+       39.95026985
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "bell chamber",
+    "height_m": 11.2,
+    "start_year": 2003.0,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "National Park Service, Displaying the Liberty Bell",
+      "url": "https://www.nps.gov/articles/000/independence-displayingthebell.htm"
+     },
+     {
+      "title": "Daniel J. Keating Company, The Liberty Bell Center",
+      "url": "https://djkeating.com/portfolio/the-liberty-bell-center/"
+     }
+    ],
+    "material": "glass",
+    "material_source": "https://djkeating.com/portfolio/the-liberty-bell-center/",
+    "material_note": "Glass walls and a metal-clad wood roof",
+    "roof_material": "metal_grey_green",
+    "roof_material_source": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer",
+    "roof_material_note": "2025 aerial photo: grey-green metal with standing seams",
+    "form": "loft",
+    "eave_m": 10.3,
+    "top": [
+     [
+      -75.15030694,
+      39.94947642,
+      11.2
+     ],
+     [
+      -75.15030694,
+      39.94947642,
+      11.2
+     ],
+     [
+      -75.15030725,
+      39.94954038,
+      11.2
+     ],
+     [
+      -75.15030725,
+      39.94954038,
+      11.2
+     ]
+    ],
+    "footprint_method": "rectangle or ring read from the 2025 LiDAR roof grid (tools/make_landmark_roofs.py)",
+    "height_source": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+    "notes": "The roof's edge and top are read from the roof grid."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.15032566,
+       39.94942861
+      ],
+      [
+       -75.15023233,
+       39.94944853
+      ],
+      [
+       -75.15025716,
+       39.94959602
+      ],
+      [
+       -75.15040533,
+       39.949564
+      ],
+      [
+       -75.15032566,
+       39.94942861
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "link 1",
+    "height_m": 4.8,
+    "start_year": 2003.0,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "National Park Service, Displaying the Liberty Bell",
+      "url": "https://www.nps.gov/articles/000/independence-displayingthebell.htm"
+     },
+     {
+      "title": "Daniel J. Keating Company, The Liberty Bell Center",
+      "url": "https://djkeating.com/portfolio/the-liberty-bell-center/"
+     }
+    ],
+    "material": "glass",
+    "material_source": "https://djkeating.com/portfolio/the-liberty-bell-center/",
+    "material_note": "Glass walls and a metal-clad wood roof",
+    "roof_material": "metal_grey_green",
+    "roof_material_source": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer",
+    "roof_material_note": "2025 aerial photo: grey-green metal with standing seams",
+    "footprint_method": "City of Philadelphia building footprint less the parts beside it (tools/make_landmark_roofs.py)",
+    "height_source": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+    "notes": "The rest of the City's outline, at the median of the roof grid's cells in it."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.15040635853191,
+       39.94956391762539
+      ],
+      [
+       -75.1504122265018,
+       39.949563081883
+      ],
+      [
+       -75.1504168383328,
+       39.94954195565071
+      ],
+      [
+       -75.1504465091203,
+       39.94954579243887
+      ],
+      [
+       -75.1504441626928,
+       39.94955654250019
+      ],
+      [
+       -75.150465131559,
+       39.94955187647262
+      ],
+      [
+       -75.150464460852,
+       39.94958014881241
+      ],
+      [
+       -75.1504523901325,
+       39.9496063652702
+      ],
+      [
+       -75.1504222162182,
+       39.94963361039979
+      ],
+      [
+       -75.1503860061598,
+       39.949642863203806
+      ],
+      [
+       -75.1503558305546,
+       39.94965365834628
+      ],
+      [
+       -75.1503542913209,
+       39.94965558364011
+      ],
+      [
+       -75.15027835682709,
+       39.94964578589325
+      ],
+      [
+       -75.15023212296447,
+       39.949639818732244
+      ],
+      [
+       -75.1502565810732,
+       39.949596612837695
+      ],
+      [
+       -75.15040548816815,
+       39.94956443354972
+      ],
+      [
+       -75.15040554126256,
+       39.949564419936294
+      ],
+      [
+       -75.15040559242424,
+       39.94956440248103
+      ],
+      [
+       -75.15040564118507,
+       39.94956438134368
+      ],
+      [
+       -75.15040568709902,
+       39.949564356717566
+      ],
+      [
+       -75.15040635853191,
+       39.94956391762539
+      ]
+     ]
+    ]
+   }
+  }
+ ]
+}

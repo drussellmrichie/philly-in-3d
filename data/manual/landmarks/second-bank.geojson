@@ -1,0 +1,1571 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "building",
+    "height_m": 17.1,
+    "start_year": 1824.0,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "Wikipedia, Second Bank of the United States",
+      "url": "https://en.wikipedia.org/wiki/Second_Bank_of_the_United_States"
+     }
+    ],
+    "form": "gable",
+    "eave_m": 13.4,
+    "gable_ends": "both",
+    "material": "stone_light",
+    "material_source": "https://en.wikipedia.org/wiki/Second_Bank_of_the_United_States",
+    "material_note": "The building's exterior uses Pennsylvania blue marble",
+    "roof_material": "copper_brown",
+    "roof_material_source": "https://www.openstreetmap.org/way/261314260",
+    "roof_material_note": "roof:material=copper; the 2025 aerial photo shows standing seams weathered grey-brown, not green",
+    "windows": {
+     "bay_m": 5.2,
+     "rows": 2,
+     "width_m": 1.4,
+     "height_m": 2.2,
+     "basis": "a rule for the building's age and height, not its own windows (# heuristic)"
+    },
+    "height_source": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+    "footprint_method": "rectangle or ring read from the 2025 LiDAR roof grid (tools/make_landmark_details.py)",
+    "notes": ""
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.14828146,
+       39.94836292
+      ],
+      [
+       -75.14820382,
+       39.94873644
+      ],
+      [
+       -75.14852389,
+       39.94877584
+      ],
+      [
+       -75.14860152,
+       39.94840232
+      ],
+      [
+       -75.14828146,
+       39.94836292
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "north steps",
+    "height_m": 2.7,
+    "start_year": 1824.0,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "Wikipedia, Second Bank of the United States",
+      "url": "https://en.wikipedia.org/wiki/Second_Bank_of_the_United_States"
+     }
+    ],
+    "material": "stone_light",
+    "material_source": "https://en.wikipedia.org/wiki/Second_Bank_of_the_United_States",
+    "material_note": "The building's exterior uses Pennsylvania blue marble",
+    "height_source": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+    "footprint_method": "rectangle or ring read from the 2025 LiDAR roof grid (tools/make_landmark_details.py)",
+    "notes": "The floor the columns stand on; its height is the step in the roof grid's ground there."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.14820382,
+       39.94873644
+      ],
+      [
+       -75.14819421,
+       39.94878268
+      ],
+      [
+       -75.14851428,
+       39.94882209
+      ],
+      [
+       -75.14852389,
+       39.94877584
+      ],
+      [
+       -75.14820382,
+       39.94873644
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "north column 1",
+    "height_m": 11.2,
+    "start_year": 1824.0,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "Wikipedia, Second Bank of the United States",
+      "url": "https://en.wikipedia.org/wiki/Second_Bank_of_the_United_States"
+     }
+    ],
+    "material": "stone_light",
+    "material_source": "https://en.wikipedia.org/wiki/Second_Bank_of_the_United_States",
+    "material_note": "The building's exterior uses Pennsylvania blue marble",
+    "height_source": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+    "footprint_method": "rectangle or ring read from the 2025 LiDAR roof grid (tools/make_landmark_details.py)",
+    "notes": "Eight Doric columns a front (the source); their spacing is even over the width, and their thickness is a rule of proportion."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.14821281,
+       39.94877161
+      ],
+      [
+       -75.14821898,
+       39.94876817
+      ],
+      [
+       -75.14822018,
+       39.94876239
+      ],
+      [
+       -75.14821571,
+       39.94875764
+      ],
+      [
+       -75.1482082,
+       39.94875672
+      ],
+      [
+       -75.14820203,
+       39.94876015
+      ],
+      [
+       -75.14820083,
+       39.94876594
+      ],
+      [
+       -75.14820529,
+       39.94877069
+      ],
+      [
+       -75.14821281,
+       39.94877161
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "north column 2",
+    "height_m": 11.2,
+    "start_year": 1824.0,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "Wikipedia, Second Bank of the United States",
+      "url": "https://en.wikipedia.org/wiki/Second_Bank_of_the_United_States"
+     }
+    ],
+    "material": "stone_light",
+    "material_source": "https://en.wikipedia.org/wiki/Second_Bank_of_the_United_States",
+    "material_note": "The building's exterior uses Pennsylvania blue marble",
+    "height_source": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+    "footprint_method": "rectangle or ring read from the 2025 LiDAR roof grid (tools/make_landmark_details.py)",
+    "notes": "Eight Doric columns a front (the source); their spacing is even over the width, and their thickness is a rule of proportion."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.14825507,
+       39.94877681
+      ],
+      [
+       -75.14826124,
+       39.94877338
+      ],
+      [
+       -75.14826244,
+       39.94876759
+      ],
+      [
+       -75.14825797,
+       39.94876285
+      ],
+      [
+       -75.14825046,
+       39.94876192
+      ],
+      [
+       -75.14824429,
+       39.94876536
+      ],
+      [
+       -75.14824309,
+       39.94877114
+      ],
+      [
+       -75.14824755,
+       39.94877589
+      ],
+      [
+       -75.14825507,
+       39.94877681
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "north column 3",
+    "height_m": 11.2,
+    "start_year": 1824.0,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "Wikipedia, Second Bank of the United States",
+      "url": "https://en.wikipedia.org/wiki/Second_Bank_of_the_United_States"
+     }
+    ],
+    "material": "stone_light",
+    "material_source": "https://en.wikipedia.org/wiki/Second_Bank_of_the_United_States",
+    "material_note": "The building's exterior uses Pennsylvania blue marble",
+    "height_source": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+    "footprint_method": "rectangle or ring read from the 2025 LiDAR roof grid (tools/make_landmark_details.py)",
+    "notes": "Eight Doric columns a front (the source); their spacing is even over the width, and their thickness is a rule of proportion."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.14829733,
+       39.94878202
+      ],
+      [
+       -75.14830349,
+       39.94877858
+      ],
+      [
+       -75.1483047,
+       39.94877279
+      ],
+      [
+       -75.14830023,
+       39.94876805
+      ],
+      [
+       -75.14829271,
+       39.94876712
+      ],
+      [
+       -75.14828655,
+       39.94877056
+      ],
+      [
+       -75.14828535,
+       39.94877635
+      ],
+      [
+       -75.14828981,
+       39.94878109
+      ],
+      [
+       -75.14829733,
+       39.94878202
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "north column 4",
+    "height_m": 11.2,
+    "start_year": 1824.0,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "Wikipedia, Second Bank of the United States",
+      "url": "https://en.wikipedia.org/wiki/Second_Bank_of_the_United_States"
+     }
+    ],
+    "material": "stone_light",
+    "material_source": "https://en.wikipedia.org/wiki/Second_Bank_of_the_United_States",
+    "material_note": "The building's exterior uses Pennsylvania blue marble",
+    "height_source": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+    "footprint_method": "rectangle or ring read from the 2025 LiDAR roof grid (tools/make_landmark_details.py)",
+    "notes": "Eight Doric columns a front (the source); their spacing is even over the width, and their thickness is a rule of proportion."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.14833959,
+       39.94878722
+      ],
+      [
+       -75.14834575,
+       39.94878378
+      ],
+      [
+       -75.14834695,
+       39.948778
+      ],
+      [
+       -75.14834249,
+       39.94877325
+      ],
+      [
+       -75.14833497,
+       39.94877233
+      ],
+      [
+       -75.14832881,
+       39.94877576
+      ],
+      [
+       -75.1483276,
+       39.94878155
+      ],
+      [
+       -75.14833207,
+       39.94878629
+      ],
+      [
+       -75.14833959,
+       39.94878722
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "north column 5",
+    "height_m": 11.2,
+    "start_year": 1824.0,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "Wikipedia, Second Bank of the United States",
+      "url": "https://en.wikipedia.org/wiki/Second_Bank_of_the_United_States"
+     }
+    ],
+    "material": "stone_light",
+    "material_source": "https://en.wikipedia.org/wiki/Second_Bank_of_the_United_States",
+    "material_note": "The building's exterior uses Pennsylvania blue marble",
+    "height_source": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+    "footprint_method": "rectangle or ring read from the 2025 LiDAR roof grid (tools/make_landmark_details.py)",
+    "notes": "Eight Doric columns a front (the source); their spacing is even over the width, and their thickness is a rule of proportion."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.14838184,
+       39.94879242
+      ],
+      [
+       -75.14838801,
+       39.94878898
+      ],
+      [
+       -75.14838921,
+       39.9487832
+      ],
+      [
+       -75.14838475,
+       39.94877845
+      ],
+      [
+       -75.14837723,
+       39.94877753
+      ],
+      [
+       -75.14837106,
+       39.94878096
+      ],
+      [
+       -75.14836986,
+       39.94878675
+      ],
+      [
+       -75.14837433,
+       39.9487915
+      ],
+      [
+       -75.14838184,
+       39.94879242
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "north column 6",
+    "height_m": 11.2,
+    "start_year": 1824.0,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "Wikipedia, Second Bank of the United States",
+      "url": "https://en.wikipedia.org/wiki/Second_Bank_of_the_United_States"
+     }
+    ],
+    "material": "stone_light",
+    "material_source": "https://en.wikipedia.org/wiki/Second_Bank_of_the_United_States",
+    "material_note": "The building's exterior uses Pennsylvania blue marble",
+    "height_source": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+    "footprint_method": "rectangle or ring read from the 2025 LiDAR roof grid (tools/make_landmark_details.py)",
+    "notes": "Eight Doric columns a front (the source); their spacing is even over the width, and their thickness is a rule of proportion."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.1484241,
+       39.94879762
+      ],
+      [
+       -75.14843027,
+       39.94879419
+      ],
+      [
+       -75.14843147,
+       39.9487884
+      ],
+      [
+       -75.148427,
+       39.94878366
+      ],
+      [
+       -75.14841949,
+       39.94878273
+      ],
+      [
+       -75.14841332,
+       39.94878617
+      ],
+      [
+       -75.14841212,
+       39.94879195
+      ],
+      [
+       -75.14841658,
+       39.9487967
+      ],
+      [
+       -75.1484241,
+       39.94879762
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "north column 7",
+    "height_m": 11.2,
+    "start_year": 1824.0,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "Wikipedia, Second Bank of the United States",
+      "url": "https://en.wikipedia.org/wiki/Second_Bank_of_the_United_States"
+     }
+    ],
+    "material": "stone_light",
+    "material_source": "https://en.wikipedia.org/wiki/Second_Bank_of_the_United_States",
+    "material_note": "The building's exterior uses Pennsylvania blue marble",
+    "height_source": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+    "footprint_method": "rectangle or ring read from the 2025 LiDAR roof grid (tools/make_landmark_details.py)",
+    "notes": "Eight Doric columns a front (the source); their spacing is even over the width, and their thickness is a rule of proportion."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.14846636,
+       39.94880283
+      ],
+      [
+       -75.14847252,
+       39.94879939
+      ],
+      [
+       -75.14847373,
+       39.9487936
+      ],
+      [
+       -75.14846926,
+       39.94878886
+      ],
+      [
+       -75.14846174,
+       39.94878793
+      ],
+      [
+       -75.14845558,
+       39.94879137
+      ],
+      [
+       -75.14845438,
+       39.94879716
+      ],
+      [
+       -75.14845884,
+       39.9488019
+      ],
+      [
+       -75.14846636,
+       39.94880283
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "north column 8",
+    "height_m": 11.2,
+    "start_year": 1824.0,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "Wikipedia, Second Bank of the United States",
+      "url": "https://en.wikipedia.org/wiki/Second_Bank_of_the_United_States"
+     }
+    ],
+    "material": "stone_light",
+    "material_source": "https://en.wikipedia.org/wiki/Second_Bank_of_the_United_States",
+    "material_note": "The building's exterior uses Pennsylvania blue marble",
+    "height_source": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+    "footprint_method": "rectangle or ring read from the 2025 LiDAR roof grid (tools/make_landmark_details.py)",
+    "notes": "Eight Doric columns a front (the source); their spacing is even over the width, and their thickness is a rule of proportion."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.14850862,
+       39.94880803
+      ],
+      [
+       -75.14851478,
+       39.94880459
+      ],
+      [
+       -75.14851598,
+       39.94879881
+      ],
+      [
+       -75.14851152,
+       39.94879406
+      ],
+      [
+       -75.148504,
+       39.94879314
+      ],
+      [
+       -75.14849784,
+       39.94879657
+      ],
+      [
+       -75.14849663,
+       39.94880236
+      ],
+      [
+       -75.1485011,
+       39.9488071
+      ],
+      [
+       -75.14850862,
+       39.94880803
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "north pediment",
+    "height_m": 17.1,
+    "start_year": 1824.0,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "Wikipedia, Second Bank of the United States",
+      "url": "https://en.wikipedia.org/wiki/Second_Bank_of_the_United_States"
+     }
+    ],
+    "form": "loft",
+    "eave_m": 13.4,
+    "top": [
+     [
+      -75.14836386,
+      39.94875614,
+      17.1
+     ],
+     [
+      -75.14835647,
+      39.94879171,
+      17.1
+     ],
+     [
+      -75.14835647,
+      39.94879171,
+      17.1
+     ],
+     [
+      -75.14836386,
+      39.94875614,
+      17.1
+     ]
+    ],
+    "base_m": 11.2,
+    "base_source": "Roof from the LiDAR; the entablature's depth and the portico's are rules of proportion.",
+    "material": "stone_light",
+    "material_source": "https://en.wikipedia.org/wiki/Second_Bank_of_the_United_States",
+    "material_note": "The building's exterior uses Pennsylvania blue marble",
+    "roof_material": "copper_brown",
+    "roof_material_source": "https://www.openstreetmap.org/way/261314260",
+    "roof_material_note": "roof:material=copper; the 2025 aerial photo shows standing seams weathered grey-brown, not green",
+    "height_source": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+    "footprint_method": "rectangle or ring read from the 2025 LiDAR roof grid (tools/make_landmark_details.py)",
+    "notes": "Roof from the LiDAR; the entablature's depth and the portico's are rules of proportion."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.14820382,
+       39.94873644
+      ],
+      [
+       -75.14819643,
+       39.94877201
+      ],
+      [
+       -75.1485165,
+       39.94881141
+      ],
+      [
+       -75.14852389,
+       39.94877584
+      ],
+      [
+       -75.14820382,
+       39.94873644
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "south steps",
+    "height_m": 2.7,
+    "start_year": 1824.0,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "Wikipedia, Second Bank of the United States",
+      "url": "https://en.wikipedia.org/wiki/Second_Bank_of_the_United_States"
+     }
+    ],
+    "material": "stone_light",
+    "material_source": "https://en.wikipedia.org/wiki/Second_Bank_of_the_United_States",
+    "material_note": "The building's exterior uses Pennsylvania blue marble",
+    "height_source": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+    "footprint_method": "rectangle or ring read from the 2025 LiDAR roof grid (tools/make_landmark_details.py)",
+    "notes": "The floor the columns stand on; its height is the step in the roof grid's ground there."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.14829107,
+       39.94831667
+      ],
+      [
+       -75.14828146,
+       39.94836292
+      ],
+      [
+       -75.14860152,
+       39.94840232
+      ],
+      [
+       -75.14861113,
+       39.94835608
+      ],
+      [
+       -75.14829107,
+       39.94831667
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "south column 1",
+    "height_m": 11.2,
+    "start_year": 1824.0,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "Wikipedia, Second Bank of the United States",
+      "url": "https://en.wikipedia.org/wiki/Second_Bank_of_the_United_States"
+     }
+    ],
+    "material": "stone_light",
+    "material_source": "https://en.wikipedia.org/wiki/Second_Bank_of_the_United_States",
+    "material_note": "The building's exterior uses Pennsylvania blue marble",
+    "height_source": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+    "footprint_method": "rectangle or ring read from the 2025 LiDAR roof grid (tools/make_landmark_details.py)",
+    "notes": "Eight Doric columns a front (the source); their spacing is even over the width, and their thickness is a rule of proportion."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.14830135,
+       39.94834562
+      ],
+      [
+       -75.14830751,
+       39.94834219
+      ],
+      [
+       -75.14830872,
+       39.9483364
+      ],
+      [
+       -75.14830425,
+       39.94833166
+      ],
+      [
+       -75.14829673,
+       39.94833073
+      ],
+      [
+       -75.14829057,
+       39.94833417
+      ],
+      [
+       -75.14828937,
+       39.94833995
+      ],
+      [
+       -75.14829383,
+       39.9483447
+      ],
+      [
+       -75.14830135,
+       39.94834562
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "south column 2",
+    "height_m": 11.2,
+    "start_year": 1824.0,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "Wikipedia, Second Bank of the United States",
+      "url": "https://en.wikipedia.org/wiki/Second_Bank_of_the_United_States"
+     }
+    ],
+    "material": "stone_light",
+    "material_source": "https://en.wikipedia.org/wiki/Second_Bank_of_the_United_States",
+    "material_note": "The building's exterior uses Pennsylvania blue marble",
+    "height_source": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+    "footprint_method": "rectangle or ring read from the 2025 LiDAR roof grid (tools/make_landmark_details.py)",
+    "notes": "Eight Doric columns a front (the source); their spacing is even over the width, and their thickness is a rule of proportion."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.14834361,
+       39.94835083
+      ],
+      [
+       -75.14834977,
+       39.94834739
+      ],
+      [
+       -75.14835097,
+       39.9483416
+      ],
+      [
+       -75.14834651,
+       39.94833686
+      ],
+      [
+       -75.14833899,
+       39.94833593
+      ],
+      [
+       -75.14833283,
+       39.94833937
+      ],
+      [
+       -75.14833162,
+       39.94834516
+      ],
+      [
+       -75.14833609,
+       39.9483499
+      ],
+      [
+       -75.14834361,
+       39.94835083
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "south column 3",
+    "height_m": 11.2,
+    "start_year": 1824.0,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "Wikipedia, Second Bank of the United States",
+      "url": "https://en.wikipedia.org/wiki/Second_Bank_of_the_United_States"
+     }
+    ],
+    "material": "stone_light",
+    "material_source": "https://en.wikipedia.org/wiki/Second_Bank_of_the_United_States",
+    "material_note": "The building's exterior uses Pennsylvania blue marble",
+    "height_source": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+    "footprint_method": "rectangle or ring read from the 2025 LiDAR roof grid (tools/make_landmark_details.py)",
+    "notes": "Eight Doric columns a front (the source); their spacing is even over the width, and their thickness is a rule of proportion."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.14838586,
+       39.94835603
+      ],
+      [
+       -75.14839203,
+       39.94835259
+      ],
+      [
+       -75.14839323,
+       39.94834681
+      ],
+      [
+       -75.14838877,
+       39.94834206
+      ],
+      [
+       -75.14838125,
+       39.94834114
+      ],
+      [
+       -75.14837508,
+       39.94834457
+      ],
+      [
+       -75.14837388,
+       39.94835036
+      ],
+      [
+       -75.14837835,
+       39.9483551
+      ],
+      [
+       -75.14838586,
+       39.94835603
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "south column 4",
+    "height_m": 11.2,
+    "start_year": 1824.0,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "Wikipedia, Second Bank of the United States",
+      "url": "https://en.wikipedia.org/wiki/Second_Bank_of_the_United_States"
+     }
+    ],
+    "material": "stone_light",
+    "material_source": "https://en.wikipedia.org/wiki/Second_Bank_of_the_United_States",
+    "material_note": "The building's exterior uses Pennsylvania blue marble",
+    "height_source": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+    "footprint_method": "rectangle or ring read from the 2025 LiDAR roof grid (tools/make_landmark_details.py)",
+    "notes": "Eight Doric columns a front (the source); their spacing is even over the width, and their thickness is a rule of proportion."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.14842812,
+       39.94836123
+      ],
+      [
+       -75.14843429,
+       39.9483578
+      ],
+      [
+       -75.14843549,
+       39.94835201
+      ],
+      [
+       -75.14843102,
+       39.94834726
+      ],
+      [
+       -75.14842351,
+       39.94834634
+      ],
+      [
+       -75.14841734,
+       39.94834978
+      ],
+      [
+       -75.14841614,
+       39.94835556
+      ],
+      [
+       -75.1484206,
+       39.94836031
+      ],
+      [
+       -75.14842812,
+       39.94836123
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "south column 5",
+    "height_m": 11.2,
+    "start_year": 1824.0,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "Wikipedia, Second Bank of the United States",
+      "url": "https://en.wikipedia.org/wiki/Second_Bank_of_the_United_States"
+     }
+    ],
+    "material": "stone_light",
+    "material_source": "https://en.wikipedia.org/wiki/Second_Bank_of_the_United_States",
+    "material_note": "The building's exterior uses Pennsylvania blue marble",
+    "height_source": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+    "footprint_method": "rectangle or ring read from the 2025 LiDAR roof grid (tools/make_landmark_details.py)",
+    "notes": "Eight Doric columns a front (the source); their spacing is even over the width, and their thickness is a rule of proportion."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.14847038,
+       39.94836643
+      ],
+      [
+       -75.14847654,
+       39.948363
+      ],
+      [
+       -75.14847775,
+       39.94835721
+      ],
+      [
+       -75.14847328,
+       39.94835247
+      ],
+      [
+       -75.14846576,
+       39.94835154
+      ],
+      [
+       -75.1484596,
+       39.94835498
+      ],
+      [
+       -75.1484584,
+       39.94836076
+      ],
+      [
+       -75.14846286,
+       39.94836551
+      ],
+      [
+       -75.14847038,
+       39.94836643
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "south column 6",
+    "height_m": 11.2,
+    "start_year": 1824.0,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "Wikipedia, Second Bank of the United States",
+      "url": "https://en.wikipedia.org/wiki/Second_Bank_of_the_United_States"
+     }
+    ],
+    "material": "stone_light",
+    "material_source": "https://en.wikipedia.org/wiki/Second_Bank_of_the_United_States",
+    "material_note": "The building's exterior uses Pennsylvania blue marble",
+    "height_source": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+    "footprint_method": "rectangle or ring read from the 2025 LiDAR roof grid (tools/make_landmark_details.py)",
+    "notes": "Eight Doric columns a front (the source); their spacing is even over the width, and their thickness is a rule of proportion."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.14851264,
+       39.94837164
+      ],
+      [
+       -75.1485188,
+       39.9483682
+      ],
+      [
+       -75.14852,
+       39.94836241
+      ],
+      [
+       -75.14851554,
+       39.94835767
+      ],
+      [
+       -75.14850802,
+       39.94835674
+      ],
+      [
+       -75.14850186,
+       39.94836018
+      ],
+      [
+       -75.14850065,
+       39.94836597
+      ],
+      [
+       -75.14850512,
+       39.94837071
+      ],
+      [
+       -75.14851264,
+       39.94837164
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "south column 7",
+    "height_m": 11.2,
+    "start_year": 1824.0,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "Wikipedia, Second Bank of the United States",
+      "url": "https://en.wikipedia.org/wiki/Second_Bank_of_the_United_States"
+     }
+    ],
+    "material": "stone_light",
+    "material_source": "https://en.wikipedia.org/wiki/Second_Bank_of_the_United_States",
+    "material_note": "The building's exterior uses Pennsylvania blue marble",
+    "height_source": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+    "footprint_method": "rectangle or ring read from the 2025 LiDAR roof grid (tools/make_landmark_details.py)",
+    "notes": "Eight Doric columns a front (the source); their spacing is even over the width, and their thickness is a rule of proportion."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.14855489,
+       39.94837684
+      ],
+      [
+       -75.14856106,
+       39.9483734
+      ],
+      [
+       -75.14856226,
+       39.94836762
+      ],
+      [
+       -75.1485578,
+       39.94836287
+      ],
+      [
+       -75.14855028,
+       39.94836195
+      ],
+      [
+       -75.14854411,
+       39.94836538
+      ],
+      [
+       -75.14854291,
+       39.94837117
+      ],
+      [
+       -75.14854738,
+       39.94837591
+      ],
+      [
+       -75.14855489,
+       39.94837684
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "south column 8",
+    "height_m": 11.2,
+    "start_year": 1824.0,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "Wikipedia, Second Bank of the United States",
+      "url": "https://en.wikipedia.org/wiki/Second_Bank_of_the_United_States"
+     }
+    ],
+    "material": "stone_light",
+    "material_source": "https://en.wikipedia.org/wiki/Second_Bank_of_the_United_States",
+    "material_note": "The building's exterior uses Pennsylvania blue marble",
+    "height_source": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+    "footprint_method": "rectangle or ring read from the 2025 LiDAR roof grid (tools/make_landmark_details.py)",
+    "notes": "Eight Doric columns a front (the source); their spacing is even over the width, and their thickness is a rule of proportion."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.14859715,
+       39.94838204
+      ],
+      [
+       -75.14860332,
+       39.94837861
+      ],
+      [
+       -75.14860452,
+       39.94837282
+      ],
+      [
+       -75.14860005,
+       39.94836807
+      ],
+      [
+       -75.14859254,
+       39.94836715
+      ],
+      [
+       -75.14858637,
+       39.94837059
+      ],
+      [
+       -75.14858517,
+       39.94837637
+      ],
+      [
+       -75.14858963,
+       39.94838112
+      ],
+      [
+       -75.14859715,
+       39.94838204
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "south pediment",
+    "height_m": 17.1,
+    "start_year": 1824.0,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "Wikipedia, Second Bank of the United States",
+      "url": "https://en.wikipedia.org/wiki/Second_Bank_of_the_United_States"
+     }
+    ],
+    "form": "loft",
+    "eave_m": 13.4,
+    "top": [
+     [
+      -75.14844888,
+      39.94834705,
+      17.1
+     ],
+     [
+      -75.14844149,
+      39.94838262,
+      17.1
+     ],
+     [
+      -75.14844149,
+      39.94838262,
+      17.1
+     ],
+     [
+      -75.14844888,
+      39.94834705,
+      17.1
+     ]
+    ],
+    "base_m": 11.2,
+    "base_source": "Roof from the LiDAR; the entablature's depth and the portico's are rules of proportion.",
+    "material": "stone_light",
+    "material_source": "https://en.wikipedia.org/wiki/Second_Bank_of_the_United_States",
+    "material_note": "The building's exterior uses Pennsylvania blue marble",
+    "roof_material": "copper_brown",
+    "roof_material_source": "https://www.openstreetmap.org/way/261314260",
+    "roof_material_note": "roof:material=copper; the 2025 aerial photo shows standing seams weathered grey-brown, not green",
+    "height_source": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+    "footprint_method": "rectangle or ring read from the 2025 LiDAR roof grid (tools/make_landmark_details.py)",
+    "notes": "Roof from the LiDAR; the entablature's depth and the portico's are rules of proportion."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.14828885,
+       39.94832735
+      ],
+      [
+       -75.14828146,
+       39.94836292
+      ],
+      [
+       -75.14860152,
+       39.94840232
+      ],
+      [
+       -75.14860892,
+       39.94836675
+      ],
+      [
+       -75.14828885,
+       39.94832735
+      ]
+     ]
+    ]
+   }
+  }
+ ]
+}

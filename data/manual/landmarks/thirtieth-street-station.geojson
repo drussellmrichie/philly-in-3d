@@ -1,0 +1,6472 @@
+{
+ "type": "FeatureCollection",
+ "name": "thirtieth-street-station",
+ "landmark": "30th Street Station",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "lidar level 1",
+    "start_year": 1933.0,
+    "end_year": 9999.0,
+    "height_m": 12.0,
+    "height_source": "USGS 3DEP LiDAR PA_17County_D24 (2024): median of the part's roof cells above the ground (0.6 m cells, 90th percentile of roof points less the ground)",
+    "footprint_method": "the landmark's footprint split where its roof height steps by more than 1.8 m in USGS 3DEP LiDAR PA_17County_D24 (2024); tools/make_landmark_massing.py",
+    "position_error_m": 3.0,
+    "confidence": 1,
+    "status": "needs_url",
+    "sources": [
+     {
+      "title": "Amtrak / Encyclopedia of Greater Philadelphia, '30th Street Station'",
+      "url": ""
+     },
+     {
+      "title": "OpenStreetMap way 32272623, ODbL",
+      "url": "https://www.openstreetmap.org/way/32272623"
+     },
+     {
+      "title": "USGS 3D Elevation Program, Lidar Point Cloud PA_17County_D24 (flown 2024), public domain",
+      "url": "https://www.usgs.gov/3d-elevation-program"
+     }
+    ],
+    "notes": "Date from landmarks.csv (unsourced).",
+    "material": "stone_light",
+    "material_source": "https://explorepahistory.com/hmarker.php?markerId=1-A-1AF",
+    "material_note": "Faced with Alabama limestone, the building measures 637 feet long",
+    "roof_material": "copper_brown",
+    "roof_material_source": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer",
+    "roof_material_note": "2025 aerial photo: grey-brown flat roofs; the covering is not known"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.1811784,
+       39.9564741
+      ],
+      [
+       -75.1812385,
+       39.9564759
+      ],
+      [
+       -75.1812311,
+       39.9564421
+      ],
+      [
+       -75.1811895,
+       39.9564371
+      ],
+      [
+       -75.1812112,
+       39.9563303
+      ],
+      [
+       -75.1812331,
+       39.9563275
+      ],
+      [
+       -75.1813233,
+       39.9563383
+      ],
+      [
+       -75.1813554,
+       39.9563203
+      ],
+      [
+       -75.1813652,
+       39.9562722
+      ],
+      [
+       -75.1813893,
+       39.9562587
+      ],
+      [
+       -75.181417,
+       39.9562621
+      ],
+      [
+       -75.1814875,
+       39.9562651
+      ],
+      [
+       -75.1814992,
+       39.9562774
+      ],
+      [
+       -75.1818532,
+       39.95632
+      ],
+      [
+       -75.1818521,
+       39.9563253
+      ],
+      [
+       -75.1820117,
+       39.9563445
+      ],
+      [
+       -75.1820128,
+       39.9563392
+      ],
+      [
+       -75.1820961,
+       39.9563492
+      ],
+      [
+       -75.1821457,
+       39.9563497
+      ],
+      [
+       -75.1821447,
+       39.9563551
+      ],
+      [
+       -75.1821622,
+       39.9563736
+      ],
+      [
+       -75.1821503,
+       39.9564323
+      ],
+      [
+       -75.1821748,
+       39.9564517
+      ],
+      [
+       -75.1822442,
+       39.95646
+      ],
+      [
+       -75.1822511,
+       39.9564609
+      ],
+      [
+       -75.1823136,
+       39.9564684
+      ],
+      [
+       -75.1823446,
+       39.9564557
+      ],
+      [
+       -75.1823511,
+       39.9564237
+      ],
+      [
+       -75.1823581,
+       39.9564245
+      ],
+      [
+       -75.1823592,
+       39.9564192
+      ],
+      [
+       -75.1830463,
+       39.9565018
+      ],
+      [
+       -75.1830317,
+       39.9565383
+      ],
+      [
+       -75.1830157,
+       39.9565474
+      ],
+      [
+       -75.1830022,
+       39.9565786
+      ],
+      [
+       -75.1829862,
+       39.9565876
+      ],
+      [
+       -75.1829727,
+       39.9566188
+      ],
+      [
+       -75.1829567,
+       39.9566278
+      ],
+      [
+       -75.1829432,
+       39.956659
+      ],
+      [
+       -75.1829283,
+       39.9566627
+      ],
+      [
+       -75.1829272,
+       39.956668
+      ],
+      [
+       -75.1829261,
+       39.9566734
+      ],
+      [
+       -75.1829447,
+       39.9566866
+      ],
+      [
+       -75.1830419,
+       39.9566982
+      ],
+      [
+       -75.1830408,
+       39.9567036
+      ],
+      [
+       -75.1833115,
+       39.9567361
+      ],
+      [
+       -75.1833359,
+       39.9567445
+      ],
+      [
+       -75.1833266,
+       39.9567872
+      ],
+      [
+       -75.1833145,
+       39.9567912
+      ],
+      [
+       -75.1833091,
+       39.9568179
+      ],
+      [
+       -75.1832909,
+       39.9568376
+      ],
+      [
+       -75.1832855,
+       39.9568643
+      ],
+      [
+       -75.1832672,
+       39.956884
+      ],
+      [
+       -75.1832598,
+       39.9569205
+      ],
+      [
+       -75.1822815,
+       39.9568015
+      ],
+      [
+       -75.1822759,
+       39.9567593
+      ],
+      [
+       -75.1821856,
+       39.9567485
+      ],
+      [
+       -75.1821776,
+       39.956753
+      ],
+      [
+       -75.1821646,
+       39.9568171
+      ],
+      [
+       -75.1821566,
+       39.9568216
+      ],
+      [
+       -75.1812196,
+       39.9567089
+      ],
+      [
+       -75.181201,
+       39.9566957
+      ],
+      [
+       -75.1811936,
+       39.956662
+      ],
+      [
+       -75.181141,
+       39.9566556
+      ],
+      [
+       -75.1811507,
+       39.9566076
+      ],
+      [
+       -75.1811964,
+       39.9566131
+      ],
+      [
+       -75.1812029,
+       39.956581
+      ],
+      [
+       -75.1811572,
+       39.9565755
+      ],
+      [
+       -75.1811784,
+       39.9564741
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "lidar level 2",
+    "start_year": 1933.0,
+    "end_year": 9999.0,
+    "height_m": 34.4,
+    "height_source": "USGS 3DEP LiDAR PA_17County_D24 (2024): median of the part's roof cells above the ground (0.6 m cells, 90th percentile of roof points less the ground)",
+    "footprint_method": "the landmark's footprint split where its roof height steps by more than 1.8 m in USGS 3DEP LiDAR PA_17County_D24 (2024); tools/make_landmark_massing.py",
+    "position_error_m": 3.0,
+    "confidence": 1,
+    "status": "needs_url",
+    "sources": [
+     {
+      "title": "Amtrak / Encyclopedia of Greater Philadelphia, '30th Street Station'",
+      "url": ""
+     },
+     {
+      "title": "OpenStreetMap way 32272623, ODbL",
+      "url": "https://www.openstreetmap.org/way/32272623"
+     },
+     {
+      "title": "USGS 3D Elevation Program, Lidar Point Cloud PA_17County_D24 (flown 2024), public domain",
+      "url": "https://www.usgs.gov/3d-elevation-program"
+     }
+    ],
+    "notes": "Date from landmarks.csv (unsourced).",
+    "material": "stone_light",
+    "material_source": "https://explorepahistory.com/hmarker.php?markerId=1-A-1AF",
+    "material_note": "Faced with Alabama limestone, the building measures 637 feet long",
+    "roof_material": "copper_brown",
+    "roof_material_source": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer",
+    "roof_material_note": "2025 aerial photo: grey-brown flat roofs; the covering is not known"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.1813767,
+       39.9554494
+      ],
+      [
+       -75.1814014,
+       39.9554522
+      ],
+      [
+       -75.1814017,
+       39.9554504
+      ],
+      [
+       -75.1815498,
+       39.9554682
+      ],
+      [
+       -75.1815509,
+       39.9554629
+      ],
+      [
+       -75.1822171,
+       39.955543
+      ],
+      [
+       -75.1822241,
+       39.9555439
+      ],
+      [
+       -75.1822252,
+       39.9555385
+      ],
+      [
+       -75.1824126,
+       39.9555611
+      ],
+      [
+       -75.1824206,
+       39.9555566
+      ],
+      [
+       -75.1824195,
+       39.9555619
+      ],
+      [
+       -75.182452,
+       39.9555768
+      ],
+      [
+       -75.1824937,
+       39.9555818
+      ],
+      [
+       -75.1825225,
+       39.9555798
+      ],
+      [
+       -75.1825476,
+       39.955456
+      ],
+      [
+       -75.1825231,
+       39.9555826
+      ],
+      [
+       -75.1825494,
+       39.9555866
+      ],
+      [
+       -75.1825451,
+       39.9556076
+      ],
+      [
+       -75.1825138,
+       39.9556039
+      ],
+      [
+       -75.1824377,
+       39.9559788
+      ],
+      [
+       -75.182469,
+       39.9559825
+      ],
+      [
+       -75.1824643,
+       39.9560056
+      ],
+      [
+       -75.1824366,
+       39.9560026
+      ],
+      [
+       -75.1823824,
+       39.9559897
+      ],
+      [
+       -75.1823477,
+       39.9559855
+      ],
+      [
+       -75.1823386,
+       39.9559954
+      ],
+      [
+       -75.1822761,
+       39.9559879
+      ],
+      [
+       -75.1822356,
+       39.9559775
+      ],
+      [
+       -75.1822286,
+       39.9559767
+      ],
+      [
+       -75.1822147,
+       39.955975
+      ],
+      [
+       -75.1821881,
+       39.9559663
+      ],
+      [
+       -75.1821442,
+       39.955972
+      ],
+      [
+       -75.1821395,
+       39.9559605
+      ],
+      [
+       -75.1813969,
+       39.9558712
+      ],
+      [
+       -75.1813888,
+       39.9558757
+      ],
+      [
+       -75.1813899,
+       39.9558703
+      ],
+      [
+       -75.1813066,
+       39.9558603
+      ],
+      [
+       -75.1813088,
+       39.9558496
+      ],
+      [
+       -75.181263,
+       39.9558441
+      ],
+      [
+       -75.1812657,
+       39.9558304
+      ],
+      [
+       -75.1812985,
+       39.9558344
+      ],
+      [
+       -75.1813739,
+       39.9554629
+      ],
+      [
+       -75.1813412,
+       39.955459
+      ],
+      [
+       -75.1813439,
+       39.9554458
+      ],
+      [
+       -75.1813439,
+       39.9554456
+      ],
+      [
+       -75.1813446,
+       39.9554423
+      ],
+      [
+       -75.1813773,
+       39.9554463
+      ],
+      [
+       -75.1813767,
+       39.9554494
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "lidar level 3",
+    "start_year": 1933.0,
+    "end_year": 9999.0,
+    "height_m": 21.7,
+    "height_source": "USGS 3DEP LiDAR PA_17County_D24 (2024): median of the part's roof cells above the ground (0.6 m cells, 90th percentile of roof points less the ground)",
+    "footprint_method": "the landmark's footprint split where its roof height steps by more than 1.8 m in USGS 3DEP LiDAR PA_17County_D24 (2024); tools/make_landmark_massing.py",
+    "position_error_m": 3.0,
+    "confidence": 1,
+    "status": "needs_url",
+    "sources": [
+     {
+      "title": "Amtrak / Encyclopedia of Greater Philadelphia, '30th Street Station'",
+      "url": ""
+     },
+     {
+      "title": "OpenStreetMap way 32272623, ODbL",
+      "url": "https://www.openstreetmap.org/way/32272623"
+     },
+     {
+      "title": "USGS 3D Elevation Program, Lidar Point Cloud PA_17County_D24 (flown 2024), public domain",
+      "url": "https://www.usgs.gov/3d-elevation-program"
+     }
+    ],
+    "notes": "Date from landmarks.csv (unsourced).",
+    "material": "stone_light",
+    "material_source": "https://explorepahistory.com/hmarker.php?markerId=1-A-1AF",
+    "material_note": "Faced with Alabama limestone, the building measures 637 feet long",
+    "roof_material": "copper_brown",
+    "roof_material_source": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer",
+    "roof_material_note": "2025 aerial photo: grey-brown flat roofs; the covering is not known"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.1826084,
+       39.9551218
+      ],
+      [
+       -75.1826119,
+       39.9551222
+      ],
+      [
+       -75.1826102,
+       39.9551307
+      ],
+      [
+       -75.1825956,
+       39.9552055
+      ],
+      [
+       -75.1825755,
+       39.9552141
+      ],
+      [
+       -75.1825791,
+       39.9552309
+      ],
+      [
+       -75.1825661,
+       39.955295
+      ],
+      [
+       -75.1825468,
+       39.9553201
+      ],
+      [
+       -75.1825596,
+       39.9553271
+      ],
+      [
+       -75.1825217,
+       39.955514
+      ],
+      [
+       -75.1825136,
+       39.9555185
+      ],
+      [
+       -75.1824373,
+       39.9555093
+      ],
+      [
+       -75.1824282,
+       39.9555192
+      ],
+      [
+       -75.1822616,
+       39.9554991
+      ],
+      [
+       -75.1822558,
+       39.955493
+      ],
+      [
+       -75.1822774,
+       39.9553861
+      ],
+      [
+       -75.1822716,
+       39.95538
+      ],
+      [
+       -75.1818968,
+       39.9553349
+      ],
+      [
+       -75.1818979,
+       39.9553296
+      ],
+      [
+       -75.1816897,
+       39.9553045
+      ],
+      [
+       -75.1816817,
+       39.955309
+      ],
+      [
+       -75.18166,
+       39.9554158
+      ],
+      [
+       -75.1816439,
+       39.9554249
+      ],
+      [
+       -75.1814774,
+       39.9554048
+      ],
+      [
+       -75.1815034,
+       39.9552766
+      ],
+      [
+       -75.1814975,
+       39.9552705
+      ],
+      [
+       -75.181442,
+       39.9552638
+      ],
+      [
+       -75.1814995,
+       39.9549807
+      ],
+      [
+       -75.1816173,
+       39.9549958
+      ],
+      [
+       -75.1816084,
+       39.9550047
+      ],
+      [
+       -75.1815965,
+       39.9550635
+      ],
+      [
+       -75.181614,
+       39.955082
+      ],
+      [
+       -75.1816466,
+       39.9550969
+      ],
+      [
+       -75.1816685,
+       39.955094
+      ],
+      [
+       -75.1817795,
+       39.9551074
+      ],
+      [
+       -75.1817981,
+       39.9551206
+      ],
+      [
+       -75.1823256,
+       39.955184
+      ],
+      [
+       -75.1823267,
+       39.9551787
+      ],
+      [
+       -75.182395,
+       39.9551924
+      ],
+      [
+       -75.1824677,
+       39.9551847
+      ],
+      [
+       -75.1824828,
+       39.9551099
+      ],
+      [
+       -75.1824767,
+       39.9551051
+      ],
+      [
+       -75.1826084,
+       39.9551218
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "lidar level 4",
+    "start_year": 1933.0,
+    "end_year": 9999.0,
+    "height_m": 21.8,
+    "height_source": "USGS 3DEP LiDAR PA_17County_D24 (2024): median of the part's roof cells above the ground (0.6 m cells, 90th percentile of roof points less the ground)",
+    "footprint_method": "the landmark's footprint split where its roof height steps by more than 1.8 m in USGS 3DEP LiDAR PA_17County_D24 (2024); tools/make_landmark_massing.py",
+    "position_error_m": 3.0,
+    "confidence": 1,
+    "status": "needs_url",
+    "sources": [
+     {
+      "title": "Amtrak / Encyclopedia of Greater Philadelphia, '30th Street Station'",
+      "url": ""
+     },
+     {
+      "title": "OpenStreetMap way 32272623, ODbL",
+      "url": "https://www.openstreetmap.org/way/32272623"
+     },
+     {
+      "title": "USGS 3D Elevation Program, Lidar Point Cloud PA_17County_D24 (flown 2024), public domain",
+      "url": "https://www.usgs.gov/3d-elevation-program"
+     }
+    ],
+    "notes": "Date from landmarks.csv (unsourced).",
+    "material": "stone_light",
+    "material_source": "https://explorepahistory.com/hmarker.php?markerId=1-A-1AF",
+    "material_note": "Faced with Alabama limestone, the building measures 637 feet long",
+    "roof_material": "copper_brown",
+    "roof_material_source": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer",
+    "roof_material_note": "2025 aerial photo: grey-brown flat roofs; the covering is not known"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.181286,
+       39.9559618
+      ],
+      [
+       -75.1813645,
+       39.9559603
+      ],
+      [
+       -75.1813732,
+       39.9559176
+      ],
+      [
+       -75.1815398,
+       39.9559376
+      ],
+      [
+       -75.1815456,
+       39.9559438
+      ],
+      [
+       -75.1815348,
+       39.9559972
+      ],
+      [
+       -75.1815407,
+       39.9560034
+      ],
+      [
+       -75.1815337,
+       39.9560025
+      ],
+      [
+       -75.1815218,
+       39.9560613
+      ],
+      [
+       -75.1821117,
+       39.9561322
+      ],
+      [
+       -75.1821197,
+       39.9561277
+      ],
+      [
+       -75.1821414,
+       39.9560209
+      ],
+      [
+       -75.1821495,
+       39.9560164
+      ],
+      [
+       -75.1821911,
+       39.9560214
+      ],
+      [
+       -75.1823091,
+       39.9560356
+      ],
+      [
+       -75.1822961,
+       39.9560997
+      ],
+      [
+       -75.1823286,
+       39.9561145
+      ],
+      [
+       -75.1823772,
+       39.9561204
+      ],
+      [
+       -75.1823845,
+       39.9561541
+      ],
+      [
+       -75.1823618,
+       39.9562663
+      ],
+      [
+       -75.1820564,
+       39.9562295
+      ],
+      [
+       -75.1820586,
+       39.9562189
+      ],
+      [
+       -75.1819822,
+       39.9562097
+      ],
+      [
+       -75.1819801,
+       39.9562204
+      ],
+      [
+       -75.181249,
+       39.9561324
+      ],
+      [
+       -75.1813076,
+       39.9558499
+      ],
+      [
+       -75.1812628,
+       39.9558448
+      ],
+      [
+       -75.181263,
+       39.9558441
+      ],
+      [
+       -75.1813088,
+       39.9558496
+      ],
+      [
+       -75.1813066,
+       39.9558603
+      ],
+      [
+       -75.181286,
+       39.9559618
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "lidar level 5",
+    "start_year": 1933.0,
+    "end_year": 9999.0,
+    "height_m": 21.8,
+    "height_source": "USGS 3DEP LiDAR PA_17County_D24 (2024): median of the part's roof cells above the ground (0.6 m cells, 90th percentile of roof points less the ground)",
+    "footprint_method": "the landmark's footprint split where its roof height steps by more than 1.8 m in USGS 3DEP LiDAR PA_17County_D24 (2024); tools/make_landmark_massing.py",
+    "position_error_m": 3.0,
+    "confidence": 1,
+    "status": "needs_url",
+    "sources": [
+     {
+      "title": "Amtrak / Encyclopedia of Greater Philadelphia, '30th Street Station'",
+      "url": ""
+     },
+     {
+      "title": "OpenStreetMap way 32272623, ODbL",
+      "url": "https://www.openstreetmap.org/way/32272623"
+     },
+     {
+      "title": "USGS 3D Elevation Program, Lidar Point Cloud PA_17County_D24 (flown 2024), public domain",
+      "url": "https://www.usgs.gov/3d-elevation-program"
+     }
+    ],
+    "notes": "Date from landmarks.csv (unsourced).",
+    "material": "stone_light",
+    "material_source": "https://explorepahistory.com/hmarker.php?markerId=1-A-1AF",
+    "material_note": "Faced with Alabama limestone, the building measures 637 feet long",
+    "roof_material": "copper_brown",
+    "roof_material_source": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer",
+    "roof_material_note": "2025 aerial photo: grey-brown flat roofs; the covering is not known"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.1823618,
+       39.9562663
+      ],
+      [
+       -75.1823455,
+       39.9563464
+      ],
+      [
+       -75.1823386,
+       39.9563455
+      ],
+      [
+       -75.1823375,
+       39.9563509
+      ],
+      [
+       -75.1822403,
+       39.9563392
+      ],
+      [
+       -75.1822414,
+       39.9563339
+      ],
+      [
+       -75.1821789,
+       39.9563263
+      ],
+      [
+       -75.1821468,
+       39.9563444
+      ],
+      [
+       -75.1821457,
+       39.9563497
+      ],
+      [
+       -75.1820961,
+       39.9563492
+      ],
+      [
+       -75.1820128,
+       39.9563392
+      ],
+      [
+       -75.1820117,
+       39.9563445
+      ],
+      [
+       -75.1818521,
+       39.9563253
+      ],
+      [
+       -75.1818532,
+       39.95632
+      ],
+      [
+       -75.1814992,
+       39.9562774
+      ],
+      [
+       -75.1814875,
+       39.9562651
+      ],
+      [
+       -75.181417,
+       39.9562621
+      ],
+      [
+       -75.1814031,
+       39.9562604
+      ],
+      [
+       -75.1813994,
+       39.9562435
+      ],
+      [
+       -75.1813797,
+       39.9562357
+      ],
+      [
+       -75.181234,
+       39.9562182
+      ],
+      [
+       -75.1812112,
+       39.9563303
+      ],
+      [
+       -75.1811895,
+       39.9564371
+      ],
+      [
+       -75.1811795,
+       39.9564688
+      ],
+      [
+       -75.1812167,
+       39.9562886
+      ],
+      [
+       -75.1812259,
+       39.9562432
+      ],
+      [
+       -75.181249,
+       39.9561324
+      ],
+      [
+       -75.1819801,
+       39.9562204
+      ],
+      [
+       -75.1819779,
+       39.956231
+      ],
+      [
+       -75.1820542,
+       39.9562402
+      ],
+      [
+       -75.1820564,
+       39.9562295
+      ],
+      [
+       -75.1823618,
+       39.9562663
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "lidar level 6",
+    "start_year": 1933.0,
+    "end_year": 9999.0,
+    "height_m": 7.5,
+    "height_source": "USGS 3DEP LiDAR PA_17County_D24 (2024): median of the part's roof cells above the ground (0.6 m cells, 90th percentile of roof points less the ground)",
+    "footprint_method": "the landmark's footprint split where its roof height steps by more than 1.8 m in USGS 3DEP LiDAR PA_17County_D24 (2024); tools/make_landmark_massing.py",
+    "position_error_m": 3.0,
+    "confidence": 1,
+    "status": "needs_url",
+    "sources": [
+     {
+      "title": "Amtrak / Encyclopedia of Greater Philadelphia, '30th Street Station'",
+      "url": ""
+     },
+     {
+      "title": "OpenStreetMap way 32272623, ODbL",
+      "url": "https://www.openstreetmap.org/way/32272623"
+     },
+     {
+      "title": "USGS 3D Elevation Program, Lidar Point Cloud PA_17County_D24 (flown 2024), public domain",
+      "url": "https://www.usgs.gov/3d-elevation-program"
+     }
+    ],
+    "notes": "Date from landmarks.csv (unsourced).",
+    "material": "stone_light",
+    "material_source": "https://explorepahistory.com/hmarker.php?markerId=1-A-1AF",
+    "material_note": "Faced with Alabama limestone, the building measures 637 feet long",
+    "roof_material": "copper_brown",
+    "roof_material_source": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer",
+    "roof_material_note": "2025 aerial photo: grey-brown flat roofs; the covering is not known"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.1824212,
+       39.9555183
+      ],
+      [
+       -75.1824271,
+       39.9555245
+      ],
+      [
+       -75.1824206,
+       39.9555566
+      ],
+      [
+       -75.1824126,
+       39.9555611
+      ],
+      [
+       -75.1822252,
+       39.9555385
+      ],
+      [
+       -75.1822241,
+       39.9555439
+      ],
+      [
+       -75.1815578,
+       39.9554637
+      ],
+      [
+       -75.1815541,
+       39.9554469
+      ],
+      [
+       -75.1814847,
+       39.9554385
+      ],
+      [
+       -75.1814843,
+       39.9554057
+      ],
+      [
+       -75.1816439,
+       39.9554249
+      ],
+      [
+       -75.18166,
+       39.9554158
+      ],
+      [
+       -75.1816817,
+       39.955309
+      ],
+      [
+       -75.1816897,
+       39.9553045
+      ],
+      [
+       -75.1818979,
+       39.9553296
+      ],
+      [
+       -75.1818968,
+       39.9553349
+      ],
+      [
+       -75.1822716,
+       39.95538
+      ],
+      [
+       -75.1822774,
+       39.9553861
+      ],
+      [
+       -75.1822558,
+       39.955493
+      ],
+      [
+       -75.1822616,
+       39.9554991
+      ],
+      [
+       -75.1824212,
+       39.9555183
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "lidar level 7",
+    "start_year": 1933.0,
+    "end_year": 9999.0,
+    "height_m": 11.7,
+    "height_source": "USGS 3DEP LiDAR PA_17County_D24 (2024): median of the part's roof cells above the ground (0.6 m cells, 90th percentile of roof points less the ground)",
+    "footprint_method": "the landmark's footprint split where its roof height steps by more than 1.8 m in USGS 3DEP LiDAR PA_17County_D24 (2024); tools/make_landmark_massing.py",
+    "position_error_m": 3.0,
+    "confidence": 1,
+    "status": "needs_url",
+    "sources": [
+     {
+      "title": "Amtrak / Encyclopedia of Greater Philadelphia, '30th Street Station'",
+      "url": ""
+     },
+     {
+      "title": "OpenStreetMap way 32272623, ODbL",
+      "url": "https://www.openstreetmap.org/way/32272623"
+     },
+     {
+      "title": "USGS 3D Elevation Program, Lidar Point Cloud PA_17County_D24 (flown 2024), public domain",
+      "url": "https://www.usgs.gov/3d-elevation-program"
+     }
+    ],
+    "notes": "Date from landmarks.csv (unsourced).",
+    "material": "stone_light",
+    "material_source": "https://explorepahistory.com/hmarker.php?markerId=1-A-1AF",
+    "material_note": "Faced with Alabama limestone, the building measures 637 feet long",
+    "roof_material": "copper_brown",
+    "roof_material_source": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer",
+    "roof_material_note": "2025 aerial photo: grey-brown flat roofs; the covering is not known"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.1819015,
+       39.9550318
+      ],
+      [
+       -75.1820089,
+       39.9550456
+      ],
+      [
+       -75.1822942,
+       39.9550818
+      ],
+      [
+       -75.1824767,
+       39.9551051
+      ],
+      [
+       -75.1824828,
+       39.9551099
+      ],
+      [
+       -75.1824677,
+       39.9551847
+      ],
+      [
+       -75.182395,
+       39.9551924
+      ],
+      [
+       -75.1823267,
+       39.9551787
+      ],
+      [
+       -75.1823256,
+       39.955184
+      ],
+      [
+       -75.1817981,
+       39.9551206
+      ],
+      [
+       -75.1817795,
+       39.9551074
+      ],
+      [
+       -75.1816685,
+       39.955094
+      ],
+      [
+       -75.1816466,
+       39.9550969
+      ],
+      [
+       -75.181614,
+       39.955082
+      ],
+      [
+       -75.1815965,
+       39.9550635
+      ],
+      [
+       -75.1816084,
+       39.9550047
+      ],
+      [
+       -75.1816173,
+       39.9549958
+      ],
+      [
+       -75.1819015,
+       39.9550318
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "lidar level 8",
+    "start_year": 1933.0,
+    "end_year": 9999.0,
+    "height_m": 19.4,
+    "height_source": "USGS 3DEP LiDAR PA_17County_D24 (2024): median of the part's roof cells above the ground (0.6 m cells, 90th percentile of roof points less the ground)",
+    "footprint_method": "the landmark's footprint split where its roof height steps by more than 1.8 m in USGS 3DEP LiDAR PA_17County_D24 (2024); tools/make_landmark_massing.py",
+    "position_error_m": 3.0,
+    "confidence": 1,
+    "status": "needs_url",
+    "sources": [
+     {
+      "title": "Amtrak / Encyclopedia of Greater Philadelphia, '30th Street Station'",
+      "url": ""
+     },
+     {
+      "title": "OpenStreetMap way 32272623, ODbL",
+      "url": "https://www.openstreetmap.org/way/32272623"
+     },
+     {
+      "title": "USGS 3D Elevation Program, Lidar Point Cloud PA_17County_D24 (flown 2024), public domain",
+      "url": "https://www.usgs.gov/3d-elevation-program"
+     }
+    ],
+    "notes": "Date from landmarks.csv (unsourced).",
+    "material": "stone_light",
+    "material_source": "https://explorepahistory.com/hmarker.php?markerId=1-A-1AF",
+    "material_note": "Faced with Alabama limestone, the building measures 637 feet long",
+    "roof_material": "copper_brown",
+    "roof_material_source": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer",
+    "roof_material_note": "2025 aerial photo: grey-brown flat roofs; the covering is not known"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.1833115,
+       39.9567361
+      ],
+      [
+       -75.1830408,
+       39.9567036
+      ],
+      [
+       -75.1830419,
+       39.9566982
+      ],
+      [
+       -75.1829447,
+       39.9566866
+      ],
+      [
+       -75.1829261,
+       39.9566734
+      ],
+      [
+       -75.1829283,
+       39.9566627
+      ],
+      [
+       -75.1829432,
+       39.956659
+      ],
+      [
+       -75.1829567,
+       39.9566278
+      ],
+      [
+       -75.1829727,
+       39.9566188
+      ],
+      [
+       -75.1829862,
+       39.9565876
+      ],
+      [
+       -75.1830022,
+       39.9565786
+      ],
+      [
+       -75.1830157,
+       39.9565474
+      ],
+      [
+       -75.1830317,
+       39.9565383
+      ],
+      [
+       -75.1830463,
+       39.9565018
+      ],
+      [
+       -75.1823592,
+       39.9564192
+      ],
+      [
+       -75.1833787,
+       39.9565395
+      ],
+      [
+       -75.1833782,
+       39.9565417
+      ],
+      [
+       -75.1833359,
+       39.9567445
+      ],
+      [
+       -75.1833115,
+       39.9567361
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "lidar level 9",
+    "start_year": 1933.0,
+    "end_year": 9999.0,
+    "height_m": 7.7,
+    "height_source": "USGS 3DEP LiDAR PA_17County_D24 (2024): median of the part's roof cells above the ground (0.6 m cells, 90th percentile of roof points less the ground)",
+    "footprint_method": "the landmark's footprint split where its roof height steps by more than 1.8 m in USGS 3DEP LiDAR PA_17County_D24 (2024); tools/make_landmark_massing.py",
+    "position_error_m": 3.0,
+    "confidence": 1,
+    "status": "needs_url",
+    "sources": [
+     {
+      "title": "Amtrak / Encyclopedia of Greater Philadelphia, '30th Street Station'",
+      "url": ""
+     },
+     {
+      "title": "OpenStreetMap way 32272623, ODbL",
+      "url": "https://www.openstreetmap.org/way/32272623"
+     },
+     {
+      "title": "USGS 3D Elevation Program, Lidar Point Cloud PA_17County_D24 (flown 2024), public domain",
+      "url": "https://www.usgs.gov/3d-elevation-program"
+     }
+    ],
+    "notes": "Date from landmarks.csv (unsourced).",
+    "material": "stone_light",
+    "material_source": "https://explorepahistory.com/hmarker.php?markerId=1-A-1AF",
+    "material_note": "Faced with Alabama limestone, the building measures 637 feet long",
+    "roof_material": "copper_brown",
+    "roof_material_source": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer",
+    "roof_material_note": "2025 aerial photo: grey-brown flat roofs; the covering is not known"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.1823257,
+       39.9560239
+      ],
+      [
+       -75.182324,
+       39.9560319
+      ],
+      [
+       -75.182323,
+       39.9560373
+      ],
+      [
+       -75.1823091,
+       39.9560356
+      ],
+      [
+       -75.1821911,
+       39.9560214
+      ],
+      [
+       -75.1821633,
+       39.9560181
+      ],
+      [
+       -75.1821495,
+       39.9560164
+      ],
+      [
+       -75.1821414,
+       39.9560209
+      ],
+      [
+       -75.1821197,
+       39.9561277
+      ],
+      [
+       -75.1821117,
+       39.9561322
+      ],
+      [
+       -75.1820562,
+       39.9561256
+      ],
+      [
+       -75.1820492,
+       39.9561247
+      ],
+      [
+       -75.1820503,
+       39.9561194
+      ],
+      [
+       -75.1820601,
+       39.9560713
+      ],
+      [
+       -75.1820542,
+       39.9560651
+      ],
+      [
+       -75.1815407,
+       39.9560034
+      ],
+      [
+       -75.1815348,
+       39.9559972
+      ],
+      [
+       -75.1815456,
+       39.9559438
+      ],
+      [
+       -75.1815398,
+       39.9559376
+      ],
+      [
+       -75.1815329,
+       39.9559368
+      ],
+      [
+       -75.181519,
+       39.9559351
+      ],
+      [
+       -75.181512,
+       39.9559343
+      ],
+      [
+       -75.1815051,
+       39.9559334
+      ],
+      [
+       -75.1814981,
+       39.9559326
+      ],
+      [
+       -75.1814912,
+       39.9559317
+      ],
+      [
+       -75.1814843,
+       39.9559309
+      ],
+      [
+       -75.1814773,
+       39.9559301
+      ],
+      [
+       -75.1814634,
+       39.9559284
+      ],
+      [
+       -75.1814565,
+       39.9559276
+      ],
+      [
+       -75.181401,
+       39.9559209
+      ],
+      [
+       -75.181394,
+       39.9559201
+      ],
+      [
+       -75.1813802,
+       39.9559184
+      ],
+      [
+       -75.1813818,
+       39.9559104
+      ],
+      [
+       -75.1817051,
+       39.9559493
+      ],
+      [
+       -75.1816994,
+       39.9559568
+      ],
+      [
+       -75.1817378,
+       39.9559778
+      ],
+      [
+       -75.1817469,
+       39.955968
+      ],
+      [
+       -75.1818313,
+       39.9559727
+      ],
+      [
+       -75.1818329,
+       39.9559646
+      ],
+      [
+       -75.1823257,
+       39.9560239
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "lidar level 10",
+    "start_year": 1933.0,
+    "end_year": 9999.0,
+    "height_m": 7.7,
+    "height_source": "USGS 3DEP LiDAR PA_17County_D24 (2024): median of the part's roof cells above the ground (0.6 m cells, 90th percentile of roof points less the ground)",
+    "footprint_method": "the landmark's footprint split where its roof height steps by more than 1.8 m in USGS 3DEP LiDAR PA_17County_D24 (2024); tools/make_landmark_massing.py",
+    "position_error_m": 3.0,
+    "confidence": 1,
+    "status": "needs_url",
+    "sources": [
+     {
+      "title": "Amtrak / Encyclopedia of Greater Philadelphia, '30th Street Station'",
+      "url": ""
+     },
+     {
+      "title": "OpenStreetMap way 32272623, ODbL",
+      "url": "https://www.openstreetmap.org/way/32272623"
+     },
+     {
+      "title": "USGS 3D Elevation Program, Lidar Point Cloud PA_17County_D24 (flown 2024), public domain",
+      "url": "https://www.usgs.gov/3d-elevation-program"
+     }
+    ],
+    "notes": "Date from landmarks.csv (unsourced).",
+    "material": "stone_light",
+    "material_source": "https://explorepahistory.com/hmarker.php?markerId=1-A-1AF",
+    "material_note": "Faced with Alabama limestone, the building measures 637 feet long",
+    "roof_material": "copper_brown",
+    "roof_material_source": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer",
+    "roof_material_note": "2025 aerial photo: grey-brown flat roofs; the covering is not known"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.1813878,
+       39.955881
+      ],
+      [
+       -75.1813888,
+       39.9558757
+      ],
+      [
+       -75.1813969,
+       39.9558712
+      ],
+      [
+       -75.1821395,
+       39.9559605
+      ],
+      [
+       -75.1821442,
+       39.955972
+      ],
+      [
+       -75.1821881,
+       39.9559663
+      ],
+      [
+       -75.1822147,
+       39.955975
+      ],
+      [
+       -75.1822356,
+       39.9559775
+      ],
+      [
+       -75.1822761,
+       39.9559879
+      ],
+      [
+       -75.1823247,
+       39.9559937
+      ],
+      [
+       -75.1823306,
+       39.9559999
+      ],
+      [
+       -75.1823257,
+       39.9560239
+      ],
+      [
+       -75.1818329,
+       39.9559646
+      ],
+      [
+       -75.1818345,
+       39.9559566
+      ],
+      [
+       -75.181786,
+       39.9559508
+      ],
+      [
+       -75.1817812,
+       39.9559393
+      ],
+      [
+       -75.1817187,
+       39.9559318
+      ],
+      [
+       -75.1817051,
+       39.9559493
+      ],
+      [
+       -75.1813818,
+       39.9559104
+      ],
+      [
+       -75.1813878,
+       39.955881
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "lidar level 11",
+    "start_year": 1933.0,
+    "end_year": 9999.0,
+    "height_m": 11.0,
+    "height_source": "USGS 3DEP LiDAR PA_17County_D24 (2024): median of the part's roof cells above the ground (0.6 m cells, 90th percentile of roof points less the ground)",
+    "footprint_method": "the landmark's footprint split where its roof height steps by more than 1.8 m in USGS 3DEP LiDAR PA_17County_D24 (2024); tools/make_landmark_massing.py",
+    "position_error_m": 3.0,
+    "confidence": 1,
+    "status": "needs_url",
+    "sources": [
+     {
+      "title": "Amtrak / Encyclopedia of Greater Philadelphia, '30th Street Station'",
+      "url": ""
+     },
+     {
+      "title": "OpenStreetMap way 32272623, ODbL",
+      "url": "https://www.openstreetmap.org/way/32272623"
+     },
+     {
+      "title": "USGS 3D Elevation Program, Lidar Point Cloud PA_17County_D24 (flown 2024), public domain",
+      "url": "https://www.usgs.gov/3d-elevation-program"
+     }
+    ],
+    "notes": "Date from landmarks.csv (unsourced).",
+    "material": "stone_light",
+    "material_source": "https://explorepahistory.com/hmarker.php?markerId=1-A-1AF",
+    "material_note": "Faced with Alabama limestone, the building measures 637 feet long",
+    "roof_material": "copper_brown",
+    "roof_material_source": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer",
+    "roof_material_note": "2025 aerial photo: grey-brown flat roofs; the covering is not known"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.1815229,
+       39.9560559
+      ],
+      [
+       -75.1815337,
+       39.9560025
+      ],
+      [
+       -75.1820542,
+       39.9560651
+      ],
+      [
+       -75.1820601,
+       39.9560713
+      ],
+      [
+       -75.1820492,
+       39.9561247
+      ],
+      [
+       -75.1815565,
+       39.9560654
+      ],
+      [
+       -75.1815218,
+       39.9560613
+      ],
+      [
+       -75.1815229,
+       39.9560559
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "lidar level 12",
+    "start_year": 1933.0,
+    "end_year": 9999.0,
+    "height_m": 14.7,
+    "height_source": "USGS 3DEP LiDAR PA_17County_D24 (2024): median of the part's roof cells above the ground (0.6 m cells, 90th percentile of roof points less the ground)",
+    "footprint_method": "the landmark's footprint split where its roof height steps by more than 1.8 m in USGS 3DEP LiDAR PA_17County_D24 (2024); tools/make_landmark_massing.py",
+    "position_error_m": 3.0,
+    "confidence": 1,
+    "status": "needs_url",
+    "sources": [
+     {
+      "title": "Amtrak / Encyclopedia of Greater Philadelphia, '30th Street Station'",
+      "url": ""
+     },
+     {
+      "title": "OpenStreetMap way 32272623, ODbL",
+      "url": "https://www.openstreetmap.org/way/32272623"
+     },
+     {
+      "title": "USGS 3D Elevation Program, Lidar Point Cloud PA_17County_D24 (flown 2024), public domain",
+      "url": "https://www.usgs.gov/3d-elevation-program"
+     }
+    ],
+    "notes": "Date from landmarks.csv (unsourced).",
+    "material": "stone_light",
+    "material_source": "https://explorepahistory.com/hmarker.php?markerId=1-A-1AF",
+    "material_note": "Faced with Alabama limestone, the building measures 637 feet long",
+    "roof_material": "copper_brown",
+    "roof_material_source": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer",
+    "roof_material_note": "2025 aerial photo: grey-brown flat roofs; the covering is not known"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.1811936,
+       39.956662
+      ],
+      [
+       -75.181201,
+       39.9566957
+      ],
+      [
+       -75.1812196,
+       39.9567089
+      ],
+      [
+       -75.1821566,
+       39.9568216
+      ],
+      [
+       -75.1821646,
+       39.9568171
+      ],
+      [
+       -75.1821776,
+       39.956753
+      ],
+      [
+       -75.1821856,
+       39.9567485
+      ],
+      [
+       -75.1822759,
+       39.9567593
+      ],
+      [
+       -75.1822815,
+       39.9568015
+      ],
+      [
+       -75.1822746,
+       39.9568007
+      ],
+      [
+       -75.1822663,
+       39.9568357
+      ],
+      [
+       -75.1822632,
+       39.9568508
+      ],
+      [
+       -75.1822627,
+       39.956853
+      ],
+      [
+       -75.1822291,
+       39.9568494
+      ],
+      [
+       -75.182203,
+       39.9568468
+      ],
+      [
+       -75.1821659,
+       39.9568428
+      ],
+      [
+       -75.1821319,
+       39.9568382
+      ],
+      [
+       -75.182125,
+       39.9568369
+      ],
+      [
+       -75.1821181,
+       39.9568361
+      ],
+      [
+       -75.1820852,
+       39.9568317
+      ],
+      [
+       -75.1818722,
+       39.9568038
+      ],
+      [
+       -75.1815847,
+       39.9567665
+      ],
+      [
+       -75.1812978,
+       39.9567292
+      ],
+      [
+       -75.1811304,
+       39.9567077
+      ],
+      [
+       -75.1811353,
+       39.9566837
+      ],
+      [
+       -75.181141,
+       39.9566556
+      ],
+      [
+       -75.1811936,
+       39.956662
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "lidar level 13",
+    "start_year": 1933.0,
+    "end_year": 9999.0,
+    "height_m": 23.7,
+    "height_source": "USGS 3DEP LiDAR PA_17County_D24 (2024): median of the part's roof cells above the ground (0.6 m cells, 90th percentile of roof points less the ground)",
+    "footprint_method": "the landmark's footprint split where its roof height steps by more than 1.8 m in USGS 3DEP LiDAR PA_17County_D24 (2024); tools/make_landmark_massing.py",
+    "position_error_m": 3.0,
+    "confidence": 1,
+    "status": "needs_url",
+    "sources": [
+     {
+      "title": "Amtrak / Encyclopedia of Greater Philadelphia, '30th Street Station'",
+      "url": ""
+     },
+     {
+      "title": "OpenStreetMap way 32272623, ODbL",
+      "url": "https://www.openstreetmap.org/way/32272623"
+     },
+     {
+      "title": "USGS 3D Elevation Program, Lidar Point Cloud PA_17County_D24 (flown 2024), public domain",
+      "url": "https://www.usgs.gov/3d-elevation-program"
+     }
+    ],
+    "notes": "Date from landmarks.csv (unsourced).",
+    "material": "stone_light",
+    "material_source": "https://explorepahistory.com/hmarker.php?markerId=1-A-1AF",
+    "material_note": "Faced with Alabama limestone, the building measures 637 feet long",
+    "roof_material": "copper_brown",
+    "roof_material_source": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer",
+    "roof_material_note": "2025 aerial photo: grey-brown flat roofs; the covering is not known"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.1823364,
+       39.9563562
+      ],
+      [
+       -75.1823492,
+       39.9563632
+      ],
+      [
+       -75.1823383,
+       39.9564167
+      ],
+      [
+       -75.1823442,
+       39.9564228
+      ],
+      [
+       -75.1823511,
+       39.9564237
+      ],
+      [
+       -75.1823446,
+       39.9564557
+      ],
+      [
+       -75.1823136,
+       39.9564684
+      ],
+      [
+       -75.1821748,
+       39.9564517
+      ],
+      [
+       -75.1821503,
+       39.9564323
+      ],
+      [
+       -75.1821622,
+       39.9563736
+      ],
+      [
+       -75.1821447,
+       39.9563551
+      ],
+      [
+       -75.1821468,
+       39.9563444
+      ],
+      [
+       -75.1821789,
+       39.9563263
+      ],
+      [
+       -75.1822414,
+       39.9563339
+      ],
+      [
+       -75.1822403,
+       39.9563392
+      ],
+      [
+       -75.1823375,
+       39.9563509
+      ],
+      [
+       -75.1823364,
+       39.9563562
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "lidar level 14",
+    "start_year": 1933.0,
+    "end_year": 9999.0,
+    "height_m": 25.5,
+    "height_source": "USGS 3DEP LiDAR PA_17County_D24 (2024): median of the part's roof cells above the ground (0.6 m cells, 90th percentile of roof points less the ground)",
+    "footprint_method": "the landmark's footprint split where its roof height steps by more than 1.8 m in USGS 3DEP LiDAR PA_17County_D24 (2024); tools/make_landmark_massing.py",
+    "position_error_m": 3.0,
+    "confidence": 1,
+    "status": "needs_url",
+    "sources": [
+     {
+      "title": "Amtrak / Encyclopedia of Greater Philadelphia, '30th Street Station'",
+      "url": ""
+     },
+     {
+      "title": "OpenStreetMap way 32272623, ODbL",
+      "url": "https://www.openstreetmap.org/way/32272623"
+     },
+     {
+      "title": "USGS 3D Elevation Program, Lidar Point Cloud PA_17County_D24 (flown 2024), public domain",
+      "url": "https://www.usgs.gov/3d-elevation-program"
+     }
+    ],
+    "notes": "Date from landmarks.csv (unsourced).",
+    "material": "stone_light",
+    "material_source": "https://explorepahistory.com/hmarker.php?markerId=1-A-1AF",
+    "material_note": "Faced with Alabama limestone, the building measures 637 feet long",
+    "roof_material": "copper_brown",
+    "roof_material_source": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer",
+    "roof_material_note": "2025 aerial photo: grey-brown flat roofs; the covering is not known"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.1823247,
+       39.9559937
+      ],
+      [
+       -75.1823386,
+       39.9559954
+      ],
+      [
+       -75.1823477,
+       39.9559855
+      ],
+      [
+       -75.1823824,
+       39.9559897
+      ],
+      [
+       -75.1824349,
+       39.9560024
+      ],
+      [
+       -75.1824056,
+       39.9561553
+      ],
+      [
+       -75.1823557,
+       39.9564187
+      ],
+      [
+       -75.1823592,
+       39.9564192
+      ],
+      [
+       -75.1823581,
+       39.9564245
+      ],
+      [
+       -75.1823442,
+       39.9564228
+      ],
+      [
+       -75.1823383,
+       39.9564167
+      ],
+      [
+       -75.1823492,
+       39.9563632
+      ],
+      [
+       -75.1823364,
+       39.9563562
+      ],
+      [
+       -75.1823386,
+       39.9563455
+      ],
+      [
+       -75.1823455,
+       39.9563464
+      ],
+      [
+       -75.1823845,
+       39.9561541
+      ],
+      [
+       -75.1823772,
+       39.9561204
+      ],
+      [
+       -75.1823286,
+       39.9561145
+      ],
+      [
+       -75.1822961,
+       39.9560997
+      ],
+      [
+       -75.1823091,
+       39.9560356
+      ],
+      [
+       -75.182323,
+       39.9560373
+      ],
+      [
+       -75.1823306,
+       39.9559999
+      ],
+      [
+       -75.1823247,
+       39.9559937
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "lidar level 15",
+    "start_year": 1933.0,
+    "end_year": 9999.0,
+    "height_m": 23.9,
+    "height_source": "USGS 3DEP LiDAR PA_17County_D24 (2024): median of the part's roof cells above the ground (0.6 m cells, 90th percentile of roof points less the ground)",
+    "footprint_method": "the landmark's footprint split where its roof height steps by more than 1.8 m in USGS 3DEP LiDAR PA_17County_D24 (2024); tools/make_landmark_massing.py",
+    "position_error_m": 3.0,
+    "confidence": 1,
+    "status": "needs_url",
+    "sources": [
+     {
+      "title": "Amtrak / Encyclopedia of Greater Philadelphia, '30th Street Station'",
+      "url": ""
+     },
+     {
+      "title": "OpenStreetMap way 32272623, ODbL",
+      "url": "https://www.openstreetmap.org/way/32272623"
+     },
+     {
+      "title": "USGS 3D Elevation Program, Lidar Point Cloud PA_17County_D24 (flown 2024), public domain",
+      "url": "https://www.usgs.gov/3d-elevation-program"
+     }
+    ],
+    "notes": "Date from landmarks.csv (unsourced).",
+    "material": "stone_light",
+    "material_source": "https://explorepahistory.com/hmarker.php?markerId=1-A-1AF",
+    "material_note": "Faced with Alabama limestone, the building measures 637 feet long",
+    "roof_material": "copper_brown",
+    "roof_material_source": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer",
+    "roof_material_note": "2025 aerial photo: grey-brown flat roofs; the covering is not known"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.1813893,
+       39.9562587
+      ],
+      [
+       -75.1813652,
+       39.9562722
+      ],
+      [
+       -75.1813554,
+       39.9563203
+      ],
+      [
+       -75.1813233,
+       39.9563383
+      ],
+      [
+       -75.1812331,
+       39.9563275
+      ],
+      [
+       -75.1812112,
+       39.9563303
+      ],
+      [
+       -75.181234,
+       39.9562182
+      ],
+      [
+       -75.1813797,
+       39.9562357
+      ],
+      [
+       -75.1813994,
+       39.9562435
+      ],
+      [
+       -75.1814031,
+       39.9562604
+      ],
+      [
+       -75.1813893,
+       39.9562587
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "lidar level 16",
+    "start_year": 1933.0,
+    "end_year": 9999.0,
+    "height_m": 25.6,
+    "height_source": "USGS 3DEP LiDAR PA_17County_D24 (2024): median of the part's roof cells above the ground (0.6 m cells, 90th percentile of roof points less the ground)",
+    "footprint_method": "the landmark's footprint split where its roof height steps by more than 1.8 m in USGS 3DEP LiDAR PA_17County_D24 (2024); tools/make_landmark_massing.py",
+    "position_error_m": 3.0,
+    "confidence": 1,
+    "status": "needs_url",
+    "sources": [
+     {
+      "title": "Amtrak / Encyclopedia of Greater Philadelphia, '30th Street Station'",
+      "url": ""
+     },
+     {
+      "title": "OpenStreetMap way 32272623, ODbL",
+      "url": "https://www.openstreetmap.org/way/32272623"
+     },
+     {
+      "title": "USGS 3D Elevation Program, Lidar Point Cloud PA_17County_D24 (flown 2024), public domain",
+      "url": "https://www.usgs.gov/3d-elevation-program"
+     }
+    ],
+    "notes": "Date from landmarks.csv (unsourced).",
+    "material": "stone_light",
+    "material_source": "https://explorepahistory.com/hmarker.php?markerId=1-A-1AF",
+    "material_note": "Faced with Alabama limestone, the building measures 637 feet long",
+    "roof_material": "copper_brown",
+    "roof_material_source": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer",
+    "roof_material_note": "2025 aerial photo: grey-brown flat roofs; the covering is not known"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.1814843,
+       39.9554057
+      ],
+      [
+       -75.1814847,
+       39.9554385
+      ],
+      [
+       -75.1815541,
+       39.9554469
+      ],
+      [
+       -75.1815578,
+       39.9554637
+      ],
+      [
+       -75.1815509,
+       39.9554629
+      ],
+      [
+       -75.1815498,
+       39.9554682
+      ],
+      [
+       -75.1814017,
+       39.9554504
+      ],
+      [
+       -75.1814989,
+       39.9549806
+      ],
+      [
+       -75.1814995,
+       39.9549807
+      ],
+      [
+       -75.181442,
+       39.9552638
+      ],
+      [
+       -75.1814975,
+       39.9552705
+      ],
+      [
+       -75.1815034,
+       39.9552766
+      ],
+      [
+       -75.1814774,
+       39.9554048
+      ],
+      [
+       -75.1814843,
+       39.9554057
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "lidar level 17",
+    "start_year": 1933.0,
+    "end_year": 9999.0,
+    "height_m": 25.6,
+    "height_source": "USGS 3DEP LiDAR PA_17County_D24 (2024): median of the part's roof cells above the ground (0.6 m cells, 90th percentile of roof points less the ground)",
+    "footprint_method": "the landmark's footprint split where its roof height steps by more than 1.8 m in USGS 3DEP LiDAR PA_17County_D24 (2024); tools/make_landmark_massing.py",
+    "position_error_m": 3.0,
+    "confidence": 1,
+    "status": "needs_url",
+    "sources": [
+     {
+      "title": "Amtrak / Encyclopedia of Greater Philadelphia, '30th Street Station'",
+      "url": ""
+     },
+     {
+      "title": "OpenStreetMap way 32272623, ODbL",
+      "url": "https://www.openstreetmap.org/way/32272623"
+     },
+     {
+      "title": "USGS 3D Elevation Program, Lidar Point Cloud PA_17County_D24 (flown 2024), public domain",
+      "url": "https://www.usgs.gov/3d-elevation-program"
+     }
+    ],
+    "notes": "Date from landmarks.csv (unsourced).",
+    "material": "stone_light",
+    "material_source": "https://explorepahistory.com/hmarker.php?markerId=1-A-1AF",
+    "material_note": "Faced with Alabama limestone, the building measures 637 feet long",
+    "roof_material": "copper_brown",
+    "roof_material_source": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer",
+    "roof_material_note": "2025 aerial photo: grey-brown flat roofs; the covering is not known"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.1824373,
+       39.9555093
+      ],
+      [
+       -75.1825136,
+       39.9555185
+      ],
+      [
+       -75.1825217,
+       39.955514
+      ],
+      [
+       -75.1825596,
+       39.9553271
+      ],
+      [
+       -75.1825468,
+       39.9553201
+      ],
+      [
+       -75.1825661,
+       39.955295
+      ],
+      [
+       -75.1825791,
+       39.9552309
+      ],
+      [
+       -75.1825755,
+       39.9552141
+      ],
+      [
+       -75.1825956,
+       39.9552055
+      ],
+      [
+       -75.1825476,
+       39.955456
+      ],
+      [
+       -75.1825225,
+       39.9555798
+      ],
+      [
+       -75.1824937,
+       39.9555818
+      ],
+      [
+       -75.182452,
+       39.9555768
+      ],
+      [
+       -75.1824195,
+       39.9555619
+      ],
+      [
+       -75.1824271,
+       39.9555245
+      ],
+      [
+       -75.1824212,
+       39.9555183
+      ],
+      [
+       -75.1824282,
+       39.9555192
+      ],
+      [
+       -75.1824373,
+       39.9555093
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "lidar level 18",
+    "start_year": 1933.0,
+    "end_year": 9999.0,
+    "height_m": 25.5,
+    "height_source": "USGS 3DEP LiDAR PA_17County_D24 (2024): median of the part's roof cells above the ground (0.6 m cells, 90th percentile of roof points less the ground)",
+    "footprint_method": "the landmark's footprint split where its roof height steps by more than 1.8 m in USGS 3DEP LiDAR PA_17County_D24 (2024); tools/make_landmark_massing.py",
+    "position_error_m": 3.0,
+    "confidence": 1,
+    "status": "needs_url",
+    "sources": [
+     {
+      "title": "Amtrak / Encyclopedia of Greater Philadelphia, '30th Street Station'",
+      "url": ""
+     },
+     {
+      "title": "OpenStreetMap way 32272623, ODbL",
+      "url": "https://www.openstreetmap.org/way/32272623"
+     },
+     {
+      "title": "USGS 3D Elevation Program, Lidar Point Cloud PA_17County_D24 (flown 2024), public domain",
+      "url": "https://www.usgs.gov/3d-elevation-program"
+     }
+    ],
+    "notes": "Date from landmarks.csv (unsourced).",
+    "material": "stone_light",
+    "material_source": "https://explorepahistory.com/hmarker.php?markerId=1-A-1AF",
+    "material_note": "Faced with Alabama limestone, the building measures 637 feet long",
+    "roof_material": "copper_brown",
+    "roof_material_source": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer",
+    "roof_material_note": "2025 aerial photo: grey-brown flat roofs; the covering is not known"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.1813878,
+       39.955881
+      ],
+      [
+       -75.1813802,
+       39.9559184
+      ],
+      [
+       -75.1813732,
+       39.9559176
+      ],
+      [
+       -75.1813645,
+       39.9559603
+      ],
+      [
+       -75.181286,
+       39.9559618
+      ],
+      [
+       -75.1813066,
+       39.9558603
+      ],
+      [
+       -75.1813899,
+       39.9558703
+      ],
+      [
+       -75.1813878,
+       39.955881
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "lidar level 19",
+    "start_year": 1933.0,
+    "end_year": 9999.0,
+    "height_m": 34.4,
+    "height_source": "USGS 3DEP LiDAR PA_17County_D24 (2024): median of the part's roof cells above the ground (0.6 m cells, 90th percentile of roof points less the ground)",
+    "footprint_method": "the landmark's footprint split where its roof height steps by more than 1.8 m in USGS 3DEP LiDAR PA_17County_D24 (2024); tools/make_landmark_massing.py",
+    "position_error_m": 3.0,
+    "confidence": 1,
+    "status": "needs_url",
+    "sources": [
+     {
+      "title": "Amtrak / Encyclopedia of Greater Philadelphia, '30th Street Station'",
+      "url": ""
+     },
+     {
+      "title": "OpenStreetMap way 32272623, ODbL",
+      "url": "https://www.openstreetmap.org/way/32272623"
+     },
+     {
+      "title": "USGS 3D Elevation Program, Lidar Point Cloud PA_17County_D24 (flown 2024), public domain",
+      "url": "https://www.usgs.gov/3d-elevation-program"
+     }
+    ],
+    "notes": "Date from landmarks.csv (unsourced).",
+    "material": "stone_light",
+    "material_source": "https://explorepahistory.com/hmarker.php?markerId=1-A-1AF",
+    "material_note": "Faced with Alabama limestone, the building measures 637 feet long",
+    "roof_material": "copper_brown",
+    "roof_material_source": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer",
+    "roof_material_note": "2025 aerial photo: grey-brown flat roofs; the covering is not known"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.1826802,
+       39.9560287
+      ],
+      [
+       -75.1826233,
+       39.9560227
+      ],
+      [
+       -75.1826359,
+       39.955961
+      ],
+      [
+       -75.1826946,
+       39.9559681
+      ],
+      [
+       -75.1826813,
+       39.9560288
+      ],
+      [
+       -75.1826802,
+       39.9560287
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "lidar level 20",
+    "start_year": 1933.0,
+    "end_year": 9999.0,
+    "height_m": 34.4,
+    "height_source": "USGS 3DEP LiDAR PA_17County_D24 (2024): median of the part's roof cells above the ground (0.6 m cells, 90th percentile of roof points less the ground)",
+    "footprint_method": "the landmark's footprint split where its roof height steps by more than 1.8 m in USGS 3DEP LiDAR PA_17County_D24 (2024); tools/make_landmark_massing.py",
+    "position_error_m": 3.0,
+    "confidence": 1,
+    "status": "needs_url",
+    "sources": [
+     {
+      "title": "Amtrak / Encyclopedia of Greater Philadelphia, '30th Street Station'",
+      "url": ""
+     },
+     {
+      "title": "OpenStreetMap way 32272623, ODbL",
+      "url": "https://www.openstreetmap.org/way/32272623"
+     },
+     {
+      "title": "USGS 3D Elevation Program, Lidar Point Cloud PA_17County_D24 (flown 2024), public domain",
+      "url": "https://www.usgs.gov/3d-elevation-program"
+     }
+    ],
+    "notes": "Date from landmarks.csv (unsourced).",
+    "material": "stone_light",
+    "material_source": "https://explorepahistory.com/hmarker.php?markerId=1-A-1AF",
+    "material_note": "Faced with Alabama limestone, the building measures 637 feet long",
+    "roof_material": "copper_brown",
+    "roof_material_source": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer",
+    "roof_material_note": "2025 aerial photo: grey-brown flat roofs; the covering is not known"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.181186,
+       39.9554233
+      ],
+      [
+       -75.1811851,
+       39.9554277
+      ],
+      [
+       -75.1811851,
+       39.9554278
+      ],
+      [
+       -75.1811745,
+       39.9554799
+      ],
+      [
+       -75.1811246,
+       39.9554739
+      ],
+      [
+       -75.1811246,
+       39.9554739
+      ],
+      [
+       -75.1811137,
+       39.9554726
+      ],
+      [
+       -75.1811252,
+       39.9554159
+      ],
+      [
+       -75.181186,
+       39.9554233
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "lidar level 21",
+    "start_year": 1933.0,
+    "end_year": 9999.0,
+    "height_m": 18.5,
+    "height_source": "USGS 3DEP LiDAR PA_17County_D24 (2024): median of the part's roof cells above the ground (0.6 m cells, 90th percentile of roof points less the ground)",
+    "footprint_method": "the landmark's footprint split where its roof height steps by more than 1.8 m in USGS 3DEP LiDAR PA_17County_D24 (2024); tools/make_landmark_massing.py",
+    "position_error_m": 3.0,
+    "confidence": 1,
+    "status": "needs_url",
+    "sources": [
+     {
+      "title": "Amtrak / Encyclopedia of Greater Philadelphia, '30th Street Station'",
+      "url": ""
+     },
+     {
+      "title": "OpenStreetMap way 32272623, ODbL",
+      "url": "https://www.openstreetmap.org/way/32272623"
+     },
+     {
+      "title": "USGS 3D Elevation Program, Lidar Point Cloud PA_17County_D24 (flown 2024), public domain",
+      "url": "https://www.usgs.gov/3d-elevation-program"
+     }
+    ],
+    "notes": "Date from landmarks.csv (unsourced).",
+    "material": "stone_light",
+    "material_source": "https://explorepahistory.com/hmarker.php?markerId=1-A-1AF",
+    "material_note": "Faced with Alabama limestone, the building measures 637 feet long",
+    "roof_material": "copper_brown",
+    "roof_material_source": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer",
+    "roof_material_note": "2025 aerial photo: grey-brown flat roofs; the covering is not known"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.1833054,
+       39.9568886
+      ],
+      [
+       -75.183298,
+       39.9569251
+      ],
+      [
+       -75.1832945,
+       39.9569247
+      ],
+      [
+       -75.1832598,
+       39.9569205
+      ],
+      [
+       -75.1832672,
+       39.956884
+      ],
+      [
+       -75.1832855,
+       39.9568643
+      ],
+      [
+       -75.1832909,
+       39.9568376
+      ],
+      [
+       -75.1833091,
+       39.9568179
+      ],
+      [
+       -75.1833145,
+       39.9567912
+      ],
+      [
+       -75.1833266,
+       39.9567872
+      ],
+      [
+       -75.1833054,
+       39.9568886
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "lidar level 22",
+    "start_year": 1933.0,
+    "end_year": 9999.0,
+    "height_m": 11.8,
+    "height_source": "USGS 3DEP LiDAR PA_17County_D24 (2024): median of the part's roof cells above the ground (0.6 m cells, 90th percentile of roof points less the ground)",
+    "footprint_method": "the landmark's footprint split where its roof height steps by more than 1.8 m in USGS 3DEP LiDAR PA_17County_D24 (2024); tools/make_landmark_massing.py",
+    "position_error_m": 3.0,
+    "confidence": 1,
+    "status": "needs_url",
+    "sources": [
+     {
+      "title": "Amtrak / Encyclopedia of Greater Philadelphia, '30th Street Station'",
+      "url": ""
+     },
+     {
+      "title": "OpenStreetMap way 32272623, ODbL",
+      "url": "https://www.openstreetmap.org/way/32272623"
+     },
+     {
+      "title": "USGS 3D Elevation Program, Lidar Point Cloud PA_17County_D24 (flown 2024), public domain",
+      "url": "https://www.usgs.gov/3d-elevation-program"
+     }
+    ],
+    "notes": "Date from landmarks.csv (unsourced).",
+    "material": "stone_light",
+    "material_source": "https://explorepahistory.com/hmarker.php?markerId=1-A-1AF",
+    "material_note": "Faced with Alabama limestone, the building measures 637 feet long",
+    "roof_material": "copper_brown",
+    "roof_material_source": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer",
+    "roof_material_note": "2025 aerial photo: grey-brown flat roofs; the covering is not known"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.1817812,
+       39.9559393
+      ],
+      [
+       -75.181786,
+       39.9559508
+      ],
+      [
+       -75.1818345,
+       39.9559566
+      ],
+      [
+       -75.1818313,
+       39.9559727
+      ],
+      [
+       -75.1817469,
+       39.955968
+      ],
+      [
+       -75.1817378,
+       39.9559778
+      ],
+      [
+       -75.1816994,
+       39.9559568
+      ],
+      [
+       -75.1817187,
+       39.9559318
+      ],
+      [
+       -75.1817812,
+       39.9559393
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "lidar level 23",
+    "start_year": 1933.0,
+    "end_year": 9999.0,
+    "height_m": 34.4,
+    "height_source": "USGS 3DEP LiDAR PA_17County_D24 (2024): median of the part's roof cells above the ground (0.6 m cells, 90th percentile of roof points less the ground)",
+    "footprint_method": "the landmark's footprint split where its roof height steps by more than 1.8 m in USGS 3DEP LiDAR PA_17County_D24 (2024); tools/make_landmark_massing.py",
+    "position_error_m": 3.0,
+    "confidence": 1,
+    "status": "needs_url",
+    "sources": [
+     {
+      "title": "Amtrak / Encyclopedia of Greater Philadelphia, '30th Street Station'",
+      "url": ""
+     },
+     {
+      "title": "OpenStreetMap way 32272623, ODbL",
+      "url": "https://www.openstreetmap.org/way/32272623"
+     },
+     {
+      "title": "USGS 3D Elevation Program, Lidar Point Cloud PA_17County_D24 (flown 2024), public domain",
+      "url": "https://www.usgs.gov/3d-elevation-program"
+     }
+    ],
+    "notes": "Date from landmarks.csv (unsourced).",
+    "material": "stone_light",
+    "material_source": "https://explorepahistory.com/hmarker.php?markerId=1-A-1AF",
+    "material_note": "Faced with Alabama limestone, the building measures 637 feet long",
+    "roof_material": "copper_brown",
+    "roof_material_source": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer",
+    "roof_material_note": "2025 aerial photo: grey-brown flat roofs; the covering is not known"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.1827702,
+       39.9556205
+      ],
+      [
+       -75.182758,
+       39.9556768
+      ],
+      [
+       -75.1827008,
+       39.9556699
+      ],
+      [
+       -75.1827127,
+       39.9556112
+      ],
+      [
+       -75.1827274,
+       39.9556133
+      ],
+      [
+       -75.1827669,
+       39.9556181
+      ],
+      [
+       -75.1827667,
+       39.9556191
+      ],
+      [
+       -75.1827704,
+       39.9556196
+      ],
+      [
+       -75.1827702,
+       39.9556205
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "lidar level 24",
+    "start_year": 1933.0,
+    "end_year": 9999.0,
+    "height_m": 30.3,
+    "height_source": "USGS 3DEP LiDAR PA_17County_D24 (2024): median of the part's roof cells above the ground (0.6 m cells, 90th percentile of roof points less the ground)",
+    "footprint_method": "the landmark's footprint split where its roof height steps by more than 1.8 m in USGS 3DEP LiDAR PA_17County_D24 (2024); tools/make_landmark_massing.py",
+    "position_error_m": 3.0,
+    "confidence": 1,
+    "status": "needs_url",
+    "sources": [
+     {
+      "title": "Amtrak / Encyclopedia of Greater Philadelphia, '30th Street Station'",
+      "url": ""
+     },
+     {
+      "title": "OpenStreetMap way 32272623, ODbL",
+      "url": "https://www.openstreetmap.org/way/32272623"
+     },
+     {
+      "title": "USGS 3D Elevation Program, Lidar Point Cloud PA_17County_D24 (flown 2024), public domain",
+      "url": "https://www.usgs.gov/3d-elevation-program"
+     }
+    ],
+    "notes": "Date from landmarks.csv (unsourced).",
+    "material": "stone_light",
+    "material_source": "https://explorepahistory.com/hmarker.php?markerId=1-A-1AF",
+    "material_note": "Faced with Alabama limestone, the building measures 637 feet long",
+    "roof_material": "copper_brown",
+    "roof_material_source": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer",
+    "roof_material_note": "2025 aerial photo: grey-brown flat roofs; the covering is not known"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.181064,
+       39.9557651
+      ],
+      [
+       -75.1811129,
+       39.955771
+      ],
+      [
+       -75.1811042,
+       39.9558141
+      ],
+      [
+       -75.1810681,
+       39.9558097
+      ],
+      [
+       -75.1810564,
+       39.9557974
+      ],
+      [
+       -75.1810635,
+       39.9557654
+      ],
+      [
+       -75.181064,
+       39.9557651
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "lidar level 25",
+    "start_year": 1933.0,
+    "end_year": 9999.0,
+    "height_m": 14.4,
+    "height_source": "USGS 3DEP LiDAR PA_17County_D24 (2024): median of the part's roof cells above the ground (0.6 m cells, 90th percentile of roof points less the ground)",
+    "footprint_method": "the landmark's footprint split where its roof height steps by more than 1.8 m in USGS 3DEP LiDAR PA_17County_D24 (2024); tools/make_landmark_massing.py",
+    "position_error_m": 3.0,
+    "confidence": 1,
+    "status": "needs_url",
+    "sources": [
+     {
+      "title": "Amtrak / Encyclopedia of Greater Philadelphia, '30th Street Station'",
+      "url": ""
+     },
+     {
+      "title": "OpenStreetMap way 32272623, ODbL",
+      "url": "https://www.openstreetmap.org/way/32272623"
+     },
+     {
+      "title": "USGS 3D Elevation Program, Lidar Point Cloud PA_17County_D24 (flown 2024), public domain",
+      "url": "https://www.usgs.gov/3d-elevation-program"
+     }
+    ],
+    "notes": "Date from landmarks.csv (unsourced).",
+    "material": "stone_light",
+    "material_source": "https://explorepahistory.com/hmarker.php?markerId=1-A-1AF",
+    "material_note": "Faced with Alabama limestone, the building measures 637 feet long",
+    "roof_material": "copper_brown",
+    "roof_material_source": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer",
+    "roof_material_note": "2025 aerial photo: grey-brown flat roofs; the covering is not known"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.1812311,
+       39.9564421
+      ],
+      [
+       -75.1812385,
+       39.9564759
+      ],
+      [
+       -75.1811784,
+       39.9564741
+      ],
+      [
+       -75.1811795,
+       39.9564688
+      ],
+      [
+       -75.1811895,
+       39.9564371
+      ],
+      [
+       -75.1812311,
+       39.9564421
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "lidar level 26",
+    "start_year": 1933.0,
+    "end_year": 9999.0,
+    "height_m": 24.9,
+    "height_source": "USGS 3DEP LiDAR PA_17County_D24 (2024): median of the part's roof cells above the ground (0.6 m cells, 90th percentile of roof points less the ground)",
+    "footprint_method": "the landmark's footprint split where its roof height steps by more than 1.8 m in USGS 3DEP LiDAR PA_17County_D24 (2024); tools/make_landmark_massing.py",
+    "position_error_m": 3.0,
+    "confidence": 1,
+    "status": "needs_url",
+    "sources": [
+     {
+      "title": "Amtrak / Encyclopedia of Greater Philadelphia, '30th Street Station'",
+      "url": ""
+     },
+     {
+      "title": "OpenStreetMap way 32272623, ODbL",
+      "url": "https://www.openstreetmap.org/way/32272623"
+     },
+     {
+      "title": "USGS 3D Elevation Program, Lidar Point Cloud PA_17County_D24 (flown 2024), public domain",
+      "url": "https://www.usgs.gov/3d-elevation-program"
+     }
+    ],
+    "notes": "Date from landmarks.csv (unsourced).",
+    "material": "stone_light",
+    "material_source": "https://explorepahistory.com/hmarker.php?markerId=1-A-1AF",
+    "material_note": "Faced with Alabama limestone, the building measures 637 feet long",
+    "roof_material": "copper_brown",
+    "roof_material_source": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer",
+    "roof_material_note": "2025 aerial photo: grey-brown flat roofs; the covering is not known"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.1820586,
+       39.9562189
+      ],
+      [
+       -75.1820542,
+       39.9562402
+      ],
+      [
+       -75.1819779,
+       39.956231
+      ],
+      [
+       -75.1819822,
+       39.9562097
+      ],
+      [
+       -75.1820586,
+       39.9562189
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "lidar level 27",
+    "start_year": 1933.0,
+    "end_year": 9999.0,
+    "height_m": 14.2,
+    "height_source": "USGS 3DEP LiDAR PA_17County_D24 (2024): median of the part's roof cells above the ground (0.6 m cells, 90th percentile of roof points less the ground)",
+    "footprint_method": "the landmark's footprint split where its roof height steps by more than 1.8 m in USGS 3DEP LiDAR PA_17County_D24 (2024); tools/make_landmark_massing.py",
+    "position_error_m": 3.0,
+    "confidence": 1,
+    "status": "needs_url",
+    "sources": [
+     {
+      "title": "Amtrak / Encyclopedia of Greater Philadelphia, '30th Street Station'",
+      "url": ""
+     },
+     {
+      "title": "OpenStreetMap way 32272623, ODbL",
+      "url": "https://www.openstreetmap.org/way/32272623"
+     },
+     {
+      "title": "USGS 3D Elevation Program, Lidar Point Cloud PA_17County_D24 (flown 2024), public domain",
+      "url": "https://www.usgs.gov/3d-elevation-program"
+     }
+    ],
+    "notes": "Date from landmarks.csv (unsourced).",
+    "material": "stone_light",
+    "material_source": "https://explorepahistory.com/hmarker.php?markerId=1-A-1AF",
+    "material_note": "Faced with Alabama limestone, the building measures 637 feet long",
+    "roof_material": "copper_brown",
+    "roof_material_source": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer",
+    "roof_material_note": "2025 aerial photo: grey-brown flat roofs; the covering is not known"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.1811572,
+       39.9565755
+      ],
+      [
+       -75.1812029,
+       39.956581
+      ],
+      [
+       -75.1811964,
+       39.9566131
+      ],
+      [
+       -75.1811507,
+       39.9566076
+      ],
+      [
+       -75.1811572,
+       39.9565755
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "lidar level 28",
+    "start_year": 1933.0,
+    "end_year": 9999.0,
+    "height_m": 21.8,
+    "height_source": "USGS 3DEP LiDAR PA_17County_D24 (2024): median of the part's roof cells above the ground (0.6 m cells, 90th percentile of roof points less the ground)",
+    "footprint_method": "the landmark's footprint split where its roof height steps by more than 1.8 m in USGS 3DEP LiDAR PA_17County_D24 (2024); tools/make_landmark_massing.py",
+    "position_error_m": 3.0,
+    "confidence": 1,
+    "status": "needs_url",
+    "sources": [
+     {
+      "title": "Amtrak / Encyclopedia of Greater Philadelphia, '30th Street Station'",
+      "url": ""
+     },
+     {
+      "title": "OpenStreetMap way 32272623, ODbL",
+      "url": "https://www.openstreetmap.org/way/32272623"
+     },
+     {
+      "title": "USGS 3D Elevation Program, Lidar Point Cloud PA_17County_D24 (flown 2024), public domain",
+      "url": "https://www.usgs.gov/3d-elevation-program"
+     }
+    ],
+    "notes": "Date from landmarks.csv (unsourced).",
+    "material": "stone_light",
+    "material_source": "https://explorepahistory.com/hmarker.php?markerId=1-A-1AF",
+    "material_note": "Faced with Alabama limestone, the building measures 637 feet long",
+    "roof_material": "copper_brown",
+    "roof_material_source": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer",
+    "roof_material_note": "2025 aerial photo: grey-brown flat roofs; the covering is not known"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.1810546,
+       39.9557639
+      ],
+      [
+       -75.1810634,
+       39.955765
+      ],
+      [
+       -75.181052,
+       39.9558187
+      ],
+      [
+       -75.181102,
+       39.9558247
+      ],
+      [
+       -75.1811017,
+       39.9558263
+      ],
+      [
+       -75.1811017,
+       39.9558264
+      ],
+      [
+       -75.1811014,
+       39.9558277
+      ],
+      [
+       -75.181043,
+       39.9558207
+      ],
+      [
+       -75.1810546,
+       39.9557639
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "lidar level 29",
+    "start_year": 1933.0,
+    "end_year": 9999.0,
+    "height_m": 34.4,
+    "height_source": "USGS 3DEP LiDAR PA_17County_D24 (2024): median of the part's roof cells above the ground (0.6 m cells, 90th percentile of roof points less the ground)",
+    "footprint_method": "the landmark's footprint split where its roof height steps by more than 1.8 m in USGS 3DEP LiDAR PA_17County_D24 (2024); tools/make_landmark_massing.py",
+    "position_error_m": 3.0,
+    "confidence": 1,
+    "status": "needs_url",
+    "sources": [
+     {
+      "title": "Amtrak / Encyclopedia of Greater Philadelphia, '30th Street Station'",
+      "url": ""
+     },
+     {
+      "title": "OpenStreetMap way 32272623, ODbL",
+      "url": "https://www.openstreetmap.org/way/32272623"
+     },
+     {
+      "title": "USGS 3D Elevation Program, Lidar Point Cloud PA_17County_D24 (flown 2024), public domain",
+      "url": "https://www.usgs.gov/3d-elevation-program"
+     }
+    ],
+    "notes": "Date from landmarks.csv (unsourced).",
+    "material": "stone_light",
+    "material_source": "https://explorepahistory.com/hmarker.php?markerId=1-A-1AF",
+    "material_note": "Faced with Alabama limestone, the building measures 637 feet long",
+    "roof_material": "copper_brown",
+    "roof_material_source": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer",
+    "roof_material_note": "2025 aerial photo: grey-brown flat roofs; the covering is not known"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.1810564,
+       39.9557974
+      ],
+      [
+       -75.1810681,
+       39.9558097
+      ],
+      [
+       -75.1811042,
+       39.9558141
+      ],
+      [
+       -75.181102,
+       39.9558247
+      ],
+      [
+       -75.181052,
+       39.9558187
+      ],
+      [
+       -75.1810564,
+       39.9557974
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "lidar level 30",
+    "start_year": 1933.0,
+    "end_year": 9999.0,
+    "height_m": 34.4,
+    "height_source": "USGS 3DEP LiDAR PA_17County_D24 (2024): median of the part's roof cells above the ground (0.6 m cells, 90th percentile of roof points less the ground)",
+    "footprint_method": "the landmark's footprint split where its roof height steps by more than 1.8 m in USGS 3DEP LiDAR PA_17County_D24 (2024); tools/make_landmark_massing.py",
+    "position_error_m": 3.0,
+    "confidence": 1,
+    "status": "needs_url",
+    "sources": [
+     {
+      "title": "Amtrak / Encyclopedia of Greater Philadelphia, '30th Street Station'",
+      "url": ""
+     },
+     {
+      "title": "OpenStreetMap way 32272623, ODbL",
+      "url": "https://www.openstreetmap.org/way/32272623"
+     },
+     {
+      "title": "USGS 3D Elevation Program, Lidar Point Cloud PA_17County_D24 (flown 2024), public domain",
+      "url": "https://www.usgs.gov/3d-elevation-program"
+     }
+    ],
+    "notes": "Date from landmarks.csv (unsourced).",
+    "material": "stone_light",
+    "material_source": "https://explorepahistory.com/hmarker.php?markerId=1-A-1AF",
+    "material_note": "Faced with Alabama limestone, the building measures 637 feet long",
+    "roof_material": "copper_brown",
+    "roof_material_source": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer",
+    "roof_material_note": "2025 aerial photo: grey-brown flat roofs; the covering is not known"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.1826948,
+       39.9559681
+      ],
+      [
+       -75.1826958,
+       39.9559682
+      ],
+      [
+       -75.1826843,
+       39.9560247
+      ],
+      [
+       -75.1826826,
+       39.9560244
+      ],
+      [
+       -75.1826948,
+       39.9559681
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "lidar level 31",
+    "start_year": 1933.0,
+    "end_year": 9999.0,
+    "height_m": 21.8,
+    "height_source": "USGS 3DEP LiDAR PA_17County_D24 (2024): median of the part's roof cells above the ground (0.6 m cells, 90th percentile of roof points less the ground)",
+    "footprint_method": "the landmark's footprint split where its roof height steps by more than 1.8 m in USGS 3DEP LiDAR PA_17County_D24 (2024); tools/make_landmark_massing.py",
+    "position_error_m": 3.0,
+    "confidence": 1,
+    "status": "needs_url",
+    "sources": [
+     {
+      "title": "Amtrak / Encyclopedia of Greater Philadelphia, '30th Street Station'",
+      "url": ""
+     },
+     {
+      "title": "OpenStreetMap way 32272623, ODbL",
+      "url": "https://www.openstreetmap.org/way/32272623"
+     },
+     {
+      "title": "USGS 3D Elevation Program, Lidar Point Cloud PA_17County_D24 (flown 2024), public domain",
+      "url": "https://www.usgs.gov/3d-elevation-program"
+     }
+    ],
+    "notes": "Date from landmarks.csv (unsourced).",
+    "material": "stone_light",
+    "material_source": "https://explorepahistory.com/hmarker.php?markerId=1-A-1AF",
+    "material_note": "Faced with Alabama limestone, the building measures 637 feet long",
+    "roof_material": "copper_brown",
+    "roof_material_source": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer",
+    "roof_material_note": "2025 aerial photo: grey-brown flat roofs; the covering is not known"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.1812628,
+       39.9558448
+      ],
+      [
+       -75.1812956,
+       39.9558487
+      ],
+      [
+       -75.1812951,
+       39.955851
+      ],
+      [
+       -75.1812623,
+       39.9558471
+      ],
+      [
+       -75.1812628,
+       39.9558448
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "start_year": 1933.0,
+    "end_year": 9999.0,
+    "height_source": "USGS 3DEP LiDAR PA_17County_D24 (2024): median of the part's roof cells above the ground (0.6 m cells, 90th percentile of roof points less the ground)",
+    "footprint_method": "the open bay cut from the split's part: tools/make_thirtieth_street.py: measured from USGS 3DEP LiDAR PA_17County_D24 (2024), the returns of the pulses that struck the columns and the portico's faces at an angle",
+    "position_error_m": 3.0,
+    "confidence": 1,
+    "status": "needs_url",
+    "sources": [
+     {
+      "title": "Amtrak / Encyclopedia of Greater Philadelphia, '30th Street Station'",
+      "url": ""
+     },
+     {
+      "title": "OpenStreetMap way 32272623, ODbL",
+      "url": "https://www.openstreetmap.org/way/32272623"
+     },
+     {
+      "title": "USGS 3D Elevation Program, Lidar Point Cloud PA_17County_D24 (flown 2024), public domain",
+      "url": "https://www.usgs.gov/3d-elevation-program"
+     },
+     {
+      "title": "Adam Burns, '30th Street Station', American-Rails.com (rev. 10 September 2024): 'grand Corinthian columns ... which rose 71-feet on the east and west facades'",
+      "url": "https://american-rails.com/30th.html"
+     }
+    ],
+    "notes": "Date from landmarks.csv (unsourced).",
+    "material": "stone_light",
+    "material_source": "https://explorepahistory.com/hmarker.php?markerId=1-A-1AF",
+    "material_note": "Faced with Alabama limestone, the building measures 637 feet long",
+    "part": "east portico, entablature and attic over the open bay",
+    "height_m": 30.3,
+    "base_m": 21.64,
+    "base_source": "the column top: 71 ft, Adam Burns, '30th Street Station', American-Rails.com (rev. 10 September 2024): 'grand Corinthian columns ... which rose 71-feet on the east and west facades' (https://american-rails.com/30th.html); the survey's returns round the capitals are densest at that height (reports/thirtieth_street_porticos.md)",
+    "roof_material": "copper_brown",
+    "roof_material_source": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer",
+    "roof_material_note": "2025 aerial photo: grey-brown flat roofs; the covering is not known"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.1810789,
+       39.9557563
+      ],
+      [
+       -75.1811553,
+       39.9557655
+      ],
+      [
+       -75.1811819,
+       39.9557742
+      ],
+      [
+       -75.1811926,
+       39.9557919
+      ],
+      [
+       -75.1812411,
+       39.9557977
+      ],
+      [
+       -75.1812277,
+       39.9558289
+      ],
+      [
+       -75.1811042,
+       39.9558141
+      ],
+      [
+       -75.1811129,
+       39.955771
+      ],
+      [
+       -75.181064,
+       39.9557651
+      ],
+      [
+       -75.1810789,
+       39.9557563
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "start_year": 1933.0,
+    "end_year": 9999.0,
+    "height_source": "USGS 3DEP LiDAR PA_17County_D24 (2024): median of the part's roof cells above the ground (0.6 m cells, 90th percentile of roof points less the ground)",
+    "footprint_method": "the open bay cut from the split's part: tools/make_thirtieth_street.py: measured from USGS 3DEP LiDAR PA_17County_D24 (2024), the returns of the pulses that struck the columns and the portico's faces at an angle",
+    "position_error_m": 3.0,
+    "confidence": 1,
+    "status": "needs_url",
+    "sources": [
+     {
+      "title": "Amtrak / Encyclopedia of Greater Philadelphia, '30th Street Station'",
+      "url": ""
+     },
+     {
+      "title": "OpenStreetMap way 32272623, ODbL",
+      "url": "https://www.openstreetmap.org/way/32272623"
+     },
+     {
+      "title": "USGS 3D Elevation Program, Lidar Point Cloud PA_17County_D24 (flown 2024), public domain",
+      "url": "https://www.usgs.gov/3d-elevation-program"
+     },
+     {
+      "title": "Adam Burns, '30th Street Station', American-Rails.com (rev. 10 September 2024): 'grand Corinthian columns ... which rose 71-feet on the east and west facades'",
+      "url": "https://american-rails.com/30th.html"
+     }
+    ],
+    "notes": "Date from landmarks.csv (unsourced).",
+    "material": "stone_light",
+    "material_source": "https://explorepahistory.com/hmarker.php?markerId=1-A-1AF",
+    "material_note": "Faced with Alabama limestone, the building measures 637 feet long",
+    "part": "east portico, entablature and attic over the open bay",
+    "height_m": 34.4,
+    "base_m": 21.64,
+    "base_source": "the column top: 71 ft, Adam Burns, '30th Street Station', American-Rails.com (rev. 10 September 2024): 'grand Corinthian columns ... which rose 71-feet on the east and west facades' (https://american-rails.com/30th.html); the survey's returns round the capitals are densest at that height (reports/thirtieth_street_porticos.md)",
+    "roof_material": "copper_brown",
+    "roof_material_source": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer",
+    "roof_material_note": "2025 aerial photo: grey-brown flat roofs; the covering is not known"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.1811745,
+       39.9554799
+      ],
+      [
+       -75.1811851,
+       39.9554278
+      ],
+      [
+       -75.1811851,
+       39.9554277
+      ],
+      [
+       -75.181186,
+       39.9554233
+      ],
+      [
+       -75.1813446,
+       39.9554423
+      ],
+      [
+       -75.1813439,
+       39.9554456
+      ],
+      [
+       -75.1813439,
+       39.9554458
+      ],
+      [
+       -75.1813412,
+       39.955459
+      ],
+      [
+       -75.1813739,
+       39.9554629
+      ],
+      [
+       -75.1812985,
+       39.9558344
+      ],
+      [
+       -75.1812657,
+       39.9558304
+      ],
+      [
+       -75.181263,
+       39.9558441
+      ],
+      [
+       -75.1812628,
+       39.9558448
+      ],
+      [
+       -75.1812623,
+       39.9558471
+      ],
+      [
+       -75.1811014,
+       39.9558277
+      ],
+      [
+       -75.1811017,
+       39.9558264
+      ],
+      [
+       -75.1811017,
+       39.9558263
+      ],
+      [
+       -75.181102,
+       39.9558247
+      ],
+      [
+       -75.1811042,
+       39.9558141
+      ],
+      [
+       -75.1812277,
+       39.9558289
+      ],
+      [
+       -75.1812411,
+       39.9557977
+      ],
+      [
+       -75.1811926,
+       39.9557919
+      ],
+      [
+       -75.1811819,
+       39.9557742
+      ],
+      [
+       -75.1811553,
+       39.9557655
+      ],
+      [
+       -75.1810789,
+       39.9557563
+      ],
+      [
+       -75.181064,
+       39.9557651
+      ],
+      [
+       -75.1810635,
+       39.955765
+      ],
+      [
+       -75.1810765,
+       39.9557025
+      ],
+      [
+       -75.1810634,
+       39.955765
+      ],
+      [
+       -75.1810546,
+       39.9557639
+      ],
+      [
+       -75.1811137,
+       39.9554726
+      ],
+      [
+       -75.1811246,
+       39.9554739
+      ],
+      [
+       -75.1811745,
+       39.9554799
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "start_year": 1933.0,
+    "end_year": 9999.0,
+    "height_source": "USGS 3DEP LiDAR PA_17County_D24 (2024): median of the part's roof cells above the ground (0.6 m cells, 90th percentile of roof points less the ground)",
+    "footprint_method": "the open bay cut from the split's part: tools/make_thirtieth_street.py: measured from USGS 3DEP LiDAR PA_17County_D24 (2024), the returns of the pulses that struck the columns and the portico's faces at an angle",
+    "position_error_m": 3.0,
+    "confidence": 1,
+    "status": "needs_url",
+    "sources": [
+     {
+      "title": "Amtrak / Encyclopedia of Greater Philadelphia, '30th Street Station'",
+      "url": ""
+     },
+     {
+      "title": "OpenStreetMap way 32272623, ODbL",
+      "url": "https://www.openstreetmap.org/way/32272623"
+     },
+     {
+      "title": "USGS 3D Elevation Program, Lidar Point Cloud PA_17County_D24 (flown 2024), public domain",
+      "url": "https://www.usgs.gov/3d-elevation-program"
+     },
+     {
+      "title": "Adam Burns, '30th Street Station', American-Rails.com (rev. 10 September 2024): 'grand Corinthian columns ... which rose 71-feet on the east and west facades'",
+      "url": "https://american-rails.com/30th.html"
+     }
+    ],
+    "notes": "Date from landmarks.csv (unsourced).",
+    "material": "stone_light",
+    "material_source": "https://explorepahistory.com/hmarker.php?markerId=1-A-1AF",
+    "material_note": "Faced with Alabama limestone, the building measures 637 feet long",
+    "part": "west portico, entablature and attic over the open bay",
+    "height_m": 34.4,
+    "base_m": 21.64,
+    "base_source": "the column top: 71 ft, Adam Burns, '30th Street Station', American-Rails.com (rev. 10 September 2024): 'grand Corinthian columns ... which rose 71-feet on the east and west facades' (https://american-rails.com/30th.html); the survey's returns round the capitals are densest at that height (reports/thirtieth_street_porticos.md)",
+    "roof_material": "copper_brown",
+    "roof_material_source": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer",
+    "roof_material_note": "2025 aerial photo: grey-brown flat roofs; the covering is not known"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.1826111,
+       39.9555959
+      ],
+      [
+       -75.1826427,
+       39.9556006
+      ],
+      [
+       -75.1827013,
+       39.9556095
+      ],
+      [
+       -75.1827127,
+       39.9556112
+      ],
+      [
+       -75.1827008,
+       39.9556699
+      ],
+      [
+       -75.182758,
+       39.9556768
+      ],
+      [
+       -75.1827247,
+       39.9558298
+      ],
+      [
+       -75.1827157,
+       39.9558711
+      ],
+      [
+       -75.1826946,
+       39.9559681
+      ],
+      [
+       -75.1826359,
+       39.955961
+      ],
+      [
+       -75.1826233,
+       39.9560227
+      ],
+      [
+       -75.1825491,
+       39.9560148
+      ],
+      [
+       -75.1824958,
+       39.9560088
+      ],
+      [
+       -75.1824761,
+       39.9560069
+      ],
+      [
+       -75.1824643,
+       39.9560056
+      ],
+      [
+       -75.182469,
+       39.9559825
+      ],
+      [
+       -75.1824377,
+       39.9559788
+      ],
+      [
+       -75.1825138,
+       39.9556039
+      ],
+      [
+       -75.1825451,
+       39.9556076
+      ],
+      [
+       -75.1825494,
+       39.9555866
+      ],
+      [
+       -75.1825651,
+       39.955589
+      ],
+      [
+       -75.1826111,
+       39.9555959
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "start_year": 1933.0,
+    "end_year": 9999.0,
+    "height_source": "the cornice's top, the densest level of the returns on its ledge: tools/make_thirtieth_street.py: measured from USGS 3DEP LiDAR PA_17County_D24 (2024), the returns of the pulses that struck the columns and the portico's faces at an angle",
+    "footprint_method": "a band 1.43 m deep (the ledge's reach in front of the columns' outer face) round the portico's front and sides: tools/make_thirtieth_street.py: measured from USGS 3DEP LiDAR PA_17County_D24 (2024), the returns of the pulses that struck the columns and the portico's faces at an angle",
+    "position_error_m": 3.0,
+    "confidence": 1,
+    "status": "needs_url",
+    "sources": [
+     {
+      "title": "Amtrak / Encyclopedia of Greater Philadelphia, '30th Street Station'",
+      "url": ""
+     },
+     {
+      "title": "OpenStreetMap way 32272623, ODbL",
+      "url": "https://www.openstreetmap.org/way/32272623"
+     },
+     {
+      "title": "USGS 3D Elevation Program, Lidar Point Cloud PA_17County_D24 (flown 2024), public domain",
+      "url": "https://www.usgs.gov/3d-elevation-program"
+     }
+    ],
+    "notes": "Date from landmarks.csv (unsourced).",
+    "material": "stone_light",
+    "material_source": "https://explorepahistory.com/hmarker.php?markerId=1-A-1AF",
+    "material_note": "Faced with Alabama limestone, the building measures 637 feet long",
+    "part": "east portico, cornice",
+    "height_m": 27.25,
+    "base_m": 25.01,
+    "base_source": "# heuristic: the cornice is 0.4 of the entablature, from the column top to the cornice's top (Vignola, Regola delli cinque ordini d'architettura, 1562, Corinthian order: architrave 3, frieze 3, cornice 4 parts in 10)",
+    "roof_material": "copper_brown",
+    "roof_material_source": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer",
+    "roof_material_note": "2025 aerial photo: grey-brown flat roofs; the covering is not known"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.1812925,
+       39.9558637
+      ],
+      [
+       -75.181024,
+       39.9558314
+      ],
+      [
+       -75.1811113,
+       39.9554013
+      ],
+      [
+       -75.1813799,
+       39.9554336
+      ],
+      [
+       -75.1813773,
+       39.9554462
+      ],
+      [
+       -75.1811251,
+       39.9554158
+      ],
+      [
+       -75.1810429,
+       39.9558208
+      ],
+      [
+       -75.1812951,
+       39.9558511
+      ],
+      [
+       -75.1812925,
+       39.9558637
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "start_year": 1933.0,
+    "end_year": 9999.0,
+    "height_source": "the column top: 71 ft, Adam Burns, '30th Street Station', American-Rails.com (rev. 10 September 2024): 'grand Corinthian columns ... which rose 71-feet on the east and west facades' (https://american-rails.com/30th.html); the survey's returns round the capitals are densest at that height (reports/thirtieth_street_porticos.md)",
+    "footprint_method": "a 16-sided prism of the portico's median shaft radius (0.92 m) at the column's fitted centre: tools/make_thirtieth_street.py: measured from USGS 3DEP LiDAR PA_17County_D24 (2024), the returns of the pulses that struck the columns and the portico's faces at an angle",
+    "position_error_m": 0.3,
+    "confidence": 1,
+    "status": "needs_url",
+    "sources": [
+     {
+      "title": "Amtrak / Encyclopedia of Greater Philadelphia, '30th Street Station'",
+      "url": ""
+     },
+     {
+      "title": "OpenStreetMap way 32272623, ODbL",
+      "url": "https://www.openstreetmap.org/way/32272623"
+     },
+     {
+      "title": "USGS 3D Elevation Program, Lidar Point Cloud PA_17County_D24 (flown 2024), public domain",
+      "url": "https://www.usgs.gov/3d-elevation-program"
+     },
+     {
+      "title": "Adam Burns, '30th Street Station', American-Rails.com (rev. 10 September 2024): 'grand Corinthian columns ... which rose 71-feet on the east and west facades'",
+      "url": "https://american-rails.com/30th.html"
+     }
+    ],
+    "notes": "Date from landmarks.csv (unsourced).",
+    "material": "stone_light",
+    "material_source": "https://explorepahistory.com/hmarker.php?markerId=1-A-1AF",
+    "material_note": "Faced with Alabama limestone, the building measures 637 feet long",
+    "part": "east portico, column 1",
+    "height_m": 21.64
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.1811186,
+       39.9554987
+      ],
+      [
+       -75.1811229,
+       39.9554986
+      ],
+      [
+       -75.1811268,
+       39.9554972
+      ],
+      [
+       -75.1811297,
+       39.9554948
+      ],
+      [
+       -75.1811312,
+       39.9554917
+      ],
+      [
+       -75.181131,
+       39.9554884
+      ],
+      [
+       -75.1811292,
+       39.9554854
+      ],
+      [
+       -75.1811261,
+       39.9554832
+      ],
+      [
+       -75.181122,
+       39.955482
+      ],
+      [
+       -75.1811178,
+       39.9554822
+      ],
+      [
+       -75.1811139,
+       39.9554836
+      ],
+      [
+       -75.181111,
+       39.955486
+      ],
+      [
+       -75.1811095,
+       39.9554891
+      ],
+      [
+       -75.1811097,
+       39.9554924
+      ],
+      [
+       -75.1811115,
+       39.9554953
+      ],
+      [
+       -75.1811146,
+       39.9554976
+      ],
+      [
+       -75.1811186,
+       39.9554987
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "start_year": 1933.0,
+    "end_year": 9999.0,
+    "height_source": "the column top: 71 ft, Adam Burns, '30th Street Station', American-Rails.com (rev. 10 September 2024): 'grand Corinthian columns ... which rose 71-feet on the east and west facades' (https://american-rails.com/30th.html); the survey's returns round the capitals are densest at that height (reports/thirtieth_street_porticos.md)",
+    "footprint_method": "a 16-sided prism of the portico's median shaft radius (0.92 m) at the column's fitted centre: tools/make_thirtieth_street.py: measured from USGS 3DEP LiDAR PA_17County_D24 (2024), the returns of the pulses that struck the columns and the portico's faces at an angle",
+    "position_error_m": 0.3,
+    "confidence": 1,
+    "status": "needs_url",
+    "sources": [
+     {
+      "title": "Amtrak / Encyclopedia of Greater Philadelphia, '30th Street Station'",
+      "url": ""
+     },
+     {
+      "title": "OpenStreetMap way 32272623, ODbL",
+      "url": "https://www.openstreetmap.org/way/32272623"
+     },
+     {
+      "title": "USGS 3D Elevation Program, Lidar Point Cloud PA_17County_D24 (flown 2024), public domain",
+      "url": "https://www.usgs.gov/3d-elevation-program"
+     },
+     {
+      "title": "Adam Burns, '30th Street Station', American-Rails.com (rev. 10 September 2024): 'grand Corinthian columns ... which rose 71-feet on the east and west facades'",
+      "url": "https://american-rails.com/30th.html"
+     }
+    ],
+    "notes": "Date from landmarks.csv (unsourced).",
+    "material": "stone_light",
+    "material_source": "https://explorepahistory.com/hmarker.php?markerId=1-A-1AF",
+    "material_note": "Faced with Alabama limestone, the building measures 637 feet long",
+    "part": "east portico, column 2",
+    "height_m": 21.64
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.1811101,
+       39.9555506
+      ],
+      [
+       -75.1811143,
+       39.9555505
+      ],
+      [
+       -75.1811182,
+       39.9555491
+      ],
+      [
+       -75.1811211,
+       39.9555467
+      ],
+      [
+       -75.1811226,
+       39.9555436
+      ],
+      [
+       -75.1811224,
+       39.9555403
+      ],
+      [
+       -75.1811206,
+       39.9555373
+      ],
+      [
+       -75.1811175,
+       39.9555351
+      ],
+      [
+       -75.1811134,
+       39.955534
+      ],
+      [
+       -75.1811092,
+       39.9555341
+      ],
+      [
+       -75.1811053,
+       39.9555355
+      ],
+      [
+       -75.1811024,
+       39.9555379
+      ],
+      [
+       -75.1811009,
+       39.955541
+      ],
+      [
+       -75.1811011,
+       39.9555443
+      ],
+      [
+       -75.1811029,
+       39.9555473
+      ],
+      [
+       -75.181106,
+       39.9555495
+      ],
+      [
+       -75.1811101,
+       39.9555506
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "start_year": 1933.0,
+    "end_year": 9999.0,
+    "height_source": "the column top: 71 ft, Adam Burns, '30th Street Station', American-Rails.com (rev. 10 September 2024): 'grand Corinthian columns ... which rose 71-feet on the east and west facades' (https://american-rails.com/30th.html); the survey's returns round the capitals are densest at that height (reports/thirtieth_street_porticos.md)",
+    "footprint_method": "a 16-sided prism of the portico's median shaft radius (0.92 m) at the column's fitted centre: tools/make_thirtieth_street.py: measured from USGS 3DEP LiDAR PA_17County_D24 (2024), the returns of the pulses that struck the columns and the portico's faces at an angle",
+    "position_error_m": 0.3,
+    "confidence": 1,
+    "status": "needs_url",
+    "sources": [
+     {
+      "title": "Amtrak / Encyclopedia of Greater Philadelphia, '30th Street Station'",
+      "url": ""
+     },
+     {
+      "title": "OpenStreetMap way 32272623, ODbL",
+      "url": "https://www.openstreetmap.org/way/32272623"
+     },
+     {
+      "title": "USGS 3D Elevation Program, Lidar Point Cloud PA_17County_D24 (flown 2024), public domain",
+      "url": "https://www.usgs.gov/3d-elevation-program"
+     },
+     {
+      "title": "Adam Burns, '30th Street Station', American-Rails.com (rev. 10 September 2024): 'grand Corinthian columns ... which rose 71-feet on the east and west facades'",
+      "url": "https://american-rails.com/30th.html"
+     }
+    ],
+    "notes": "Date from landmarks.csv (unsourced).",
+    "material": "stone_light",
+    "material_source": "https://explorepahistory.com/hmarker.php?markerId=1-A-1AF",
+    "material_note": "Faced with Alabama limestone, the building measures 637 feet long",
+    "part": "east portico, column 3",
+    "height_m": 21.64
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.1810991,
+       39.955602
+      ],
+      [
+       -75.1811033,
+       39.9556019
+      ],
+      [
+       -75.1811072,
+       39.9556005
+      ],
+      [
+       -75.1811101,
+       39.9555981
+      ],
+      [
+       -75.1811116,
+       39.955595
+      ],
+      [
+       -75.1811114,
+       39.9555917
+      ],
+      [
+       -75.1811096,
+       39.9555887
+      ],
+      [
+       -75.1811065,
+       39.9555865
+      ],
+      [
+       -75.1811024,
+       39.9555853
+      ],
+      [
+       -75.1810982,
+       39.9555855
+      ],
+      [
+       -75.1810943,
+       39.9555869
+      ],
+      [
+       -75.1810914,
+       39.9555893
+      ],
+      [
+       -75.1810899,
+       39.9555924
+      ],
+      [
+       -75.1810901,
+       39.9555957
+      ],
+      [
+       -75.1810919,
+       39.9555987
+      ],
+      [
+       -75.181095,
+       39.9556009
+      ],
+      [
+       -75.1810991,
+       39.955602
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "start_year": 1933.0,
+    "end_year": 9999.0,
+    "height_source": "the column top: 71 ft, Adam Burns, '30th Street Station', American-Rails.com (rev. 10 September 2024): 'grand Corinthian columns ... which rose 71-feet on the east and west facades' (https://american-rails.com/30th.html); the survey's returns round the capitals are densest at that height (reports/thirtieth_street_porticos.md)",
+    "footprint_method": "a 16-sided prism of the portico's median shaft radius (0.92 m) at the column's fitted centre: tools/make_thirtieth_street.py: measured from USGS 3DEP LiDAR PA_17County_D24 (2024), the returns of the pulses that struck the columns and the portico's faces at an angle",
+    "position_error_m": 0.3,
+    "confidence": 1,
+    "status": "needs_url",
+    "sources": [
+     {
+      "title": "Amtrak / Encyclopedia of Greater Philadelphia, '30th Street Station'",
+      "url": ""
+     },
+     {
+      "title": "OpenStreetMap way 32272623, ODbL",
+      "url": "https://www.openstreetmap.org/way/32272623"
+     },
+     {
+      "title": "USGS 3D Elevation Program, Lidar Point Cloud PA_17County_D24 (flown 2024), public domain",
+      "url": "https://www.usgs.gov/3d-elevation-program"
+     },
+     {
+      "title": "Adam Burns, '30th Street Station', American-Rails.com (rev. 10 September 2024): 'grand Corinthian columns ... which rose 71-feet on the east and west facades'",
+      "url": "https://american-rails.com/30th.html"
+     }
+    ],
+    "notes": "Date from landmarks.csv (unsourced).",
+    "material": "stone_light",
+    "material_source": "https://explorepahistory.com/hmarker.php?markerId=1-A-1AF",
+    "material_note": "Faced with Alabama limestone, the building measures 637 feet long",
+    "part": "east portico, column 4",
+    "height_m": 21.64
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.1810881,
+       39.9556536
+      ],
+      [
+       -75.1810923,
+       39.9556534
+      ],
+      [
+       -75.1810962,
+       39.955652
+      ],
+      [
+       -75.1810991,
+       39.9556496
+      ],
+      [
+       -75.1811006,
+       39.9556465
+      ],
+      [
+       -75.1811004,
+       39.9556432
+      ],
+      [
+       -75.1810986,
+       39.9556402
+      ],
+      [
+       -75.1810955,
+       39.955638
+      ],
+      [
+       -75.1810914,
+       39.9556369
+      ],
+      [
+       -75.1810872,
+       39.955637
+      ],
+      [
+       -75.1810833,
+       39.9556384
+      ],
+      [
+       -75.1810804,
+       39.9556408
+      ],
+      [
+       -75.1810789,
+       39.9556439
+      ],
+      [
+       -75.1810791,
+       39.9556472
+      ],
+      [
+       -75.1810809,
+       39.9556502
+      ],
+      [
+       -75.181084,
+       39.9556524
+      ],
+      [
+       -75.1810881,
+       39.9556536
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "start_year": 1933.0,
+    "end_year": 9999.0,
+    "height_source": "the column top: 71 ft, Adam Burns, '30th Street Station', American-Rails.com (rev. 10 September 2024): 'grand Corinthian columns ... which rose 71-feet on the east and west facades' (https://american-rails.com/30th.html); the survey's returns round the capitals are densest at that height (reports/thirtieth_street_porticos.md)",
+    "footprint_method": "a 16-sided prism of the portico's median shaft radius (0.92 m) at the column's fitted centre: tools/make_thirtieth_street.py: measured from USGS 3DEP LiDAR PA_17County_D24 (2024), the returns of the pulses that struck the columns and the portico's faces at an angle",
+    "position_error_m": 0.3,
+    "confidence": 1,
+    "status": "needs_url",
+    "sources": [
+     {
+      "title": "Amtrak / Encyclopedia of Greater Philadelphia, '30th Street Station'",
+      "url": ""
+     },
+     {
+      "title": "OpenStreetMap way 32272623, ODbL",
+      "url": "https://www.openstreetmap.org/way/32272623"
+     },
+     {
+      "title": "USGS 3D Elevation Program, Lidar Point Cloud PA_17County_D24 (flown 2024), public domain",
+      "url": "https://www.usgs.gov/3d-elevation-program"
+     },
+     {
+      "title": "Adam Burns, '30th Street Station', American-Rails.com (rev. 10 September 2024): 'grand Corinthian columns ... which rose 71-feet on the east and west facades'",
+      "url": "https://american-rails.com/30th.html"
+     }
+    ],
+    "notes": "Date from landmarks.csv (unsourced).",
+    "material": "stone_light",
+    "material_source": "https://explorepahistory.com/hmarker.php?markerId=1-A-1AF",
+    "material_note": "Faced with Alabama limestone, the building measures 637 feet long",
+    "part": "east portico, column 5",
+    "height_m": 21.64
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.1810774,
+       39.9557048
+      ],
+      [
+       -75.1810817,
+       39.9557046
+      ],
+      [
+       -75.1810856,
+       39.9557032
+      ],
+      [
+       -75.1810885,
+       39.9557008
+      ],
+      [
+       -75.1810899,
+       39.9556977
+      ],
+      [
+       -75.1810898,
+       39.9556944
+      ],
+      [
+       -75.181088,
+       39.9556914
+      ],
+      [
+       -75.1810848,
+       39.9556892
+      ],
+      [
+       -75.1810808,
+       39.9556881
+      ],
+      [
+       -75.1810765,
+       39.9556882
+      ],
+      [
+       -75.1810726,
+       39.9556896
+      ],
+      [
+       -75.1810697,
+       39.955692
+      ],
+      [
+       -75.1810683,
+       39.9556951
+      ],
+      [
+       -75.1810684,
+       39.9556984
+      ],
+      [
+       -75.1810702,
+       39.9557014
+      ],
+      [
+       -75.1810734,
+       39.9557036
+      ],
+      [
+       -75.1810774,
+       39.9557048
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "start_year": 1933.0,
+    "end_year": 9999.0,
+    "height_source": "the column top: 71 ft, Adam Burns, '30th Street Station', American-Rails.com (rev. 10 September 2024): 'grand Corinthian columns ... which rose 71-feet on the east and west facades' (https://american-rails.com/30th.html); the survey's returns round the capitals are densest at that height (reports/thirtieth_street_porticos.md)",
+    "footprint_method": "a 16-sided prism of the portico's median shaft radius (0.92 m) at the column's fitted centre: tools/make_thirtieth_street.py: measured from USGS 3DEP LiDAR PA_17County_D24 (2024), the returns of the pulses that struck the columns and the portico's faces at an angle",
+    "position_error_m": 0.3,
+    "confidence": 1,
+    "status": "needs_url",
+    "sources": [
+     {
+      "title": "Amtrak / Encyclopedia of Greater Philadelphia, '30th Street Station'",
+      "url": ""
+     },
+     {
+      "title": "OpenStreetMap way 32272623, ODbL",
+      "url": "https://www.openstreetmap.org/way/32272623"
+     },
+     {
+      "title": "USGS 3D Elevation Program, Lidar Point Cloud PA_17County_D24 (flown 2024), public domain",
+      "url": "https://www.usgs.gov/3d-elevation-program"
+     },
+     {
+      "title": "Adam Burns, '30th Street Station', American-Rails.com (rev. 10 September 2024): 'grand Corinthian columns ... which rose 71-feet on the east and west facades'",
+      "url": "https://american-rails.com/30th.html"
+     }
+    ],
+    "notes": "Date from landmarks.csv (unsourced).",
+    "material": "stone_light",
+    "material_source": "https://explorepahistory.com/hmarker.php?markerId=1-A-1AF",
+    "material_note": "Faced with Alabama limestone, the building measures 637 feet long",
+    "part": "east portico, column 6",
+    "height_m": 21.64
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.1810662,
+       39.9557562
+      ],
+      [
+       -75.1810705,
+       39.955756
+      ],
+      [
+       -75.1810744,
+       39.9557546
+      ],
+      [
+       -75.1810773,
+       39.9557522
+      ],
+      [
+       -75.1810788,
+       39.9557491
+      ],
+      [
+       -75.1810786,
+       39.9557458
+      ],
+      [
+       -75.1810768,
+       39.9557429
+      ],
+      [
+       -75.1810736,
+       39.9557406
+      ],
+      [
+       -75.1810696,
+       39.9557395
+      ],
+      [
+       -75.1810653,
+       39.9557396
+      ],
+      [
+       -75.1810615,
+       39.955741
+      ],
+      [
+       -75.1810586,
+       39.9557434
+      ],
+      [
+       -75.1810571,
+       39.9557465
+      ],
+      [
+       -75.1810573,
+       39.9557498
+      ],
+      [
+       -75.1810591,
+       39.9557528
+      ],
+      [
+       -75.1810622,
+       39.955755
+      ],
+      [
+       -75.1810662,
+       39.9557562
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "start_year": 1933.0,
+    "end_year": 9999.0,
+    "height_source": "the column top: 71 ft, Adam Burns, '30th Street Station', American-Rails.com (rev. 10 September 2024): 'grand Corinthian columns ... which rose 71-feet on the east and west facades' (https://american-rails.com/30th.html); the survey's returns round the capitals are densest at that height (reports/thirtieth_street_porticos.md)",
+    "footprint_method": "a 16-sided prism of the portico's median shaft radius (0.92 m) at the column's fitted centre: tools/make_thirtieth_street.py: measured from USGS 3DEP LiDAR PA_17County_D24 (2024), the returns of the pulses that struck the columns and the portico's faces at an angle",
+    "position_error_m": 0.3,
+    "confidence": 1,
+    "status": "needs_url",
+    "sources": [
+     {
+      "title": "Amtrak / Encyclopedia of Greater Philadelphia, '30th Street Station'",
+      "url": ""
+     },
+     {
+      "title": "OpenStreetMap way 32272623, ODbL",
+      "url": "https://www.openstreetmap.org/way/32272623"
+     },
+     {
+      "title": "USGS 3D Elevation Program, Lidar Point Cloud PA_17County_D24 (flown 2024), public domain",
+      "url": "https://www.usgs.gov/3d-elevation-program"
+     },
+     {
+      "title": "Adam Burns, '30th Street Station', American-Rails.com (rev. 10 September 2024): 'grand Corinthian columns ... which rose 71-feet on the east and west facades'",
+      "url": "https://american-rails.com/30th.html"
+     }
+    ],
+    "notes": "Date from landmarks.csv (unsourced).",
+    "material": "stone_light",
+    "material_source": "https://explorepahistory.com/hmarker.php?markerId=1-A-1AF",
+    "material_note": "Faced with Alabama limestone, the building measures 637 feet long",
+    "part": "east portico, column 7",
+    "height_m": 21.64
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.1812034,
+       39.9554431
+      ],
+      [
+       -75.1812077,
+       39.955443
+      ],
+      [
+       -75.1812116,
+       39.9554416
+      ],
+      [
+       -75.1812145,
+       39.9554392
+      ],
+      [
+       -75.181216,
+       39.9554361
+      ],
+      [
+       -75.1812158,
+       39.9554328
+      ],
+      [
+       -75.181214,
+       39.9554298
+      ],
+      [
+       -75.1812108,
+       39.9554276
+      ],
+      [
+       -75.1812068,
+       39.9554264
+      ],
+      [
+       -75.1812025,
+       39.9554266
+      ],
+      [
+       -75.1811987,
+       39.955428
+      ],
+      [
+       -75.1811958,
+       39.9554304
+      ],
+      [
+       -75.1811943,
+       39.9554335
+      ],
+      [
+       -75.1811945,
+       39.9554368
+      ],
+      [
+       -75.1811963,
+       39.9554398
+      ],
+      [
+       -75.1811994,
+       39.955442
+      ],
+      [
+       -75.1812034,
+       39.9554431
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "start_year": 1933.0,
+    "end_year": 9999.0,
+    "height_source": "the column top: 71 ft, Adam Burns, '30th Street Station', American-Rails.com (rev. 10 September 2024): 'grand Corinthian columns ... which rose 71-feet on the east and west facades' (https://american-rails.com/30th.html); the survey's returns round the capitals are densest at that height (reports/thirtieth_street_porticos.md)",
+    "footprint_method": "a 16-sided prism of the portico's median shaft radius (0.92 m) at the column's fitted centre: tools/make_thirtieth_street.py: measured from USGS 3DEP LiDAR PA_17County_D24 (2024), the returns of the pulses that struck the columns and the portico's faces at an angle",
+    "position_error_m": 0.3,
+    "confidence": 1,
+    "status": "needs_url",
+    "sources": [
+     {
+      "title": "Amtrak / Encyclopedia of Greater Philadelphia, '30th Street Station'",
+      "url": ""
+     },
+     {
+      "title": "OpenStreetMap way 32272623, ODbL",
+      "url": "https://www.openstreetmap.org/way/32272623"
+     },
+     {
+      "title": "USGS 3D Elevation Program, Lidar Point Cloud PA_17County_D24 (flown 2024), public domain",
+      "url": "https://www.usgs.gov/3d-elevation-program"
+     },
+     {
+      "title": "Adam Burns, '30th Street Station', American-Rails.com (rev. 10 September 2024): 'grand Corinthian columns ... which rose 71-feet on the east and west facades'",
+      "url": "https://american-rails.com/30th.html"
+     }
+    ],
+    "notes": "Date from landmarks.csv (unsourced).",
+    "material": "stone_light",
+    "material_source": "https://explorepahistory.com/hmarker.php?markerId=1-A-1AF",
+    "material_note": "Faced with Alabama limestone, the building measures 637 feet long",
+    "part": "east portico, column 8",
+    "height_m": 21.64
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.1813192,
+       39.9554555
+      ],
+      [
+       -75.1813235,
+       39.9554553
+      ],
+      [
+       -75.1813274,
+       39.9554539
+      ],
+      [
+       -75.1813303,
+       39.9554515
+      ],
+      [
+       -75.1813318,
+       39.9554484
+      ],
+      [
+       -75.1813316,
+       39.9554451
+      ],
+      [
+       -75.1813298,
+       39.9554421
+      ],
+      [
+       -75.1813266,
+       39.9554399
+      ],
+      [
+       -75.1813226,
+       39.9554388
+      ],
+      [
+       -75.1813184,
+       39.9554389
+      ],
+      [
+       -75.1813145,
+       39.9554403
+      ],
+      [
+       -75.1813116,
+       39.9554427
+      ],
+      [
+       -75.1813101,
+       39.9554458
+      ],
+      [
+       -75.1813103,
+       39.9554491
+      ],
+      [
+       -75.1813121,
+       39.9554521
+      ],
+      [
+       -75.1813152,
+       39.9554543
+      ],
+      [
+       -75.1813192,
+       39.9554555
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "start_year": 1933.0,
+    "end_year": 9999.0,
+    "height_source": "the column top: 71 ft, Adam Burns, '30th Street Station', American-Rails.com (rev. 10 September 2024): 'grand Corinthian columns ... which rose 71-feet on the east and west facades' (https://american-rails.com/30th.html); the survey's returns round the capitals are densest at that height (reports/thirtieth_street_porticos.md)",
+    "footprint_method": "a 16-sided prism of the portico's median shaft radius (0.92 m) at the column's fitted centre: tools/make_thirtieth_street.py: measured from USGS 3DEP LiDAR PA_17County_D24 (2024), the returns of the pulses that struck the columns and the portico's faces at an angle",
+    "position_error_m": 0.3,
+    "confidence": 1,
+    "status": "needs_url",
+    "sources": [
+     {
+      "title": "Amtrak / Encyclopedia of Greater Philadelphia, '30th Street Station'",
+      "url": ""
+     },
+     {
+      "title": "OpenStreetMap way 32272623, ODbL",
+      "url": "https://www.openstreetmap.org/way/32272623"
+     },
+     {
+      "title": "USGS 3D Elevation Program, Lidar Point Cloud PA_17County_D24 (flown 2024), public domain",
+      "url": "https://www.usgs.gov/3d-elevation-program"
+     },
+     {
+      "title": "Adam Burns, '30th Street Station', American-Rails.com (rev. 10 September 2024): 'grand Corinthian columns ... which rose 71-feet on the east and west facades'",
+      "url": "https://american-rails.com/30th.html"
+     }
+    ],
+    "notes": "Date from landmarks.csv (unsourced).",
+    "material": "stone_light",
+    "material_source": "https://explorepahistory.com/hmarker.php?markerId=1-A-1AF",
+    "material_note": "Faced with Alabama limestone, the building measures 637 feet long",
+    "part": "east portico, column 9",
+    "height_m": 21.64
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.1811228,
+       39.9558308
+      ],
+      [
+       -75.1811271,
+       39.9558307
+      ],
+      [
+       -75.181131,
+       39.9558293
+      ],
+      [
+       -75.1811339,
+       39.9558269
+      ],
+      [
+       -75.1811353,
+       39.9558238
+      ],
+      [
+       -75.1811352,
+       39.9558205
+      ],
+      [
+       -75.1811334,
+       39.9558175
+      ],
+      [
+       -75.1811302,
+       39.9558153
+      ],
+      [
+       -75.1811262,
+       39.9558141
+      ],
+      [
+       -75.1811219,
+       39.9558143
+      ],
+      [
+       -75.181118,
+       39.9558156
+      ],
+      [
+       -75.1811151,
+       39.9558181
+      ],
+      [
+       -75.1811137,
+       39.9558212
+      ],
+      [
+       -75.1811138,
+       39.9558245
+      ],
+      [
+       -75.1811156,
+       39.9558274
+      ],
+      [
+       -75.1811188,
+       39.9558297
+      ],
+      [
+       -75.1811228,
+       39.9558308
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "start_year": 1933.0,
+    "end_year": 9999.0,
+    "height_source": "the column top: 71 ft, Adam Burns, '30th Street Station', American-Rails.com (rev. 10 September 2024): 'grand Corinthian columns ... which rose 71-feet on the east and west facades' (https://american-rails.com/30th.html); the survey's returns round the capitals are densest at that height (reports/thirtieth_street_porticos.md)",
+    "footprint_method": "a 16-sided prism of the portico's median shaft radius (0.92 m) at the column's fitted centre: tools/make_thirtieth_street.py: measured from USGS 3DEP LiDAR PA_17County_D24 (2024), the returns of the pulses that struck the columns and the portico's faces at an angle",
+    "position_error_m": 0.3,
+    "confidence": 1,
+    "status": "needs_url",
+    "sources": [
+     {
+      "title": "Amtrak / Encyclopedia of Greater Philadelphia, '30th Street Station'",
+      "url": ""
+     },
+     {
+      "title": "OpenStreetMap way 32272623, ODbL",
+      "url": "https://www.openstreetmap.org/way/32272623"
+     },
+     {
+      "title": "USGS 3D Elevation Program, Lidar Point Cloud PA_17County_D24 (flown 2024), public domain",
+      "url": "https://www.usgs.gov/3d-elevation-program"
+     },
+     {
+      "title": "Adam Burns, '30th Street Station', American-Rails.com (rev. 10 September 2024): 'grand Corinthian columns ... which rose 71-feet on the east and west facades'",
+      "url": "https://american-rails.com/30th.html"
+     }
+    ],
+    "notes": "Date from landmarks.csv (unsourced).",
+    "material": "stone_light",
+    "material_source": "https://explorepahistory.com/hmarker.php?markerId=1-A-1AF",
+    "material_note": "Faced with Alabama limestone, the building measures 637 feet long",
+    "part": "east portico, column 10",
+    "height_m": 21.64
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.1812391,
+       39.955844
+      ],
+      [
+       -75.1812433,
+       39.9558439
+      ],
+      [
+       -75.1812472,
+       39.9558425
+      ],
+      [
+       -75.1812501,
+       39.9558401
+      ],
+      [
+       -75.1812516,
+       39.955837
+      ],
+      [
+       -75.1812514,
+       39.9558337
+      ],
+      [
+       -75.1812496,
+       39.9558307
+      ],
+      [
+       -75.1812465,
+       39.9558285
+      ],
+      [
+       -75.1812424,
+       39.9558273
+      ],
+      [
+       -75.1812382,
+       39.9558275
+      ],
+      [
+       -75.1812343,
+       39.9558289
+      ],
+      [
+       -75.1812314,
+       39.9558313
+      ],
+      [
+       -75.1812299,
+       39.9558344
+      ],
+      [
+       -75.1812301,
+       39.9558377
+      ],
+      [
+       -75.1812319,
+       39.9558406
+      ],
+      [
+       -75.181235,
+       39.9558429
+      ],
+      [
+       -75.1812391,
+       39.955844
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "start_year": 1933.0,
+    "end_year": 9999.0,
+    "height_source": "the cornice's top, the densest level of the returns on its ledge: tools/make_thirtieth_street.py: measured from USGS 3DEP LiDAR PA_17County_D24 (2024), the returns of the pulses that struck the columns and the portico's faces at an angle",
+    "footprint_method": "a band 1.44 m deep (the ledge's reach in front of the columns' outer face) round the portico's front and sides: tools/make_thirtieth_street.py: measured from USGS 3DEP LiDAR PA_17County_D24 (2024), the returns of the pulses that struck the columns and the portico's faces at an angle",
+    "position_error_m": 3.0,
+    "confidence": 1,
+    "status": "needs_url",
+    "sources": [
+     {
+      "title": "Amtrak / Encyclopedia of Greater Philadelphia, '30th Street Station'",
+      "url": ""
+     },
+     {
+      "title": "OpenStreetMap way 32272623, ODbL",
+      "url": "https://www.openstreetmap.org/way/32272623"
+     },
+     {
+      "title": "USGS 3D Elevation Program, Lidar Point Cloud PA_17County_D24 (flown 2024), public domain",
+      "url": "https://www.usgs.gov/3d-elevation-program"
+     }
+    ],
+    "notes": "Date from landmarks.csv (unsourced).",
+    "material": "stone_light",
+    "material_source": "https://explorepahistory.com/hmarker.php?markerId=1-A-1AF",
+    "material_note": "Faced with Alabama limestone, the building measures 637 feet long",
+    "part": "west portico, cornice",
+    "height_m": 27.25,
+    "base_m": 25.01,
+    "base_source": "# heuristic: the cornice is 0.4 of the entablature, from the column top to the cornice's top (Vignola, Regola delli cinque ordini d'architettura, 1562, Corinthian order: architrave 3, frieze 3, cornice 4 parts in 10)",
+    "roof_material": "copper_brown",
+    "roof_material_source": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer",
+    "roof_material_note": "2025 aerial photo: grey-brown flat roofs; the covering is not known"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.1825196,
+       39.9555752
+      ],
+      [
+       -75.1827862,
+       39.9556072
+      ],
+      [
+       -75.1826984,
+       39.9560395
+      ],
+      [
+       -75.1824318,
+       39.9560074
+      ],
+      [
+       -75.1824344,
+       39.9559947
+      ],
+      [
+       -75.1826844,
+       39.9560248
+      ],
+      [
+       -75.182767,
+       39.955618
+      ],
+      [
+       -75.182517,
+       39.9555879
+      ],
+      [
+       -75.1825196,
+       39.9555752
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "start_year": 1933.0,
+    "end_year": 9999.0,
+    "height_source": "the column top: 71 ft, Adam Burns, '30th Street Station', American-Rails.com (rev. 10 September 2024): 'grand Corinthian columns ... which rose 71-feet on the east and west facades' (https://american-rails.com/30th.html); the survey's returns round the capitals are densest at that height (reports/thirtieth_street_porticos.md)",
+    "footprint_method": "a 16-sided prism of the portico's median shaft radius (1.01 m) at the column's fitted centre: tools/make_thirtieth_street.py: measured from USGS 3DEP LiDAR PA_17County_D24 (2024), the returns of the pulses that struck the columns and the portico's faces at an angle",
+    "position_error_m": 0.3,
+    "confidence": 1,
+    "status": "needs_url",
+    "sources": [
+     {
+      "title": "Amtrak / Encyclopedia of Greater Philadelphia, '30th Street Station'",
+      "url": ""
+     },
+     {
+      "title": "OpenStreetMap way 32272623, ODbL",
+      "url": "https://www.openstreetmap.org/way/32272623"
+     },
+     {
+      "title": "USGS 3D Elevation Program, Lidar Point Cloud PA_17County_D24 (flown 2024), public domain",
+      "url": "https://www.usgs.gov/3d-elevation-program"
+     },
+     {
+      "title": "Adam Burns, '30th Street Station', American-Rails.com (rev. 10 September 2024): 'grand Corinthian columns ... which rose 71-feet on the east and west facades'",
+      "url": "https://american-rails.com/30th.html"
+     }
+    ],
+    "notes": "Date from landmarks.csv (unsourced).",
+    "material": "stone_light",
+    "material_source": "https://explorepahistory.com/hmarker.php?markerId=1-A-1AF",
+    "material_note": "Faced with Alabama limestone, the building measures 637 feet long",
+    "part": "west portico, column 1",
+    "height_m": 21.64
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.182739,
+       39.9557007
+      ],
+      [
+       -75.1827437,
+       39.9557005
+      ],
+      [
+       -75.182748,
+       39.955699
+      ],
+      [
+       -75.1827511,
+       39.9556964
+      ],
+      [
+       -75.1827528,
+       39.955693
+      ],
+      [
+       -75.1827526,
+       39.9556894
+      ],
+      [
+       -75.1827506,
+       39.9556861
+      ],
+      [
+       -75.1827471,
+       39.9556837
+      ],
+      [
+       -75.1827427,
+       39.9556824
+      ],
+      [
+       -75.1827381,
+       39.9556826
+      ],
+      [
+       -75.1827338,
+       39.9556841
+      ],
+      [
+       -75.1827306,
+       39.9556867
+      ],
+      [
+       -75.182729,
+       39.9556901
+      ],
+      [
+       -75.1827292,
+       39.9556937
+      ],
+      [
+       -75.1827312,
+       39.955697
+      ],
+      [
+       -75.1827346,
+       39.9556995
+      ],
+      [
+       -75.182739,
+       39.9557007
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "start_year": 1933.0,
+    "end_year": 9999.0,
+    "height_source": "the column top: 71 ft, Adam Burns, '30th Street Station', American-Rails.com (rev. 10 September 2024): 'grand Corinthian columns ... which rose 71-feet on the east and west facades' (https://american-rails.com/30th.html); the survey's returns round the capitals are densest at that height (reports/thirtieth_street_porticos.md)",
+    "footprint_method": "a 16-sided prism of the portico's median shaft radius (1.01 m) at the column's fitted centre: tools/make_thirtieth_street.py: measured from USGS 3DEP LiDAR PA_17County_D24 (2024), the returns of the pulses that struck the columns and the portico's faces at an angle",
+    "position_error_m": 0.3,
+    "confidence": 1,
+    "status": "needs_url",
+    "sources": [
+     {
+      "title": "Amtrak / Encyclopedia of Greater Philadelphia, '30th Street Station'",
+      "url": ""
+     },
+     {
+      "title": "OpenStreetMap way 32272623, ODbL",
+      "url": "https://www.openstreetmap.org/way/32272623"
+     },
+     {
+      "title": "USGS 3D Elevation Program, Lidar Point Cloud PA_17County_D24 (flown 2024), public domain",
+      "url": "https://www.usgs.gov/3d-elevation-program"
+     },
+     {
+      "title": "Adam Burns, '30th Street Station', American-Rails.com (rev. 10 September 2024): 'grand Corinthian columns ... which rose 71-feet on the east and west facades'",
+      "url": "https://american-rails.com/30th.html"
+     }
+    ],
+    "notes": "Date from landmarks.csv (unsourced).",
+    "material": "stone_light",
+    "material_source": "https://explorepahistory.com/hmarker.php?markerId=1-A-1AF",
+    "material_note": "Faced with Alabama limestone, the building measures 637 feet long",
+    "part": "west portico, column 2",
+    "height_m": 21.64
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.1827279,
+       39.9557519
+      ],
+      [
+       -75.1827326,
+       39.9557518
+      ],
+      [
+       -75.1827368,
+       39.9557502
+      ],
+      [
+       -75.18274,
+       39.9557476
+      ],
+      [
+       -75.1827416,
+       39.9557442
+      ],
+      [
+       -75.1827414,
+       39.9557406
+      ],
+      [
+       -75.1827394,
+       39.9557373
+      ],
+      [
+       -75.182736,
+       39.9557349
+      ],
+      [
+       -75.1827316,
+       39.9557336
+      ],
+      [
+       -75.1827269,
+       39.9557338
+      ],
+      [
+       -75.1827226,
+       39.9557353
+      ],
+      [
+       -75.1827195,
+       39.955738
+      ],
+      [
+       -75.1827179,
+       39.9557413
+      ],
+      [
+       -75.182718,
+       39.9557449
+      ],
+      [
+       -75.18272,
+       39.9557482
+      ],
+      [
+       -75.1827235,
+       39.9557507
+      ],
+      [
+       -75.1827279,
+       39.9557519
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "start_year": 1933.0,
+    "end_year": 9999.0,
+    "height_source": "the column top: 71 ft, Adam Burns, '30th Street Station', American-Rails.com (rev. 10 September 2024): 'grand Corinthian columns ... which rose 71-feet on the east and west facades' (https://american-rails.com/30th.html); the survey's returns round the capitals are densest at that height (reports/thirtieth_street_porticos.md)",
+    "footprint_method": "a 16-sided prism of the portico's median shaft radius (1.01 m) at the column's fitted centre: tools/make_thirtieth_street.py: measured from USGS 3DEP LiDAR PA_17County_D24 (2024), the returns of the pulses that struck the columns and the portico's faces at an angle",
+    "position_error_m": 0.3,
+    "confidence": 1,
+    "status": "needs_url",
+    "sources": [
+     {
+      "title": "Amtrak / Encyclopedia of Greater Philadelphia, '30th Street Station'",
+      "url": ""
+     },
+     {
+      "title": "OpenStreetMap way 32272623, ODbL",
+      "url": "https://www.openstreetmap.org/way/32272623"
+     },
+     {
+      "title": "USGS 3D Elevation Program, Lidar Point Cloud PA_17County_D24 (flown 2024), public domain",
+      "url": "https://www.usgs.gov/3d-elevation-program"
+     },
+     {
+      "title": "Adam Burns, '30th Street Station', American-Rails.com (rev. 10 September 2024): 'grand Corinthian columns ... which rose 71-feet on the east and west facades'",
+      "url": "https://american-rails.com/30th.html"
+     }
+    ],
+    "notes": "Date from landmarks.csv (unsourced).",
+    "material": "stone_light",
+    "material_source": "https://explorepahistory.com/hmarker.php?markerId=1-A-1AF",
+    "material_note": "Faced with Alabama limestone, the building measures 637 feet long",
+    "part": "west portico, column 3",
+    "height_m": 21.64
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.1827171,
+       39.9558035
+      ],
+      [
+       -75.1827218,
+       39.9558033
+      ],
+      [
+       -75.182726,
+       39.9558018
+      ],
+      [
+       -75.1827292,
+       39.9557992
+      ],
+      [
+       -75.1827308,
+       39.9557958
+      ],
+      [
+       -75.1827306,
+       39.9557922
+      ],
+      [
+       -75.1827287,
+       39.9557889
+      ],
+      [
+       -75.1827252,
+       39.9557865
+      ],
+      [
+       -75.1827208,
+       39.9557852
+      ],
+      [
+       -75.1827161,
+       39.9557854
+      ],
+      [
+       -75.1827119,
+       39.9557869
+      ],
+      [
+       -75.1827087,
+       39.9557895
+      ],
+      [
+       -75.1827071,
+       39.9557929
+      ],
+      [
+       -75.1827073,
+       39.9557965
+      ],
+      [
+       -75.1827093,
+       39.9557998
+      ],
+      [
+       -75.1827127,
+       39.9558022
+      ],
+      [
+       -75.1827171,
+       39.9558035
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "start_year": 1933.0,
+    "end_year": 9999.0,
+    "height_source": "the column top: 71 ft, Adam Burns, '30th Street Station', American-Rails.com (rev. 10 September 2024): 'grand Corinthian columns ... which rose 71-feet on the east and west facades' (https://american-rails.com/30th.html); the survey's returns round the capitals are densest at that height (reports/thirtieth_street_porticos.md)",
+    "footprint_method": "a 16-sided prism of the portico's median shaft radius (1.01 m) at the column's fitted centre: tools/make_thirtieth_street.py: measured from USGS 3DEP LiDAR PA_17County_D24 (2024), the returns of the pulses that struck the columns and the portico's faces at an angle",
+    "position_error_m": 0.3,
+    "confidence": 1,
+    "status": "needs_url",
+    "sources": [
+     {
+      "title": "Amtrak / Encyclopedia of Greater Philadelphia, '30th Street Station'",
+      "url": ""
+     },
+     {
+      "title": "OpenStreetMap way 32272623, ODbL",
+      "url": "https://www.openstreetmap.org/way/32272623"
+     },
+     {
+      "title": "USGS 3D Elevation Program, Lidar Point Cloud PA_17County_D24 (flown 2024), public domain",
+      "url": "https://www.usgs.gov/3d-elevation-program"
+     },
+     {
+      "title": "Adam Burns, '30th Street Station', American-Rails.com (rev. 10 September 2024): 'grand Corinthian columns ... which rose 71-feet on the east and west facades'",
+      "url": "https://american-rails.com/30th.html"
+     }
+    ],
+    "notes": "Date from landmarks.csv (unsourced).",
+    "material": "stone_light",
+    "material_source": "https://explorepahistory.com/hmarker.php?markerId=1-A-1AF",
+    "material_note": "Faced with Alabama limestone, the building measures 637 feet long",
+    "part": "west portico, column 4",
+    "height_m": 21.64
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.1827063,
+       39.9558544
+      ],
+      [
+       -75.182711,
+       39.9558543
+      ],
+      [
+       -75.1827153,
+       39.9558527
+      ],
+      [
+       -75.1827185,
+       39.9558501
+      ],
+      [
+       -75.1827201,
+       39.9558467
+      ],
+      [
+       -75.1827199,
+       39.9558431
+      ],
+      [
+       -75.1827179,
+       39.9558398
+      ],
+      [
+       -75.1827145,
+       39.9558374
+      ],
+      [
+       -75.1827101,
+       39.9558361
+      ],
+      [
+       -75.1827054,
+       39.9558363
+      ],
+      [
+       -75.1827011,
+       39.9558378
+      ],
+      [
+       -75.1826979,
+       39.9558404
+      ],
+      [
+       -75.1826963,
+       39.9558438
+      ],
+      [
+       -75.1826965,
+       39.9558474
+      ],
+      [
+       -75.1826985,
+       39.9558507
+      ],
+      [
+       -75.1827019,
+       39.9558532
+      ],
+      [
+       -75.1827063,
+       39.9558544
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "start_year": 1933.0,
+    "end_year": 9999.0,
+    "height_source": "the column top: 71 ft, Adam Burns, '30th Street Station', American-Rails.com (rev. 10 September 2024): 'grand Corinthian columns ... which rose 71-feet on the east and west facades' (https://american-rails.com/30th.html); the survey's returns round the capitals are densest at that height (reports/thirtieth_street_porticos.md)",
+    "footprint_method": "a 16-sided prism of the portico's median shaft radius (1.01 m) at the column's fitted centre: tools/make_thirtieth_street.py: measured from USGS 3DEP LiDAR PA_17County_D24 (2024), the returns of the pulses that struck the columns and the portico's faces at an angle",
+    "position_error_m": 0.3,
+    "confidence": 1,
+    "status": "needs_url",
+    "sources": [
+     {
+      "title": "Amtrak / Encyclopedia of Greater Philadelphia, '30th Street Station'",
+      "url": ""
+     },
+     {
+      "title": "OpenStreetMap way 32272623, ODbL",
+      "url": "https://www.openstreetmap.org/way/32272623"
+     },
+     {
+      "title": "USGS 3D Elevation Program, Lidar Point Cloud PA_17County_D24 (flown 2024), public domain",
+      "url": "https://www.usgs.gov/3d-elevation-program"
+     },
+     {
+      "title": "Adam Burns, '30th Street Station', American-Rails.com (rev. 10 September 2024): 'grand Corinthian columns ... which rose 71-feet on the east and west facades'",
+      "url": "https://american-rails.com/30th.html"
+     }
+    ],
+    "notes": "Date from landmarks.csv (unsourced).",
+    "material": "stone_light",
+    "material_source": "https://explorepahistory.com/hmarker.php?markerId=1-A-1AF",
+    "material_note": "Faced with Alabama limestone, the building measures 637 feet long",
+    "part": "west portico, column 5",
+    "height_m": 21.64
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.1826955,
+       39.9559069
+      ],
+      [
+       -75.1827002,
+       39.9559067
+      ],
+      [
+       -75.1827044,
+       39.9559052
+      ],
+      [
+       -75.1827076,
+       39.9559026
+      ],
+      [
+       -75.1827092,
+       39.9558992
+      ],
+      [
+       -75.182709,
+       39.9558956
+      ],
+      [
+       -75.182707,
+       39.9558923
+      ],
+      [
+       -75.1827036,
+       39.9558899
+      ],
+      [
+       -75.1826992,
+       39.9558886
+      ],
+      [
+       -75.1826945,
+       39.9558888
+      ],
+      [
+       -75.1826902,
+       39.9558903
+      ],
+      [
+       -75.1826871,
+       39.9558929
+      ],
+      [
+       -75.1826855,
+       39.9558963
+      ],
+      [
+       -75.1826856,
+       39.9558999
+      ],
+      [
+       -75.1826876,
+       39.9559032
+      ],
+      [
+       -75.1826911,
+       39.9559057
+      ],
+      [
+       -75.1826955,
+       39.9559069
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "start_year": 1933.0,
+    "end_year": 9999.0,
+    "height_source": "the column top: 71 ft, Adam Burns, '30th Street Station', American-Rails.com (rev. 10 September 2024): 'grand Corinthian columns ... which rose 71-feet on the east and west facades' (https://american-rails.com/30th.html); the survey's returns round the capitals are densest at that height (reports/thirtieth_street_porticos.md)",
+    "footprint_method": "a 16-sided prism of the portico's median shaft radius (1.01 m) at the column's fitted centre: tools/make_thirtieth_street.py: measured from USGS 3DEP LiDAR PA_17County_D24 (2024), the returns of the pulses that struck the columns and the portico's faces at an angle",
+    "position_error_m": 0.3,
+    "confidence": 1,
+    "status": "needs_url",
+    "sources": [
+     {
+      "title": "Amtrak / Encyclopedia of Greater Philadelphia, '30th Street Station'",
+      "url": ""
+     },
+     {
+      "title": "OpenStreetMap way 32272623, ODbL",
+      "url": "https://www.openstreetmap.org/way/32272623"
+     },
+     {
+      "title": "USGS 3D Elevation Program, Lidar Point Cloud PA_17County_D24 (flown 2024), public domain",
+      "url": "https://www.usgs.gov/3d-elevation-program"
+     },
+     {
+      "title": "Adam Burns, '30th Street Station', American-Rails.com (rev. 10 September 2024): 'grand Corinthian columns ... which rose 71-feet on the east and west facades'",
+      "url": "https://american-rails.com/30th.html"
+     }
+    ],
+    "notes": "Date from landmarks.csv (unsourced).",
+    "material": "stone_light",
+    "material_source": "https://explorepahistory.com/hmarker.php?markerId=1-A-1AF",
+    "material_note": "Faced with Alabama limestone, the building measures 637 feet long",
+    "part": "west portico, column 6",
+    "height_m": 21.64
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.1826867,
+       39.9559585
+      ],
+      [
+       -75.1826914,
+       39.9559583
+      ],
+      [
+       -75.1826957,
+       39.9559568
+      ],
+      [
+       -75.1826988,
+       39.9559542
+      ],
+      [
+       -75.1827004,
+       39.9559508
+      ],
+      [
+       -75.1827003,
+       39.9559472
+      ],
+      [
+       -75.1826983,
+       39.9559439
+      ],
+      [
+       -75.1826948,
+       39.9559415
+      ],
+      [
+       -75.1826904,
+       39.9559402
+      ],
+      [
+       -75.1826857,
+       39.9559404
+      ],
+      [
+       -75.1826815,
+       39.9559419
+      ],
+      [
+       -75.1826783,
+       39.9559445
+      ],
+      [
+       -75.1826767,
+       39.9559479
+      ],
+      [
+       -75.1826769,
+       39.9559515
+      ],
+      [
+       -75.1826789,
+       39.9559548
+      ],
+      [
+       -75.1826823,
+       39.9559573
+      ],
+      [
+       -75.1826867,
+       39.9559585
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "start_year": 1933.0,
+    "end_year": 9999.0,
+    "height_source": "the column top: 71 ft, Adam Burns, '30th Street Station', American-Rails.com (rev. 10 September 2024): 'grand Corinthian columns ... which rose 71-feet on the east and west facades' (https://american-rails.com/30th.html); the survey's returns round the capitals are densest at that height (reports/thirtieth_street_porticos.md)",
+    "footprint_method": "a 16-sided prism of the portico's median shaft radius (1.01 m) at the column's fitted centre: tools/make_thirtieth_street.py: measured from USGS 3DEP LiDAR PA_17County_D24 (2024), the returns of the pulses that struck the columns and the portico's faces at an angle",
+    "position_error_m": 0.3,
+    "confidence": 1,
+    "status": "needs_url",
+    "sources": [
+     {
+      "title": "Amtrak / Encyclopedia of Greater Philadelphia, '30th Street Station'",
+      "url": ""
+     },
+     {
+      "title": "OpenStreetMap way 32272623, ODbL",
+      "url": "https://www.openstreetmap.org/way/32272623"
+     },
+     {
+      "title": "USGS 3D Elevation Program, Lidar Point Cloud PA_17County_D24 (flown 2024), public domain",
+      "url": "https://www.usgs.gov/3d-elevation-program"
+     },
+     {
+      "title": "Adam Burns, '30th Street Station', American-Rails.com (rev. 10 September 2024): 'grand Corinthian columns ... which rose 71-feet on the east and west facades'",
+      "url": "https://american-rails.com/30th.html"
+     }
+    ],
+    "notes": "Date from landmarks.csv (unsourced).",
+    "material": "stone_light",
+    "material_source": "https://explorepahistory.com/hmarker.php?markerId=1-A-1AF",
+    "material_note": "Faced with Alabama limestone, the building measures 637 feet long",
+    "part": "west portico, column 7",
+    "height_m": 21.64
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.182683,
+       39.9556268
+      ],
+      [
+       -75.1826877,
+       39.9556267
+      ],
+      [
+       -75.182692,
+       39.9556251
+      ],
+      [
+       -75.1826952,
+       39.9556225
+      ],
+      [
+       -75.1826968,
+       39.9556191
+      ],
+      [
+       -75.1826966,
+       39.9556155
+      ],
+      [
+       -75.1826946,
+       39.9556122
+      ],
+      [
+       -75.1826912,
+       39.9556098
+      ],
+      [
+       -75.1826868,
+       39.9556085
+      ],
+      [
+       -75.1826821,
+       39.9556087
+      ],
+      [
+       -75.1826778,
+       39.9556102
+      ],
+      [
+       -75.1826746,
+       39.9556129
+      ],
+      [
+       -75.182673,
+       39.9556162
+      ],
+      [
+       -75.1826732,
+       39.9556199
+      ],
+      [
+       -75.1826752,
+       39.9556231
+      ],
+      [
+       -75.1826786,
+       39.9556256
+      ],
+      [
+       -75.182683,
+       39.9556268
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "start_year": 1933.0,
+    "end_year": 9999.0,
+    "height_source": "the column top: 71 ft, Adam Burns, '30th Street Station', American-Rails.com (rev. 10 September 2024): 'grand Corinthian columns ... which rose 71-feet on the east and west facades' (https://american-rails.com/30th.html); the survey's returns round the capitals are densest at that height (reports/thirtieth_street_porticos.md)",
+    "footprint_method": "a 16-sided prism of the portico's median shaft radius (1.01 m) at the column's fitted centre: tools/make_thirtieth_street.py: measured from USGS 3DEP LiDAR PA_17County_D24 (2024), the returns of the pulses that struck the columns and the portico's faces at an angle",
+    "position_error_m": 0.3,
+    "confidence": 1,
+    "status": "needs_url",
+    "sources": [
+     {
+      "title": "Amtrak / Encyclopedia of Greater Philadelphia, '30th Street Station'",
+      "url": ""
+     },
+     {
+      "title": "OpenStreetMap way 32272623, ODbL",
+      "url": "https://www.openstreetmap.org/way/32272623"
+     },
+     {
+      "title": "USGS 3D Elevation Program, Lidar Point Cloud PA_17County_D24 (flown 2024), public domain",
+      "url": "https://www.usgs.gov/3d-elevation-program"
+     },
+     {
+      "title": "Adam Burns, '30th Street Station', American-Rails.com (rev. 10 September 2024): 'grand Corinthian columns ... which rose 71-feet on the east and west facades'",
+      "url": "https://american-rails.com/30th.html"
+     }
+    ],
+    "notes": "Date from landmarks.csv (unsourced).",
+    "material": "stone_light",
+    "material_source": "https://explorepahistory.com/hmarker.php?markerId=1-A-1AF",
+    "material_note": "Faced with Alabama limestone, the building measures 637 feet long",
+    "part": "west portico, column 8",
+    "height_m": 21.64
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.1825668,
+       39.9556124
+      ],
+      [
+       -75.1825715,
+       39.9556122
+      ],
+      [
+       -75.1825758,
+       39.9556107
+      ],
+      [
+       -75.182579,
+       39.955608
+      ],
+      [
+       -75.1825806,
+       39.9556046
+      ],
+      [
+       -75.1825804,
+       39.955601
+      ],
+      [
+       -75.1825784,
+       39.9555978
+      ],
+      [
+       -75.182575,
+       39.9555953
+      ],
+      [
+       -75.1825706,
+       39.9555941
+      ],
+      [
+       -75.1825659,
+       39.9555942
+      ],
+      [
+       -75.1825616,
+       39.9555958
+      ],
+      [
+       -75.1825584,
+       39.9555984
+      ],
+      [
+       -75.1825568,
+       39.9556018
+      ],
+      [
+       -75.182557,
+       39.9556054
+      ],
+      [
+       -75.182559,
+       39.9556087
+      ],
+      [
+       -75.1825624,
+       39.9556111
+      ],
+      [
+       -75.1825668,
+       39.9556124
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "start_year": 1933.0,
+    "end_year": 9999.0,
+    "height_source": "the column top: 71 ft, Adam Burns, '30th Street Station', American-Rails.com (rev. 10 September 2024): 'grand Corinthian columns ... which rose 71-feet on the east and west facades' (https://american-rails.com/30th.html); the survey's returns round the capitals are densest at that height (reports/thirtieth_street_porticos.md)",
+    "footprint_method": "a 16-sided prism of the portico's median shaft radius (1.01 m) at the column's fitted centre: tools/make_thirtieth_street.py: measured from USGS 3DEP LiDAR PA_17County_D24 (2024), the returns of the pulses that struck the columns and the portico's faces at an angle",
+    "position_error_m": 0.3,
+    "confidence": 1,
+    "status": "needs_url",
+    "sources": [
+     {
+      "title": "Amtrak / Encyclopedia of Greater Philadelphia, '30th Street Station'",
+      "url": ""
+     },
+     {
+      "title": "OpenStreetMap way 32272623, ODbL",
+      "url": "https://www.openstreetmap.org/way/32272623"
+     },
+     {
+      "title": "USGS 3D Elevation Program, Lidar Point Cloud PA_17County_D24 (flown 2024), public domain",
+      "url": "https://www.usgs.gov/3d-elevation-program"
+     },
+     {
+      "title": "Adam Burns, '30th Street Station', American-Rails.com (rev. 10 September 2024): 'grand Corinthian columns ... which rose 71-feet on the east and west facades'",
+      "url": "https://american-rails.com/30th.html"
+     }
+    ],
+    "notes": "Date from landmarks.csv (unsourced).",
+    "material": "stone_light",
+    "material_source": "https://explorepahistory.com/hmarker.php?markerId=1-A-1AF",
+    "material_note": "Faced with Alabama limestone, the building measures 637 feet long",
+    "part": "west portico, column 9",
+    "height_m": 21.64
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.1826028,
+       39.9560147
+      ],
+      [
+       -75.1826075,
+       39.9560146
+      ],
+      [
+       -75.1826117,
+       39.956013
+      ],
+      [
+       -75.1826149,
+       39.9560104
+      ],
+      [
+       -75.1826165,
+       39.956007
+      ],
+      [
+       -75.1826163,
+       39.9560034
+      ],
+      [
+       -75.1826144,
+       39.9560001
+      ],
+      [
+       -75.1826109,
+       39.9559977
+      ],
+      [
+       -75.1826065,
+       39.9559964
+      ],
+      [
+       -75.1826018,
+       39.9559966
+      ],
+      [
+       -75.1825976,
+       39.9559981
+      ],
+      [
+       -75.1825944,
+       39.9560008
+      ],
+      [
+       -75.1825928,
+       39.9560041
+      ],
+      [
+       -75.182593,
+       39.9560077
+      ],
+      [
+       -75.1825949,
+       39.956011
+      ],
+      [
+       -75.1825984,
+       39.9560135
+      ],
+      [
+       -75.1826028,
+       39.9560147
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "start_year": 1933.0,
+    "end_year": 9999.0,
+    "height_source": "the column top: 71 ft, Adam Burns, '30th Street Station', American-Rails.com (rev. 10 September 2024): 'grand Corinthian columns ... which rose 71-feet on the east and west facades' (https://american-rails.com/30th.html); the survey's returns round the capitals are densest at that height (reports/thirtieth_street_porticos.md)",
+    "footprint_method": "a 16-sided prism of the portico's median shaft radius (1.01 m) at the column's fitted centre: tools/make_thirtieth_street.py: measured from USGS 3DEP LiDAR PA_17County_D24 (2024), the returns of the pulses that struck the columns and the portico's faces at an angle",
+    "position_error_m": 0.3,
+    "confidence": 1,
+    "status": "needs_url",
+    "sources": [
+     {
+      "title": "Amtrak / Encyclopedia of Greater Philadelphia, '30th Street Station'",
+      "url": ""
+     },
+     {
+      "title": "OpenStreetMap way 32272623, ODbL",
+      "url": "https://www.openstreetmap.org/way/32272623"
+     },
+     {
+      "title": "USGS 3D Elevation Program, Lidar Point Cloud PA_17County_D24 (flown 2024), public domain",
+      "url": "https://www.usgs.gov/3d-elevation-program"
+     },
+     {
+      "title": "Adam Burns, '30th Street Station', American-Rails.com (rev. 10 September 2024): 'grand Corinthian columns ... which rose 71-feet on the east and west facades'",
+      "url": "https://american-rails.com/30th.html"
+     }
+    ],
+    "notes": "Date from landmarks.csv (unsourced).",
+    "material": "stone_light",
+    "material_source": "https://explorepahistory.com/hmarker.php?markerId=1-A-1AF",
+    "material_note": "Faced with Alabama limestone, the building measures 637 feet long",
+    "part": "west portico, column 10",
+    "height_m": 21.64
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.1824861,
+       39.9560012
+      ],
+      [
+       -75.1824908,
+       39.9560011
+      ],
+      [
+       -75.1824951,
+       39.9559995
+      ],
+      [
+       -75.1824982,
+       39.9559969
+      ],
+      [
+       -75.1824999,
+       39.9559935
+      ],
+      [
+       -75.1824997,
+       39.9559899
+      ],
+      [
+       -75.1824977,
+       39.9559866
+      ],
+      [
+       -75.1824942,
+       39.9559842
+      ],
+      [
+       -75.1824898,
+       39.9559829
+      ],
+      [
+       -75.1824852,
+       39.9559831
+      ],
+      [
+       -75.1824809,
+       39.9559846
+      ],
+      [
+       -75.1824777,
+       39.9559873
+      ],
+      [
+       -75.1824761,
+       39.9559906
+      ],
+      [
+       -75.1824763,
+       39.9559942
+      ],
+      [
+       -75.1824783,
+       39.9559975
+      ],
+      [
+       -75.1824817,
+       39.956
+      ],
+      [
+       -75.1824861,
+       39.9560012
+      ]
+     ]
+    ]
+   }
+  }
+ ],
+ "lidar_footprint": {
+  "type": "Polygon",
+  "coordinates": [
+   [
+    [
+     -75.1833788,
+     39.9565397
+    ],
+    [
+     -75.1832978,
+     39.956925
+    ],
+    [
+     -75.1822746,
+     39.9568006
+    ],
+    [
+     -75.1822665,
+     39.9568356
+    ],
+    [
+     -75.1822625,
+     39.9568531
+    ],
+    [
+     -75.1822028,
+     39.9568467
+    ],
+    [
+     -75.1821659,
+     39.9568428
+    ],
+    [
+     -75.1820855,
+     39.9568315
+    ],
+    [
+     -75.1811302,
+     39.9567075
+    ],
+    [
+     -75.1811351,
+     39.9566837
+    ],
+    [
+     -75.1812167,
+     39.9562888
+    ],
+    [
+     -75.1812262,
+     39.956243
+    ],
+    [
+     -75.1813074,
+     39.9558501
+    ],
+    [
+     -75.1812387,
+     39.955842
+    ],
+    [
+     -75.1811798,
+     39.9558363
+    ],
+    [
+     -75.1810518,
+     39.9558199
+    ],
+    [
+     -75.1810896,
+     39.9556404
+    ],
+    [
+     -75.1811355,
+     39.9554222
+    ],
+    [
+     -75.1812608,
+     39.9554364
+    ],
+    [
+     -75.1813179,
+     39.9554428
+    ],
+    [
+     -75.1814014,
+     39.9554523
+    ],
+    [
+     -75.1814992,
+     39.9549807
+    ],
+    [
+     -75.1820089,
+     39.9550455
+    ],
+    [
+     -75.1826118,
+     39.9551222
+    ],
+    [
+     -75.1825233,
+     39.9555828
+    ],
+    [
+     -75.182565,
+     39.955589
+    ],
+    [
+     -75.1826428,
+     39.9556007
+    ],
+    [
+     -75.1827701,
+     39.9556198
+    ],
+    [
+     -75.1827247,
+     39.9558297
+    ],
+    [
+     -75.1826816,
+     39.9560289
+    ],
+    [
+     -75.1825491,
+     39.9560146
+    ],
+    [
+     -75.1824759,
+     39.9560067
+    ],
+    [
+     -75.1824348,
+     39.9560022
+    ],
+    [
+     -75.1823555,
+     39.9564187
+    ],
+    [
+     -75.1833788,
+     39.9565397
+    ]
+   ]
+  ]
+ }
+}

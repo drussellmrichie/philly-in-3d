@@ -1,0 +1,2143 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "hull",
+    "height_m": 8.6,
+    "start_year": 2023.8,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "Moshulu, About (permanently docked on Penn's Landing)",
+      "url": "https://www.moshulu.com/about"
+     },
+     {
+      "title": "Wikipedia, Moshulu: 359 ft on deck, beam 46.9 ft, four-masted steel barque, launched 1904",
+      "url": "https://en.wikipedia.org/wiki/Moshulu"
+     },
+     {
+      "title": "Wikimedia Commons, Moshulu",
+      "url": "https://commons.wikimedia.org/wiki/File:Moshulu_PA1.jpg"
+     },
+     {
+      "title": "City of Philadelphia, 2025 orthophotography",
+      "url": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer"
+     },
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     }
+    ],
+    "footprint_method": "outline on the City's 2025 aerial photo (tools/make_landmark_ships.py)",
+    "height_source": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+    "material": "metal_dark",
+    "material_source": "https://commons.wikimedia.org/wiki/File:Moshulu_PA1.jpg",
+    "material_note": "The scene's nearest tone to the ship's paint on the photograph",
+    "roof_material": "shingle_brown",
+    "roof_material_source": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer",
+    "roof_material_note": "A wooden deck on the 2025 photo",
+    "notes": ""
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.14102992,
+       39.9427895
+      ],
+      [
+       -75.14099777,
+       39.9427447
+      ],
+      [
+       -75.14098422,
+       39.94269076
+      ],
+      [
+       -75.14097244,
+       39.94259178
+      ],
+      [
+       -75.14096281,
+       39.94238469
+      ],
+      [
+       -75.14096021,
+       39.94217756
+      ],
+      [
+       -75.14096764,
+       39.94202439
+      ],
+      [
+       -75.14097821,
+       39.94193424
+      ],
+      [
+       -75.14099391,
+       39.94188008
+      ],
+      [
+       -75.14102613,
+       39.94183751
+      ],
+      [
+       -75.14104953,
+       39.94183734
+      ],
+      [
+       -75.14108283,
+       39.94187942
+      ],
+      [
+       -75.14109989,
+       39.94193333
+      ],
+      [
+       -75.14111272,
+       39.94202331
+      ],
+      [
+       -75.14112401,
+       39.94217634
+      ],
+      [
+       -75.14112661,
+       39.94238347
+      ],
+      [
+       -75.1411222,
+       39.94259066
+      ],
+      [
+       -75.14111292,
+       39.9426898
+      ],
+      [
+       -75.14110073,
+       39.94274393
+      ],
+      [
+       -75.1410697,
+       39.9427892
+      ],
+      [
+       -75.14102992,
+       39.9427895
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "waterline",
+    "height_m": 1.2,
+    "start_year": 2023.8,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "Moshulu, About (permanently docked on Penn's Landing)",
+      "url": "https://www.moshulu.com/about"
+     },
+     {
+      "title": "Wikipedia, Moshulu: 359 ft on deck, beam 46.9 ft, four-masted steel barque, launched 1904",
+      "url": "https://en.wikipedia.org/wiki/Moshulu"
+     },
+     {
+      "title": "Wikimedia Commons, Moshulu",
+      "url": "https://commons.wikimedia.org/wiki/File:Moshulu_PA1.jpg"
+     },
+     {
+      "title": "City of Philadelphia, 2025 orthophotography",
+      "url": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer"
+     },
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     }
+    ],
+    "footprint_method": "outline on the City's 2025 aerial photo (tools/make_landmark_ships.py)",
+    "height_source": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+    "material": "painted_wood_white",
+    "material_source": "https://commons.wikimedia.org/wiki/File:Moshulu_PA1.jpg",
+    "material_note": "The scene's nearest tone to the ship's paint on the photograph",
+    "notes": "The band at the waterline; its height is read from a photograph (# heuristic)."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.14102853,
+       39.94279059
+      ],
+      [
+       -75.14099636,
+       39.94274471
+      ],
+      [
+       -75.14098281,
+       39.94269077
+      ],
+      [
+       -75.14097103,
+       39.94259179
+      ],
+      [
+       -75.14096141,
+       39.9423847
+      ],
+      [
+       -75.1409588,
+       39.94217757
+      ],
+      [
+       -75.14096623,
+       39.9420244
+      ],
+      [
+       -75.1409768,
+       39.94193425
+      ],
+      [
+       -75.1409925,
+       39.94188009
+      ],
+      [
+       -75.14102472,
+       39.94183644
+      ],
+      [
+       -75.14105092,
+       39.94183625
+      ],
+      [
+       -75.14108423,
+       39.94187941
+      ],
+      [
+       -75.14110129,
+       39.94193332
+      ],
+      [
+       -75.14111412,
+       39.9420233
+      ],
+      [
+       -75.14112541,
+       39.94217633
+      ],
+      [
+       -75.14112802,
+       39.94238346
+      ],
+      [
+       -75.1411236,
+       39.94259065
+      ],
+      [
+       -75.14111432,
+       39.94268979
+      ],
+      [
+       -75.14110213,
+       39.94274392
+      ],
+      [
+       -75.14107112,
+       39.94279027
+      ],
+      [
+       -75.14102853,
+       39.94279059
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "roof forward",
+    "height_m": 11.2,
+    "start_year": 2023.8,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "Moshulu, About (permanently docked on Penn's Landing)",
+      "url": "https://www.moshulu.com/about"
+     },
+     {
+      "title": "Wikipedia, Moshulu: 359 ft on deck, beam 46.9 ft, four-masted steel barque, launched 1904",
+      "url": "https://en.wikipedia.org/wiki/Moshulu"
+     },
+     {
+      "title": "Wikimedia Commons, Moshulu",
+      "url": "https://commons.wikimedia.org/wiki/File:Moshulu_PA1.jpg"
+     },
+     {
+      "title": "City of Philadelphia, 2025 orthophotography",
+      "url": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer"
+     },
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     }
+    ],
+    "footprint_method": "outline on the City's 2025 aerial photo (tools/make_landmark_ships.py)",
+    "height_source": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+    "base_m": 10.6,
+    "base_source": "2025 LiDAR, over the river beside the ship",
+    "material": "painted_wood_white",
+    "material_source": "https://commons.wikimedia.org/wiki/File:Moshulu_PA1.jpg",
+    "material_note": "The scene's nearest tone to the ship's paint on the photograph",
+    "roof_material": "membrane_grey",
+    "roof_material_source": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer",
+    "roof_material_note": "Grey roofs over the deck on the 2025 photo",
+    "notes": ""
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.14111646,
+       39.94259971
+      ],
+      [
+       -75.1411147,
+       39.94245922
+      ],
+      [
+       -75.14097663,
+       39.94246025
+      ],
+      [
+       -75.1409784,
+       39.94260074
+      ],
+      [
+       -75.14111646,
+       39.94259971
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "roof aft",
+    "height_m": 11.2,
+    "start_year": 2023.8,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "Moshulu, About (permanently docked on Penn's Landing)",
+      "url": "https://www.moshulu.com/about"
+     },
+     {
+      "title": "Wikipedia, Moshulu: 359 ft on deck, beam 46.9 ft, four-masted steel barque, launched 1904",
+      "url": "https://en.wikipedia.org/wiki/Moshulu"
+     },
+     {
+      "title": "Wikimedia Commons, Moshulu",
+      "url": "https://commons.wikimedia.org/wiki/File:Moshulu_PA1.jpg"
+     },
+     {
+      "title": "City of Philadelphia, 2025 orthophotography",
+      "url": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer"
+     },
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     }
+    ],
+    "footprint_method": "outline on the City's 2025 aerial photo (tools/make_landmark_ships.py)",
+    "height_source": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+    "base_m": 10.6,
+    "base_source": "2025 LiDAR, over the river beside the ship",
+    "material": "painted_wood_white",
+    "material_source": "https://commons.wikimedia.org/wiki/File:Moshulu_PA1.jpg",
+    "material_note": "The scene's nearest tone to the ship's paint on the photograph",
+    "roof_material": "membrane_grey",
+    "roof_material_source": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer",
+    "roof_material_note": "Grey roofs over the deck on the 2025 photo",
+    "notes": ""
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.14109281,
+       39.94220809
+      ],
+      [
+       -75.14109111,
+       39.942073
+      ],
+      [
+       -75.14099049,
+       39.94207375
+      ],
+      [
+       -75.14099219,
+       39.94220884
+      ],
+      [
+       -75.14109281,
+       39.94220809
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "house aft",
+    "height_m": 10.8,
+    "start_year": 2023.8,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "Moshulu, About (permanently docked on Penn's Landing)",
+      "url": "https://www.moshulu.com/about"
+     },
+     {
+      "title": "Wikipedia, Moshulu: 359 ft on deck, beam 46.9 ft, four-masted steel barque, launched 1904",
+      "url": "https://en.wikipedia.org/wiki/Moshulu"
+     },
+     {
+      "title": "Wikimedia Commons, Moshulu",
+      "url": "https://commons.wikimedia.org/wiki/File:Moshulu_PA1.jpg"
+     },
+     {
+      "title": "City of Philadelphia, 2025 orthophotography",
+      "url": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer"
+     },
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     }
+    ],
+    "footprint_method": "outline on the City's 2025 aerial photo (tools/make_landmark_ships.py)",
+    "height_source": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+    "base_m": 8.6,
+    "base_source": "2025 LiDAR, over the river beside the ship",
+    "material": "metal_dark",
+    "material_source": "https://commons.wikimedia.org/wiki/File:Moshulu_PA1.jpg",
+    "material_note": "The scene's nearest tone to the ship's paint on the photograph",
+    "roof_material": "membrane_grey",
+    "roof_material_source": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer",
+    "roof_material_note": "Grey roofs over the deck on the 2025 photo",
+    "notes": ""
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.1410993,
+       39.94207294
+      ],
+      [
+       -75.14109755,
+       39.94193335
+      ],
+      [
+       -75.14098055,
+       39.94193422
+      ],
+      [
+       -75.1409823,
+       39.94207382
+      ],
+      [
+       -75.1410993,
+       39.94207294
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "bowsprit",
+    "height_m": 10.4,
+    "start_year": 2023.8,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "Moshulu, About (permanently docked on Penn's Landing)",
+      "url": "https://www.moshulu.com/about"
+     },
+     {
+      "title": "Wikipedia, Moshulu: 359 ft on deck, beam 46.9 ft, four-masted steel barque, launched 1904",
+      "url": "https://en.wikipedia.org/wiki/Moshulu"
+     },
+     {
+      "title": "Wikimedia Commons, Moshulu",
+      "url": "https://commons.wikimedia.org/wiki/File:Moshulu_PA1.jpg"
+     },
+     {
+      "title": "City of Philadelphia, 2025 orthophotography",
+      "url": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer"
+     },
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     }
+    ],
+    "footprint_method": "outline on the City's 2025 aerial photo (tools/make_landmark_ships.py)",
+    "height_source": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+    "base_m": 9.6,
+    "base_source": "2025 LiDAR, over the river beside the ship",
+    "material": "stone_golden",
+    "material_source": "https://commons.wikimedia.org/wiki/File:Moshulu_PA1.jpg",
+    "material_note": "The scene's nearest tone to the ship's paint on the photograph",
+    "notes": "It rises forward on the ship; drawn level."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.14105631,
+       39.94293341
+      ],
+      [
+       -75.14105427,
+       39.9427713
+      ],
+      [
+       -75.14104491,
+       39.94277137
+      ],
+      [
+       -75.14104695,
+       39.94293348
+      ],
+      [
+       -75.14105631,
+       39.94293341
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "foremast",
+    "height_m": 57.0,
+    "start_year": 2023.8,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "Moshulu, About (permanently docked on Penn's Landing)",
+      "url": "https://www.moshulu.com/about"
+     },
+     {
+      "title": "Wikipedia, Moshulu: 359 ft on deck, beam 46.9 ft, four-masted steel barque, launched 1904",
+      "url": "https://en.wikipedia.org/wiki/Moshulu"
+     },
+     {
+      "title": "Wikimedia Commons, Moshulu",
+      "url": "https://commons.wikimedia.org/wiki/File:Moshulu_PA1.jpg"
+     },
+     {
+      "title": "City of Philadelphia, 2025 orthophotography",
+      "url": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer"
+     },
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     }
+    ],
+    "footprint_method": "outline on the City's 2025 aerial photo (tools/make_landmark_ships.py)",
+    "height_source": "read from a photograph and scaled by the ship's length (# heuristic); the 2025 LiDAR finds the mast but thins out toward its top",
+    "base_m": 8.6,
+    "material": "stone_golden",
+    "material_source": "https://commons.wikimedia.org/wiki/File:Moshulu_PA1.jpg",
+    "material_note": "The scene's nearest tone to the ship's paint on the photograph",
+    "base_source": "2025 LiDAR, over the river beside the ship",
+    "notes": "read from a photograph and scaled by the ship's length (# heuristic); the 2025 LiDAR finds the mast but thins out toward its top"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.14104447,
+       39.94266043
+      ],
+      [
+       -75.14104454,
+       39.94266616
+      ],
+      [
+       -75.14105199,
+       39.9426661
+      ],
+      [
+       -75.14105191,
+       39.94266037
+      ],
+      [
+       -75.14104447,
+       39.94266043
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "fore yard 1",
+    "height_m": 17.5,
+    "start_year": 2023.8,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "Moshulu, About (permanently docked on Penn's Landing)",
+      "url": "https://www.moshulu.com/about"
+     },
+     {
+      "title": "Wikipedia, Moshulu: 359 ft on deck, beam 46.9 ft, four-masted steel barque, launched 1904",
+      "url": "https://en.wikipedia.org/wiki/Moshulu"
+     },
+     {
+      "title": "Wikimedia Commons, Moshulu",
+      "url": "https://commons.wikimedia.org/wiki/File:Moshulu_PA1.jpg"
+     },
+     {
+      "title": "City of Philadelphia, 2025 orthophotography",
+      "url": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer"
+     },
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     }
+    ],
+    "footprint_method": "outline on the City's 2025 aerial photo (tools/make_landmark_ships.py)",
+    "height_source": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+    "base_m": 17.0,
+    "base_source": "2025 LiDAR, over the river beside the ship",
+    "material": "stone_golden",
+    "material_source": "https://commons.wikimedia.org/wiki/File:Moshulu_PA1.jpg",
+    "material_note": "The scene's nearest tone to the ship's paint on the photograph",
+    "notes": "The lowest yard's length is on the 2025 photo; the others' lengths and all the yards' heights are read from the photograph (# heuristic)."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.14122385,
+       39.94267186
+      ],
+      [
+       -75.1412238,
+       39.94266736
+      ],
+      [
+       -75.14087279,
+       39.94266998
+      ],
+      [
+       -75.14087285,
+       39.94267448
+      ],
+      [
+       -75.14122385,
+       39.94267186
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "fore yard 2",
+    "height_m": 25.5,
+    "start_year": 2023.8,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "Moshulu, About (permanently docked on Penn's Landing)",
+      "url": "https://www.moshulu.com/about"
+     },
+     {
+      "title": "Wikipedia, Moshulu: 359 ft on deck, beam 46.9 ft, four-masted steel barque, launched 1904",
+      "url": "https://en.wikipedia.org/wiki/Moshulu"
+     },
+     {
+      "title": "Wikimedia Commons, Moshulu",
+      "url": "https://commons.wikimedia.org/wiki/File:Moshulu_PA1.jpg"
+     },
+     {
+      "title": "City of Philadelphia, 2025 orthophotography",
+      "url": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer"
+     },
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     }
+    ],
+    "footprint_method": "outline on the City's 2025 aerial photo (tools/make_landmark_ships.py)",
+    "height_source": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+    "base_m": 25.0,
+    "base_source": "2025 LiDAR, over the river beside the ship",
+    "material": "stone_golden",
+    "material_source": "https://commons.wikimedia.org/wiki/File:Moshulu_PA1.jpg",
+    "material_note": "The scene's nearest tone to the ship's paint on the photograph",
+    "notes": "The lowest yard's length is on the 2025 photo; the others' lengths and all the yards' heights are read from the photograph (# heuristic)."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.14121215,
+       39.94267195
+      ],
+      [
+       -75.1412121,
+       39.94266745
+      ],
+      [
+       -75.14088449,
+       39.94266989
+      ],
+      [
+       -75.14088455,
+       39.94267439
+      ],
+      [
+       -75.14121215,
+       39.94267195
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "fore yard 3",
+    "height_m": 32.5,
+    "start_year": 2023.8,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "Moshulu, About (permanently docked on Penn's Landing)",
+      "url": "https://www.moshulu.com/about"
+     },
+     {
+      "title": "Wikipedia, Moshulu: 359 ft on deck, beam 46.9 ft, four-masted steel barque, launched 1904",
+      "url": "https://en.wikipedia.org/wiki/Moshulu"
+     },
+     {
+      "title": "Wikimedia Commons, Moshulu",
+      "url": "https://commons.wikimedia.org/wiki/File:Moshulu_PA1.jpg"
+     },
+     {
+      "title": "City of Philadelphia, 2025 orthophotography",
+      "url": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer"
+     },
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     }
+    ],
+    "footprint_method": "outline on the City's 2025 aerial photo (tools/make_landmark_ships.py)",
+    "height_source": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+    "base_m": 32.0,
+    "base_source": "2025 LiDAR, over the river beside the ship",
+    "material": "stone_golden",
+    "material_source": "https://commons.wikimedia.org/wiki/File:Moshulu_PA1.jpg",
+    "material_note": "The scene's nearest tone to the ship's paint on the photograph",
+    "notes": "The lowest yard's length is on the 2025 photo; the others' lengths and all the yards' heights are read from the photograph (# heuristic)."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.1411946,
+       39.94267208
+      ],
+      [
+       -75.14119455,
+       39.94266758
+      ],
+      [
+       -75.14090204,
+       39.94266976
+      ],
+      [
+       -75.1409021,
+       39.94267426
+      ],
+      [
+       -75.1411946,
+       39.94267208
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "fore yard 4",
+    "height_m": 39.5,
+    "start_year": 2023.8,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "Moshulu, About (permanently docked on Penn's Landing)",
+      "url": "https://www.moshulu.com/about"
+     },
+     {
+      "title": "Wikipedia, Moshulu: 359 ft on deck, beam 46.9 ft, four-masted steel barque, launched 1904",
+      "url": "https://en.wikipedia.org/wiki/Moshulu"
+     },
+     {
+      "title": "Wikimedia Commons, Moshulu",
+      "url": "https://commons.wikimedia.org/wiki/File:Moshulu_PA1.jpg"
+     },
+     {
+      "title": "City of Philadelphia, 2025 orthophotography",
+      "url": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer"
+     },
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     }
+    ],
+    "footprint_method": "outline on the City's 2025 aerial photo (tools/make_landmark_ships.py)",
+    "height_source": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+    "base_m": 39.0,
+    "base_source": "2025 LiDAR, over the river beside the ship",
+    "material": "stone_golden",
+    "material_source": "https://commons.wikimedia.org/wiki/File:Moshulu_PA1.jpg",
+    "material_note": "The scene's nearest tone to the ship's paint on the photograph",
+    "notes": "The lowest yard's length is on the 2025 photo; the others' lengths and all the yards' heights are read from the photograph (# heuristic)."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.1411712,
+       39.94267226
+      ],
+      [
+       -75.14117115,
+       39.94266775
+      ],
+      [
+       -75.14092544,
+       39.94266959
+      ],
+      [
+       -75.1409255,
+       39.94267409
+      ],
+      [
+       -75.1411712,
+       39.94267226
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "fore yard 5",
+    "height_m": 46.5,
+    "start_year": 2023.8,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "Moshulu, About (permanently docked on Penn's Landing)",
+      "url": "https://www.moshulu.com/about"
+     },
+     {
+      "title": "Wikipedia, Moshulu: 359 ft on deck, beam 46.9 ft, four-masted steel barque, launched 1904",
+      "url": "https://en.wikipedia.org/wiki/Moshulu"
+     },
+     {
+      "title": "Wikimedia Commons, Moshulu",
+      "url": "https://commons.wikimedia.org/wiki/File:Moshulu_PA1.jpg"
+     },
+     {
+      "title": "City of Philadelphia, 2025 orthophotography",
+      "url": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer"
+     },
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     }
+    ],
+    "footprint_method": "outline on the City's 2025 aerial photo (tools/make_landmark_ships.py)",
+    "height_source": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+    "base_m": 46.0,
+    "base_source": "2025 LiDAR, over the river beside the ship",
+    "material": "stone_golden",
+    "material_source": "https://commons.wikimedia.org/wiki/File:Moshulu_PA1.jpg",
+    "material_note": "The scene's nearest tone to the ship's paint on the photograph",
+    "notes": "The lowest yard's length is on the 2025 photo; the others' lengths and all the yards' heights are read from the photograph (# heuristic)."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.1411478,
+       39.94267243
+      ],
+      [
+       -75.14114775,
+       39.94266793
+      ],
+      [
+       -75.14094884,
+       39.94266941
+      ],
+      [
+       -75.1409489,
+       39.94267391
+      ],
+      [
+       -75.1411478,
+       39.94267243
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "mainmast",
+    "height_m": 57.0,
+    "start_year": 2023.8,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "Moshulu, About (permanently docked on Penn's Landing)",
+      "url": "https://www.moshulu.com/about"
+     },
+     {
+      "title": "Wikipedia, Moshulu: 359 ft on deck, beam 46.9 ft, four-masted steel barque, launched 1904",
+      "url": "https://en.wikipedia.org/wiki/Moshulu"
+     },
+     {
+      "title": "Wikimedia Commons, Moshulu",
+      "url": "https://commons.wikimedia.org/wiki/File:Moshulu_PA1.jpg"
+     },
+     {
+      "title": "City of Philadelphia, 2025 orthophotography",
+      "url": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer"
+     },
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     }
+    ],
+    "footprint_method": "outline on the City's 2025 aerial photo (tools/make_landmark_ships.py)",
+    "height_source": "read from a photograph and scaled by the ship's length (# heuristic); the 2025 LiDAR finds the mast but thins out toward its top",
+    "base_m": 8.6,
+    "material": "stone_golden",
+    "material_source": "https://commons.wikimedia.org/wiki/File:Moshulu_PA1.jpg",
+    "material_note": "The scene's nearest tone to the ship's paint on the photograph",
+    "base_source": "2025 LiDAR, over the river beside the ship",
+    "notes": "read from a photograph and scaled by the ship's length (# heuristic); the 2025 LiDAR finds the mast but thins out toward its top"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.14104152,
+       39.94242627
+      ],
+      [
+       -75.14104159,
+       39.94243201
+      ],
+      [
+       -75.14104904,
+       39.94243195
+      ],
+      [
+       -75.14104897,
+       39.94242622
+      ],
+      [
+       -75.14104152,
+       39.94242627
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "main yard 1",
+    "height_m": 17.5,
+    "start_year": 2023.8,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "Moshulu, About (permanently docked on Penn's Landing)",
+      "url": "https://www.moshulu.com/about"
+     },
+     {
+      "title": "Wikipedia, Moshulu: 359 ft on deck, beam 46.9 ft, four-masted steel barque, launched 1904",
+      "url": "https://en.wikipedia.org/wiki/Moshulu"
+     },
+     {
+      "title": "Wikimedia Commons, Moshulu",
+      "url": "https://commons.wikimedia.org/wiki/File:Moshulu_PA1.jpg"
+     },
+     {
+      "title": "City of Philadelphia, 2025 orthophotography",
+      "url": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer"
+     },
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     }
+    ],
+    "footprint_method": "outline on the City's 2025 aerial photo (tools/make_landmark_ships.py)",
+    "height_source": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+    "base_m": 17.0,
+    "base_source": "2025 LiDAR, over the river beside the ship",
+    "material": "stone_golden",
+    "material_source": "https://commons.wikimedia.org/wiki/File:Moshulu_PA1.jpg",
+    "material_note": "The scene's nearest tone to the ship's paint on the photograph",
+    "notes": "The lowest yard's length is on the 2025 photo; the others' lengths and all the yards' heights are read from the photograph (# heuristic)."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.14122091,
+       39.94243771
+      ],
+      [
+       -75.14122085,
+       39.94243321
+      ],
+      [
+       -75.14086985,
+       39.94243582
+      ],
+      [
+       -75.1408699,
+       39.94244033
+      ],
+      [
+       -75.14122091,
+       39.94243771
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "main yard 2",
+    "height_m": 25.5,
+    "start_year": 2023.8,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "Moshulu, About (permanently docked on Penn's Landing)",
+      "url": "https://www.moshulu.com/about"
+     },
+     {
+      "title": "Wikipedia, Moshulu: 359 ft on deck, beam 46.9 ft, four-masted steel barque, launched 1904",
+      "url": "https://en.wikipedia.org/wiki/Moshulu"
+     },
+     {
+      "title": "Wikimedia Commons, Moshulu",
+      "url": "https://commons.wikimedia.org/wiki/File:Moshulu_PA1.jpg"
+     },
+     {
+      "title": "City of Philadelphia, 2025 orthophotography",
+      "url": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer"
+     },
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     }
+    ],
+    "footprint_method": "outline on the City's 2025 aerial photo (tools/make_landmark_ships.py)",
+    "height_source": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+    "base_m": 25.0,
+    "base_source": "2025 LiDAR, over the river beside the ship",
+    "material": "stone_golden",
+    "material_source": "https://commons.wikimedia.org/wiki/File:Moshulu_PA1.jpg",
+    "material_note": "The scene's nearest tone to the ship's paint on the photograph",
+    "notes": "The lowest yard's length is on the 2025 photo; the others' lengths and all the yards' heights are read from the photograph (# heuristic)."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.14120921,
+       39.9424378
+      ],
+      [
+       -75.14120915,
+       39.94243329
+      ],
+      [
+       -75.14088155,
+       39.94243574
+      ],
+      [
+       -75.1408816,
+       39.94244024
+      ],
+      [
+       -75.14120921,
+       39.9424378
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "main yard 3",
+    "height_m": 32.5,
+    "start_year": 2023.8,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "Moshulu, About (permanently docked on Penn's Landing)",
+      "url": "https://www.moshulu.com/about"
+     },
+     {
+      "title": "Wikipedia, Moshulu: 359 ft on deck, beam 46.9 ft, four-masted steel barque, launched 1904",
+      "url": "https://en.wikipedia.org/wiki/Moshulu"
+     },
+     {
+      "title": "Wikimedia Commons, Moshulu",
+      "url": "https://commons.wikimedia.org/wiki/File:Moshulu_PA1.jpg"
+     },
+     {
+      "title": "City of Philadelphia, 2025 orthophotography",
+      "url": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer"
+     },
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     }
+    ],
+    "footprint_method": "outline on the City's 2025 aerial photo (tools/make_landmark_ships.py)",
+    "height_source": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+    "base_m": 32.0,
+    "base_source": "2025 LiDAR, over the river beside the ship",
+    "material": "stone_golden",
+    "material_source": "https://commons.wikimedia.org/wiki/File:Moshulu_PA1.jpg",
+    "material_note": "The scene's nearest tone to the ship's paint on the photograph",
+    "notes": "The lowest yard's length is on the 2025 photo; the others' lengths and all the yards' heights are read from the photograph (# heuristic)."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.14119166,
+       39.94243793
+      ],
+      [
+       -75.1411916,
+       39.94243343
+      ],
+      [
+       -75.1408991,
+       39.94243561
+      ],
+      [
+       -75.14089915,
+       39.94244011
+      ],
+      [
+       -75.14119166,
+       39.94243793
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "main yard 4",
+    "height_m": 39.5,
+    "start_year": 2023.8,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "Moshulu, About (permanently docked on Penn's Landing)",
+      "url": "https://www.moshulu.com/about"
+     },
+     {
+      "title": "Wikipedia, Moshulu: 359 ft on deck, beam 46.9 ft, four-masted steel barque, launched 1904",
+      "url": "https://en.wikipedia.org/wiki/Moshulu"
+     },
+     {
+      "title": "Wikimedia Commons, Moshulu",
+      "url": "https://commons.wikimedia.org/wiki/File:Moshulu_PA1.jpg"
+     },
+     {
+      "title": "City of Philadelphia, 2025 orthophotography",
+      "url": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer"
+     },
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     }
+    ],
+    "footprint_method": "outline on the City's 2025 aerial photo (tools/make_landmark_ships.py)",
+    "height_source": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+    "base_m": 39.0,
+    "base_source": "2025 LiDAR, over the river beside the ship",
+    "material": "stone_golden",
+    "material_source": "https://commons.wikimedia.org/wiki/File:Moshulu_PA1.jpg",
+    "material_note": "The scene's nearest tone to the ship's paint on the photograph",
+    "notes": "The lowest yard's length is on the 2025 photo; the others' lengths and all the yards' heights are read from the photograph (# heuristic)."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.14116826,
+       39.9424381
+      ],
+      [
+       -75.1411682,
+       39.9424336
+      ],
+      [
+       -75.1409225,
+       39.94243543
+      ],
+      [
+       -75.14092255,
+       39.94243993
+      ],
+      [
+       -75.14116826,
+       39.9424381
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "main yard 5",
+    "height_m": 46.5,
+    "start_year": 2023.8,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "Moshulu, About (permanently docked on Penn's Landing)",
+      "url": "https://www.moshulu.com/about"
+     },
+     {
+      "title": "Wikipedia, Moshulu: 359 ft on deck, beam 46.9 ft, four-masted steel barque, launched 1904",
+      "url": "https://en.wikipedia.org/wiki/Moshulu"
+     },
+     {
+      "title": "Wikimedia Commons, Moshulu",
+      "url": "https://commons.wikimedia.org/wiki/File:Moshulu_PA1.jpg"
+     },
+     {
+      "title": "City of Philadelphia, 2025 orthophotography",
+      "url": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer"
+     },
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     }
+    ],
+    "footprint_method": "outline on the City's 2025 aerial photo (tools/make_landmark_ships.py)",
+    "height_source": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+    "base_m": 46.0,
+    "base_source": "2025 LiDAR, over the river beside the ship",
+    "material": "stone_golden",
+    "material_source": "https://commons.wikimedia.org/wiki/File:Moshulu_PA1.jpg",
+    "material_note": "The scene's nearest tone to the ship's paint on the photograph",
+    "notes": "The lowest yard's length is on the 2025 photo; the others' lengths and all the yards' heights are read from the photograph (# heuristic)."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.14114485,
+       39.94243828
+      ],
+      [
+       -75.1411448,
+       39.94243377
+      ],
+      [
+       -75.1409459,
+       39.94243526
+      ],
+      [
+       -75.14094595,
+       39.94243976
+      ],
+      [
+       -75.14114485,
+       39.94243828
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "mizzenmast",
+    "height_m": 57.0,
+    "start_year": 2023.8,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "Moshulu, About (permanently docked on Penn's Landing)",
+      "url": "https://www.moshulu.com/about"
+     },
+     {
+      "title": "Wikipedia, Moshulu: 359 ft on deck, beam 46.9 ft, four-masted steel barque, launched 1904",
+      "url": "https://en.wikipedia.org/wiki/Moshulu"
+     },
+     {
+      "title": "Wikimedia Commons, Moshulu",
+      "url": "https://commons.wikimedia.org/wiki/File:Moshulu_PA1.jpg"
+     },
+     {
+      "title": "City of Philadelphia, 2025 orthophotography",
+      "url": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer"
+     },
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     }
+    ],
+    "footprint_method": "outline on the City's 2025 aerial photo (tools/make_landmark_ships.py)",
+    "height_source": "read from a photograph and scaled by the ship's length (# heuristic); the 2025 LiDAR finds the mast but thins out toward its top",
+    "base_m": 8.6,
+    "material": "stone_golden",
+    "material_source": "https://commons.wikimedia.org/wiki/File:Moshulu_PA1.jpg",
+    "material_note": "The scene's nearest tone to the ship's paint on the photograph",
+    "base_source": "2025 LiDAR, over the river beside the ship",
+    "notes": "read from a photograph and scaled by the ship's length (# heuristic); the 2025 LiDAR finds the mast but thins out toward its top"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.14103857,
+       39.94219212
+      ],
+      [
+       -75.14103865,
+       39.94219785
+      ],
+      [
+       -75.14104609,
+       39.9421978
+      ],
+      [
+       -75.14104602,
+       39.94219207
+      ],
+      [
+       -75.14103857,
+       39.94219212
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "mizzen yard 1",
+    "height_m": 17.5,
+    "start_year": 2023.8,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "Moshulu, About (permanently docked on Penn's Landing)",
+      "url": "https://www.moshulu.com/about"
+     },
+     {
+      "title": "Wikipedia, Moshulu: 359 ft on deck, beam 46.9 ft, four-masted steel barque, launched 1904",
+      "url": "https://en.wikipedia.org/wiki/Moshulu"
+     },
+     {
+      "title": "Wikimedia Commons, Moshulu",
+      "url": "https://commons.wikimedia.org/wiki/File:Moshulu_PA1.jpg"
+     },
+     {
+      "title": "City of Philadelphia, 2025 orthophotography",
+      "url": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer"
+     },
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     }
+    ],
+    "footprint_method": "outline on the City's 2025 aerial photo (tools/make_landmark_ships.py)",
+    "height_source": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+    "base_m": 17.0,
+    "base_source": "2025 LiDAR, over the river beside the ship",
+    "material": "stone_golden",
+    "material_source": "https://commons.wikimedia.org/wiki/File:Moshulu_PA1.jpg",
+    "material_note": "The scene's nearest tone to the ship's paint on the photograph",
+    "notes": "The lowest yard's length is on the 2025 photo; the others' lengths and all the yards' heights are read from the photograph (# heuristic)."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.14121796,
+       39.94220356
+      ],
+      [
+       -75.1412179,
+       39.94219905
+      ],
+      [
+       -75.1408669,
+       39.94220167
+      ],
+      [
+       -75.14086696,
+       39.94220617
+      ],
+      [
+       -75.14121796,
+       39.94220356
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "mizzen yard 2",
+    "height_m": 25.5,
+    "start_year": 2023.8,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "Moshulu, About (permanently docked on Penn's Landing)",
+      "url": "https://www.moshulu.com/about"
+     },
+     {
+      "title": "Wikipedia, Moshulu: 359 ft on deck, beam 46.9 ft, four-masted steel barque, launched 1904",
+      "url": "https://en.wikipedia.org/wiki/Moshulu"
+     },
+     {
+      "title": "Wikimedia Commons, Moshulu",
+      "url": "https://commons.wikimedia.org/wiki/File:Moshulu_PA1.jpg"
+     },
+     {
+      "title": "City of Philadelphia, 2025 orthophotography",
+      "url": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer"
+     },
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     }
+    ],
+    "footprint_method": "outline on the City's 2025 aerial photo (tools/make_landmark_ships.py)",
+    "height_source": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+    "base_m": 25.0,
+    "base_source": "2025 LiDAR, over the river beside the ship",
+    "material": "stone_golden",
+    "material_source": "https://commons.wikimedia.org/wiki/File:Moshulu_PA1.jpg",
+    "material_note": "The scene's nearest tone to the ship's paint on the photograph",
+    "notes": "The lowest yard's length is on the 2025 photo; the others' lengths and all the yards' heights are read from the photograph (# heuristic)."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.14120626,
+       39.94220364
+      ],
+      [
+       -75.1412062,
+       39.94219914
+      ],
+      [
+       -75.1408786,
+       39.94220158
+      ],
+      [
+       -75.14087866,
+       39.94220609
+      ],
+      [
+       -75.14120626,
+       39.94220364
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "mizzen yard 3",
+    "height_m": 32.5,
+    "start_year": 2023.8,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "Moshulu, About (permanently docked on Penn's Landing)",
+      "url": "https://www.moshulu.com/about"
+     },
+     {
+      "title": "Wikipedia, Moshulu: 359 ft on deck, beam 46.9 ft, four-masted steel barque, launched 1904",
+      "url": "https://en.wikipedia.org/wiki/Moshulu"
+     },
+     {
+      "title": "Wikimedia Commons, Moshulu",
+      "url": "https://commons.wikimedia.org/wiki/File:Moshulu_PA1.jpg"
+     },
+     {
+      "title": "City of Philadelphia, 2025 orthophotography",
+      "url": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer"
+     },
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     }
+    ],
+    "footprint_method": "outline on the City's 2025 aerial photo (tools/make_landmark_ships.py)",
+    "height_source": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+    "base_m": 32.0,
+    "base_source": "2025 LiDAR, over the river beside the ship",
+    "material": "stone_golden",
+    "material_source": "https://commons.wikimedia.org/wiki/File:Moshulu_PA1.jpg",
+    "material_note": "The scene's nearest tone to the ship's paint on the photograph",
+    "notes": "The lowest yard's length is on the 2025 photo; the others' lengths and all the yards' heights are read from the photograph (# heuristic)."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.14118871,
+       39.94220377
+      ],
+      [
+       -75.14118865,
+       39.94219927
+      ],
+      [
+       -75.14089615,
+       39.94220145
+      ],
+      [
+       -75.14089621,
+       39.94220596
+      ],
+      [
+       -75.14118871,
+       39.94220377
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "mizzen yard 4",
+    "height_m": 39.5,
+    "start_year": 2023.8,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "Moshulu, About (permanently docked on Penn's Landing)",
+      "url": "https://www.moshulu.com/about"
+     },
+     {
+      "title": "Wikipedia, Moshulu: 359 ft on deck, beam 46.9 ft, four-masted steel barque, launched 1904",
+      "url": "https://en.wikipedia.org/wiki/Moshulu"
+     },
+     {
+      "title": "Wikimedia Commons, Moshulu",
+      "url": "https://commons.wikimedia.org/wiki/File:Moshulu_PA1.jpg"
+     },
+     {
+      "title": "City of Philadelphia, 2025 orthophotography",
+      "url": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer"
+     },
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     }
+    ],
+    "footprint_method": "outline on the City's 2025 aerial photo (tools/make_landmark_ships.py)",
+    "height_source": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+    "base_m": 39.0,
+    "base_source": "2025 LiDAR, over the river beside the ship",
+    "material": "stone_golden",
+    "material_source": "https://commons.wikimedia.org/wiki/File:Moshulu_PA1.jpg",
+    "material_note": "The scene's nearest tone to the ship's paint on the photograph",
+    "notes": "The lowest yard's length is on the 2025 photo; the others' lengths and all the yards' heights are read from the photograph (# heuristic)."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.14116531,
+       39.94220395
+      ],
+      [
+       -75.14116525,
+       39.94219945
+      ],
+      [
+       -75.14091955,
+       39.94220128
+      ],
+      [
+       -75.14091961,
+       39.94220578
+      ],
+      [
+       -75.14116531,
+       39.94220395
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "mizzen yard 5",
+    "height_m": 46.5,
+    "start_year": 2023.8,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "Moshulu, About (permanently docked on Penn's Landing)",
+      "url": "https://www.moshulu.com/about"
+     },
+     {
+      "title": "Wikipedia, Moshulu: 359 ft on deck, beam 46.9 ft, four-masted steel barque, launched 1904",
+      "url": "https://en.wikipedia.org/wiki/Moshulu"
+     },
+     {
+      "title": "Wikimedia Commons, Moshulu",
+      "url": "https://commons.wikimedia.org/wiki/File:Moshulu_PA1.jpg"
+     },
+     {
+      "title": "City of Philadelphia, 2025 orthophotography",
+      "url": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer"
+     },
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     }
+    ],
+    "footprint_method": "outline on the City's 2025 aerial photo (tools/make_landmark_ships.py)",
+    "height_source": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+    "base_m": 46.0,
+    "base_source": "2025 LiDAR, over the river beside the ship",
+    "material": "stone_golden",
+    "material_source": "https://commons.wikimedia.org/wiki/File:Moshulu_PA1.jpg",
+    "material_note": "The scene's nearest tone to the ship's paint on the photograph",
+    "notes": "The lowest yard's length is on the 2025 photo; the others' lengths and all the yards' heights are read from the photograph (# heuristic)."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.14114191,
+       39.94220412
+      ],
+      [
+       -75.14114185,
+       39.94219962
+      ],
+      [
+       -75.14094295,
+       39.9422011
+      ],
+      [
+       -75.14094301,
+       39.94220561
+      ],
+      [
+       -75.14114191,
+       39.94220412
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "jiggermast",
+    "height_m": 42.5,
+    "start_year": 2023.8,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "Moshulu, About (permanently docked on Penn's Landing)",
+      "url": "https://www.moshulu.com/about"
+     },
+     {
+      "title": "Wikipedia, Moshulu: 359 ft on deck, beam 46.9 ft, four-masted steel barque, launched 1904",
+      "url": "https://en.wikipedia.org/wiki/Moshulu"
+     },
+     {
+      "title": "Wikimedia Commons, Moshulu",
+      "url": "https://commons.wikimedia.org/wiki/File:Moshulu_PA1.jpg"
+     },
+     {
+      "title": "City of Philadelphia, 2025 orthophotography",
+      "url": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer"
+     },
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     }
+    ],
+    "footprint_method": "outline on the City's 2025 aerial photo (tools/make_landmark_ships.py)",
+    "height_source": "read from a photograph and scaled by the ship's length (# heuristic); the 2025 LiDAR finds the mast but thins out toward its top",
+    "base_m": 8.6,
+    "material": "stone_golden",
+    "material_source": "https://commons.wikimedia.org/wiki/File:Moshulu_PA1.jpg",
+    "material_note": "The scene's nearest tone to the ship's paint on the photograph",
+    "base_source": "2025 LiDAR, over the river beside the ship",
+    "notes": "read from a photograph and scaled by the ship's length (# heuristic); the 2025 LiDAR finds the mast but thins out toward its top"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.14103617,
+       39.9420012
+      ],
+      [
+       -75.14103624,
+       39.94200693
+      ],
+      [
+       -75.14104369,
+       39.94200687
+      ],
+      [
+       -75.14104362,
+       39.94200114
+      ],
+      [
+       -75.14103617,
+       39.9420012
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "spanker boom",
+    "height_m": 12.5,
+    "start_year": 2023.8,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "Moshulu, About (permanently docked on Penn's Landing)",
+      "url": "https://www.moshulu.com/about"
+     },
+     {
+      "title": "Wikipedia, Moshulu: 359 ft on deck, beam 46.9 ft, four-masted steel barque, launched 1904",
+      "url": "https://en.wikipedia.org/wiki/Moshulu"
+     },
+     {
+      "title": "Wikimedia Commons, Moshulu",
+      "url": "https://commons.wikimedia.org/wiki/File:Moshulu_PA1.jpg"
+     },
+     {
+      "title": "City of Philadelphia, 2025 orthophotography",
+      "url": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer"
+     },
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     }
+    ],
+    "footprint_method": "outline on the City's 2025 aerial photo (tools/make_landmark_ships.py)",
+    "height_source": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+    "base_m": 12.0,
+    "base_source": "2025 LiDAR, over the river beside the ship",
+    "material": "stone_golden",
+    "material_source": "https://commons.wikimedia.org/wiki/File:Moshulu_PA1.jpg",
+    "material_note": "The scene's nearest tone to the ship's paint on the photograph",
+    "notes": "On the 2025 photo; its height is read from the photograph (# heuristic)."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.14104279,
+       39.94199861
+      ],
+      [
+       -75.14104101,
+       39.94185722
+      ],
+      [
+       -75.14103516,
+       39.94185726
+      ],
+      [
+       -75.14103694,
+       39.94199865
+      ],
+      [
+       -75.14104279,
+       39.94199861
+      ]
+     ]
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,236 @@
+# Sourced figures for the landmark bridges (DESIGN.md 6.5, "Bridges"). tools/make_bridge_landmarks.py `parts` reads
+# them and writes data/manual/landmarks/<id>.geojson. Every figure was read in the source named, which was opened
+# (quotes verbatim; "checked" means the digits were compared with the page image). A figure no source gives is not
+# here: it is a `# heuristic` in pipeline/config.py (BRIDGE_HEURISTICS) or a LiDAR measurement made by `measure`.
+# A source entry has a verbatim `quote`, or a `summary` where the passage is paraphrased. `derived` marks arithmetic on sourced figures, with the working.
+
+sources:
+  R1: {title: "Board of Engineers (Modjeski, Webster, Ball), Report to the Delaware River Bridge Joint Commission (1921)",
+       url: "https://archive.org/download/ReportToTheDelawareRiverBridgeJointCommission/ReportDelawareRiverBridgeJointCommission_36pgs63178127.pdf"}
+  DRPA_BFB: {title: "DRPA, Benjamin Franklin Bridge (owner's page, read 2026-12-09)", url: "https://www.drpa.org/bridges/ben-franklin-bridge.asp"}
+  ASCE_BFB: {title: "Nemo, 'Philadelphia's Benjamin Franklin Bridge rose above the drama', Civil Engineering (ASCE), June 2026",
+             url: "https://www.asce.org/publications-and-news/civil-engineering-source/civil-engineering-magazine/issues/magazine-issue/article/2026/06/philadelphias-benjamin-franklin-bridge-rose-above-the-drama"}
+  CBS_2016: {title: "CBS Philadelphia, 'The Walt's Facelift', 18 November 2016 (read 2026-12-27)", url: "https://www.cbsnews.com/philadelphia/news/the-walts-facelift"}
+  COMMONS_BFB: {title: "Photograph of the Benjamin Franklin Bridge's towers on Wikimedia Commons (looked at, not copied; docs/sources.md)",
+                url: "https://commons.wikimedia.org/wiki/File:Ben_Franklin_Bridge-3b.jpg"}
+  COMMONS_BFB_BELOW: {title: "Photograph of a tower of the Benjamin Franklin Bridge from below on Wikimedia Commons (looked at, not copied)",
+                      url: "https://commons.wikimedia.org/wiki/File:Benjamin_Franklin_Bridge_(19060494190).jpg"}
+  COMMONS_BFB_PYLON: {title: "Photograph of the Philadelphia anchorage's pylon on Wikimedia Commons (looked at, not copied)",
+                      url: "https://commons.wikimedia.org/wiki/File:Philadelphia_anchor_tower,_Benjamin_Franklin_Bridge,_July_2026.jpg"}
+  DRPA_WW: {title: "DRPA, Walt Whitman Bridge (owner's page, read 2026-12-09)", url: "https://www.drpa.org/bridges/walt-whitman-bridge.asp"}
+  INQ_2007: {title: "Philadelphia Inquirer, 'Bridge overhaul on deck', 26 July 2007",
+             url: "https://www.inquirer.com/philly/news/homepage/20070726_Bridge_overhaul_on_deck.html"}
+  DRPA_BR: {title: "DRPA, Betsy Ross Bridge (owner's page, read 2026-12-09)", url: "https://www.drpa.org/bridges/betsy-ross-bridge.asp"}
+  PENNDOT_NBI: {title: "PennDOT open data, Pennsylvania bridges (National Bridge Inventory fields), queried 2026-12-09",
+                url: "https://gis.penndot.pa.gov/gis/rest/services/opendata/pennsylvaniabridges/MapServer/0"}
+  HST_TP: {title: "Historical Society of Tacony, 'The Tacony-Palmyra Bridge'",
+           url: "https://www.historicalsocietyoftacony.org/archive/?id=33%2FThe-Tacony-Palmyra-Bridge"}
+  HAER_504: {title: "HAER PA-504, Walnut Lane Bridge, data pages (Library of Congress)",
+             url: "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa3600/pa3675/data/pa3675data.pdf"}
+  WQ_1909: {title: "Webster and Quimby, 'Walnut Lane Bridge, Philadelphia', Transactions ASCE 65, Paper 1128 (1909): 423-61",
+            url: "https://archive.org/download/transactionsofam65amer/transactionsofam65amer.pdf"}
+  CR_1876: {title: "Centennial Supplement to Album of Clarke, Reeves & Co. (Phoenixville Bridge Works, 1876), pp. 31-32",
+            url: "https://archive.org/download/CentennialSupplementToAlbumOfClarkeReevesCo/ClarkeReevesCoCca35979_text.pdf"}
+  GUIDE_1876: {title: "The Stranger's Illustrated Pocket Guide to Philadelphia (1876), 'Bridges'",
+               url: "https://archive.org/stream/strangersillustr00phil/strangersillustr00phil_djvu.txt"}
+  HABS_1657: {title: "HABS PA-1657, Girard Avenue Bridge, caption page (Library of Congress)",
+              url: "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa0700/pa0730/data/pa0730cap.pdf"}
+  HAER_92: {title: "HAER PA-92, Strawberry Mansion Bridge, data pages (Library of Congress)",
+            url: "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa3600/pa3696/data/pa3696data.pdf"}
+  EN_1898: {title: "'The Fairmount Park Arch Bridge, Philadelphia', Engineering News 40, no. 5 (4 Aug. 1898): 67-68",
+            url: "https://archive.org/details/sim_enr_engineering-news-record-_1898-08-04_40_5"}
+  HAER_37: {title: "HAER PA-37, Connecting Railway, Schuylkill River Bridge, data pages (Library of Congress)",
+            url: "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa1600/pa1646/data/pa1646data.pdf"}
+  ER_1914: {title: "'Schuylkill River Railroad Bridge', Engineering Record 69, no. 7 (14 Feb. 1914): 196-97",
+            url: "https://archive.org/details/engineering-record_1914-02-14_69_7"}
+  LIDAR: {title: "City of Philadelphia LiDAR, April 2025 (classified LAS, PASDA), measured by tools/make_bridge_landmarks.py measure",
+          url: "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7158"}
+  LIDAR_GRID: {title: "City of Philadelphia LiDAR, April 2025 (PASDA), as 1 m grids of its high-vegetation and building points (tools/make_tree_heights.py)",
+               url: "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7158"}
+  HAER_551: {title: "HAER PA-551, Pennsylvania Railroad, Manayunk Bridge, data pages (Spivey, April 2000; Library of Congress)",
+             url: "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa3700/pa3761/data/pa3761data.pdf"}
+  MAZZEO_1992: {title: "Peter A. Mazzeo, 'A Strength Evaluation of an Undergrade Concrete Arch Bridge' (MS thesis, Lehigh University, 1992)",
+                url: "https://preserve.lehigh.edu/_flysystem/fedora/2023-11/preservebp-3100587.pdf"}
+  HIDDENCITY_2014: {title: "Bradley Maule, 'Starting The Second Life Of A Manayunk Icon', Hidden City Philadelphia, 16 July 2014",
+                    url: "https://hiddencityphila.org/2014/07/starting-the-second-life-of-manayunk-icon/"}
+  WRA_MANAYUNK: {title: "Whitman, Requardt & Associates (the trail's engineers), 'Manayunk Bridge and Ivy Ridge Trail' (read 2026-12-23)",
+                 url: "https://wrallp.com/our-work/manayunk-bridge-and-ivy-ridge-trail"}
+  INQ_2026: {title: "Philadelphia Inquirer, on the Manayunk Bridge's traffic pattern, 27 August 2026",
+             url: "https://www.inquirer.com/news/pennsylvania/manayunk-bridge-traffic-bikes-pedestrians-20260827.html"}
+  WHYY_2015: {title: "WHYY, 'Manayunk Bridge reopens as a trail and a symbol of a changing economy' (2015)",
+              url: "https://whyy.org/articles/manayunk-bridge-reopens-as-a-trail-and-a-symbol-of-a-changing-economy"}
+  BT_GIRARD: {title: "Bridges and Tunnels, 'Girard Point Bridge' (read 2026-12-23)", url: "https://bridgestunnels.com/location/girard-point-bridge/"}
+  WP_GIRARD: {title: "Wikipedia, 'Girard Point Bridge' (read 2026-12-23)", url: "https://en.wikipedia.org/wiki/Girard_Point_Bridge"}
+  COMMONS_GIRARD: {title: "Photographs of the Girard Point Bridge on Wikimedia Commons (docs/sources.md)",
+                   url: "https://commons.wikimedia.org/wiki/Category:Girard_Point_Bridge"}
+
+bridges:
+  ben-franklin-bridge:
+    figures:
+      main_span: {value: 1750, unit: ft, sources: [{ref: DRPA_BFB, quote: "The center span is 1,750' from tower to tower."},
+                  {ref: R1, page: 19, quote: "a main span of 1750 feet center to center of piers"}]}
+      side_span: {value: 717, unit: ft, sources: [{ref: DRPA_BFB, quote: "Each side span is 717' from each tower to each anchorage."}]}
+      tower_height: {value: 382, unit: ft, sources: [{ref: DRPA_BFB, quote: "The towers are 382' feet tall."},
+                     {ref: R1, page: 21, quote: "towers attaining a height of about 380 feet above water level"}],
+                     note: "Datum not stated by DRPA; drawn over the water. The LiDAR's top of the Philadelphia tower is in reports/bridge_lidar.md."}
+      tower_leg_top: {value: 12, unit: ft, sources: [{ref: R1, page: 21, quote: "of 12 feet at the top, widening to 40 feet at the base"}], note: "design, 1921"}
+      tower_leg_base: {value: 40, unit: ft, sources: [{ref: R1, page: 21, quote: "of 12 feet at the top, widening to 40 feet at the base"}], note: "design, 1921"}
+      tower_leg_across: {value: 7, unit: ft, sources: [{ref: R1, page: 21, quote: "Transversely the width is 7 feet, above the floor level."}], note: "design, 1921"}
+      cable_spacing: {value: 89, unit: ft, sources: [{ref: R1, page: 21, quote: "permits the two tower columns to be placed 89 feet apart"}], note: "design, 1921"}
+      main_pier_along: {value: 60, unit: ft, sources: [{ref: R1, page: 19, quote: "With each of the main piers 60 feet wide"}], note: "design, 1921"}
+      main_pier_caisson_across: {value: 143, unit: ft, sources: [{ref: ASCE_BFB, quote: "A structural steel caisson, measuring 69 ft 8 in. by 143 ft"}]}
+      cable_sag: {value: 200, unit: ft, sources: [{ref: R1, page: 21, quote: "For this design 200 feet was chosen as the versed sine"}], note: "design, 1921"}
+      cable_diameter: {value: 30, unit: in, sources: [{ref: ASCE_BFB, quote: "squeezed the cables from a diameter of 35 in. to 30 in."},
+                       {ref: R1, page: 21, quote: "requires a notable increase in cable diameter to 30 inches"}]}
+      suspender_spacing: {value: 20.5, unit: ft, sources: [{ref: R1, page: 21, quote: "Every 20½ feet measured horizontally a circumferential cast steel saddle"}], note: "design, 1921 (checked)"}
+      truss_depth: {value: 28, unit: ft, sources: [{ref: R1, page: 21, quote: "28 feet was adapted for this design"}], note: "design, 1921"}
+      truss_panel_main: {value: 20.5, unit: ft, sources: [{ref: R1, page: 21, quote: "A panel length of 20.5 feet was used for the main span"}], note: "design, 1921"}
+      truss_type: {value: warren, sources: [{ref: R1, page: 21, quote: "The Warren, or simple triangular system"}]}
+      clearance: {value: 135, unit: ft, sources: [{ref: DRPA_BFB, quote: "The bridge is 135' above the river."}]}
+      material_towers: {value: steel, sources: [{ref: R1, page: 21, quote: "fastening the cables securely to the tops of steel towers"}]}
+      material_piers: {value: stone, sources: [{ref: ASCE_BFB, quote: "Granite blocks for the piers came up from Georgia"}]}
+      paint: {value: blue, sources: [{ref: CBS_2016, quote: "Ben Franklin blue"},
+              {ref: COMMONS_BFB, summary: "towers, trusses, and cables all light blue"}]}
+      tower_bracing: {value: lattice struts and X's, sources: [{ref: COMMONS_BFB, summary: "a lattice strut of six X's at the top, three large X's under it with struts between, and a strut arched over the roadway"},
+                      {ref: COMMONS_BFB_BELOW, summary: "under the deck a lattice strut, one large X, and a lattice strut; open below it to the pier"}]}
+      material_pylons: {value: stone, sources: [{ref: COMMONS_BFB_PYLON, summary: "a pale granite pylon with stepped top beside the roadway"}]}
+      opened: {value: 1926.5, sources: [{ref: DRPA_BFB, quote: "Opened to Traffic: July 1, 1926"}], note: "data/manual/road_dates.yaml benjamin-franklin-bridge"}
+      towers_done: {value: 1924.4, sources: [{ref: ASCE_BFB, quote: "Erection and riveting wrapped up on both towers by May 1924."}]}
+  walt-whitman-bridge:
+    figures:
+      main_span: {value: 2000, unit: ft, sources: [{ref: INQ_2007, quote: "support the bridge's 2,000-foot-long main span over the water"},
+                  {ref: PENNDOT_NBI, quote: "BRKEY 39190 MAXSPAN: 1999.99988"}]}
+      side_span: {value: 770, unit: ft, sources: [{ref: INQ_2007, quote: "two, 770-foot-long side spans over land"}]}
+      tower_height: {value: 378, unit: ft, sources: [{ref: INQ_2007, quote: "The 378-foot towers"}], note: "datum not stated; drawn over the water"}
+      cable_diameter: {value: 23, unit: in, sources: [{ref: INQ_2007, quote: "the diameter of each is more than 23 inches"}]}
+      cables: {value: 2, sources: [{ref: INQ_2007, quote: "Each of its two cables is 3,845 feet long"}]}
+      clearance: {value: 150, unit: ft, sources: [{ref: PENNDOT_NBI, quote: "BRKEY 39190 NAVVC: 150.0"}]}
+      material_towers: {value: steel, sources: [{ref: INQ_2007, quote: "required more than 10,000 tons of structural steel"}]}
+      paint: {value: green, sources: [{ref: CBS_2016, quote: "a federal standard color, it's a green"}]}
+      opened: {value: 1957.374, sources: [{ref: DRPA_WW, quote: "Opened to Traffic: May 16, 1957"}], note: "data/manual/road_dates.yaml walt-whitman-bridge"}
+  betsy-ross-bridge:
+    figures:
+      main_span: {value: 729, unit: ft, sources: [{ref: PENNDOT_NBI, quote: "BRKEY 39199 MAXSPAN: 729.0"}]}
+      main_spans: {value: 3, sources: [{ref: PENNDOT_NBI, quote: "BRKEY 39199 MAINSPANS: 3"}]}
+      type: {value: continuous steel truss, sources: [{ref: DRPA_BR, quote: "a continuous steel truss bridge across the Delaware River"}]}
+      clearance: {value: 136.4, unit: ft, sources: [{ref: PENNDOT_NBI, quote: "BRKEY 39199 NAVVC: 136.399994"}]}
+      opened: {value: 1976.329, sources: [{ref: DRPA_BR, quote: "Opened to Traffic: April 30, 1976"}], note: "data/manual/road_dates.yaml betsy-ross-bridge"}
+  girard-point-bridge:
+    axis: [[-75.200417, 39.890213], [-75.194045, 39.894984]]   # the parts' line in plan, south-west to north-east: along the bridge on the City's 2025 photograph
+    half_width_m: 20
+    figures:
+      type: {value: double-decked through cantilevered truss, sources: [{ref: WP_GIRARD, quote: "Double-decked through cantilevered truss bridge"},
+             {ref: PENNDOT_NBI, summary: "BRKEY 38530, 'I-95 DOUBLE DECKER': design 10 (truss, through), material 4 (steel, continuous)"},
+             {ref: BT_GIRARD, quote: "Through Truss"}]}
+      main_span: {value: 700, unit: ft, sources: [{ref: PENNDOT_NBI, quote: "BRKEY 38530 MAXSPAN: 700.0"}], note: "Wikipedia gives 705 ft"}
+      main_spans: {value: 3, sources: [{ref: PENNDOT_NBI, quote: "BRKEY 38530 MAINSPANS: 3"}]}
+      clearance: {value: 140, unit: ft, sources: [{ref: PENNDOT_NBI, quote: "BRKEY 38530 NAVVC: 140.0"}], note: "config.TERRAIN_RIVER_BRIDGE_CLEARANCE_FT: the drawn deck's height"}
+      deck_width: {value: 64, unit: ft, sources: [{ref: PENNDOT_NBI, quote: "BRKEY 38530 DECKWIDTH: 64.0"}]}
+      haunch: {value: "a haunched lower chord at the two river piers; piers of two shafts", sources: [{ref: COMMONS_GIRARD, summary: "seen in 'Girard Point Bridge from Platt Bridge' and 'Phila Girard Point Bridge01'"}]}
+      opened: {value: 1976.25, sources: [{ref: BT_GIRARD, quote: "did not open to traffic until April 1, 1976"}], note: "data/manual/road_dates.yaml girard-point-bridge"}
+  tacony-palmyra-bridge:
+    figures:
+      arch_span: {value: 551, unit: ft, sources: [{ref: PENNDOT_NBI, quote: "BRKEY 39272 MAXSPAN: 551.0"}],
+                  note: "Secondary sources give 523 and 558 ft; the measuring points are not stated"}
+      clearance_arch: {value: 64, unit: ft, sources: [{ref: HST_TP, quote: "The vertical clearance under the center span at high tide is 64 feet."}]}
+      clearance_bascule: {value: 54.1, unit: ft, sources: [{ref: PENNDOT_NBI, quote: "BRKEY 39272 NAVVC: 54.0999985"}]}
+      roadway: {value: 38, unit: ft, sources: [{ref: HST_TP, quote: "and 38 feet wide"}]}
+      opened: {value: 1929.619, sources: [{ref: HST_TP, quote: "A date was set for August 14, 1929 to hold a grand dedication"}], note: "data/manual/road_dates.yaml tacony-palmyra-bridge"}
+  walnut-lane-bridge:
+    figures:
+      total_length: {value: 585, unit: ft, sources: [{ref: HAER_504, page: 3, quote: "for a total length of 585'-0\""},
+                     {ref: WQ_1909, page: "plate facing 428", quote: "Total length of bridge, 585 ft."}]}
+      main_clear_span: {value: 233, unit: ft, sources: [{ref: HAER_504, page: 3, quote: "The main arch has a clear span of 233'-0\""},
+                        {ref: WQ_1909, page: 424, quote: "made 233 ft. between the vertical faces of the piers"}]}
+      main_bearing_span: {value: 240, unit: ft, sources: [{ref: WQ_1909, page: 432, quote: "from center to center of bearings on the skewbacks, is 240 ft."}]}
+      main_rise: {value: 70.5, unit: ft, sources: [{ref: WQ_1909, page: 432, quote: "the rise of the mid-line is 70.5 ft."}]}
+      crown_depth: {value: 14, unit: ft, sources: [{ref: WQ_1909, page: 424, quote: "the depth of the structure at the crown is 14 ft."}]}
+      ring_spring: {value: 9.5, unit: ft, sources: [{ref: WQ_1909, page: 429, quote: "9 ft. 6 in. at the spring and 5 ft. 6 in. at the crown"}]}
+      ring_crown: {value: 5.5, unit: ft, sources: [{ref: WQ_1909, page: 429, quote: "9 ft. 6 in. at the spring and 5 ft. 6 in. at the crown"}]}
+      rib_w_crown: {value: 18, unit: ft, sources: [{ref: WQ_1909, page: 429, quote: "increasing the width from 18 ft. at the crown to 21 ft. 6 in."}]}
+      rib_w_spring: {value: 21.5, unit: ft, sources: [{ref: HAER_504, page: 3, quote: "taper from 21'-6\" wide by 9'-6\" deep at the springing line"}]}
+      rib_gap: {value: 16, unit: ft, sources: [{ref: WQ_1909, page: 426, quote: "The space between the ribs is 16 ft."}]}
+      floor_width: {value: 60, unit: ft, sources: [{ref: WQ_1909, page: 426, quote: "The width of the floor is 60 ft."}]}
+      approach_cc: {value: 60, unit: ft, sources: [{ref: WQ_1909, page: 426, quote: "60 ft. from center to center of the piers, or 53 ft. clear"}]}
+      approach_clear: {value: 53, unit: ft, sources: [{ref: WQ_1909, page: 426, quote: "60 ft. from center to center of the piers, or 53 ft. clear"}]}
+      approach_rib_w: {value: 18, unit: ft, sources: [{ref: WQ_1909, page: 429, quote: "the width being 18 ft. throughout"}]}
+      approach_spans: {value: "3 west, 2 east", sources: [{ref: WQ_1909, page: 426, quote: "three of these spans on the west slope and two on the east"}]}
+      spandrel_post: {value: 4, unit: ft, sources: [{ref: HAER_504, page: 4, quote: "posts measuring 4'-0\" square and placed 24'-0\" on center"}]}
+      spandrel_post_cc: {value: 24, unit: ft, sources: [{ref: HAER_504, page: 4, quote: "posts measuring 4'-0\" square and placed 24'-0\" on center"}]}
+      crown_blank: {value: 60, unit: ft, sources: [{ref: WQ_1909, page: 427, quote: "four 20-ft. arches over each haunch, leaving 60 ft. blank over the crown"}]}
+      floor_over_water: {value: 147, unit: ft, sources: [{ref: WQ_1909, page: 424, quote: "an elevation of 147 ft. above ordinary water level in the creek"}],
+                         note: "The LiDAR's deck over its water, in reports/bridge_lidar.md, checks it"}
+      main_pier_along: {value: 33, unit: ft, derived: "585 - (5 x 53 clear approach spans + 3 x 7 ft approach piers + 233 main clear span) = 66, over two main piers; assumes the 585 ft is between abutment faces",
+                        sources: [{ref: HAER_504, page: 3, quote: "for a total length of 585'-0\""}, {ref: WQ_1909, page: 426, quote: "60 ft. from center to center of the piers, or 53 ft. clear"}]}
+      material: {value: concrete, sources: [{ref: HAER_504, page: 2, quote: "Rubble concrete, a mixture with large stones embedded"}]}
+      opened: {value: 1908.956, sources: [{ref: HAER_504, page: 7, quote: "A formal opening was held on 16 December."}], note: "16 Dec 1908"}
+  strawberry-mansion-bridge:
+    figures:
+      arch_hinge_span: {value: 200, unit: ft, sources: [{ref: HAER_92, page: 6, quote: "Each of the four arches is 200'-0\" long, measured from center to center"}]}
+      arch_cc: {value: 208, unit: ft, sources: [{ref: EN_1898, page: 67, quote: "It consists of four 208 ft. stiff braced arches"}]}
+      ribs: {value: 3, sources: [{ref: HAER_92, page: 6, quote: "Each span has three arch ribs on 28'-0\" centers"}]}
+      rib_spacing: {value: 28, unit: ft, sources: [{ref: HAER_92, page: 6, quote: "Each span has three arch ribs on 28'-0\" centers"}]}
+      panels: {value: 12, sources: [{ref: HAER_92, page: 6, quote: "divided into twelve 16'-8\" panels by the spandrel bracing"}]}
+      crown_depth: {value: 6, unit: ft, sources: [{ref: HAER_92, page: 6, quote: "are 6'-0\" deep between upper and lower chords at the crown"}]}
+      rise_west: {value: 40, unit: ft, sources: [{ref: HAER_92, page: 6, quote: "The westernmost arch rises 40'-0\""}]}
+      rise_east: {value: 47.5, unit: ft, sources: [{ref: HAER_92, page: 6, quote: "easternmost arch rises 47'-6\""}]}
+      rise_middle: {value: [42.5, 45.0], unit: ft, derived: "one springing line for all four arches and a 1.20% grade over them: 208 ft x 0.012 = 2.5 ft more rise per arch eastward (40 + 3 x 2.5 = 47.5, as sourced)",
+                    sources: [{ref: HAER_92, page: 6, quote: "All of the arches have the same springing line"}, {ref: HAER_92, page: 6, quote: "a gentler grade of 1.20 percent"}]}
+      approach_east: {value: [70, 70, 85], unit: ft, sources: [{ref: HAER_92, page: 6, quote: "two 70'-0\" and one 85'-0\" long on the east"}]}
+      approach_west: {value: [70, 70, 40], unit: ft, sources: [{ref: HAER_92, page: 6, quote: "two 70'-0\" and one 40'-0\" long on the west"}]}
+      approach_depth: {value: 6, unit: ft, sources: [{ref: HAER_92, page: 6, quote: "These trusses are approximately 6'-0\" deep"}]}
+      deck_width: {value: 80, unit: ft, sources: [{ref: HAER_92, page: 6, quote: "three modes of transportation on its 80'-0\"-wide deck"}]}
+      floor_beam: {value: 3, unit: ft, sources: [{ref: HAER_92, page: 6, quote: "plate-girder floor beams 36\" deep"}]}
+      material: {value: steel, sources: [{ref: HAER_92, page: 6, quote: "constructed of medium steel and weighs approximately 2,666 tons"}]}
+      material_piers: {value: stone, sources: [{ref: HAER_92, page: 6, quote: "Granite blocks from a Germantown quarry"}]}
+      opened: {value: 1897.449, sources: [{ref: HAER_92, page: 5, quote: "opened to streetcar traffic on 13 June 1897"}]}
+  connecting-railway-bridge:
+    figures:
+      spans_1915_channel: {value: [103, 103], unit: ft, sources: [{ref: HAER_37, page: 7, quote: "two 103'-0\" spans with a single 22'-0\" pier at mid-river"}]}
+      pier_1915_mid: {value: 22, unit: ft, sources: [{ref: HAER_37, page: 7, quote: "two 103'-0\" spans with a single 22'-0\" pier at mid-river"}]}
+      arches_60: {value: [4, 3], unit: count, sources: [{ref: HAER_37, page: 6, summary: "p. 6 lists, from the west: girders over Girard Ave, five 21 ft arches, four 60 ft arches with 7 ft piers, the truss, three 60 ft arches, three 14 ft arches"}]}
+      arch_60: {value: 60, unit: ft, sources: [{ref: HAER_37, page: 7, quote: "varied erratically from 60'-0\" to 60'-8\""}]}
+      pier_60: {value: 7, unit: ft, sources: [{ref: HAER_37, page: 6, summary: "p. 6: four 60 ft arches with 7 ft piers west of the truss"}]}
+      truss_1867: {value: 236.25, unit: ft, sources: [{ref: HAER_37, page: 6, quote: "the 236'-3\" Whipple truss"}, {ref: ER_1914, page: 196, quote: "a double-track bridge about 800 ft. long, with a 236-ft. deck-truss"}]}
+      lansdowne_1867: {value: [21, 21, 21, 21, 21], unit: ft, sources: [{ref: HAER_37, page: 6, quote: "five 21'-0\" stone-faced brick arch spans over Lansdowne Drive"}]}
+      lansdowne_1915: {value: [45, 45], unit: ft, sources: [{ref: HAER_37, page: 7, quote: "two 45'-0\" reinforced concrete arch spans over Landsdowne Drive"}]}
+      ring_crown_60: {value: 4, unit: ft, sources: [{ref: ER_1914, page: 196, quote: "depths of 4 ft. and 5 ft. respectively at the crown of the 60-ft. and 103-ft."}]}
+      ring_crown_103: {value: 5, unit: ft, sources: [{ref: ER_1914, page: 196, quote: "depths of 4 ft. and 5 ft. respectively at the crown of the 60-ft. and 103-ft."}]}
+      widened_1915: {value: 46.5, unit: ft, sources: [{ref: ER_1914, page: 196, quote: "extended south to a width of about 46½ ft."}]}
+      width_1915: {value: 71, unit: ft, sources: [{ref: ER_1914, page: 196, quote: "a continuous platform about 71 ft. wide under the coping"}]}
+      material: {value: stone, sources: [{ref: HAER_37, page: 7, quote: "three tracks' worth of Clearfield County sandstone arches on the north side"}]}
+      opened: {value: 1867.418, sources: [{ref: HAER_37, page: 5, quote: "Opened to traffic on 2 June 1867"}]}
+      truss_replaced: {value: 1897.79, sources: [{ref: HAER_37, page: 6, quote: "constructed a Pratt truss of identical length ... On 17 October 1897"}]}
+      rebuilt: {value: 1915.074, sources: [{ref: HAER_37, page: 7, quote: "PRR declared the entire structure complete on 28 January 1915"}]}
+  manayunk-bridge:
+    walk: way/12316949   # the trail's OpenStreetMap way over the bridge (osm_park_features): the parts' line in plan
+    figures:   # stations and lists run from the Manayunk (north) end, so the sources' south-to-north order is reversed
+      arch_spans: {value: [105, 105, 120, 150, 150, 150, 120, 90, 90], unit: ft, sources: [{ref: HAER_551, page: 2, quote: "three at 150'-0\" over the river"},
+                   {ref: HAER_551, page: 2, summary: "p. 2 lists nine arches from south to north: two at 90 ft over I-76, one at 120, three at 150 over the river, one at 120 over the canal, two at 105 over Green Lane and Main Street"}],
+                   note: "Clear spans: with them, one pier thickness beside the river arches and one for the rest put the eight inner piers within 0.3 m of the steel frames the 2025 survey sees over them (reports/bridge_lidar.md)"}
+      skew: {value: 65, unit: deg, sources: [{ref: HAER_551, page: 2, quote: "saw-toothed lines resulting from the 65-degree skew"}],
+             note: "Its sense is the survey's: the frames and the river piers' bases lie further south on the downstream side"}
+      approaches: {value: "2 half-through girders north, 5 deck girders south", sources: [{ref: HAER_551, page: 2, quote: "two half-through girders on the north approach"},
+                   {ref: MAZZEO_1992, page: 4, quote: "consists of sixteen spans of various construction"}],
+                   note: "HAER's own total says fifteen spans, but its list (5 + 9 + 2) and the thesis make sixteen"}
+      deck_width: {value: 30, unit: ft, sources: [{ref: HIDDENCITY_2014, summary: "gives the bridge as 30 ft wide"}], note: "Taken as the walk between the railings; the survey sees the deck's edges a little further apart"}
+      barrel_width: {value: 360, unit: in, sources: [{ref: MAZZEO_1992, page: 71, summary: "p. 71: the arch model's cross-section is refined up to 360 in; p. 130: the models have to be of a thickness close to the bridge's own"}]}
+      arch_rise: {value: 51.9, unit: ft, derived: "427 px, springing to soffit at the crown, on the elevation of fig. 1.2.1, where the 150 ft clear span is 1,233 px (8.22 px a foot)",
+                  sources: [{ref: MAZZEO_1992, page: 8, summary: "fig. 1.2.1, elevation of one span: the main arch, spandrel arches and walls, deck, and piers"}]}
+      ring_crown: {value: 6.2, unit: ft, derived: "51 px at the crown on fig. 1.2.1 (8.22 px a foot)", sources: [{ref: MAZZEO_1992, page: 8, summary: "fig. 1.2.1"}]}
+      back_crown: {value: 9.7, unit: ft, derived: "80 px from the deck's ledge to the arch's back at the crown on fig. 1.2.1 (8.22 px a foot)", sources: [{ref: MAZZEO_1992, page: 8, summary: "fig. 1.2.1"}]}
+      back_drop: {value: 31.6, unit: ft, derived: "260 px from the arch's back at the crown to its back at the pier's shaft on fig. 1.2.1 (8.22 px a foot)", sources: [{ref: MAZZEO_1992, page: 8, summary: "fig. 1.2.1"}]}
+      spandrel_bay: {value: 15.6, unit: ft, derived: "128 px between the small arches over the main one, ten to the 150 ft span, on fig. 1.2.1 (8.22 px a foot)", sources: [{ref: MAZZEO_1992, page: 8, summary: "fig. 1.2.1"}]}
+      spandrel_wall: {value: 3.3, unit: ft, derived: "27 px, a spandrel wall's thickness on fig. 1.2.1 (8.22 px a foot)", sources: [{ref: MAZZEO_1992, page: 8, summary: "fig. 1.2.1"}]}
+      spandrel_head: {value: 3.4, unit: ft, derived: "28 px from the deck's ledge to the small arches' heads on fig. 1.2.1 (8.22 px a foot)", sources: [{ref: MAZZEO_1992, page: 8, summary: "fig. 1.2.1"}]}
+      end_pier: {value: 14.7, unit: m, derived: "77 px on the general elevation of fig. 1.1.2, where a river arch and its pier are 272 px and 51.8 m", sources: [{ref: MAZZEO_1992, page: 6, summary: "fig. 1.1.2, general bridge plan and elevation with each span and pier labelled"}]}
+      pier_11: {value: 20.0, unit: m, derived: "105 px north of the concrete's end on fig. 1.1.2 (0.19 m a px)", sources: [{ref: MAZZEO_1992, page: 6, summary: "fig. 1.1.2"}]}
+      pier_0: {value: 27.4, unit: m, derived: "142 px south of bent 1 on fig. 1.1.2, where bents 3 and 1 are 226 px and, by the frames over them, 43 m apart", sources: [{ref: MAZZEO_1992, page: 6, summary: "fig. 1.1.2"}]}
+      south_abutment: {value: 56.4, unit: m, derived: "292 px south of bent 1 on fig. 1.1.2, as pier_0", sources: [{ref: MAZZEO_1992, page: 6, summary: "fig. 1.1.2"}]}
+      balconies: {value: "safety niches over the piers", sources: [{ref: HAER_551, page: 2, quote: "balconies above the piers are safety niches"}]}
+      power_lines: {value: "carried on the bridge", sources: [{ref: WHYY_2015, quote: "still carries live power lines"}]}
+      height: {value: 80, unit: ft, sources: [{ref: WRA_MANAYUNK, quote: "a landmark masonry arch structure towering 80 feet over the river"}, {ref: INQ_2026, quote: "Towering 80 feet above the Schuylkill"}],
+               note: "Rounded; the survey's deck stands a few metres higher over the water, and is drawn (reports/bridge_lidar.md)"}
+      material: {value: concrete, sources: [{ref: HAER_551, page: 1, quote: "nine open-spandrel reinforced concrete arches"}]}
+      opened: {value: 1918, sources: [{ref: HAER_551, page: 1, quote: "Date of Construction: 1918"}, {ref: HIDDENCITY_2014, summary: "built 1916 to 1918"}],
+               note: "HAER p. 1: Alexander C. Shand, Chief Engineer, and H. R. Leonard, Engineer of Bridges and Buildings; built by T. L. Eyre. A trail since 30 October 2015 (data/manual/rail_river_bridges.yaml)"}

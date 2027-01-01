@@ -1,0 +1,145 @@
+{
+ "type": "FeatureCollection",
+ "name": "dilworth-park",
+ "landmark": "Dilworth Park",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "headhouse (OSM way 333931832)",
+    "start_year": 2023.5,
+    "end_year": 9999.0,
+    "height_m": 5.5,
+    "height_source": "Eckersley O'Callaghan: 'glass walls up to 18 feet high' (KieranTimberlake: 'nearly 20 feet'); the survey sees through the glass (1 of 447 cells with a roof point)",
+    "footprint_method": "OSM way 333931832 (building=roof, roof:shape=skillion), drawn flat at its walls' height",
+    "position_error_m": 1,
+    "confidence": 1,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "OpenStreetMap way 333931832, ODbL",
+      "url": "https://www.openstreetmap.org/way/333931832"
+     },
+     {
+      "title": "Eckersley O'Callaghan, 'Dilworth Park' (glass engineering): 'glass walls up to 18 feet high'",
+      "url": "https://www.eocengineers.com/projects/dilworth-park-185/"
+     },
+     {
+      "title": "KieranTimberlake, 'Dilworth Park': pavilions 'nearly 20 feet in height', 'laminated structural glass'",
+      "url": "https://kierantimberlake.com/page/dilworth-park"
+     }
+    ],
+    "notes": "dated from the 2025 survey's year less the scene's 1.5-year fade-in (no date researched)",
+    "material": "glass_light",
+    "material_source": "https://kierantimberlake.com/page/dilworth-park",
+    "material_note": "constructed solely of uninterrupted laminated structural glass"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.1648917,
+       39.9523416
+      ],
+      [
+       -75.164861,
+       39.9524787
+      ],
+      [
+       -75.1648528,
+       39.9525155
+      ],
+      [
+       -75.164787,
+       39.9525069
+      ],
+      [
+       -75.164826,
+       39.952333
+      ],
+      [
+       -75.1648576,
+       39.9523371
+      ],
+      [
+       -75.1648917,
+       39.9523416
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "headhouse (OSM way 333931833)",
+    "start_year": 2023.5,
+    "end_year": 9999.0,
+    "height_m": 5.5,
+    "height_source": "Eckersley O'Callaghan: 'glass walls up to 18 feet high' (KieranTimberlake: 'nearly 20 feet'); the survey sees through the glass (0 of 632 cells with a roof point)",
+    "footprint_method": "OSM way 333931833 (building=roof, roof:shape=skillion), drawn flat at its walls' height",
+    "position_error_m": 1,
+    "confidence": 1,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "OpenStreetMap way 333931833, ODbL",
+      "url": "https://www.openstreetmap.org/way/333931833"
+     },
+     {
+      "title": "Eckersley O'Callaghan, 'Dilworth Park' (glass engineering): 'glass walls up to 18 feet high'",
+      "url": "https://www.eocengineers.com/projects/dilworth-park-185/"
+     },
+     {
+      "title": "KieranTimberlake, 'Dilworth Park': pavilions 'nearly 20 feet in height', 'laminated structural glass'",
+      "url": "https://kierantimberlake.com/page/dilworth-park"
+     }
+    ],
+    "notes": "dated from the 2025 survey's year less the scene's 1.5-year fade-in (no date researched)",
+    "material": "glass_light",
+    "material_source": "https://kierantimberlake.com/page/dilworth-park",
+    "material_note": "constructed solely of uninterrupted laminated structural glass"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.1647891,
+       39.9528251
+      ],
+      [
+       -75.1647521,
+       39.9528203
+      ],
+      [
+       -75.1647174,
+       39.9528158
+      ],
+      [
+       -75.164768,
+       39.9525871
+      ],
+      [
+       -75.1648387,
+       39.9525963
+      ],
+      [
+       -75.1648304,
+       39.9526335
+      ],
+      [
+       -75.1647914,
+       39.9528144
+      ],
+      [
+       -75.1647891,
+       39.9528251
+      ]
+     ]
+    ]
+   }
+  }
+ ]
+}

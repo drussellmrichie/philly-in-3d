@@ -1,0 +1,227 @@
+# Rail bridges over water that a source describes (DESIGN.md 7, "Rail bridges over water"; app/src/scene/elevated.ts
+# RAIL_RIVER; written to data/scene/rail_river_bridges.json by pipeline/network.py). Every rail run that crosses today's
+# water is drawn as a river bridge by rule (piers at RAIL_RIVER span_m, no truss, the line's own dates); an entry here
+# replaces the rule's figures with its sources' for the crossing whose longest stretch over water has its middle in
+# `bbox`. The scene draws one bridge per crossing at every date: an entry describes the bridge standing today (or the
+# last one), and its `note` says what stood before.
+#
+# Schema:
+#   id, name:       stable kebab-case id; the bridge in plain words.
+#   bbox:           [west, south, east, north], lon/lat.
+#   span_ft:        the river spans' length. The crossing's water is cut into as many equal spans as this length fits
+#                   best, with a pier at each bank and between each span.
+#   approach_span_ft: where the bridge's spans continue on land (an arch bridge's approaches), the land spans' length:
+#                   piers at that spacing replace the bents along the rest of the raised run.
+#   truss:          through | deck | none. A through truss is drawn (illustrative detail); a deck truss or none is not.
+#   truss_depth_ft: the through truss's depth (else RAIL_RIVER truss_depth_m).
+#   truss_ft:       the length of a single through truss (a swing span), drawn centred on the water; without it, a
+#                   truss over every river span.
+#   stands_to:      how long the bridge stands after its line's last train: a date, or `standing`.
+#   layout:         the river spans and piers in order from Pennsylvania (west) to New Jersey, as a source gives them:
+#                   items {span_ft, truss: petit | pratt | warren, depth_ft, panel_ft, lift: true} and {pier_ft, tower:
+#                   true}. It replaces span_ft's equal spans and truss_depth_ft's flat trusses: a Petit truss is drawn
+#                   with a polygonal top chord; a lift span's Warren truss without a depth takes RAIL_RIVER
+#                   lift_depth_frac. A pier with `tower` carries a vertical-lift tower.
+#   lift_towers:    {bin, start_year}: the City footprint (`bin`) of one lift tower, measured by the LiDAR. It places
+#                   the layout (that tower stands on the first `tower` pier) and gives every tower its plan and
+#                   height; it is drawn as an open steel tower and left out of the buildings layer.
+#   sources:        list of {cite, says, for: [the fields above it supports]}. Opened, not remembered; `uv run pipeline validate` refuses a field no source is `for`.
+#   status:         verified | needs_url | needs_check. A needs_check entry's figures are not used.
+#   note:           optional.
+#
+# HAER data pages are scans without a text layer; the quotes from them were read by OCR from the page images and
+# checked by eye (2026-12-10). "p." is the page number HAER prints.
+bridges:
+  - id: delair-bridge
+    name: Delair Bridge over the Delaware (PRR, 1896; lift span 1959)
+    bbox: [-75.0730, 39.9790, -75.0640, 39.9860]
+    span_ft: 533
+    truss: through
+    truss_depth_ft: 84
+    layout:
+      - {span_ft: 433, truss: petit, depth_ft: 84, panel_ft: 66.625}
+      - {pier_ft: 52, tower: true}
+      - {span_ft: 542, truss: warren, lift: true}
+      - {pier_ft: 53, tower: true}
+      - {span_ft: 323, truss: petit, depth_ft: 60, panel_ft: 53.333}
+      - {pier_ft: 7}
+      - {span_ft: 533, truss: petit, depth_ft: 84, panel_ft: 66.625}
+    lift_towers: {bin: "1082804", start_year: 1959}
+    sources:
+      - cite: >-
+          HAER PA-545, "Pennsylvania & New Jersey Railroad, Delaware River Bridge (Delair Bridge)" (Spivey, 2001), data pages,
+          https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa3700/pa3755/data/pa3755data.pdf
+        says: >-
+          p. 4, Table 1, "1959 configuration": Petit through truss 433, Pier No. 2A 52, Warren through truss (lift span)
+          542, Pier No. 3A 53, Petit through truss (swing span) 323, Pier No. 5 7, Petit through truss 533 (ft). p. 4:
+          "a polygonally curved top chord"; the fixed trusses "divided into 66'-7-1/2" main panels"; the swing span "a
+          60'-0"-deep pin-connected Petit through truss, the six main panels are each 53'-4"". p. 5: "a truss raised
+          and lowered between two towers"; "Winding machinery atop each of the towers"; "a new double-shaft pier No.
+          2A for the west tower" and a second shaft at pier No. 3 "for the east tower"; the lift span is "riveted",
+          its towers erected in 1958-59. Read from the PDF's text layer and the page image, 2026-12-12.
+        for: [layout, lift_towers]
+      - cite: >-
+          City of Philadelphia, LI building footprints (OpenDataPhilly), bin 1082804: the west lift tower's outline,
+          base_elevation and max_hgt from the City's LiDAR, https://opendataphilly.org/datasets/building-footprints/
+        says: >-
+          An outline about 54 by 48 ft in mid-river at the west end of the lift span (OSM way 801411743,
+          bridge:movable=lift), max_hgt 241.2 ft over a base of -3.2 ft.
+        for: [lift_towers]
+      - cite: >-
+          HAER PA-545, "Pennsylvania & New Jersey Railroad, Delaware River Bridge (Delair Bridge)" (Spivey, 2001), data pages,
+          https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa3700/pa3755/data/pa3755data.pdf
+        says: >-
+          p. 4: "The river spans originally consisted of three 533'-0" pin-connected Petit through truss spans, one on
+          the New Jersey side of the 323'-0" swing span and two on the Pennsylvania side"; "The fixed trusses are
+          84'-0" deep at mid-span". p. 5: from 1959 "a riveted Warren through truss, 542'-0" long between bearings"
+          lift span replaced the fixed truss west of the swing span. Cover page: "Date of Construction: 1895-96",
+          "Dates of Alteration: 1958-59". p. 5: the bridge "remains in active service today" (2001).
+        for: [span_ft, truss, truss_depth_ft]
+    status: verified
+    note: >-
+      Drawn in its 1959 configuration at every date. The layout is placed from the west tower's footprint; the east
+      tower takes its plan and height (a lift span hangs level between towers of one height). The Petit trusses' end
+      depth, the lift span's depth and panels, the towers' bracing, and the steel's colour are by rule (RAIL_RIVER;
+      the colour, a rust red, is a heuristic tone: no source read gives the paint). The New Jersey tower is outside
+      the City's footprints. The swing span is drawn closed.
+
+  - id: manayunk-bridge
+    name: Manayunk Bridge over the Schuylkill (PRR, 1918; the Manayunk Bridge Trail since 2015)
+    bbox: [-75.2290, 40.0235, -75.2245, 40.0275]
+    span_ft: 150
+    approach_span_ft: 105
+    truss: none
+    arch: open_spandrel
+    stands_to: standing
+    sources:
+      - cite: >-
+          HAER PA-551, "Pennsylvania Railroad, Manayunk Bridge" (Spivey, 2000), data pages,
+          https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa3700/pa3761/data/pa3761data.pdf
+        says: >-
+          Cover page: "Date of Construction: 1918", "Structure Types: Concrete arch, riveted deck and half-through
+          girders". p. 2: nine open-spandrel concrete arches, "two at 90'-0" over the Schuylkill Expressway (I-76), one
+          at 120'-0", three at 150'-0" over the river, one at 120'-0" over the Schuylkill Canal, and two at 105'-0" over
+          Green Lane and Main Street", with steel girders on the approaches. p. 3: SEPTA ran trains across "only until
+          1986".
+        for: [span_ft, approach_span_ft, truss, arch]
+      - cite: >-
+          PhillyVoice, "Manayunk Bridge Trail officially opens", 30 October 2015,
+          https://www.phillyvoice.com/manayunk-bridge-trail-officially-opens/
+        says: >-
+          The trail over the bridge opened that Friday (30 October 2015); "SEPTA suspended rail service over the
+          bridge in 1986."
+        for: [stands_to]
+    status: verified
+    note: >-
+      The bridge stood unused from 1986 and carries a trail from 30 October 2015, so it is drawn after its track's
+      last train. The 1884 wrought-iron truss bridge it replaced stood just downstream (HAER PA-551 p. 2); the scene
+      draws the 1918 bridge from 1884. The approaches' land spans are drawn at 105 ft, the arches over the two
+      streets; the source gives 90 to 120 ft arches and steel girders there.
+
+  - id: columbia-bridge
+    name: Columbia Railroad Bridge over the Schuylkill (1834; iron 1886; concrete arches 1921), CSX today
+    bbox: [-75.2060, 39.9842, -75.2020, 39.9872]
+    span_ft: 100.2
+    approach_span_ft: 70
+    truss: none
+    arch: spandrel_unknown
+    sources:
+      - cite: >-
+          Samuel Tobias Wagner, "The Reconstruction of the Columbia Bridge, Philadelphia", Transactions of the Wagner
+          Free Institute of Science 10 (1923): 15-27, https://archive.org/details/vol911transactio00unse
+        says: >-
+          p. 15: "Originally built in wood in 1834, it was rebuilt in wrought iron in 1886, and finally in concrete in
+          1921." p. 19: "eight concrete arch spans, two over the east and west drives in Fairmount Park, each with 70
+          foot clear spans, and six arches over the Schuylkill River with clear spans of 100 ft., 2 1/2 ins. each".
+          p. 18: the 1886 bridge was "seven double track, wrought iron through truss" spans "about 150 ft. each".
+        for: [span_ft, approach_span_ft, truss, arch]
+    status: verified
+    note: >-
+      The scene draws today's arches back to 1834; the iron through trusses of 1886 to 1921 are not drawn. The
+      passage read does not describe the arches' spandrels, so they are drawn open, by rule.
+
+  - id: reading-falls-bridge
+    name: Reading Railroad's Falls Bridge over the Schuylkill at East Falls (stone arches, 1853-56), CSX today
+    bbox: [-75.1945, 40.0050, -75.1905, 40.0080]
+    span_ft: 78
+    approach_span_ft: 78
+    truss: none
+    arch: filled_spandrel
+    sources:
+      - cite: >-
+          HAER PA-39 addendum, "Philadelphia and Reading Railroad, Schuylkill River Viaduct (Falls Bridge)" (Spivey, 2001), data pages,
+          https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa1600/pa1647/data/pa1647data.pdf
+        says: >-
+          p. 4: "Dates of Construction: 1853-56", "Structure Type: Stone arch". p. 5: "six spans, each 78'-0", over the
+          river and East River Drive", besides five 9 ft arches and a 30 ft arch over West River Drive.
+        for: [span_ft, approach_span_ft, truss, arch]
+    status: verified
+    note: >-
+      The source gives the type as stone arch; the spandrels are drawn as solid masonry walls, the form of a stone
+      arch viaduct, which the passage read does not describe in words.
+
+  - id: pwb-bridge-no-1
+    name: PW&B (PRR) Bridge No. 1 at Grays Ferry (swing span, 1902); the Schuylkill Crossing Swing Bridge since 2026
+    bbox: [-75.2075, 39.9390, -75.2030, 39.9420]
+    truss: through
+    truss_ft: 226.6
+    stands_to: standing
+    sources:
+      - cite: >-
+          HAER PA-547, "Philadelphia, Wilmington & Baltimore Railroad, Bridge No. 1" (Spivey, 2000), data pages,
+          https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa3700/pa3757/data/pa3757data.pdf
+        says: >-
+          Cover page: "Date of Construction: 1902", "Structure Type: Through truss swing span; riveted deck girder",
+          "Present Use: Railroad bridge (abandoned)". p. 2: "a 226'-7" long swing span pivoting on a cylindrical stone
+          pier roughly at mid-stream ... a riveted steel through truss". p. 3: Conrail "abandoned the Grays Ferry
+          Bridge soon thereafter and left it permanently open".
+        for: [truss, truss_ft]
+      - cite: >-
+          City of Philadelphia, announcement of the opening of the Schuylkill Crossing Swing Bridge, 13 November 2026,
+          https://www.phila.gov/2026-11-16-the-streets-department-of-transportation-and-schuylkill-river-development-corporation-announce-the-opening-of-the-schuylkill-crossing-swing-bridge/
+        says: >-
+          The trail's new swing truss stands on the historic piers; "Both approach spans are rehabilitated historic
+          structures from the existing train swing bridge"; "The new swing truss is smaller and lighter than the
+          previous rail crossing."
+        for: [stands_to]
+    status: verified
+    note: >-
+      Drawn closed, as a rail bridge, from its line's start, and kept after the line's end since its piers and
+      approaches stand today. The swing span stood open from Conrail's abandonment, its truss was replaced by the
+      trail's lighter one, and the date the old truss came down was not found in a source read; the drawing keeps one
+      truss throughout.
+
+  - id: bo-schuylkill-bridge
+    name: B&O (CSX) swing bridge over the Schuylkill below Grays Ferry (1886; rebuilt 1910)
+    bbox: [-75.2080, 39.9340, -75.2035, 39.9370]
+    truss: through
+    sources:
+      - cite: >-
+          Lead only: Wikipedia, "B&O Railroad Bridge", https://en.wikipedia.org/wiki/B%26O_Railroad_Bridge
+        says: >-
+          "The three-span through truss bridge with a center swing span" of 1910 (no citation for the type or the
+          year); the 1886 bridge "a four-span iron through truss bridge with a center swing span" (citing Harwood 2002
+          and Patton 1893).
+        for: [truss]
+    status: needs_check
+    note: >-
+      No primary source read for the 1910 bridge's spans or type. Leads: W. Patton, Treatise on Civil Engineering
+      (1893), p. 130; Railway Track & Structures, October 2004. Until then the crossing takes the rule.
+
+  - id: suburban-station-bridge
+    name: Regional Rail's bridge over the Schuylkill at 30th Street Station (PRR, 1930)
+    bbox: [-75.1808, 39.9545, -75.1782, 39.9572]
+    truss: none
+    arch: filled_spandrel
+    sources:
+      - cite: >-
+          "The Pennsylvania Railroad's Philadelphia Improvements, Part I", PhillyHistory blog, 15 October 2009,
+          https://blog.phillyhistory.org/index.php/2009/10/the-pennsylvania-railroads-philadelphia-improvements-part-i/
+        says: >-
+          Commuter trains leaving Suburban Station crossed the river on a "newly constructed stone arch bridge"; the
+          station opened on 28 September 1930.
+        for: [truss, arch]
+    status: verified
+    note: >-
+      A stone arch is drawn with solid spandrel walls. No source read gives the number of arches or their spans: the
+      piers stand at the rule's spacing (RAIL_RIVER).

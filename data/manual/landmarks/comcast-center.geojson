@@ -1,0 +1,886 @@
+{
+ "type": "FeatureCollection",
+ "name": "comcast-center",
+ "landmark": "Comcast Center",
+ "features": [
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.1687105,
+       39.9549386
+      ],
+      [
+       -75.1684813,
+       39.9549106
+      ],
+      [
+       -75.1682599,
+       39.9548831
+      ],
+      [
+       -75.1682317,
+       39.9548796
+      ],
+      [
+       -75.168235,
+       39.9548633
+      ],
+      [
+       -75.168254,
+       39.9547703
+      ],
+      [
+       -75.168274,
+       39.9546729
+      ],
+      [
+       -75.1682783,
+       39.9546506
+      ],
+      [
+       -75.1683104,
+       39.9546539
+      ],
+      [
+       -75.1685341,
+       39.9546815
+      ],
+      [
+       -75.16876,
+       39.9547094
+      ],
+      [
+       -75.1687861,
+       39.9547121
+      ],
+      [
+       -75.1687832,
+       39.9547267
+      ],
+      [
+       -75.1687425,
+       39.9549234
+      ],
+      [
+       -75.1687386,
+       39.9549421
+      ],
+      [
+       -75.1687105,
+       39.9549386
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "part": "part 333339072",
+    "start_year": 2008.0,
+    "end_year": 9999.0,
+    "height_m": 296.73,
+    "height_source": "OpenStreetMap height=296.726; agrees with CTBUH's architectural height",
+    "footprint_method": "OpenStreetMap building:part way 333339072, clipped to the city footprint",
+    "position_error_m": 2,
+    "confidence": 1,
+    "status": "needs_url",
+    "sources": [
+     {
+      "title": "OpenStreetMap contributors, building:part way 333339072 (ODbL)",
+      "url": "https://www.openstreetmap.org/way/333339072"
+     },
+     {
+      "title": "CTBUH Skyscraper Center, Philadelphia list (building id 546): architectural height 296.73 m",
+      "url": "https://www.skyscrapercenter.com/city/philadelphia/map"
+     }
+    ],
+    "notes": "Massing (DESIGN.md 6.5) from OpenStreetMap building parts.",
+    "material": "glass_light",
+    "material_source": "https://enclos.com/project/comcast-center/",
+    "material_note": "A lightly tinted and reflective glass is used throughout the tower's remaining facade"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.1681393,
+       39.9548517
+      ],
+      [
+       -75.1681784,
+       39.9546614
+      ],
+      [
+       -75.168226,
+       39.9546671
+      ],
+      [
+       -75.168274,
+       39.9546729
+      ],
+      [
+       -75.168254,
+       39.9547703
+      ],
+      [
+       -75.168235,
+       39.9548633
+      ],
+      [
+       -75.1681393,
+       39.9548517
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "part": "part 336855449",
+    "start_year": 2008.0,
+    "end_year": 9999.0,
+    "height_m": 269.75,
+    "height_source": "OpenStreetMap height=269.748; not checked against a measured source",
+    "footprint_method": "OpenStreetMap building:part way 336855449, clipped to the city footprint",
+    "position_error_m": 2,
+    "confidence": 0,
+    "status": "needs_url",
+    "sources": [
+     {
+      "title": "OpenStreetMap contributors, building:part way 336855449 (ODbL)",
+      "url": "https://www.openstreetmap.org/way/336855449"
+     },
+     {
+      "title": "CTBUH Skyscraper Center, Philadelphia list (building id 546): architectural height 296.73 m",
+      "url": "https://www.skyscrapercenter.com/city/philadelphia/map"
+     }
+    ],
+    "notes": "Massing (DESIGN.md 6.5) from OpenStreetMap building parts.",
+    "material": "glass_light",
+    "material_source": "https://enclos.com/project/comcast-center/",
+    "material_note": "A lightly tinted and reflective glass is used throughout the tower's remaining facade"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.1688291,
+       39.9547323
+      ],
+      [
+       -75.1688788,
+       39.9547384
+      ],
+      [
+       -75.1688469,
+       39.9548923
+      ],
+      [
+       -75.168838,
+       39.9549351
+      ],
+      [
+       -75.1687425,
+       39.9549234
+      ],
+      [
+       -75.1687832,
+       39.9547267
+      ],
+      [
+       -75.1688291,
+       39.9547323
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "part": "part 336855450",
+    "start_year": 2008.0,
+    "end_year": 9999.0,
+    "height_m": 269.75,
+    "height_source": "OpenStreetMap height=269.748; not checked against a measured source",
+    "footprint_method": "OpenStreetMap building:part way 336855450, clipped to the city footprint",
+    "position_error_m": 2,
+    "confidence": 0,
+    "status": "needs_url",
+    "sources": [
+     {
+      "title": "OpenStreetMap contributors, building:part way 336855450 (ODbL)",
+      "url": "https://www.openstreetmap.org/way/336855450"
+     },
+     {
+      "title": "CTBUH Skyscraper Center, Philadelphia list (building id 546): architectural height 296.73 m",
+      "url": "https://www.skyscrapercenter.com/city/philadelphia/map"
+     }
+    ],
+    "notes": "Massing (DESIGN.md 6.5) from OpenStreetMap building parts.",
+    "material": "glass_light",
+    "material_source": "https://enclos.com/project/comcast-center/",
+    "material_note": "A lightly tinted and reflective glass is used throughout the tower's remaining facade"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.1685341,
+       39.9546815
+      ],
+      [
+       -75.1683104,
+       39.9546539
+      ],
+      [
+       -75.168322,
+       39.9545941
+      ],
+      [
+       -75.1687729,
+       39.9546486
+      ],
+      [
+       -75.16876,
+       39.9547094
+      ],
+      [
+       -75.1685341,
+       39.9546815
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "part": "part 336855440",
+    "start_year": 2008.0,
+    "end_year": 9999.0,
+    "height_m": 266.7,
+    "height_source": "OpenStreetMap height=266.703; not checked against a measured source",
+    "footprint_method": "OpenStreetMap building:part way 336855440, clipped to the city footprint",
+    "position_error_m": 2,
+    "confidence": 0,
+    "status": "needs_url",
+    "sources": [
+     {
+      "title": "OpenStreetMap contributors, building:part way 336855440 (ODbL)",
+      "url": "https://www.openstreetmap.org/way/336855440"
+     },
+     {
+      "title": "CTBUH Skyscraper Center, Philadelphia list (building id 546): architectural height 296.73 m",
+      "url": "https://www.skyscrapercenter.com/city/philadelphia/map"
+     }
+    ],
+    "notes": "Massing (DESIGN.md 6.5) from OpenStreetMap building parts.",
+    "material": "glass_light",
+    "material_source": "https://enclos.com/project/comcast-center/",
+    "material_note": "A lightly tinted and reflective glass is used throughout the tower's remaining facade"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.1684813,
+       39.9549106
+      ],
+      [
+       -75.1687105,
+       39.9549386
+      ],
+      [
+       -75.1687004,
+       39.954987
+      ],
+      [
+       -75.1686976,
+       39.9550004
+      ],
+      [
+       -75.1685015,
+       39.9549766
+      ],
+      [
+       -75.1682469,
+       39.9549458
+      ],
+      [
+       -75.1682599,
+       39.9548831
+      ],
+      [
+       -75.1684813,
+       39.9549106
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "part": "part 336855442",
+    "start_year": 2008.0,
+    "end_year": 9999.0,
+    "height_m": 266.7,
+    "height_source": "OpenStreetMap height=266.703; not checked against a measured source",
+    "footprint_method": "OpenStreetMap building:part way 336855442, clipped to the city footprint",
+    "position_error_m": 2,
+    "confidence": 0,
+    "status": "needs_url",
+    "sources": [
+     {
+      "title": "OpenStreetMap contributors, building:part way 336855442 (ODbL)",
+      "url": "https://www.openstreetmap.org/way/336855442"
+     },
+     {
+      "title": "CTBUH Skyscraper Center, Philadelphia list (building id 546): architectural height 296.73 m",
+      "url": "https://www.skyscrapercenter.com/city/philadelphia/map"
+     }
+    ],
+    "notes": "Massing (DESIGN.md 6.5) from OpenStreetMap building parts.",
+    "material": "glass_light",
+    "material_source": "https://enclos.com/project/comcast-center/",
+    "material_note": "A lightly tinted and reflective glass is used throughout the tower's remaining facade"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.168322,
+       39.9545941
+      ],
+      [
+       -75.1683305,
+       39.9545498
+      ],
+      [
+       -75.1687821,
+       39.9546044
+      ],
+      [
+       -75.1687729,
+       39.9546486
+      ],
+      [
+       -75.168322,
+       39.9545941
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "part": "part 336855451",
+    "start_year": 2008.0,
+    "end_year": 9999.0,
+    "height_m": 69.0,
+    "height_source": "OpenStreetMap height=69; not checked against a measured source",
+    "footprint_method": "OpenStreetMap building:part way 336855451, clipped to the city footprint",
+    "position_error_m": 2,
+    "confidence": 0,
+    "status": "needs_url",
+    "sources": [
+     {
+      "title": "OpenStreetMap contributors, building:part way 336855451 (ODbL)",
+      "url": "https://www.openstreetmap.org/way/336855451"
+     },
+     {
+      "title": "CTBUH Skyscraper Center, Philadelphia list (building id 546): architectural height 296.73 m",
+      "url": "https://www.skyscrapercenter.com/city/philadelphia/map"
+     }
+    ],
+    "notes": "Massing (DESIGN.md 6.5) from OpenStreetMap building parts.",
+    "material": "glass_light",
+    "material_source": "https://enclos.com/project/comcast-center/",
+    "material_note": "A 120' tall public winter garden clad entirely by glass sits at the base"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.1683305,
+       39.9545498
+      ],
+      [
+       -75.1683531,
+       39.9544402
+      ],
+      [
+       -75.16879953934362,
+       39.95449437377332
+      ],
+      [
+       -75.1687988,
+       39.9544976
+      ],
+      [
+       -75.1687926,
+       39.9545247
+      ],
+      [
+       -75.1687843,
+       39.9545609
+      ],
+      [
+       -75.1687904,
+       39.9545625
+      ],
+      [
+       -75.1687864,
+       39.9545798
+      ],
+      [
+       -75.1687821,
+       39.9545988
+      ],
+      [
+       -75.16878322520336,
+       39.95459895321918
+      ],
+      [
+       -75.1687821,
+       39.9546044
+      ],
+      [
+       -75.1683305,
+       39.9545498
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "part": "part 336855441",
+    "start_year": 2008.0,
+    "end_year": 9999.0,
+    "height_m": 34.0,
+    "height_source": "OpenStreetMap height=34; not checked against a measured source",
+    "footprint_method": "OpenStreetMap building:part way 336855441, clipped to the city footprint",
+    "position_error_m": 2,
+    "confidence": 0,
+    "status": "needs_url",
+    "sources": [
+     {
+      "title": "OpenStreetMap contributors, building:part way 336855441 (ODbL)",
+      "url": "https://www.openstreetmap.org/way/336855441"
+     },
+     {
+      "title": "CTBUH Skyscraper Center, Philadelphia list (building id 546): architectural height 296.73 m",
+      "url": "https://www.skyscrapercenter.com/city/philadelphia/map"
+     }
+    ],
+    "notes": "Massing (DESIGN.md 6.5) from OpenStreetMap building parts.",
+    "material": "glass_light",
+    "material_source": "https://enclos.com/project/comcast-center/",
+    "material_note": "A 120' tall public winter garden clad entirely by glass sits at the base"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.1683531,
+       39.9544402
+      ],
+      [
+       -75.1683643,
+       39.9543858
+      ],
+      [
+       -75.16879946630932,
+       39.95443860583204
+      ],
+      [
+       -75.1687929,
+       39.9544671
+      ],
+      [
+       -75.1688054,
+       39.9544688
+      ],
+      [
+       -75.16879953934362,
+       39.95449437377332
+      ],
+      [
+       -75.1683531,
+       39.9544402
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "part": "part 336875906",
+    "start_year": 2008.0,
+    "end_year": 9999.0,
+    "height_m": 10.0,
+    "height_source": "OpenStreetMap height=10; not checked against a measured source",
+    "footprint_method": "OpenStreetMap building:part way 336875906, clipped to the city footprint",
+    "position_error_m": 2,
+    "confidence": 0,
+    "status": "needs_url",
+    "sources": [
+     {
+      "title": "OpenStreetMap contributors, building:part way 336875906 (ODbL)",
+      "url": "https://www.openstreetmap.org/way/336875906"
+     },
+     {
+      "title": "CTBUH Skyscraper Center, Philadelphia list (building id 546): architectural height 296.73 m",
+      "url": "https://www.skyscrapercenter.com/city/philadelphia/map"
+     }
+    ],
+    "notes": "Massing (DESIGN.md 6.5) from OpenStreetMap building parts.",
+    "material": "glass_light",
+    "material_source": "https://enclos.com/project/comcast-center/",
+    "material_note": "A 120' tall public winter garden clad entirely by glass sits at the base"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.1690267,
+       39.9550418
+      ],
+      [
+       -75.168806,
+       39.9550118
+      ],
+      [
+       -75.168804,
+       39.9550207
+      ],
+      [
+       -75.1687441,
+       39.9550125
+      ],
+      [
+       -75.1687366,
+       39.9550451
+      ],
+      [
+       -75.1681774,
+       39.9549691
+      ],
+      [
+       -75.1681849,
+       39.9549365
+      ],
+      [
+       -75.1681268,
+       39.9549286
+      ],
+      [
+       -75.1681394,
+       39.9548737
+      ],
+      [
+       -75.1680884,
+       39.9548668
+      ],
+      [
+       -75.1681419,
+       39.9546334
+      ],
+      [
+       -75.1681875,
+       39.9546396
+      ],
+      [
+       -75.1682131,
+       39.954528
+      ],
+      [
+       -75.1683028,
+       39.9545402
+      ],
+      [
+       -75.168307,
+       39.9545218
+      ],
+      [
+       -75.1683121,
+       39.9544996
+      ],
+      [
+       -75.1683182,
+       39.9545004
+      ],
+      [
+       -75.168325,
+       39.9544708
+      ],
+      [
+       -75.1683319,
+       39.9544406
+      ],
+      [
+       -75.168339,
+       39.9544096
+      ],
+      [
+       -75.1683446,
+       39.9544103
+      ],
+      [
+       -75.1683564,
+       39.954359
+      ],
+      [
+       -75.1688038,
+       39.9544198
+      ],
+      [
+       -75.16879946630932,
+       39.95443860583204
+      ],
+      [
+       -75.1683643,
+       39.9543858
+      ],
+      [
+       -75.1683531,
+       39.9544402
+      ],
+      [
+       -75.1683305,
+       39.9545498
+      ],
+      [
+       -75.168322,
+       39.9545941
+      ],
+      [
+       -75.1683104,
+       39.9546539
+      ],
+      [
+       -75.1682783,
+       39.9546506
+      ],
+      [
+       -75.168274,
+       39.9546729
+      ],
+      [
+       -75.168226,
+       39.9546671
+      ],
+      [
+       -75.1681784,
+       39.9546614
+      ],
+      [
+       -75.1681393,
+       39.9548517
+      ],
+      [
+       -75.168235,
+       39.9548633
+      ],
+      [
+       -75.1682317,
+       39.9548796
+      ],
+      [
+       -75.1682599,
+       39.9548831
+      ],
+      [
+       -75.1682469,
+       39.9549458
+      ],
+      [
+       -75.1685015,
+       39.9549766
+      ],
+      [
+       -75.1686976,
+       39.9550004
+      ],
+      [
+       -75.1687004,
+       39.954987
+      ],
+      [
+       -75.1687105,
+       39.9549386
+      ],
+      [
+       -75.1687386,
+       39.9549421
+      ],
+      [
+       -75.1687425,
+       39.9549234
+      ],
+      [
+       -75.168838,
+       39.9549351
+      ],
+      [
+       -75.1688469,
+       39.9548923
+      ],
+      [
+       -75.1688788,
+       39.9547384
+      ],
+      [
+       -75.1688291,
+       39.9547323
+      ],
+      [
+       -75.1687832,
+       39.9547267
+      ],
+      [
+       -75.1687861,
+       39.9547121
+      ],
+      [
+       -75.16876,
+       39.9547094
+      ],
+      [
+       -75.1687729,
+       39.9546486
+      ],
+      [
+       -75.1687821,
+       39.9546044
+      ],
+      [
+       -75.16878322520336,
+       39.95459895321918
+      ],
+      [
+       -75.1688291,
+       39.9546052
+      ],
+      [
+       -75.1688278,
+       39.9546107
+      ],
+      [
+       -75.1688821,
+       39.9546181
+      ],
+      [
+       -75.1688735,
+       39.9546557
+      ],
+      [
+       -75.1688735,
+       39.9546558
+      ],
+      [
+       -75.168879,
+       39.9546566
+      ],
+      [
+       -75.1688735,
+       39.9546805
+      ],
+      [
+       -75.1690205,
+       39.9547004
+      ],
+      [
+       -75.169037,
+       39.9546289
+      ],
+      [
+       -75.1690579,
+       39.9546318
+      ],
+      [
+       -75.169165,
+       39.9546463
+      ],
+      [
+       -75.1691956,
+       39.9546505
+      ],
+      [
+       -75.1691932,
+       39.954661
+      ],
+      [
+       -75.1691919,
+       39.9546666
+      ],
+      [
+       -75.169173,
+       39.9547547
+      ],
+      [
+       -75.1691209,
+       39.9547482
+      ],
+      [
+       -75.1690921,
+       39.9547446
+      ],
+      [
+       -75.1690898,
+       39.9547555
+      ],
+      [
+       -75.1690485,
+       39.9549516
+      ],
+      [
+       -75.1690267,
+       39.9550418
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "part": "base 1",
+    "start_year": 2008.0,
+    "end_year": 9999.0,
+    "height_m": 10.0,
+    "height_source": "heuristic: the footprint's area outside the OpenStreetMap parts with a height, drawn at 10.0 m, the lowest OSM part (# heuristic)",
+    "footprint_method": "city footprint less the OpenStreetMap parts",
+    "position_error_m": 2,
+    "confidence": 0,
+    "status": "needs_url",
+    "sources": [
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     }
+    ],
+    "notes": "The parts here carry no height in OpenStreetMap.",
+    "material": "glass_light",
+    "material_source": "https://enclos.com/project/comcast-center/",
+    "material_note": "A 120' tall public winter garden clad entirely by glass sits at the base"
+   }
+  }
+ ]
+}

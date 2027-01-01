@@ -1,0 +1,535 @@
+# Raised rail runs: when a rail line's viaduct, high bridge, or elevated track came into use (reports/grade_audit.md,
+# section 2). A raised run is a stretch of an OpenHistoricalMap rail line that the terrain profiles draw more than
+# 3 m over the upper ground for at least 15 m, on an OSM bridge or by the dip rule. The profile is not dated, so the
+# scene draws each run on its structure from the line's own start year, even where the structure came later.
+#
+# PROPOSED, NOT YET READ BY THE PIPELINE. These dates are recorded for the step that will date the profiles: before
+# an entry's start_year, its run should be drawn at the upper ground (its structure height, tgO, set to 0), as the
+# made-ground dates do for cuts and fills (data/manual/made_ground_dates.yaml, which dates earth, not structures).
+# The elevated-line pieces with their own dates in data/manual/rail_dates.yaml (the Els, the Reading Viaduct, the
+# Chinese Wall) are not repeated here.
+#
+# Schema (one entry per structure, or per stretch of a line raised in one work):
+#   id:          kebab-case, stable.
+#   name:        the structure, in plain words.
+#   line:        the railroad that built it, and the line's name today (OSM `name`).
+#   where:       list of {bbox: [west, south, east, north] in lon/lat, osm_ids: [OSM way ids of the structure]}.
+#                A run takes this entry when its midpoint lies in a bbox. The bbox is the run's ends padded by 15 m;
+#                osm_ids are the OSM bridge ways in it (data/raw/osm_structures.json), for reading and for matching.
+#   runs:        the raised runs this entry covers, as measured on master aae5c13 (scene built 2026-12-08) from
+#                data/scene/terrain_profiles against max(today, pre) of data/raw/terrain_3dep/terrain_dated.npz:
+#                {length_m, height_m (median over the run), line_start (the rail layer's start, OHM's year)}. For
+#                reading only: the rail layer's src ids change from build to build, so they are not recorded.
+#   start_year:  when trains first ran on the raised structure. Decimal where the day is known. Equal to
+#                line_start where the line was built on its structure (the entry then confirms the current drawing).
+#   before:      what the line did here before start_year: at_grade (on the street or the ground), lower (on a lower
+#                structure), none (no line here), or unknown (no source says; the entry's note gives what is known).
+#   structure:   optional: steel, where a source says the viaduct is of steel. It stands on the El's slender steel columns
+#                (pipeline/config.py STRUCTURE's sizes), not on a masonry viaduct's piers; without it, the viaduct rule.
+#   work:        [first year, last year] of the work, where a source gives it.
+#   sources:     list of {cite: URL, or a full citation with page; says: what it says, in short}. Opened, not
+#                remembered.
+#   confidence:  2  a record of the work itself (engineers' paper, railroad or commission report) dates it;
+#                1  a secondary source dates it;
+#                0  no source.
+#   status:      verified | needs_url | needs_check (as in content/timeline.yaml). needs_check entries carry no URL
+#                and confidence 0.
+#   note:        optional.
+#
+# Sources used by several entries:
+#   Wilson (1899): William Bender Wilson, History of the Pennsylvania Railroad Company (Philadelphia: Henry T. Coates,
+#     1899), https://archive.org/details/historypennsylv00wilsgoog
+#   Schotter (1927): H. W. Schotter, The Growth and Development of the Pennsylvania Railroad Company (Philadelphia,
+#     1927), https://archive.org/details/growthdevelopmen0000hwsc
+#   PRR Chronology: Christopher T. Baer, "A General Chronology of the Pennsylvania Railroad Company, Its
+#     Predecessors and Successors and Its Historical Context" (Pennsylvania Railroad Technical & Historical Society),
+#     one PDF a year, archived from www.prrths.com/Hagley/ by the Wayback Machine. A compiled chronology, so a
+#     secondary source; each entry names its own source in parentheses.
+#   HAER: Historic American Engineering Record data pages (National Park Service), Library of Congress,
+#     https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/... (full path in each entry).
+#
+# Runs are listed by length, longest first, within each railroad.
+
+entries:
+
+  # ------------------------------------------------------------------------------------------------- Reading
+  - id: reading-ninth-street-viaduct
+    name: Ninth Street four-track viaduct, Fairmount Avenue to Master Street (Girard Avenue station over the street)
+    line: Philadelphia, Germantown and Norristown Railroad (Reading); SEPTA Main Line today
+    where:
+      - {bbox: [-75.1517, 39.9680, -75.1501, 39.9746], osm_ids: [50165854, 98678984, 98679020, 98679039, 770006197, 770006198, 770006199, 770006200]}
+    runs:
+      - {length_m: 716, height_m: 6.5, line_start: 1832.43}
+    structure: steel
+    start_year: 1911.0
+    before: at_grade
+    work: [1909, 1911]
+    sources:
+      - cite: >-
+          Samuel Tobias Wagner, "The Elevation of the Tracks of the Philadelphia, Germantown and Norristown Railroad",
+          Transactions of the American Society of Civil Engineers 76 (1913), paper 1275, pp. 1819-1910, viaduct
+          pp. 1823 and 1846, "Principal Construction Dates" p. 1897, https://archive.org/details/transactionsofam76amer
+        says: >-
+          From Brown Street "the tracks are over the bed of Ninth Street and are carried on a four-track, steel
+          viaduct", on a tangent "as far as Master Street"; a new elevated station over Girard Avenue. Before the work
+          the tracks came down "to the street level at Fairmount Avenue" (p. 1820). Green to Berks: foundations for
+          the viaduct begun 2 June 1909; "January 1st, 1911. Two tracks in service on east side, high level, on
+          viaduct and trestle. All grade crossings gone."; full service on all tracks 17 December 1911.
+    confidence: 2
+    status: verified
+    note: >-
+      The same work as made_ground_dates.yaml reading-ninth-street-elevation-green-to-berks (the fill north and south
+      of the viaduct), and the same date.
+
+  - id: reading-manayunk-cresson-street-viaduct
+    name: Cresson Street viaduct through Manayunk's business district, Roxborough Street to Green Lane
+    line: Philadelphia, Germantown and Norristown Railroad (Reading); SEPTA Manayunk/Norristown Line today
+    where:
+      - {bbox: [-75.2257, 40.0255, -75.2219, 40.0271], osm_ids: [43285511, 98619774]}
+    runs:
+      - {length_m: 327, height_m: 5.7, line_start: 1834.80}
+    structure: steel
+    start_year: 1930.7
+    before: at_grade
+    work: [1929, 1930]
+    sources:
+      - cite: >-
+          "Reading Completes Grade Separation Work at Manayunk, Pa.", Railway Age 90, no. 5 (31 January 1931),
+          pp. 276 ff., https://archive.org/details/sim_railway-age_1931-01-31_90_5
+        says: >-
+          The work "was completed last September" (1930). From Cotton Street north six blocks "the railroad tracks
+          occupied the center of the street"; "the new tracks are carried overhead on a structural steel viaduct".
+          The work's sections: fill "extending north to Roxborough street, the viaduct section north to Green lane".
+    confidence: 2
+    status: verified
+    note: >-
+      The same work as made_ground_dates.yaml reading-pgn-manayunk-elevation (the embankment south of the viaduct
+      and the cut north of it), and the same date. On the City's street centerlines Cresson Street meets Roxborough
+      Avenue and Cotton Street near (-75.2220, 40.0256) and Green Lane near (-75.2270, 40.0271): the run lies between.
+
+  - id: reading-columbia-bridge
+    name: Columbia Bridge over the Schuylkill (Philadelphia and Reading's Columbia Railroad crossing)
+    line: Philadelphia and Columbia Railroad, 1834, later the Reading; Reading's freight line (CSX) today
+    where:
+      - {bbox: [-75.2052, 39.9847, -75.2030, 39.9869], osm_ids: [12110909, 43117622]}
+    runs:
+      - {length_m: 272, height_m: 11.0, line_start: 1834.0}
+    start_year: 1834.0
+    before: none
+    work: null
+    sources:
+      - cite: >-
+          S. T. Wagner, "The Reconstruction of the Columbia Bridge", Transactions of the Wagner Free Institute of
+          Science of Philadelphia 9-11, pp. 15-24, https://archive.org/details/vol911transactio00unse
+        says: >-
+          "Originally built in wood in 1834, it was rebuilt in wrought iron in 1886, and finally in concrete in 1921."
+          Trains moved to the new up-stream half "on March 24, 1920". The new tracks are "about three ft. above the
+          level on the old bridge".
+    confidence: 1
+    status: verified
+    note: >-
+      The line crossed here on a bridge from 1834, at about today's height (three rebuildings on the same crossing),
+      so the run's current date is right.
+
+  - id: reading-falls-bridge
+    name: Falls Bridge over the Schuylkill at East Falls (Port Richmond branch)
+    line: Philadelphia and Reading, Falls of Schuylkill to Port Richmond branch, 1842; CSX today
+    where:
+      - {bbox: [-75.1934, 40.0063, -75.1913, 40.0068], osm_ids: [12113358, 12192046, 98666983]}
+    runs:
+      - {length_m: 153, height_m: 8.5, line_start: 1842.0}
+    start_year: 1842.0
+    before: none
+    work: null
+    sources:
+      - cite: >-
+          J. Thomas Scharf and Thompson Westcott, History of Philadelphia, 1609-1884 (Philadelphia, 1884), vol. 3,
+          p. 2165, https://archive.org/details/historyofphilade03scha
+        says: The branch "from Falls of Schuylkill to Port Richmond on the Delaware, was completed in 1842."
+      - cite: >-
+          J. Dutton Steele, Transactions of the American Society of Civil Engineers 1 (1870), p. 211,
+          https://archive.org/details/transactionsofamciven01amer
+        says: >-
+          The stone Falls Bridge: "the work was commenced in 1853, and finished in 1856"; it occupies "exactly the
+          same site as did the wooden structure for which it is the substitute".
+    confidence: 1
+    status: verified
+    note: >-
+      Raised from the branch's opening, so the run's current date is right. The wooden bridge may have been out of
+      use for a time after a fire: Scharf's list of fires has the "Reading Railroad bridge" under 1842, and HAER
+      PA-39 has a fire end the first bridge after about three years; neither gives the rebuilding date. Not matched
+      to a run here: the Reading's Bridge at West Falls (HAER PA-553, pa3700/pa3765), built May 1889 to February
+      1890.
+
+  - id: reading-wissahickon-creek-bridge
+    name: Reading's bridge over the mouth of the Wissahickon Creek (five stone arches, 1882; a wooden viaduct before)
+    line: Philadelphia, Germantown and Norristown Railroad (Reading); SEPTA Manayunk/Norristown Line today
+    where:
+      - {bbox: [-75.2071, 40.0150, -75.2052, 40.0157], osm_ids: [42705851, 98619777]}
+    runs:
+      - {length_m: 140, height_m: 11.1, line_start: 1834.80}
+    start_year: 1834.80
+    before: none
+    work: [1874, 1882]
+    sources:
+      - cite: >-
+          Scharf & Westcott, History of Philadelphia, 1609-1884 (L. H. Everts, 1884), vol. 3, pp. 2178-79,
+          https://archive.org/details/historyofphilade03scha
+        says: >-
+          The engineers found a point "near the mouth of that stream, where a viaduct might be built at an elevation
+          of about seventy feet. A wooden bridge was thrown across this chasm", "four hundred and seventy-three feet
+          in length"; "It was finished and the road was opened to Manayunk Oct. 18, 1834."
+      - cite: >-
+          Philadelphia and Reading Railroad Company, Report of the President and Managers ... for the year ending
+          November 30, 1874, pp. 79-80 (bound with 1873-77), https://archive.org/details/reportofpresiden1873phil
+        says: >-
+          "The work on the new bridge crossing the Wissahickon creek, on the Germantown and Norristown Branch, was
+          commenced in September, and prosecuted with vigor, until the approach of winter compelled us to cease
+          operations."
+      - cite: >-
+          The same, for the year ending November 30, 1881, p. 62 (bound with 1878-83),
+          https://archive.org/details/reportofpresiden1878phil
+        says: >-
+          "The erection of Wissahickon bridge ... commenced in 1874, and suspended for six years, was again resumed in
+          May last"; the eastern abutment "will partly fall into the masonry belonging to the old bridge, which has to
+          be taken down, and the tracks supported by temporary trestle-works"; "The improved alignment of this new
+          location of the bridge".
+      - cite: >-
+          The same, for the year ending November 30, 1882, Report of the Chief Engineer, p. 68,
+          https://archive.org/details/reportofpresiden1878phil (also reportofpresiden1882phil)
+        says: >-
+          "The work of constructing the new Wissahickon bridge, carrying the Germantown and Norristown Branch on five
+          stone arches, across the creek of that name, which was re-commenced in May, 1881, has been vigorously
+          prosecuted, is now completed, and the trade is passing over it."
+    confidence: 2
+    status: verified
+    note: >-
+      The line crossed the creek high from its opening: on a wooden viaduct about 70 ft up from 18 Oct 1834, and on
+      the present five stone arches from late 1882, built beside the old bridge on an improved alignment. A raised run
+      here from the line's start is right; the run's geometry is the 1882 bridge's. That the standing bridge is the
+      1882 one rests on its five arches and position; no later rebuilding was found. Fires: the Press (Philadelphia),
+      20 Aug 1862, local column "The Wissahickon Bridge", https://archive.org/details/per_the-press_the-press_1862-08-20_1 ,
+      reports a burning of the bridge that "has not retarded travel" (not read further).
+
+  # ------------------------------------------------------------------------------------------------- Pennsylvania Railroad
+  - id: prr-delair-bridge
+    name: Delair bridge over the Delaware and its trestle on the Pennsylvania side
+    line: Delaware River Railroad and Bridge Company (PRR), 1896; Delair Branch (Conrail) and NJ Transit Atlantic City Line today
+    where:
+      - {bbox: [-75.0759, 39.9798, -75.0649, 39.9873], osm_ids: [30086519, 98885533, 801411743, 801411744, 801411745, 801411746]}
+      - {bbox: [-75.0768, 39.9874, -75.0760, 39.9881], osm_ids: [30086519, 98885533]}
+    runs:
+      - {length_m: 1212, height_m: 11.6, line_start: 1896.3}
+      - {length_m: 59, height_m: 4.4, line_start: 1896.3}
+    start_year: 1896.3
+    before: none
+    work: [1895, 1896]
+    sources:
+      - cite: Wilson (1899), vol. I, p. 229 (OCR page), https://archive.org/details/historypennsylv00wilsgoog
+        says: >-
+          "The bridge was opened for traffic April 19, 1896"; on the Pennsylvania side "the bridge is approached by an
+          iron trestle 2200 feet long", on the New Jersey side by one 320 feet long; the piers carry the bridge "at
+          the height of 50 feet above high tide".
+    confidence: 1
+    status: verified
+    note: >-
+      The line was built on this structure, so the run's current date is right. The drawbridge was later replaced
+      by a lift span (not looked into: it does not change when the crossing stood). Two parallel tracks give two
+      runs of about the same length; one is listed.
+
+  - id: prr-25th-street-elevation
+    name: 25th Street elevated freight line, Grays Ferry Avenue to Passyunk Avenue (concrete viaduct, two lines of piers)
+    line: PRR and B&O joint line on 25th Street; CSX Philadelphia Subdivision today
+    where:
+      - {bbox: [-75.1891, 39.9218, -75.1852, 39.9394], osm_ids: [50110329, 59617079]}
+      - {bbox: [-75.1894, 39.9203, -75.1890, 39.9210], osm_ids: [50110331, 96156948]}
+    runs:
+      - {length_m: 1949, height_m: 6.5, line_start: 1862.07}
+      - {length_m: 647, height_m: 6.5, line_start: 1862.07}
+      - {length_m: 50, height_m: 6.1, line_start: 1862.07}
+    start_year: 1929.1
+    before: at_grade
+    work: [1926, 1929]
+    sources:
+      - cite: >-
+          HAER PA-549, "Pennsylvania Railroad, 25th Street Elevated" (Spivey, 2001) data pages,
+          https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa3700/pa3759/data/pa3759data.pdf
+        says: >-
+          "Dates of Construction: 1926-28". The route was set by an ordinance of December 1924; the contract went to
+          Sinclair & Grigg on 10 June 1926; "work dragged on until November 1928". Piers "occur in two parallel
+          lines". Cites the Public Service Commission's First Annual Report (1914), pp. 211-212: the line then
+          "crosses 8 public highways, all at grade".
+      - cite: >-
+          PRR Chronology, 1929, http://web.archive.org/web/20060316172251/http://www.prrths.com/Hagley/PRR1929%20Jul%2004.wd.pdf
+        says: >-
+          "ca. Feb. 1929 Track elevation completed on 25th Street between Grays Ferry and Passyunk Avenue in South
+          Philadelphia. (to be completed from Passyunk Ave to Broad St. on June 1.)"
+    confidence: 1
+    status: verified
+    note: >-
+      start_year is the chronology's "ca. Feb. 1929"; the HAER record has the work end in November 1928, so the
+      date is good to a few months. The 647 m run is the second track beside the first. The 50 m run lies just south
+      of Passyunk Avenue, where the chronology's second stretch (Passyunk Avenue to Broad Street, 1 June 1929)
+      begins; it is put here, with the first stretch's date, as the nearer of the two.
+
+  - id: prr-west-philadelphia-elevated
+    name: West Philadelphia Elevated ("High Line"), the freight viaduct from Zoo to Arsenal on the Schuylkill's west bank
+    line: PRR, 1904; CSX today
+    where:
+      - {bbox: [-75.1923, 39.9465, -75.1883, 39.9498], osm_ids: [30953527, 133569928, 134093262]}
+      - {bbox: [-75.1878, 39.9638, -75.1848, 39.9665], osm_ids: [133569928, 134086166, 134086173, 1467129900]}
+      - {bbox: [-75.1928, 39.9426, -75.1905, 39.9439], osm_ids: [30952981, 30952985, 96159193, 134093252]}
+      - {bbox: [-75.1924, 39.9463, -75.1904, 39.9473], osm_ids: [30953527, 134093262]}
+      - {bbox: [-75.1909, 39.9422, -75.1898, 39.9428], osm_ids: [30952985, 134093252]}
+    runs:
+      - {length_m: 465, height_m: 16.8, line_start: 1866.5}
+      - {length_m: 349, height_m: 18.9, line_start: 1866.0}
+      - {length_m: 204, height_m: 19.6, line_start: 1862.07}
+      - {length_m: 160, height_m: 16.7, line_start: 1838.0}
+      - {length_m: 76, height_m: 9.7, line_start: 1862.07}
+    start_year: 1904.29
+    before: at_grade
+    work: [1903, 1904]
+    sources:
+      - cite: >-
+          PRR Chronology, 1904, http://web.archive.org/web/20060316170253/http://www.prrths.com/Hagley/PRR1904%20Mar%2005.pdf
+        says: >-
+          "Apr. 15, 1904 West Philadelphia Elevated ("High Line") opens as a separate route for freight trains
+          through the West Philadelphia terminal area between later "ZOO" and "ARSENAL"; structure not fully
+          completed until end of year." The 1902 volume: "Nov. 26, 1902 PRR Board authorizes ... construction of
+          West Philadelphia Elevated freight line".
+      - cite: >-
+          HAER PA-38 addendum, "Pennsylvania Railroad, West Philadelphia Elevated (Brick Viaduct) (High Line)"
+          (Spivey, 2000) data pages,
+          https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa1600/pa1645/data/pa1645data.pdf
+        says: >-
+          "Date of Construction: 1903", from the construction contracts. "Contractors began work on the High Line
+          soon after" the City ordinance of 24 December 1902; "All spans currently date to 1903, except for the
+          southernmost five, which the PRR replaced in 1932".
+      - cite: >-
+          Railroad Gazette 35, no. 13 (27 March 1903), https://archive.org/details/sim_railway-age_1903-03-27_35_13
+        says: >-
+          Among the PRR's improvements at Philadelphia, "a new elevated double-track freight line connecting the
+          West Philadelphia freight yards with the great coal piers at Greenwich. This line begins near 36th
+          street".
+    confidence: 1
+    status: verified
+    note: >-
+      The High Line was a new route above the older lines, which stayed at grade below it; OpenHistoricalMap gives
+      its track the older lines' years (1838 to 1866). Before 1904 the line should be drawn at the ground, where the
+      older tracks ran. The 76 m run, near Grays Ferry Avenue, joins the 25th Street line's piece; it is put here
+      because the High Line's south end comes down to that junction.
+
+  - id: prr-52nd-street-flying-junction
+    name: 52nd Street flying junction (westbound main line carried over the yard throat and the Schuylkill Division)
+    line: PRR main line and Schuylkill Division, 1902; Amtrak Keystone Corridor and SEPTA today
+    where:
+      - {bbox: [-75.2261, 39.9762, -75.2221, 39.9778], osm_ids: [50111833, 761391743]}
+      - {bbox: [-75.2286, 39.9777, -75.2259, 39.9792], osm_ids: [50111768, 50111828, 50111830, 50111833, 50111842, 761391743]}
+    runs:
+      - {length_m: 349, height_m: 6.4, line_start: 1850.79}
+      - {length_m: 244, height_m: 6.4, line_start: 1850.79}
+    start_year: 1902.8
+    before: at_grade
+    work: [1902, 1902]
+    sources:
+      - cite: >-
+          HAER PA-546, "Pennsylvania Railroad, 52nd Street Bridge" (Spivey, 2001) data pages,
+          https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa3700/pa3756/data/pa3756data.pdf
+        says: >-
+          "Date of Construction ... 1902", from the construction contract; the finished structure was described by
+          Engineering Record in October 1902, and American Bridge was paid on 20 December 1902.
+      - cite: >-
+          PRR Chronology, 1902, http://web.archive.org/web/20051212205821/http://www.prrths.com:80/Hagley/PRR1902%20Mar%2005.pdf
+        says: >-
+          "1902 Flying junction and new station built at 52nd Street; westbound passenger line carried over yard
+          throat and eastbound Schuylkill Division in tunnel under main line."
+      - cite: >-
+          Railroad Gazette 35, no. 13 (27 March 1903), https://archive.org/details/sim_railway-age_1903-03-27_35_13
+        says: >-
+          The track carried over the junction rises so that at the 52nd Street station "it is on the level of the third floor of the
+          station, at a height of 35 ft. above the grade of the street".
+    confidence: 1
+    status: verified
+    note: >-
+      start_year is October 1902, when the structure stood finished; no opening day was found. The main line's
+      older embankment beside Lancaster Avenue is not dated here.
+
+  - id: prr-manayunk-bridge
+    name: Manayunk Bridge over the Schuylkill (the "S-Bridge")
+    line: Pennsylvania Schuylkill Valley Railroad (PRR), 1884; a trail today
+    where:
+      - {bbox: [-75.2277, 40.0241, -75.2261, 40.0279], osm_ids: [12316949, 43285511, 98619774]}
+    runs:
+      - {length_m: 408, height_m: 15.8, line_start: 1884.36}
+    start_year: 1884.36
+    before: none
+    work: null
+    sources:
+      - cite: >-
+          HAER PA-551, "Pennsylvania Railroad, Manayunk Bridge" (Spivey, 2000) data pages, p. 2,
+          https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa3700/pa3761/data/pa3761data.pdf
+        says: >-
+          "A previous double-track, wrought-iron truss bridge on this site was completed in 1884"; "The PRR replaced
+          the Manayunk Bridge in 1918". Header: "Date of Construction: 1918."
+      - cite: >-
+          Engineering News-Record 78, no. 8 (24 May 1917), article on the new Manayunk bridge (figure: "New
+          Pennsylvania R.R. Bridge Crosses Schuylkill River on Curve"), https://archive.org/details/sim_enr_1917-05-24_78_8
+        says: >-
+          The concrete arch bridge is "now approaching completion", the old one "being replaced on entirely new
+          alignment"; "The old bridge, built in 1884".
+    confidence: 1
+    status: verified
+    note: >-
+      The line crossed the river high from its opening, so the run's current date is right for a raised crossing.
+      The scene draws today's 1918 bridge, which stands just upstream of the 1884 one on a different curve; that is
+      a geometry matter, not a date one. No source gives the old bridge's height; a deck truss joining the same two
+      approaches suggests about the same.
+
+  - id: prr-connecting-railway-schuylkill-bridge
+    name: Connecting Railway bridge over the Schuylkill, Kelly Drive, and Girard Avenue
+    line: Connecting Railway (PRR), 1867; Amtrak Northeast Corridor today
+    where:
+      - {bbox: [-75.1962, 39.9748, -75.1928, 39.9771], osm_ids: [43117601, 43117612, 85141538, 85145232, 92803792, 96343219, 96503857, 96503907, 320470338, 704457071, 793056171, 793056172, 793056173, 1025332853, 1025332854, 1025332855]}
+    runs:
+      - {length_m: 343, height_m: 9.8, line_start: 1867.42}
+    start_year: 1867.42
+    before: none
+    work: null
+    sources:
+      - cite: >-
+          HAER PA-37, "Pennsylvania Railroad, Connecting Railway Bridge" (Spivey, 2001) data pages, pp. 5-7,
+          https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa1600/pa1646/data/pa1646data.pdf
+        says: >-
+          "Opened to traffic on 2 June 1867", with arches and girders over the river and the drives from the start.
+          Rebuilt from October 1912; "PRR declared the entire structure complete on 28 January 1915".
+    confidence: 1
+    status: verified
+    note: Raised from the line's opening, so the run's current date is right.
+
+  - id: septa-airport-line-i95-bridge
+    name: Airport Line bridge over I-95 into the airport
+    line: SEPTA Airport Line, 1985
+    where:
+      - {bbox: [-75.2564, 39.8793, -75.2535, 39.8823], osm_ids: [46699643, 61694723]}
+    runs:
+      - {length_m: 370, height_m: 11.2, line_start: 1838.0}
+    start_year: 1985.32
+    before: none
+    work: null
+    sources:
+      - cite: SEPTA, "Airport Line Turns 40" (published 2025-04-24), https://wwww.septa.org/news/airport-line-turns-40/
+        says: "SEPTA's Airport Line was established on April 28, 1985"
+      - cite: SEPTA, "41 Years and Counting" (published 2026-04-28), https://wwww.septa.org/news/41-years-and-counting/
+        says: >-
+          "SEPTA inherited all of its Regional Rail lines from existing railroads except one—the Airport Line—which
+          we constructed and opened on this day in 1985!"
+      - cite: >-
+          SEPTA, "Airport Line | Celebrating 25 Years" (2010), archived at
+          http://web.archive.org/web/20100429005245/http://www.septa.org:80/service/rail/anniversary.html
+        says: "April 28, 1985 Airport Line service begins"
+      - cite: >-
+          OpenStreetMap ways 46699643 and 61694723 (data/raw/osm_structures.json, read 2026-12-09), ODbL
+        says: >-
+          Both tracks of the run are tagged bridge=yes, layer 2, name "Airport Line", owner and operator
+          Southeastern Pennsylvania Transportation Authority.
+      - cite: Wikipedia, "Airport Line (SEPTA)", https://en.wikipedia.org/wiki/Airport_Line_(SEPTA)
+        says: >-
+          "West of the airport, the line breaks from the old right-of-way and a new bridge carries it over I-95 and
+          into the airport terminals".
+    confidence: 1
+    status: verified
+    note: >-
+      The bridge carries only the Airport Line into the terminals, a line SEPTA built and opened on 28 April 1985, so
+      no trains ran on it before then. No record of the bridge's own construction was found: the federal grants
+      (UMTA press releases 115-74, 3 Jul 1974, https://rosap.ntl.bts.gov/view/dot/82334 , and 75-74, 16 Jul 1975,
+      https://rosap.ntl.bts.gov/view/dot/82065) fund the line's construction without naming its structures. The
+      run's track in the scene is OpenHistoricalMap way 201844619, dated 1838-01 with no end, so the scene draws this
+      1985 bridge from 1838; rail_dates.yaml cannot re-date a stretch of an OHM way (see the proposal in the dates
+      research notes of 2026-12-09).
+
+  # ------------------------------------------------------------------------------------------------- Baltimore and Ohio
+  - id: bo-schuylkill-grays-ferry-bridge
+    name: B&O bridge over the Schuylkill at Grays Ferry (swing bridge)
+    line: Baltimore and Ohio Philadelphia extension, 1886; CSX today
+    where:
+      - {bbox: [-75.2071, 39.9351, -75.2044, 39.9359], osm_ids: [50108054, 59676576, 300816124, 300816125, 300816126, 300816127]}
+    runs:
+      - {length_m: 205, height_m: 6.2, line_start: 1886.93}
+    start_year: 1886.93
+    before: none
+    work: null
+    sources:
+      - cite: Railroad Gazette 18 (20 August 1886), https://archive.org/details/sim_railway-age_1886-08-20_18
+        says: >-
+          A B&O circular dated 12 August: "the Philadelphia Division will be opened for freight traffic on and after
+          Monday next, Aug. 16."
+      - cite: Railroad Gazette 18 (24 September 1886), https://archive.org/details/sim_railway-age_1886-09-24_18
+        says: The company opened "its new line from Philadelphia for passenger traffic" on Sept. 19.
+      - cite: Railway Age Gazette 51, no. 18 (3 November 1911), https://archive.org/details/sim_railway-age_1911-11-03_51_18
+        says: >-
+          The B&O's annual report: among "the more important bridges renewed" in the year was the "Schuylkill river
+          drawbridge at Philadelphia".
+    confidence: 1
+    status: verified
+    note: >-
+      The line was built on this bridge, so the crossing is raised from the line's start. OpenHistoricalMap's start
+      for the piece (1886.93, December) is later than the Gazette's openings (freight 16 August, passengers 19
+      September 1886); that is a date for the rail line, not for this file. The drawbridge was renewed in the
+      railroad's year to 30 June 1911, on the same crossing.
+
+  - id: bo-cobbs-creek-bridge
+    name: B&O bridge over Cobbs Creek
+    line: Baltimore and Ohio Philadelphia extension, 1886; CSX today
+    where:
+      - {bbox: [-75.2607, 39.9158, -75.2588, 39.9167], osm_ids: [28635366, 136690937]}
+    runs:
+      - {length_m: 149, height_m: 12.8, line_start: 1886.52}
+    start_year: 1886.52
+    before: none
+    work: null
+    sources:
+      - cite: Railroad Gazette 18 (23 July 1886), Internet Archive item sim_railway-age_1886-07-23_18 (does not date this bridge)
+        says: >-
+          Edge Moor Iron Co. is "finishing up the last of eight double-track bridges on the Philadelphia extension of
+          the Baltimore & Ohio Railroad"; the bridges are not named.
+      - cite: >-
+          Engineering News 14 (22 August 1885), "Contracts for Work upon the Schuylkill River East Side R. R.",
+          https://archive.org/details/sim_enr_1885-08-22_14 (does not date this bridge)
+        says: >-
+          The first of the work's seven divisions runs "From Cobb's Creek, the western boundary of the city, to the
+          Chester Branch of the Reading Railroad"; "The work of grading in West Philadelphia at the Chester Branch and
+          from Cobb's Creek to Sixty-eight Street ... is well under way."
+    confidence: 0
+    status: needs_check
+    note: >-
+      Likely one of the extension's 1886 bridges, raised from the line's start, but no source opened names it. A
+      lead, seen only in the Internet Archive's search text of a borrow-only item: National Railway Bulletin
+      (National Railway Historical Society), Internet Archive item nationalrailway396nati (1976, volume "36-6"), "...the trestle work for
+      the bridge over Cobb's Creek was nearly completed", which would make the first crossing a trestle.
+
+  # ------------------------------------------------------------------------------------------------- Philadelphia and Western
+  - id: pw-norristown-bridge
+    name: Philadelphia and Western bridge and viaduct over the Schuylkill from Bridgeport into Norristown
+    line: Philadelphia and Western Railway, Norristown extension, 1912; SEPTA Norristown High Speed Line today
+    where:
+      - {bbox: [-75.3479, 40.1055, -75.3457, 40.1126], osm_ids: [85160270]}
+    runs:
+      - {length_m: 786, height_m: 9.5, line_start: 1912.65}
+      - {length_m: 333, height_m: 13.7, line_start: 1912.65}
+    start_year: 1912.65
+    before: none
+    work: null
+    sources:
+      - cite: >-
+          Electric Railway Journal 40, no. 16 (26 October 1912), p. 906,
+          https://archive.org/details/transit-journal-1932_1912-10-26_40_16
+        says: >-
+          High-speed service began "on Monday, Aug. 26, when the Philadelphia & Western Railway opened for public
+          travel its extension" to Norristown.
+    confidence: 1
+    status: verified
+    note: >-
+      Outside the city, in Montgomery County. Raised from the extension's opening, so the runs' current date is
+      right. The line's Norristown end was rebuilt into the Norristown Transportation Center in 1989 (nycsubway.org,
+      an enthusiast site, not checked here), so part of the shorter run may be 1989 work.

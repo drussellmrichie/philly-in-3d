@@ -1,0 +1,4828 @@
+{
+ "type": "FeatureCollection",
+ "_note": "Written by tools/make_bridge_landmarks.py parts (do not edit by hand); figures and sources in data/manual/landmarks/bridges.yaml; positions from the City's 2025 LiDAR",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "cable right",
+    "form": "bridge_cable",
+    "start_year": 1926.5,
+    "end_year": 9999.0,
+    "level": 0,
+    "height_m": 112.92,
+    "height_source": "City LiDAR 2025: parabolas fitted to the cable's points (main span 8570, side spans 3075 and 3499)",
+    "footprint_method": "the cable's plane from its LiDAR points; anchorages at the sourced side spans",
+    "position_error_m": 2.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "DRPA, Benjamin Franklin Bridge (owner's page, read 2026-12-09)",
+      "url": "https://www.drpa.org/bridges/ben-franklin-bridge.asp",
+      "note": "main_span: 1750 ft; 'The center span is 1,750' from tower to tower.'"
+     },
+     {
+      "title": "Board of Engineers (Modjeski, Webster, Ball), Report to the Delaware River Bridge Joint Commission (1921)",
+      "url": "https://archive.org/download/ReportToTheDelawareRiverBridgeJointCommission/ReportDelawareRiverBridgeJointCommission_36pgs63178127.pdf",
+      "note": "main_span: 1750 ft; p. 19; 'a main span of 1750 feet center to center of piers'"
+     },
+     {
+      "title": "Nemo, 'Philadelphia's Benjamin Franklin Bridge rose above the drama', Civil Engineering (ASCE), June 2026",
+      "url": "https://www.asce.org/publications-and-news/civil-engineering-source/civil-engineering-magazine/issues/magazine-issue/article/2026/06/philadelphias-benjamin-franklin-bridge-rose-above-the-drama",
+      "note": "cable_diameter: 30 in; 'squeezed the cables from a diameter of 35 in. to 30 in.'"
+     },
+     {
+      "title": "Board of Engineers (Modjeski, Webster, Ball), Report to the Delaware River Bridge Joint Commission (1921)",
+      "url": "https://archive.org/download/ReportToTheDelawareRiverBridgeJointCommission/ReportDelawareRiverBridgeJointCommission_36pgs63178127.pdf",
+      "note": "cable_diameter: 30 in; p. 21; 'requires a notable increase in cable diameter to 30 inches'"
+     },
+     {
+      "title": "CBS Philadelphia, 'The Walt's Facelift', 18 November 2016 (read 2026-12-27)",
+      "url": "https://www.cbsnews.com/philadelphia/news/the-walts-facelift",
+      "note": "paint: blue; 'Ben Franklin blue'"
+     },
+     {
+      "title": "Photograph of the Benjamin Franklin Bridge's towers on Wikimedia Commons (looked at, not copied; docs/sources.md)",
+      "url": "https://commons.wikimedia.org/wiki/File:Ben_Franklin_Bridge-3b.jpg",
+      "note": "paint: blue; towers, trusses, and cables all light blue"
+     },
+     {
+      "title": "City of Philadelphia LiDAR, April 2025 (classified LAS, PASDA), measured by tools/make_bridge_landmarks.py measure",
+      "url": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7158",
+      "note": "cable 113.8 m NAVD88 at the towers, main span sag 58.0 m, side span sags 9.4 and 9.5 m"
+     }
+    ],
+    "anchors": [
+     {
+      "at": 0,
+      "ref": "water",
+      "h": 42.14
+     },
+     {
+      "at": 1,
+      "ref": "water",
+      "h": 112.92
+     },
+     {
+      "at": 2,
+      "ref": "water",
+      "h": 112.92
+     },
+     {
+      "at": 3,
+      "ref": "water",
+      "h": 42.33
+     }
+    ],
+    "sags": [
+     9.41,
+     57.96,
+     9.54
+    ],
+    "diameter_m": 0.76,
+    "hanger_m": 6.25,
+    "hanger_w_m": 0.4,
+    "hang": [
+     0,
+     1,
+     2
+    ],
+    "hanger_bottom": {
+     "ref": "deck",
+     "h": 0.0
+    },
+    "bridge_material": "paint_blue",
+    "material_note": "ASCE 2026 and R1: two wire cables of 30 in; blue as the towers (photograph)"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -75.1402025,
+      39.9538109
+     ],
+     [
+      -75.1377083,
+      39.9533756
+     ],
+     [
+      -75.1316112,
+      39.9523112
+     ],
+     [
+      -75.1291171,
+      39.9518757
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "cable left",
+    "form": "bridge_cable",
+    "start_year": 1926.5,
+    "end_year": 9999.0,
+    "level": 0,
+    "height_m": 113.4,
+    "height_source": "City LiDAR 2025: parabolas fitted to the cable's points (main span 9009, side spans 2305 and 3070)",
+    "footprint_method": "the cable's plane from its LiDAR points; anchorages at the sourced side spans",
+    "position_error_m": 2.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "DRPA, Benjamin Franklin Bridge (owner's page, read 2026-12-09)",
+      "url": "https://www.drpa.org/bridges/ben-franklin-bridge.asp",
+      "note": "main_span: 1750 ft; 'The center span is 1,750' from tower to tower.'"
+     },
+     {
+      "title": "Board of Engineers (Modjeski, Webster, Ball), Report to the Delaware River Bridge Joint Commission (1921)",
+      "url": "https://archive.org/download/ReportToTheDelawareRiverBridgeJointCommission/ReportDelawareRiverBridgeJointCommission_36pgs63178127.pdf",
+      "note": "main_span: 1750 ft; p. 19; 'a main span of 1750 feet center to center of piers'"
+     },
+     {
+      "title": "Nemo, 'Philadelphia's Benjamin Franklin Bridge rose above the drama', Civil Engineering (ASCE), June 2026",
+      "url": "https://www.asce.org/publications-and-news/civil-engineering-source/civil-engineering-magazine/issues/magazine-issue/article/2026/06/philadelphias-benjamin-franklin-bridge-rose-above-the-drama",
+      "note": "cable_diameter: 30 in; 'squeezed the cables from a diameter of 35 in. to 30 in.'"
+     },
+     {
+      "title": "Board of Engineers (Modjeski, Webster, Ball), Report to the Delaware River Bridge Joint Commission (1921)",
+      "url": "https://archive.org/download/ReportToTheDelawareRiverBridgeJointCommission/ReportDelawareRiverBridgeJointCommission_36pgs63178127.pdf",
+      "note": "cable_diameter: 30 in; p. 21; 'requires a notable increase in cable diameter to 30 inches'"
+     },
+     {
+      "title": "CBS Philadelphia, 'The Walt's Facelift', 18 November 2016 (read 2026-12-27)",
+      "url": "https://www.cbsnews.com/philadelphia/news/the-walts-facelift",
+      "note": "paint: blue; 'Ben Franklin blue'"
+     },
+     {
+      "title": "Photograph of the Benjamin Franklin Bridge's towers on Wikimedia Commons (looked at, not copied; docs/sources.md)",
+      "url": "https://commons.wikimedia.org/wiki/File:Ben_Franklin_Bridge-3b.jpg",
+      "note": "paint: blue; towers, trusses, and cables all light blue"
+     },
+     {
+      "title": "City of Philadelphia LiDAR, April 2025 (classified LAS, PASDA), measured by tools/make_bridge_landmarks.py measure",
+      "url": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7158",
+      "note": "cable 114.3 m NAVD88 at the towers, main span sag 58.5 m, side span sags 9.9 and 9.8 m"
+     }
+    ],
+    "anchors": [
+     {
+      "at": 0,
+      "ref": "water",
+      "h": 42.32
+     },
+     {
+      "at": 1,
+      "ref": "water",
+      "h": 113.4
+     },
+     {
+      "at": 2,
+      "ref": "water",
+      "h": 113.4
+     },
+     {
+      "at": 3,
+      "ref": "water",
+      "h": 42.43
+     }
+    ],
+    "sags": [
+     9.95,
+     58.52,
+     9.83
+    ],
+    "diameter_m": 0.76,
+    "hanger_m": 6.25,
+    "hanger_w_m": 0.4,
+    "hang": [
+     0,
+     1,
+     2
+    ],
+    "hanger_bottom": {
+     "ref": "deck",
+     "h": 0.0
+    },
+    "bridge_material": "paint_blue",
+    "material_note": "ASCE 2026 and R1: two wire cables of 30 in; blue as the towers (photograph)"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -75.1401317,
+      39.9540509
+     ],
+     [
+      -75.1376376,
+      39.9536156
+     ],
+     [
+      -75.1315404,
+      39.9525512
+     ],
+     [
+      -75.1290464,
+      39.9521157
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "Philadelphia side span, right stiffening truss",
+    "form": "bridge_truss",
+    "start_year": 1926.5,
+    "end_year": 9999.0,
+    "level": 0,
+    "height_m": 44.33,
+    "height_source": "City LiDAR 2025: the top chord 6.7 m over the drawn deck (its points over the survey's deck); the bottom chord 28 ft under it (R1)",
+    "footprint_method": "the truss's plane from its LiDAR points; from tower to tower and tower to anchorage (sourced spans)",
+    "position_error_m": 2.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "Board of Engineers (Modjeski, Webster, Ball), Report to the Delaware River Bridge Joint Commission (1921)",
+      "url": "https://archive.org/download/ReportToTheDelawareRiverBridgeJointCommission/ReportDelawareRiverBridgeJointCommission_36pgs63178127.pdf",
+      "note": "truss_depth: 28 ft; p. 21; '28 feet was adapted for this design'"
+     },
+     {
+      "title": "DRPA, Benjamin Franklin Bridge (owner's page, read 2026-12-09)",
+      "url": "https://www.drpa.org/bridges/ben-franklin-bridge.asp",
+      "note": "main_span: 1750 ft; 'The center span is 1,750' from tower to tower.'"
+     },
+     {
+      "title": "Board of Engineers (Modjeski, Webster, Ball), Report to the Delaware River Bridge Joint Commission (1921)",
+      "url": "https://archive.org/download/ReportToTheDelawareRiverBridgeJointCommission/ReportDelawareRiverBridgeJointCommission_36pgs63178127.pdf",
+      "note": "main_span: 1750 ft; p. 19; 'a main span of 1750 feet center to center of piers'"
+     },
+     {
+      "title": "CBS Philadelphia, 'The Walt's Facelift', 18 November 2016 (read 2026-12-27)",
+      "url": "https://www.cbsnews.com/philadelphia/news/the-walts-facelift",
+      "note": "paint: blue; 'Ben Franklin blue'"
+     },
+     {
+      "title": "Photograph of the Benjamin Franklin Bridge's towers on Wikimedia Commons (looked at, not copied; docs/sources.md)",
+      "url": "https://commons.wikimedia.org/wiki/File:Ben_Franklin_Bridge-3b.jpg",
+      "note": "paint: blue; towers, trusses, and cables all light blue"
+     },
+     {
+      "title": "City of Philadelphia LiDAR, April 2025 (classified LAS, PASDA), measured by tools/make_bridge_landmarks.py measure",
+      "url": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7158",
+      "note": "top chord 6.71 m over the deck at d -15.1 (61815 points)"
+     }
+    ],
+    "top": {
+     "ref": "deck",
+     "h": 6.71
+    },
+    "bottom": {
+     "ref": "deck",
+     "h": -1.83
+    },
+    "depth_m": 8.53,
+    "panels": 35,
+    "pattern": "warren",
+    "chord_m": 0.9,
+    "web_m": 0.45,
+    "web_level": 2,
+    "bridge_material": "paint_blue",
+    "material_note": "R1: steel stiffening trusses; blue as the towers (photograph)"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -75.1402061,
+      39.9537987
+     ],
+     [
+      -75.1377119,
+      39.9533634
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "main span, right stiffening truss",
+    "form": "bridge_truss",
+    "start_year": 1926.5,
+    "end_year": 9999.0,
+    "level": 0,
+    "height_m": 52.87,
+    "height_source": "City LiDAR 2025: the top chord 6.7 m over the drawn deck (its points over the survey's deck); the bottom chord 28 ft under it (R1)",
+    "footprint_method": "the truss's plane from its LiDAR points; from tower to tower and tower to anchorage (sourced spans)",
+    "position_error_m": 2.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "Board of Engineers (Modjeski, Webster, Ball), Report to the Delaware River Bridge Joint Commission (1921)",
+      "url": "https://archive.org/download/ReportToTheDelawareRiverBridgeJointCommission/ReportDelawareRiverBridgeJointCommission_36pgs63178127.pdf",
+      "note": "truss_depth: 28 ft; p. 21; '28 feet was adapted for this design'"
+     },
+     {
+      "title": "DRPA, Benjamin Franklin Bridge (owner's page, read 2026-12-09)",
+      "url": "https://www.drpa.org/bridges/ben-franklin-bridge.asp",
+      "note": "main_span: 1750 ft; 'The center span is 1,750' from tower to tower.'"
+     },
+     {
+      "title": "Board of Engineers (Modjeski, Webster, Ball), Report to the Delaware River Bridge Joint Commission (1921)",
+      "url": "https://archive.org/download/ReportToTheDelawareRiverBridgeJointCommission/ReportDelawareRiverBridgeJointCommission_36pgs63178127.pdf",
+      "note": "main_span: 1750 ft; p. 19; 'a main span of 1750 feet center to center of piers'"
+     },
+     {
+      "title": "CBS Philadelphia, 'The Walt's Facelift', 18 November 2016 (read 2026-12-27)",
+      "url": "https://www.cbsnews.com/philadelphia/news/the-walts-facelift",
+      "note": "paint: blue; 'Ben Franklin blue'"
+     },
+     {
+      "title": "Photograph of the Benjamin Franklin Bridge's towers on Wikimedia Commons (looked at, not copied; docs/sources.md)",
+      "url": "https://commons.wikimedia.org/wiki/File:Ben_Franklin_Bridge-3b.jpg",
+      "note": "paint: blue; towers, trusses, and cables all light blue"
+     },
+     {
+      "title": "City of Philadelphia LiDAR, April 2025 (classified LAS, PASDA), measured by tools/make_bridge_landmarks.py measure",
+      "url": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7158",
+      "note": "top chord 6.71 m over the deck at d -15.1 (61815 points)"
+     }
+    ],
+    "top": {
+     "ref": "deck",
+     "h": 6.71
+    },
+    "bottom": {
+     "ref": "deck",
+     "h": -1.83
+    },
+    "depth_m": 8.53,
+    "panels": 86,
+    "pattern": "warren",
+    "chord_m": 0.9,
+    "web_m": 0.45,
+    "web_level": 2,
+    "bridge_material": "paint_blue",
+    "material_note": "R1: steel stiffening trusses; blue as the towers (photograph)"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -75.1377119,
+      39.9533634
+     ],
+     [
+      -75.1316148,
+      39.952299
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "New Jersey side span, right stiffening truss",
+    "form": "bridge_truss",
+    "start_year": 1926.5,
+    "end_year": 9999.0,
+    "level": 0,
+    "height_m": 44.34,
+    "height_source": "City LiDAR 2025: the top chord 6.7 m over the drawn deck (its points over the survey's deck); the bottom chord 28 ft under it (R1)",
+    "footprint_method": "the truss's plane from its LiDAR points; from tower to tower and tower to anchorage (sourced spans)",
+    "position_error_m": 2.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "Board of Engineers (Modjeski, Webster, Ball), Report to the Delaware River Bridge Joint Commission (1921)",
+      "url": "https://archive.org/download/ReportToTheDelawareRiverBridgeJointCommission/ReportDelawareRiverBridgeJointCommission_36pgs63178127.pdf",
+      "note": "truss_depth: 28 ft; p. 21; '28 feet was adapted for this design'"
+     },
+     {
+      "title": "DRPA, Benjamin Franklin Bridge (owner's page, read 2026-12-09)",
+      "url": "https://www.drpa.org/bridges/ben-franklin-bridge.asp",
+      "note": "main_span: 1750 ft; 'The center span is 1,750' from tower to tower.'"
+     },
+     {
+      "title": "Board of Engineers (Modjeski, Webster, Ball), Report to the Delaware River Bridge Joint Commission (1921)",
+      "url": "https://archive.org/download/ReportToTheDelawareRiverBridgeJointCommission/ReportDelawareRiverBridgeJointCommission_36pgs63178127.pdf",
+      "note": "main_span: 1750 ft; p. 19; 'a main span of 1750 feet center to center of piers'"
+     },
+     {
+      "title": "CBS Philadelphia, 'The Walt's Facelift', 18 November 2016 (read 2026-12-27)",
+      "url": "https://www.cbsnews.com/philadelphia/news/the-walts-facelift",
+      "note": "paint: blue; 'Ben Franklin blue'"
+     },
+     {
+      "title": "Photograph of the Benjamin Franklin Bridge's towers on Wikimedia Commons (looked at, not copied; docs/sources.md)",
+      "url": "https://commons.wikimedia.org/wiki/File:Ben_Franklin_Bridge-3b.jpg",
+      "note": "paint: blue; towers, trusses, and cables all light blue"
+     },
+     {
+      "title": "City of Philadelphia LiDAR, April 2025 (classified LAS, PASDA), measured by tools/make_bridge_landmarks.py measure",
+      "url": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7158",
+      "note": "top chord 6.71 m over the deck at d -15.1 (61815 points)"
+     }
+    ],
+    "top": {
+     "ref": "deck",
+     "h": 6.71
+    },
+    "bottom": {
+     "ref": "deck",
+     "h": -1.83
+    },
+    "depth_m": 8.53,
+    "panels": 35,
+    "pattern": "warren",
+    "chord_m": 0.9,
+    "web_m": 0.45,
+    "web_level": 2,
+    "bridge_material": "paint_blue",
+    "material_note": "R1: steel stiffening trusses; blue as the towers (photograph)"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -75.1316148,
+      39.952299
+     ],
+     [
+      -75.1291207,
+      39.9518635
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "Philadelphia side span, left stiffening truss",
+    "form": "bridge_truss",
+    "start_year": 1926.5,
+    "end_year": 9999.0,
+    "level": 0,
+    "height_m": 44.37,
+    "height_source": "City LiDAR 2025: the top chord 6.7 m over the drawn deck (its points over the survey's deck); the bottom chord 28 ft under it (R1)",
+    "footprint_method": "the truss's plane from its LiDAR points; from tower to tower and tower to anchorage (sourced spans)",
+    "position_error_m": 2.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "Board of Engineers (Modjeski, Webster, Ball), Report to the Delaware River Bridge Joint Commission (1921)",
+      "url": "https://archive.org/download/ReportToTheDelawareRiverBridgeJointCommission/ReportDelawareRiverBridgeJointCommission_36pgs63178127.pdf",
+      "note": "truss_depth: 28 ft; p. 21; '28 feet was adapted for this design'"
+     },
+     {
+      "title": "DRPA, Benjamin Franklin Bridge (owner's page, read 2026-12-09)",
+      "url": "https://www.drpa.org/bridges/ben-franklin-bridge.asp",
+      "note": "main_span: 1750 ft; 'The center span is 1,750' from tower to tower.'"
+     },
+     {
+      "title": "Board of Engineers (Modjeski, Webster, Ball), Report to the Delaware River Bridge Joint Commission (1921)",
+      "url": "https://archive.org/download/ReportToTheDelawareRiverBridgeJointCommission/ReportDelawareRiverBridgeJointCommission_36pgs63178127.pdf",
+      "note": "main_span: 1750 ft; p. 19; 'a main span of 1750 feet center to center of piers'"
+     },
+     {
+      "title": "CBS Philadelphia, 'The Walt's Facelift', 18 November 2016 (read 2026-12-27)",
+      "url": "https://www.cbsnews.com/philadelphia/news/the-walts-facelift",
+      "note": "paint: blue; 'Ben Franklin blue'"
+     },
+     {
+      "title": "Photograph of the Benjamin Franklin Bridge's towers on Wikimedia Commons (looked at, not copied; docs/sources.md)",
+      "url": "https://commons.wikimedia.org/wiki/File:Ben_Franklin_Bridge-3b.jpg",
+      "note": "paint: blue; towers, trusses, and cables all light blue"
+     },
+     {
+      "title": "City of Philadelphia LiDAR, April 2025 (classified LAS, PASDA), measured by tools/make_bridge_landmarks.py measure",
+      "url": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7158",
+      "note": "top chord 6.75 m over the deck at d 15.1 (98335 points)"
+     }
+    ],
+    "top": {
+     "ref": "deck",
+     "h": 6.75
+    },
+    "bottom": {
+     "ref": "deck",
+     "h": -1.79
+    },
+    "depth_m": 8.53,
+    "panels": 35,
+    "pattern": "warren",
+    "chord_m": 0.9,
+    "web_m": 0.45,
+    "web_level": 2,
+    "bridge_material": "paint_blue",
+    "material_note": "R1: steel stiffening trusses; blue as the towers (photograph)"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -75.140128,
+      39.9540637
+     ],
+     [
+      -75.1376338,
+      39.9536284
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "main span, left stiffening truss",
+    "form": "bridge_truss",
+    "start_year": 1926.5,
+    "end_year": 9999.0,
+    "level": 0,
+    "height_m": 52.91,
+    "height_source": "City LiDAR 2025: the top chord 6.7 m over the drawn deck (its points over the survey's deck); the bottom chord 28 ft under it (R1)",
+    "footprint_method": "the truss's plane from its LiDAR points; from tower to tower and tower to anchorage (sourced spans)",
+    "position_error_m": 2.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "Board of Engineers (Modjeski, Webster, Ball), Report to the Delaware River Bridge Joint Commission (1921)",
+      "url": "https://archive.org/download/ReportToTheDelawareRiverBridgeJointCommission/ReportDelawareRiverBridgeJointCommission_36pgs63178127.pdf",
+      "note": "truss_depth: 28 ft; p. 21; '28 feet was adapted for this design'"
+     },
+     {
+      "title": "DRPA, Benjamin Franklin Bridge (owner's page, read 2026-12-09)",
+      "url": "https://www.drpa.org/bridges/ben-franklin-bridge.asp",
+      "note": "main_span: 1750 ft; 'The center span is 1,750' from tower to tower.'"
+     },
+     {
+      "title": "Board of Engineers (Modjeski, Webster, Ball), Report to the Delaware River Bridge Joint Commission (1921)",
+      "url": "https://archive.org/download/ReportToTheDelawareRiverBridgeJointCommission/ReportDelawareRiverBridgeJointCommission_36pgs63178127.pdf",
+      "note": "main_span: 1750 ft; p. 19; 'a main span of 1750 feet center to center of piers'"
+     },
+     {
+      "title": "CBS Philadelphia, 'The Walt's Facelift', 18 November 2016 (read 2026-12-27)",
+      "url": "https://www.cbsnews.com/philadelphia/news/the-walts-facelift",
+      "note": "paint: blue; 'Ben Franklin blue'"
+     },
+     {
+      "title": "Photograph of the Benjamin Franklin Bridge's towers on Wikimedia Commons (looked at, not copied; docs/sources.md)",
+      "url": "https://commons.wikimedia.org/wiki/File:Ben_Franklin_Bridge-3b.jpg",
+      "note": "paint: blue; towers, trusses, and cables all light blue"
+     },
+     {
+      "title": "City of Philadelphia LiDAR, April 2025 (classified LAS, PASDA), measured by tools/make_bridge_landmarks.py measure",
+      "url": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7158",
+      "note": "top chord 6.75 m over the deck at d 15.1 (98335 points)"
+     }
+    ],
+    "top": {
+     "ref": "deck",
+     "h": 6.75
+    },
+    "bottom": {
+     "ref": "deck",
+     "h": -1.79
+    },
+    "depth_m": 8.53,
+    "panels": 86,
+    "pattern": "warren",
+    "chord_m": 0.9,
+    "web_m": 0.45,
+    "web_level": 2,
+    "bridge_material": "paint_blue",
+    "material_note": "R1: steel stiffening trusses; blue as the towers (photograph)"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -75.1376338,
+      39.9536284
+     ],
+     [
+      -75.1315367,
+      39.952564
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "New Jersey side span, left stiffening truss",
+    "form": "bridge_truss",
+    "start_year": 1926.5,
+    "end_year": 9999.0,
+    "level": 0,
+    "height_m": 44.38,
+    "height_source": "City LiDAR 2025: the top chord 6.7 m over the drawn deck (its points over the survey's deck); the bottom chord 28 ft under it (R1)",
+    "footprint_method": "the truss's plane from its LiDAR points; from tower to tower and tower to anchorage (sourced spans)",
+    "position_error_m": 2.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "Board of Engineers (Modjeski, Webster, Ball), Report to the Delaware River Bridge Joint Commission (1921)",
+      "url": "https://archive.org/download/ReportToTheDelawareRiverBridgeJointCommission/ReportDelawareRiverBridgeJointCommission_36pgs63178127.pdf",
+      "note": "truss_depth: 28 ft; p. 21; '28 feet was adapted for this design'"
+     },
+     {
+      "title": "DRPA, Benjamin Franklin Bridge (owner's page, read 2026-12-09)",
+      "url": "https://www.drpa.org/bridges/ben-franklin-bridge.asp",
+      "note": "main_span: 1750 ft; 'The center span is 1,750' from tower to tower.'"
+     },
+     {
+      "title": "Board of Engineers (Modjeski, Webster, Ball), Report to the Delaware River Bridge Joint Commission (1921)",
+      "url": "https://archive.org/download/ReportToTheDelawareRiverBridgeJointCommission/ReportDelawareRiverBridgeJointCommission_36pgs63178127.pdf",
+      "note": "main_span: 1750 ft; p. 19; 'a main span of 1750 feet center to center of piers'"
+     },
+     {
+      "title": "CBS Philadelphia, 'The Walt's Facelift', 18 November 2016 (read 2026-12-27)",
+      "url": "https://www.cbsnews.com/philadelphia/news/the-walts-facelift",
+      "note": "paint: blue; 'Ben Franklin blue'"
+     },
+     {
+      "title": "Photograph of the Benjamin Franklin Bridge's towers on Wikimedia Commons (looked at, not copied; docs/sources.md)",
+      "url": "https://commons.wikimedia.org/wiki/File:Ben_Franklin_Bridge-3b.jpg",
+      "note": "paint: blue; towers, trusses, and cables all light blue"
+     },
+     {
+      "title": "City of Philadelphia LiDAR, April 2025 (classified LAS, PASDA), measured by tools/make_bridge_landmarks.py measure",
+      "url": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7158",
+      "note": "top chord 6.75 m over the deck at d 15.1 (98335 points)"
+     }
+    ],
+    "top": {
+     "ref": "deck",
+     "h": 6.75
+    },
+    "bottom": {
+     "ref": "deck",
+     "h": -1.79
+    },
+    "depth_m": 8.53,
+    "panels": 35,
+    "pattern": "warren",
+    "chord_m": 0.9,
+    "web_m": 0.45,
+    "web_level": 2,
+    "bridge_material": "paint_blue",
+    "material_note": "R1: steel stiffening trusses; blue as the towers (photograph)"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -75.1315367,
+      39.952564
+     ],
+     [
+      -75.1290426,
+      39.9521285
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "Philadelphia tower pier",
+    "form": "bridge_block",
+    "start_year": 1926.5,
+    "end_year": 9999.0,
+    "level": 0,
+    "height_m": 8.93,
+    "height_source": "City LiDAR 2025: the pier's points over the water",
+    "footprint_method": "60 ft along the bridge (R1), centred on the tower; across, its LiDAR points (3rd to 97th percentile, the nearer side mirrored)",
+    "position_error_m": 2.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "Board of Engineers (Modjeski, Webster, Ball), Report to the Delaware River Bridge Joint Commission (1921)",
+      "url": "https://archive.org/download/ReportToTheDelawareRiverBridgeJointCommission/ReportDelawareRiverBridgeJointCommission_36pgs63178127.pdf",
+      "note": "main_pier_along: 60 ft; p. 19; 'With each of the main piers 60 feet wide'"
+     },
+     {
+      "title": "Nemo, 'Philadelphia's Benjamin Franklin Bridge rose above the drama', Civil Engineering (ASCE), June 2026",
+      "url": "https://www.asce.org/publications-and-news/civil-engineering-source/civil-engineering-magazine/issues/magazine-issue/article/2026/06/philadelphias-benjamin-franklin-bridge-rose-above-the-drama",
+      "note": "main_pier_caisson_across: 143 ft; 'A structural steel caisson, measuring 69 ft 8 in. by 143 ft'"
+     },
+     {
+      "title": "City of Philadelphia LiDAR, April 2025 (classified LAS, PASDA), measured by tools/make_bridge_landmarks.py measure",
+      "url": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7158",
+      "note": "pier -21.3 to 21.3 m across, top 9.8 m NAVD88"
+     }
+    ],
+    "bottom": {
+     "ref": "ground",
+     "h": 0.0
+    },
+    "top": {
+     "ref": "water",
+     "h": 8.93
+    },
+    "bridge_material": "stone",
+    "material_note": "ASCE 2026: granite-faced masonry piers",
+    "suppress": true,
+    "suppress_m": 25.0
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.1378322,
+       39.9533273
+      ],
+      [
+       -75.1376235,
+       39.9532909
+      ],
+      [
+       -75.1375134,
+       39.9536647
+      ],
+      [
+       -75.1377221,
+       39.9537011
+      ],
+      [
+       -75.1378322,
+       39.9533273
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "New Jersey tower pier",
+    "form": "bridge_block",
+    "start_year": 1926.5,
+    "end_year": 9999.0,
+    "level": 0,
+    "height_m": 9.71,
+    "height_source": "City LiDAR 2025: the pier's points over the water",
+    "footprint_method": "60 ft along the bridge (R1), centred on the tower; across, its LiDAR points (3rd to 97th percentile, the nearer side mirrored)",
+    "position_error_m": 2.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "Board of Engineers (Modjeski, Webster, Ball), Report to the Delaware River Bridge Joint Commission (1921)",
+      "url": "https://archive.org/download/ReportToTheDelawareRiverBridgeJointCommission/ReportDelawareRiverBridgeJointCommission_36pgs63178127.pdf",
+      "note": "main_pier_along: 60 ft; p. 19; 'With each of the main piers 60 feet wide'"
+     },
+     {
+      "title": "Nemo, 'Philadelphia's Benjamin Franklin Bridge rose above the drama', Civil Engineering (ASCE), June 2026",
+      "url": "https://www.asce.org/publications-and-news/civil-engineering-source/civil-engineering-magazine/issues/magazine-issue/article/2026/06/philadelphias-benjamin-franklin-bridge-rose-above-the-drama",
+      "note": "main_pier_caisson_across: 143 ft; 'A structural steel caisson, measuring 69 ft 8 in. by 143 ft'"
+     },
+     {
+      "title": "City of Philadelphia LiDAR, April 2025 (classified LAS, PASDA), measured by tools/make_bridge_landmarks.py measure",
+      "url": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7158",
+      "note": "pier -20.6 to 20.6 m across, top 10.6 m NAVD88"
+     }
+    ],
+    "bottom": {
+     "ref": "ground",
+     "h": 0.0
+    },
+    "top": {
+     "ref": "water",
+     "h": 9.71
+    },
+    "bridge_material": "stone",
+    "material_note": "ASCE 2026: granite-faced masonry piers",
+    "suppress": true,
+    "suppress_m": 25.0
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.1317334,
+       39.9522688
+      ],
+      [
+       -75.1315247,
+       39.9522323
+      ],
+      [
+       -75.1314179,
+       39.9525945
+      ],
+      [
+       -75.1316267,
+       39.952631
+      ],
+      [
+       -75.1317334,
+       39.9522688
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "Philadelphia tower, right leg, tier 1",
+    "form": "bridge_block",
+    "start_year": 1926.5,
+    "end_year": 9999.0,
+    "level": 0,
+    "height_m": 26.83,
+    "height_source": "City LiDAR 2025: the leg's top; the tiers split the height evenly",
+    "footprint_method": "R1: the leg tapers along the bridge from 40 ft to 12 ft and is 7 ft across; its outer face from the LiDAR",
+    "position_error_m": 2.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "Board of Engineers (Modjeski, Webster, Ball), Report to the Delaware River Bridge Joint Commission (1921)",
+      "url": "https://archive.org/download/ReportToTheDelawareRiverBridgeJointCommission/ReportDelawareRiverBridgeJointCommission_36pgs63178127.pdf",
+      "note": "tower_leg_base: 40 ft; p. 21; 'of 12 feet at the top, widening to 40 feet at the base'"
+     },
+     {
+      "title": "DRPA, Benjamin Franklin Bridge (owner's page, read 2026-12-09)",
+      "url": "https://www.drpa.org/bridges/ben-franklin-bridge.asp",
+      "note": "tower_height: 382 ft; 'The towers are 382' feet tall.'"
+     },
+     {
+      "title": "CBS Philadelphia, 'The Walt's Facelift', 18 November 2016 (read 2026-12-27)",
+      "url": "https://www.cbsnews.com/philadelphia/news/the-walts-facelift",
+      "note": "paint: blue; 'Ben Franklin blue'"
+     },
+     {
+      "title": "Photograph of the Benjamin Franklin Bridge's towers on Wikimedia Commons (looked at, not copied; docs/sources.md)",
+      "url": "https://commons.wikimedia.org/wiki/File:Ben_Franklin_Bridge-3b.jpg",
+      "note": "paint: blue; towers, trusses, and cables all light blue"
+     },
+     {
+      "title": "City of Philadelphia LiDAR, April 2025 (classified LAS, PASDA), measured by tools/make_bridge_landmarks.py measure",
+      "url": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7158",
+      "note": "Philadelphia tower at -468.3 m along the deck, top 117.2 m NAVD88"
+     }
+    ],
+    "bottom": {
+     "ref": "water",
+     "h": 8.93
+    },
+    "top": {
+     "ref": "water",
+     "h": 26.83
+    },
+    "bridge_material": "paint_blue",
+    "material_note": "R1: steel towers; painted blue (CBS 2016)",
+    "suppress": true,
+    "suppress_m": 15.0,
+    "bridge_axis": [
+     [
+      -75.1408517,
+      39.9540508
+     ],
+     [
+      -75.1283969,
+      39.9518766
+     ]
+    ],
+    "deck_layer": 2,
+    "deck_near_m": 40.0
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.1377779,
+       39.9533732
+      ],
+      [
+       -75.1376469,
+       39.9533503
+      ],
+      [
+       -75.1376413,
+       39.953369
+      ],
+      [
+       -75.1377724,
+       39.9533919
+      ],
+      [
+       -75.1377779,
+       39.9533732
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "Philadelphia tower, right leg, tier 2",
+    "form": "bridge_block",
+    "start_year": 1926.5,
+    "end_year": 9999.0,
+    "level": 0,
+    "height_m": 44.72,
+    "height_source": "City LiDAR 2025: the leg's top; the tiers split the height evenly",
+    "footprint_method": "R1: the leg tapers along the bridge from 40 ft to 12 ft and is 7 ft across; its outer face from the LiDAR",
+    "position_error_m": 2.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "Board of Engineers (Modjeski, Webster, Ball), Report to the Delaware River Bridge Joint Commission (1921)",
+      "url": "https://archive.org/download/ReportToTheDelawareRiverBridgeJointCommission/ReportDelawareRiverBridgeJointCommission_36pgs63178127.pdf",
+      "note": "tower_leg_base: 40 ft; p. 21; 'of 12 feet at the top, widening to 40 feet at the base'"
+     },
+     {
+      "title": "DRPA, Benjamin Franklin Bridge (owner's page, read 2026-12-09)",
+      "url": "https://www.drpa.org/bridges/ben-franklin-bridge.asp",
+      "note": "tower_height: 382 ft; 'The towers are 382' feet tall.'"
+     },
+     {
+      "title": "CBS Philadelphia, 'The Walt's Facelift', 18 November 2016 (read 2026-12-27)",
+      "url": "https://www.cbsnews.com/philadelphia/news/the-walts-facelift",
+      "note": "paint: blue; 'Ben Franklin blue'"
+     },
+     {
+      "title": "Photograph of the Benjamin Franklin Bridge's towers on Wikimedia Commons (looked at, not copied; docs/sources.md)",
+      "url": "https://commons.wikimedia.org/wiki/File:Ben_Franklin_Bridge-3b.jpg",
+      "note": "paint: blue; towers, trusses, and cables all light blue"
+     },
+     {
+      "title": "City of Philadelphia LiDAR, April 2025 (classified LAS, PASDA), measured by tools/make_bridge_landmarks.py measure",
+      "url": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7158",
+      "note": "Philadelphia tower at -468.3 m along the deck, top 117.2 m NAVD88"
+     }
+    ],
+    "bottom": {
+     "ref": "water",
+     "h": 26.83
+    },
+    "top": {
+     "ref": "water",
+     "h": 44.72
+    },
+    "bridge_material": "paint_blue",
+    "material_note": "R1: steel towers; painted blue (CBS 2016)"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.1377698,
+       39.9533718
+      ],
+      [
+       -75.137655,
+       39.9533517
+      ],
+      [
+       -75.1376495,
+       39.9533705
+      ],
+      [
+       -75.1377643,
+       39.9533905
+      ],
+      [
+       -75.1377698,
+       39.9533718
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "Philadelphia tower, right leg, tier 3",
+    "form": "bridge_block",
+    "start_year": 1926.5,
+    "end_year": 9999.0,
+    "level": 0,
+    "height_m": 62.62,
+    "height_source": "City LiDAR 2025: the leg's top; the tiers split the height evenly",
+    "footprint_method": "R1: the leg tapers along the bridge from 40 ft to 12 ft and is 7 ft across; its outer face from the LiDAR",
+    "position_error_m": 2.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "Board of Engineers (Modjeski, Webster, Ball), Report to the Delaware River Bridge Joint Commission (1921)",
+      "url": "https://archive.org/download/ReportToTheDelawareRiverBridgeJointCommission/ReportDelawareRiverBridgeJointCommission_36pgs63178127.pdf",
+      "note": "tower_leg_base: 40 ft; p. 21; 'of 12 feet at the top, widening to 40 feet at the base'"
+     },
+     {
+      "title": "DRPA, Benjamin Franklin Bridge (owner's page, read 2026-12-09)",
+      "url": "https://www.drpa.org/bridges/ben-franklin-bridge.asp",
+      "note": "tower_height: 382 ft; 'The towers are 382' feet tall.'"
+     },
+     {
+      "title": "CBS Philadelphia, 'The Walt's Facelift', 18 November 2016 (read 2026-12-27)",
+      "url": "https://www.cbsnews.com/philadelphia/news/the-walts-facelift",
+      "note": "paint: blue; 'Ben Franklin blue'"
+     },
+     {
+      "title": "Photograph of the Benjamin Franklin Bridge's towers on Wikimedia Commons (looked at, not copied; docs/sources.md)",
+      "url": "https://commons.wikimedia.org/wiki/File:Ben_Franklin_Bridge-3b.jpg",
+      "note": "paint: blue; towers, trusses, and cables all light blue"
+     },
+     {
+      "title": "City of Philadelphia LiDAR, April 2025 (classified LAS, PASDA), measured by tools/make_bridge_landmarks.py measure",
+      "url": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7158",
+      "note": "Philadelphia tower at -468.3 m along the deck, top 117.2 m NAVD88"
+     }
+    ],
+    "bottom": {
+     "ref": "water",
+     "h": 44.72
+    },
+    "top": {
+     "ref": "water",
+     "h": 62.62
+    },
+    "bridge_material": "paint_blue",
+    "material_note": "R1: steel towers; painted blue (CBS 2016)"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.1377617,
+       39.9533703
+      ],
+      [
+       -75.1376631,
+       39.9533531
+      ],
+      [
+       -75.1376576,
+       39.9533719
+      ],
+      [
+       -75.1377561,
+       39.9533891
+      ],
+      [
+       -75.1377617,
+       39.9533703
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "Philadelphia tower, right leg, tier 4",
+    "form": "bridge_block",
+    "start_year": 1926.5,
+    "end_year": 9999.0,
+    "level": 0,
+    "height_m": 80.52,
+    "height_source": "City LiDAR 2025: the leg's top; the tiers split the height evenly",
+    "footprint_method": "R1: the leg tapers along the bridge from 40 ft to 12 ft and is 7 ft across; its outer face from the LiDAR",
+    "position_error_m": 2.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "Board of Engineers (Modjeski, Webster, Ball), Report to the Delaware River Bridge Joint Commission (1921)",
+      "url": "https://archive.org/download/ReportToTheDelawareRiverBridgeJointCommission/ReportDelawareRiverBridgeJointCommission_36pgs63178127.pdf",
+      "note": "tower_leg_base: 40 ft; p. 21; 'of 12 feet at the top, widening to 40 feet at the base'"
+     },
+     {
+      "title": "DRPA, Benjamin Franklin Bridge (owner's page, read 2026-12-09)",
+      "url": "https://www.drpa.org/bridges/ben-franklin-bridge.asp",
+      "note": "tower_height: 382 ft; 'The towers are 382' feet tall.'"
+     },
+     {
+      "title": "CBS Philadelphia, 'The Walt's Facelift', 18 November 2016 (read 2026-12-27)",
+      "url": "https://www.cbsnews.com/philadelphia/news/the-walts-facelift",
+      "note": "paint: blue; 'Ben Franklin blue'"
+     },
+     {
+      "title": "Photograph of the Benjamin Franklin Bridge's towers on Wikimedia Commons (looked at, not copied; docs/sources.md)",
+      "url": "https://commons.wikimedia.org/wiki/File:Ben_Franklin_Bridge-3b.jpg",
+      "note": "paint: blue; towers, trusses, and cables all light blue"
+     },
+     {
+      "title": "City of Philadelphia LiDAR, April 2025 (classified LAS, PASDA), measured by tools/make_bridge_landmarks.py measure",
+      "url": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7158",
+      "note": "Philadelphia tower at -468.3 m along the deck, top 117.2 m NAVD88"
+     }
+    ],
+    "bottom": {
+     "ref": "water",
+     "h": 62.62
+    },
+    "top": {
+     "ref": "water",
+     "h": 80.52
+    },
+    "bridge_material": "paint_blue",
+    "material_note": "R1: steel towers; painted blue (CBS 2016)"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.1377535,
+       39.9533689
+      ],
+      [
+       -75.1376712,
+       39.9533545
+      ],
+      [
+       -75.1376657,
+       39.9533733
+      ],
+      [
+       -75.137748,
+       39.9533877
+      ],
+      [
+       -75.1377535,
+       39.9533689
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "Philadelphia tower, right leg, tier 5",
+    "form": "bridge_block",
+    "start_year": 1926.5,
+    "end_year": 9999.0,
+    "level": 0,
+    "height_m": 98.42,
+    "height_source": "City LiDAR 2025: the leg's top; the tiers split the height evenly",
+    "footprint_method": "R1: the leg tapers along the bridge from 40 ft to 12 ft and is 7 ft across; its outer face from the LiDAR",
+    "position_error_m": 2.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "Board of Engineers (Modjeski, Webster, Ball), Report to the Delaware River Bridge Joint Commission (1921)",
+      "url": "https://archive.org/download/ReportToTheDelawareRiverBridgeJointCommission/ReportDelawareRiverBridgeJointCommission_36pgs63178127.pdf",
+      "note": "tower_leg_base: 40 ft; p. 21; 'of 12 feet at the top, widening to 40 feet at the base'"
+     },
+     {
+      "title": "DRPA, Benjamin Franklin Bridge (owner's page, read 2026-12-09)",
+      "url": "https://www.drpa.org/bridges/ben-franklin-bridge.asp",
+      "note": "tower_height: 382 ft; 'The towers are 382' feet tall.'"
+     },
+     {
+      "title": "CBS Philadelphia, 'The Walt's Facelift', 18 November 2016 (read 2026-12-27)",
+      "url": "https://www.cbsnews.com/philadelphia/news/the-walts-facelift",
+      "note": "paint: blue; 'Ben Franklin blue'"
+     },
+     {
+      "title": "Photograph of the Benjamin Franklin Bridge's towers on Wikimedia Commons (looked at, not copied; docs/sources.md)",
+      "url": "https://commons.wikimedia.org/wiki/File:Ben_Franklin_Bridge-3b.jpg",
+      "note": "paint: blue; towers, trusses, and cables all light blue"
+     },
+     {
+      "title": "City of Philadelphia LiDAR, April 2025 (classified LAS, PASDA), measured by tools/make_bridge_landmarks.py measure",
+      "url": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7158",
+      "note": "Philadelphia tower at -468.3 m along the deck, top 117.2 m NAVD88"
+     }
+    ],
+    "bottom": {
+     "ref": "water",
+     "h": 80.52
+    },
+    "top": {
+     "ref": "water",
+     "h": 98.42
+    },
+    "bridge_material": "paint_blue",
+    "material_note": "R1: steel towers; painted blue (CBS 2016)"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.1377454,
+       39.9533675
+      ],
+      [
+       -75.1376793,
+       39.953356
+      ],
+      [
+       -75.1376738,
+       39.9533747
+      ],
+      [
+       -75.1377399,
+       39.9533862
+      ],
+      [
+       -75.1377454,
+       39.9533675
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "Philadelphia tower, right leg, tier 6",
+    "form": "bridge_block",
+    "start_year": 1926.5,
+    "end_year": 9999.0,
+    "level": 0,
+    "height_m": 116.32,
+    "height_source": "City LiDAR 2025: the leg's top; the tiers split the height evenly",
+    "footprint_method": "R1: the leg tapers along the bridge from 40 ft to 12 ft and is 7 ft across; its outer face from the LiDAR",
+    "position_error_m": 2.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "Board of Engineers (Modjeski, Webster, Ball), Report to the Delaware River Bridge Joint Commission (1921)",
+      "url": "https://archive.org/download/ReportToTheDelawareRiverBridgeJointCommission/ReportDelawareRiverBridgeJointCommission_36pgs63178127.pdf",
+      "note": "tower_leg_base: 40 ft; p. 21; 'of 12 feet at the top, widening to 40 feet at the base'"
+     },
+     {
+      "title": "DRPA, Benjamin Franklin Bridge (owner's page, read 2026-12-09)",
+      "url": "https://www.drpa.org/bridges/ben-franklin-bridge.asp",
+      "note": "tower_height: 382 ft; 'The towers are 382' feet tall.'"
+     },
+     {
+      "title": "CBS Philadelphia, 'The Walt's Facelift', 18 November 2016 (read 2026-12-27)",
+      "url": "https://www.cbsnews.com/philadelphia/news/the-walts-facelift",
+      "note": "paint: blue; 'Ben Franklin blue'"
+     },
+     {
+      "title": "Photograph of the Benjamin Franklin Bridge's towers on Wikimedia Commons (looked at, not copied; docs/sources.md)",
+      "url": "https://commons.wikimedia.org/wiki/File:Ben_Franklin_Bridge-3b.jpg",
+      "note": "paint: blue; towers, trusses, and cables all light blue"
+     },
+     {
+      "title": "City of Philadelphia LiDAR, April 2025 (classified LAS, PASDA), measured by tools/make_bridge_landmarks.py measure",
+      "url": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7158",
+      "note": "Philadelphia tower at -468.3 m along the deck, top 117.2 m NAVD88"
+     }
+    ],
+    "bottom": {
+     "ref": "water",
+     "h": 98.42
+    },
+    "top": {
+     "ref": "water",
+     "h": 116.32
+    },
+    "bridge_material": "paint_blue",
+    "material_note": "R1: steel towers; painted blue (CBS 2016)"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.1377373,
+       39.9533661
+      ],
+      [
+       -75.1376874,
+       39.9533574
+      ],
+      [
+       -75.1376819,
+       39.9533761
+      ],
+      [
+       -75.1377318,
+       39.9533848
+      ],
+      [
+       -75.1377373,
+       39.9533661
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "Philadelphia tower, left leg, tier 1",
+    "form": "bridge_block",
+    "start_year": 1926.5,
+    "end_year": 9999.0,
+    "level": 0,
+    "height_m": 26.83,
+    "height_source": "City LiDAR 2025: the leg's top; the tiers split the height evenly",
+    "footprint_method": "R1: the leg tapers along the bridge from 40 ft to 12 ft and is 7 ft across; its outer face from the LiDAR",
+    "position_error_m": 2.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "Board of Engineers (Modjeski, Webster, Ball), Report to the Delaware River Bridge Joint Commission (1921)",
+      "url": "https://archive.org/download/ReportToTheDelawareRiverBridgeJointCommission/ReportDelawareRiverBridgeJointCommission_36pgs63178127.pdf",
+      "note": "tower_leg_base: 40 ft; p. 21; 'of 12 feet at the top, widening to 40 feet at the base'"
+     },
+     {
+      "title": "DRPA, Benjamin Franklin Bridge (owner's page, read 2026-12-09)",
+      "url": "https://www.drpa.org/bridges/ben-franklin-bridge.asp",
+      "note": "tower_height: 382 ft; 'The towers are 382' feet tall.'"
+     },
+     {
+      "title": "CBS Philadelphia, 'The Walt's Facelift', 18 November 2016 (read 2026-12-27)",
+      "url": "https://www.cbsnews.com/philadelphia/news/the-walts-facelift",
+      "note": "paint: blue; 'Ben Franklin blue'"
+     },
+     {
+      "title": "Photograph of the Benjamin Franklin Bridge's towers on Wikimedia Commons (looked at, not copied; docs/sources.md)",
+      "url": "https://commons.wikimedia.org/wiki/File:Ben_Franklin_Bridge-3b.jpg",
+      "note": "paint: blue; towers, trusses, and cables all light blue"
+     },
+     {
+      "title": "City of Philadelphia LiDAR, April 2025 (classified LAS, PASDA), measured by tools/make_bridge_landmarks.py measure",
+      "url": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7158",
+      "note": "Philadelphia tower at -468.3 m along the deck, top 117.2 m NAVD88"
+     }
+    ],
+    "bottom": {
+     "ref": "water",
+     "h": 8.93
+    },
+    "top": {
+     "ref": "water",
+     "h": 26.83
+    },
+    "bridge_material": "paint_blue",
+    "material_note": "R1: steel towers; painted blue (CBS 2016)",
+    "suppress": true,
+    "suppress_m": 15.0
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.1377045,
+       39.9536223
+      ],
+      [
+       -75.1375734,
+       39.9535995
+      ],
+      [
+       -75.1375679,
+       39.9536182
+      ],
+      [
+       -75.1376989,
+       39.9536411
+      ],
+      [
+       -75.1377045,
+       39.9536223
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "Philadelphia tower, left leg, tier 2",
+    "form": "bridge_block",
+    "start_year": 1926.5,
+    "end_year": 9999.0,
+    "level": 0,
+    "height_m": 44.72,
+    "height_source": "City LiDAR 2025: the leg's top; the tiers split the height evenly",
+    "footprint_method": "R1: the leg tapers along the bridge from 40 ft to 12 ft and is 7 ft across; its outer face from the LiDAR",
+    "position_error_m": 2.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "Board of Engineers (Modjeski, Webster, Ball), Report to the Delaware River Bridge Joint Commission (1921)",
+      "url": "https://archive.org/download/ReportToTheDelawareRiverBridgeJointCommission/ReportDelawareRiverBridgeJointCommission_36pgs63178127.pdf",
+      "note": "tower_leg_base: 40 ft; p. 21; 'of 12 feet at the top, widening to 40 feet at the base'"
+     },
+     {
+      "title": "DRPA, Benjamin Franklin Bridge (owner's page, read 2026-12-09)",
+      "url": "https://www.drpa.org/bridges/ben-franklin-bridge.asp",
+      "note": "tower_height: 382 ft; 'The towers are 382' feet tall.'"
+     },
+     {
+      "title": "CBS Philadelphia, 'The Walt's Facelift', 18 November 2016 (read 2026-12-27)",
+      "url": "https://www.cbsnews.com/philadelphia/news/the-walts-facelift",
+      "note": "paint: blue; 'Ben Franklin blue'"
+     },
+     {
+      "title": "Photograph of the Benjamin Franklin Bridge's towers on Wikimedia Commons (looked at, not copied; docs/sources.md)",
+      "url": "https://commons.wikimedia.org/wiki/File:Ben_Franklin_Bridge-3b.jpg",
+      "note": "paint: blue; towers, trusses, and cables all light blue"
+     },
+     {
+      "title": "City of Philadelphia LiDAR, April 2025 (classified LAS, PASDA), measured by tools/make_bridge_landmarks.py measure",
+      "url": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7158",
+      "note": "Philadelphia tower at -468.3 m along the deck, top 117.2 m NAVD88"
+     }
+    ],
+    "bottom": {
+     "ref": "water",
+     "h": 26.83
+    },
+    "top": {
+     "ref": "water",
+     "h": 44.72
+    },
+    "bridge_material": "paint_blue",
+    "material_note": "R1: steel towers; painted blue (CBS 2016)"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.1376964,
+       39.9536209
+      ],
+      [
+       -75.1375816,
+       39.9536009
+      ],
+      [
+       -75.137576,
+       39.9536196
+      ],
+      [
+       -75.1376908,
+       39.9536397
+      ],
+      [
+       -75.1376964,
+       39.9536209
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "Philadelphia tower, left leg, tier 3",
+    "form": "bridge_block",
+    "start_year": 1926.5,
+    "end_year": 9999.0,
+    "level": 0,
+    "height_m": 62.62,
+    "height_source": "City LiDAR 2025: the leg's top; the tiers split the height evenly",
+    "footprint_method": "R1: the leg tapers along the bridge from 40 ft to 12 ft and is 7 ft across; its outer face from the LiDAR",
+    "position_error_m": 2.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "Board of Engineers (Modjeski, Webster, Ball), Report to the Delaware River Bridge Joint Commission (1921)",
+      "url": "https://archive.org/download/ReportToTheDelawareRiverBridgeJointCommission/ReportDelawareRiverBridgeJointCommission_36pgs63178127.pdf",
+      "note": "tower_leg_base: 40 ft; p. 21; 'of 12 feet at the top, widening to 40 feet at the base'"
+     },
+     {
+      "title": "DRPA, Benjamin Franklin Bridge (owner's page, read 2026-12-09)",
+      "url": "https://www.drpa.org/bridges/ben-franklin-bridge.asp",
+      "note": "tower_height: 382 ft; 'The towers are 382' feet tall.'"
+     },
+     {
+      "title": "CBS Philadelphia, 'The Walt's Facelift', 18 November 2016 (read 2026-12-27)",
+      "url": "https://www.cbsnews.com/philadelphia/news/the-walts-facelift",
+      "note": "paint: blue; 'Ben Franklin blue'"
+     },
+     {
+      "title": "Photograph of the Benjamin Franklin Bridge's towers on Wikimedia Commons (looked at, not copied; docs/sources.md)",
+      "url": "https://commons.wikimedia.org/wiki/File:Ben_Franklin_Bridge-3b.jpg",
+      "note": "paint: blue; towers, trusses, and cables all light blue"
+     },
+     {
+      "title": "City of Philadelphia LiDAR, April 2025 (classified LAS, PASDA), measured by tools/make_bridge_landmarks.py measure",
+      "url": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7158",
+      "note": "Philadelphia tower at -468.3 m along the deck, top 117.2 m NAVD88"
+     }
+    ],
+    "bottom": {
+     "ref": "water",
+     "h": 44.72
+    },
+    "top": {
+     "ref": "water",
+     "h": 62.62
+    },
+    "bridge_material": "paint_blue",
+    "material_note": "R1: steel towers; painted blue (CBS 2016)"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.1376882,
+       39.9536195
+      ],
+      [
+       -75.1375897,
+       39.9536023
+      ],
+      [
+       -75.1375842,
+       39.953621
+      ],
+      [
+       -75.1376827,
+       39.9536382
+      ],
+      [
+       -75.1376882,
+       39.9536195
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "Philadelphia tower, left leg, tier 4",
+    "form": "bridge_block",
+    "start_year": 1926.5,
+    "end_year": 9999.0,
+    "level": 0,
+    "height_m": 80.52,
+    "height_source": "City LiDAR 2025: the leg's top; the tiers split the height evenly",
+    "footprint_method": "R1: the leg tapers along the bridge from 40 ft to 12 ft and is 7 ft across; its outer face from the LiDAR",
+    "position_error_m": 2.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "Board of Engineers (Modjeski, Webster, Ball), Report to the Delaware River Bridge Joint Commission (1921)",
+      "url": "https://archive.org/download/ReportToTheDelawareRiverBridgeJointCommission/ReportDelawareRiverBridgeJointCommission_36pgs63178127.pdf",
+      "note": "tower_leg_base: 40 ft; p. 21; 'of 12 feet at the top, widening to 40 feet at the base'"
+     },
+     {
+      "title": "DRPA, Benjamin Franklin Bridge (owner's page, read 2026-12-09)",
+      "url": "https://www.drpa.org/bridges/ben-franklin-bridge.asp",
+      "note": "tower_height: 382 ft; 'The towers are 382' feet tall.'"
+     },
+     {
+      "title": "CBS Philadelphia, 'The Walt's Facelift', 18 November 2016 (read 2026-12-27)",
+      "url": "https://www.cbsnews.com/philadelphia/news/the-walts-facelift",
+      "note": "paint: blue; 'Ben Franklin blue'"
+     },
+     {
+      "title": "Photograph of the Benjamin Franklin Bridge's towers on Wikimedia Commons (looked at, not copied; docs/sources.md)",
+      "url": "https://commons.wikimedia.org/wiki/File:Ben_Franklin_Bridge-3b.jpg",
+      "note": "paint: blue; towers, trusses, and cables all light blue"
+     },
+     {
+      "title": "City of Philadelphia LiDAR, April 2025 (classified LAS, PASDA), measured by tools/make_bridge_landmarks.py measure",
+      "url": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7158",
+      "note": "Philadelphia tower at -468.3 m along the deck, top 117.2 m NAVD88"
+     }
+    ],
+    "bottom": {
+     "ref": "water",
+     "h": 62.62
+    },
+    "top": {
+     "ref": "water",
+     "h": 80.52
+    },
+    "bridge_material": "paint_blue",
+    "material_note": "R1: steel towers; painted blue (CBS 2016)"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.1376801,
+       39.9536181
+      ],
+      [
+       -75.1375978,
+       39.9536037
+      ],
+      [
+       -75.1375923,
+       39.9536224
+      ],
+      [
+       -75.1376746,
+       39.9536368
+      ],
+      [
+       -75.1376801,
+       39.9536181
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "Philadelphia tower, left leg, tier 5",
+    "form": "bridge_block",
+    "start_year": 1926.5,
+    "end_year": 9999.0,
+    "level": 0,
+    "height_m": 98.42,
+    "height_source": "City LiDAR 2025: the leg's top; the tiers split the height evenly",
+    "footprint_method": "R1: the leg tapers along the bridge from 40 ft to 12 ft and is 7 ft across; its outer face from the LiDAR",
+    "position_error_m": 2.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "Board of Engineers (Modjeski, Webster, Ball), Report to the Delaware River Bridge Joint Commission (1921)",
+      "url": "https://archive.org/download/ReportToTheDelawareRiverBridgeJointCommission/ReportDelawareRiverBridgeJointCommission_36pgs63178127.pdf",
+      "note": "tower_leg_base: 40 ft; p. 21; 'of 12 feet at the top, widening to 40 feet at the base'"
+     },
+     {
+      "title": "DRPA, Benjamin Franklin Bridge (owner's page, read 2026-12-09)",
+      "url": "https://www.drpa.org/bridges/ben-franklin-bridge.asp",
+      "note": "tower_height: 382 ft; 'The towers are 382' feet tall.'"
+     },
+     {
+      "title": "CBS Philadelphia, 'The Walt's Facelift', 18 November 2016 (read 2026-12-27)",
+      "url": "https://www.cbsnews.com/philadelphia/news/the-walts-facelift",
+      "note": "paint: blue; 'Ben Franklin blue'"
+     },
+     {
+      "title": "Photograph of the Benjamin Franklin Bridge's towers on Wikimedia Commons (looked at, not copied; docs/sources.md)",
+      "url": "https://commons.wikimedia.org/wiki/File:Ben_Franklin_Bridge-3b.jpg",
+      "note": "paint: blue; towers, trusses, and cables all light blue"
+     },
+     {
+      "title": "City of Philadelphia LiDAR, April 2025 (classified LAS, PASDA), measured by tools/make_bridge_landmarks.py measure",
+      "url": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7158",
+      "note": "Philadelphia tower at -468.3 m along the deck, top 117.2 m NAVD88"
+     }
+    ],
+    "bottom": {
+     "ref": "water",
+     "h": 80.52
+    },
+    "top": {
+     "ref": "water",
+     "h": 98.42
+    },
+    "bridge_material": "paint_blue",
+    "material_note": "R1: steel towers; painted blue (CBS 2016)"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.137672,
+       39.9536167
+      ],
+      [
+       -75.1376059,
+       39.9536051
+      ],
+      [
+       -75.1376004,
+       39.9536239
+      ],
+      [
+       -75.1376665,
+       39.9536354
+      ],
+      [
+       -75.137672,
+       39.9536167
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "Philadelphia tower, left leg, tier 6",
+    "form": "bridge_block",
+    "start_year": 1926.5,
+    "end_year": 9999.0,
+    "level": 0,
+    "height_m": 116.32,
+    "height_source": "City LiDAR 2025: the leg's top; the tiers split the height evenly",
+    "footprint_method": "R1: the leg tapers along the bridge from 40 ft to 12 ft and is 7 ft across; its outer face from the LiDAR",
+    "position_error_m": 2.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "Board of Engineers (Modjeski, Webster, Ball), Report to the Delaware River Bridge Joint Commission (1921)",
+      "url": "https://archive.org/download/ReportToTheDelawareRiverBridgeJointCommission/ReportDelawareRiverBridgeJointCommission_36pgs63178127.pdf",
+      "note": "tower_leg_base: 40 ft; p. 21; 'of 12 feet at the top, widening to 40 feet at the base'"
+     },
+     {
+      "title": "DRPA, Benjamin Franklin Bridge (owner's page, read 2026-12-09)",
+      "url": "https://www.drpa.org/bridges/ben-franklin-bridge.asp",
+      "note": "tower_height: 382 ft; 'The towers are 382' feet tall.'"
+     },
+     {
+      "title": "CBS Philadelphia, 'The Walt's Facelift', 18 November 2016 (read 2026-12-27)",
+      "url": "https://www.cbsnews.com/philadelphia/news/the-walts-facelift",
+      "note": "paint: blue; 'Ben Franklin blue'"
+     },
+     {
+      "title": "Photograph of the Benjamin Franklin Bridge's towers on Wikimedia Commons (looked at, not copied; docs/sources.md)",
+      "url": "https://commons.wikimedia.org/wiki/File:Ben_Franklin_Bridge-3b.jpg",
+      "note": "paint: blue; towers, trusses, and cables all light blue"
+     },
+     {
+      "title": "City of Philadelphia LiDAR, April 2025 (classified LAS, PASDA), measured by tools/make_bridge_landmarks.py measure",
+      "url": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7158",
+      "note": "Philadelphia tower at -468.3 m along the deck, top 117.2 m NAVD88"
+     }
+    ],
+    "bottom": {
+     "ref": "water",
+     "h": 98.42
+    },
+    "top": {
+     "ref": "water",
+     "h": 116.32
+    },
+    "bridge_material": "paint_blue",
+    "material_note": "R1: steel towers; painted blue (CBS 2016)"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.1376639,
+       39.9536152
+      ],
+      [
+       -75.137614,
+       39.9536065
+      ],
+      [
+       -75.1376085,
+       39.9536253
+      ],
+      [
+       -75.1376584,
+       39.953634
+      ],
+      [
+       -75.1376639,
+       39.9536152
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "Philadelphia tower bracing over the deck 1, portal",
+    "form": "bridge_block",
+    "start_year": 1926.5,
+    "end_year": 9999.0,
+    "level": 0,
+    "height_m": 56.59,
+    "height_source": "City LiDAR 2025: the bracing's points between the legs (config.BEN_FRANKLIN_BRACING)",
+    "footprint_method": "between the legs' inner faces, 2.4 m along the bridge (its LiDAR points)",
+    "position_error_m": 2.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "Photograph of the Benjamin Franklin Bridge's towers on Wikimedia Commons (looked at, not copied; docs/sources.md)",
+      "url": "https://commons.wikimedia.org/wiki/File:Ben_Franklin_Bridge-3b.jpg",
+      "note": "tower_bracing: lattice struts and X's; a lattice strut of six X's at the top, three large X's under it with struts between, and a strut arched over the roadway"
+     },
+     {
+      "title": "Photograph of a tower of the Benjamin Franklin Bridge from below on Wikimedia Commons (looked at, not copied)",
+      "url": "https://commons.wikimedia.org/wiki/File:Benjamin_Franklin_Bridge_(19060494190).jpg",
+      "note": "tower_bracing: lattice struts and X's; under the deck a lattice strut, one large X, and a lattice strut; open below it to the pier"
+     },
+     {
+      "title": "Board of Engineers (Modjeski, Webster, Ball), Report to the Delaware River Bridge Joint Commission (1921)",
+      "url": "https://archive.org/download/ReportToTheDelawareRiverBridgeJointCommission/ReportDelawareRiverBridgeJointCommission_36pgs63178127.pdf",
+      "note": "material_towers: steel; p. 21; 'fastening the cables securely to the tops of steel towers'"
+     },
+     {
+      "title": "CBS Philadelphia, 'The Walt's Facelift', 18 November 2016 (read 2026-12-27)",
+      "url": "https://www.cbsnews.com/philadelphia/news/the-walts-facelift",
+      "note": "paint: blue; 'Ben Franklin blue'"
+     },
+     {
+      "title": "City of Philadelphia LiDAR, April 2025 (classified LAS, PASDA), measured by tools/make_bridge_landmarks.py measure",
+      "url": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7158",
+      "note": "portal 53 to 57.5 m NAVD88 (1 points)"
+     }
+    ],
+    "bottom": {
+     "ref": "water",
+     "h": 52.09
+    },
+    "top": {
+     "ref": "water",
+     "h": 56.59
+    },
+    "bridge_material": "paint_blue",
+    "material_note": "R1: steel towers; painted blue (CBS 2016)"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.1377204,
+       39.9533835
+      ],
+      [
+       -75.137693,
+       39.9533788
+      ],
+      [
+       -75.1376253,
+       39.9536085
+      ],
+      [
+       -75.1376526,
+       39.9536133
+      ],
+      [
+       -75.1377204,
+       39.9533835
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "Philadelphia tower bracing over the deck 2, x",
+    "form": "bridge_truss",
+    "start_year": 1926.5,
+    "end_year": 9999.0,
+    "level": 0,
+    "height_m": 73.09,
+    "height_source": "City LiDAR 2025: the bracing's points between the legs (config.BEN_FRANKLIN_BRACING)",
+    "footprint_method": "between the legs' inner faces, 2.4 m along the bridge (its LiDAR points)",
+    "position_error_m": 2.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "Photograph of the Benjamin Franklin Bridge's towers on Wikimedia Commons (looked at, not copied; docs/sources.md)",
+      "url": "https://commons.wikimedia.org/wiki/File:Ben_Franklin_Bridge-3b.jpg",
+      "note": "tower_bracing: lattice struts and X's; a lattice strut of six X's at the top, three large X's under it with struts between, and a strut arched over the roadway"
+     },
+     {
+      "title": "Photograph of a tower of the Benjamin Franklin Bridge from below on Wikimedia Commons (looked at, not copied)",
+      "url": "https://commons.wikimedia.org/wiki/File:Benjamin_Franklin_Bridge_(19060494190).jpg",
+      "note": "tower_bracing: lattice struts and X's; under the deck a lattice strut, one large X, and a lattice strut; open below it to the pier"
+     },
+     {
+      "title": "Board of Engineers (Modjeski, Webster, Ball), Report to the Delaware River Bridge Joint Commission (1921)",
+      "url": "https://archive.org/download/ReportToTheDelawareRiverBridgeJointCommission/ReportDelawareRiverBridgeJointCommission_36pgs63178127.pdf",
+      "note": "material_towers: steel; p. 21; 'fastening the cables securely to the tops of steel towers'"
+     },
+     {
+      "title": "CBS Philadelphia, 'The Walt's Facelift', 18 November 2016 (read 2026-12-27)",
+      "url": "https://www.cbsnews.com/philadelphia/news/the-walts-facelift",
+      "note": "paint: blue; 'Ben Franklin blue'"
+     },
+     {
+      "title": "City of Philadelphia LiDAR, April 2025 (classified LAS, PASDA), measured by tools/make_bridge_landmarks.py measure",
+      "url": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7158",
+      "note": "x 57.5 to 74 m NAVD88 (1047 points)"
+     }
+    ],
+    "bottom": {
+     "ref": "water",
+     "h": 57.59
+    },
+    "top": {
+     "ref": "water",
+     "h": 72.09
+    },
+    "depth_m": 14.49,
+    "panels": 1,
+    "pattern": "x",
+    "chord_m": 0.0,
+    "chord_w_m": 2.4,
+    "web_m": 2.01,
+    "web_w_m": 2.4,
+    "web_level": 0,
+    "bridge_material": "paint_blue",
+    "material_note": "R1: steel towers; painted blue (CBS 2016)"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -75.1377067,
+      39.9533811
+     ],
+     [
+      -75.137639,
+      39.9536109
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "Philadelphia tower bracing over the deck 3, strut",
+    "form": "bridge_block",
+    "start_year": 1926.5,
+    "end_year": 9999.0,
+    "level": 0,
+    "height_m": 74.09,
+    "height_source": "City LiDAR 2025: the bracing's points between the legs (config.BEN_FRANKLIN_BRACING)",
+    "footprint_method": "between the legs' inner faces, 2.4 m along the bridge (its LiDAR points)",
+    "position_error_m": 2.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "Photograph of the Benjamin Franklin Bridge's towers on Wikimedia Commons (looked at, not copied; docs/sources.md)",
+      "url": "https://commons.wikimedia.org/wiki/File:Ben_Franklin_Bridge-3b.jpg",
+      "note": "tower_bracing: lattice struts and X's; a lattice strut of six X's at the top, three large X's under it with struts between, and a strut arched over the roadway"
+     },
+     {
+      "title": "Photograph of a tower of the Benjamin Franklin Bridge from below on Wikimedia Commons (looked at, not copied)",
+      "url": "https://commons.wikimedia.org/wiki/File:Benjamin_Franklin_Bridge_(19060494190).jpg",
+      "note": "tower_bracing: lattice struts and X's; under the deck a lattice strut, one large X, and a lattice strut; open below it to the pier"
+     },
+     {
+      "title": "Board of Engineers (Modjeski, Webster, Ball), Report to the Delaware River Bridge Joint Commission (1921)",
+      "url": "https://archive.org/download/ReportToTheDelawareRiverBridgeJointCommission/ReportDelawareRiverBridgeJointCommission_36pgs63178127.pdf",
+      "note": "material_towers: steel; p. 21; 'fastening the cables securely to the tops of steel towers'"
+     },
+     {
+      "title": "CBS Philadelphia, 'The Walt's Facelift', 18 November 2016 (read 2026-12-27)",
+      "url": "https://www.cbsnews.com/philadelphia/news/the-walts-facelift",
+      "note": "paint: blue; 'Ben Franklin blue'"
+     },
+     {
+      "title": "City of Philadelphia LiDAR, April 2025 (classified LAS, PASDA), measured by tools/make_bridge_landmarks.py measure",
+      "url": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7158",
+      "note": "strut 73.5 to 75 m NAVD88 (321 points)"
+     }
+    ],
+    "bottom": {
+     "ref": "water",
+     "h": 72.59
+    },
+    "top": {
+     "ref": "water",
+     "h": 74.09
+    },
+    "bridge_material": "paint_blue",
+    "material_note": "R1: steel towers; painted blue (CBS 2016)"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.1377204,
+       39.9533835
+      ],
+      [
+       -75.137693,
+       39.9533788
+      ],
+      [
+       -75.1376253,
+       39.9536085
+      ],
+      [
+       -75.1376526,
+       39.9536133
+      ],
+      [
+       -75.1377204,
+       39.9533835
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "Philadelphia tower bracing over the deck 4, x",
+    "form": "bridge_truss",
+    "start_year": 1926.5,
+    "end_year": 9999.0,
+    "level": 0,
+    "height_m": 89.59,
+    "height_source": "City LiDAR 2025: the bracing's points between the legs (config.BEN_FRANKLIN_BRACING)",
+    "footprint_method": "between the legs' inner faces, 2.4 m along the bridge (its LiDAR points)",
+    "position_error_m": 2.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "Photograph of the Benjamin Franklin Bridge's towers on Wikimedia Commons (looked at, not copied; docs/sources.md)",
+      "url": "https://commons.wikimedia.org/wiki/File:Ben_Franklin_Bridge-3b.jpg",
+      "note": "tower_bracing: lattice struts and X's; a lattice strut of six X's at the top, three large X's under it with struts between, and a strut arched over the roadway"
+     },
+     {
+      "title": "Photograph of a tower of the Benjamin Franklin Bridge from below on Wikimedia Commons (looked at, not copied)",
+      "url": "https://commons.wikimedia.org/wiki/File:Benjamin_Franklin_Bridge_(19060494190).jpg",
+      "note": "tower_bracing: lattice struts and X's; under the deck a lattice strut, one large X, and a lattice strut; open below it to the pier"
+     },
+     {
+      "title": "Board of Engineers (Modjeski, Webster, Ball), Report to the Delaware River Bridge Joint Commission (1921)",
+      "url": "https://archive.org/download/ReportToTheDelawareRiverBridgeJointCommission/ReportDelawareRiverBridgeJointCommission_36pgs63178127.pdf",
+      "note": "material_towers: steel; p. 21; 'fastening the cables securely to the tops of steel towers'"
+     },
+     {
+      "title": "CBS Philadelphia, 'The Walt's Facelift', 18 November 2016 (read 2026-12-27)",
+      "url": "https://www.cbsnews.com/philadelphia/news/the-walts-facelift",
+      "note": "paint: blue; 'Ben Franklin blue'"
+     },
+     {
+      "title": "City of Philadelphia LiDAR, April 2025 (classified LAS, PASDA), measured by tools/make_bridge_landmarks.py measure",
+      "url": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7158",
+      "note": "x 75 to 90.5 m NAVD88 (716 points)"
+     }
+    ],
+    "bottom": {
+     "ref": "water",
+     "h": 75.08
+    },
+    "top": {
+     "ref": "water",
+     "h": 88.6
+    },
+    "depth_m": 13.52,
+    "panels": 1,
+    "pattern": "x",
+    "chord_m": 0.0,
+    "chord_w_m": 2.4,
+    "web_m": 1.98,
+    "web_w_m": 2.4,
+    "web_level": 0,
+    "bridge_material": "paint_blue",
+    "material_note": "R1: steel towers; painted blue (CBS 2016)"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -75.1377067,
+      39.9533811
+     ],
+     [
+      -75.137639,
+      39.9536109
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "Philadelphia tower bracing over the deck 5, strut",
+    "form": "bridge_block",
+    "start_year": 1926.5,
+    "end_year": 9999.0,
+    "level": 0,
+    "height_m": 90.59,
+    "height_source": "City LiDAR 2025: the bracing's points between the legs (config.BEN_FRANKLIN_BRACING)",
+    "footprint_method": "between the legs' inner faces, 2.4 m along the bridge (its LiDAR points)",
+    "position_error_m": 2.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "Photograph of the Benjamin Franklin Bridge's towers on Wikimedia Commons (looked at, not copied; docs/sources.md)",
+      "url": "https://commons.wikimedia.org/wiki/File:Ben_Franklin_Bridge-3b.jpg",
+      "note": "tower_bracing: lattice struts and X's; a lattice strut of six X's at the top, three large X's under it with struts between, and a strut arched over the roadway"
+     },
+     {
+      "title": "Photograph of a tower of the Benjamin Franklin Bridge from below on Wikimedia Commons (looked at, not copied)",
+      "url": "https://commons.wikimedia.org/wiki/File:Benjamin_Franklin_Bridge_(19060494190).jpg",
+      "note": "tower_bracing: lattice struts and X's; under the deck a lattice strut, one large X, and a lattice strut; open below it to the pier"
+     },
+     {
+      "title": "Board of Engineers (Modjeski, Webster, Ball), Report to the Delaware River Bridge Joint Commission (1921)",
+      "url": "https://archive.org/download/ReportToTheDelawareRiverBridgeJointCommission/ReportDelawareRiverBridgeJointCommission_36pgs63178127.pdf",
+      "note": "material_towers: steel; p. 21; 'fastening the cables securely to the tops of steel towers'"
+     },
+     {
+      "title": "CBS Philadelphia, 'The Walt's Facelift', 18 November 2016 (read 2026-12-27)",
+      "url": "https://www.cbsnews.com/philadelphia/news/the-walts-facelift",
+      "note": "paint: blue; 'Ben Franklin blue'"
+     },
+     {
+      "title": "City of Philadelphia LiDAR, April 2025 (classified LAS, PASDA), measured by tools/make_bridge_landmarks.py measure",
+      "url": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7158",
+      "note": "strut 90 to 91.5 m NAVD88 (233 points)"
+     }
+    ],
+    "bottom": {
+     "ref": "water",
+     "h": 89.09
+    },
+    "top": {
+     "ref": "water",
+     "h": 90.59
+    },
+    "bridge_material": "paint_blue",
+    "material_note": "R1: steel towers; painted blue (CBS 2016)"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.1377204,
+       39.9533835
+      ],
+      [
+       -75.137693,
+       39.9533788
+      ],
+      [
+       -75.1376253,
+       39.9536085
+      ],
+      [
+       -75.1376526,
+       39.9536133
+      ],
+      [
+       -75.1377204,
+       39.9533835
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "Philadelphia tower bracing over the deck 6, x",
+    "form": "bridge_truss",
+    "start_year": 1926.5,
+    "end_year": 9999.0,
+    "level": 0,
+    "height_m": 106.79,
+    "height_source": "City LiDAR 2025: the bracing's points between the legs (config.BEN_FRANKLIN_BRACING)",
+    "footprint_method": "between the legs' inner faces, 2.4 m along the bridge (its LiDAR points)",
+    "position_error_m": 2.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "Photograph of the Benjamin Franklin Bridge's towers on Wikimedia Commons (looked at, not copied; docs/sources.md)",
+      "url": "https://commons.wikimedia.org/wiki/File:Ben_Franklin_Bridge-3b.jpg",
+      "note": "tower_bracing: lattice struts and X's; a lattice strut of six X's at the top, three large X's under it with struts between, and a strut arched over the roadway"
+     },
+     {
+      "title": "Photograph of a tower of the Benjamin Franklin Bridge from below on Wikimedia Commons (looked at, not copied)",
+      "url": "https://commons.wikimedia.org/wiki/File:Benjamin_Franklin_Bridge_(19060494190).jpg",
+      "note": "tower_bracing: lattice struts and X's; under the deck a lattice strut, one large X, and a lattice strut; open below it to the pier"
+     },
+     {
+      "title": "Board of Engineers (Modjeski, Webster, Ball), Report to the Delaware River Bridge Joint Commission (1921)",
+      "url": "https://archive.org/download/ReportToTheDelawareRiverBridgeJointCommission/ReportDelawareRiverBridgeJointCommission_36pgs63178127.pdf",
+      "note": "material_towers: steel; p. 21; 'fastening the cables securely to the tops of steel towers'"
+     },
+     {
+      "title": "CBS Philadelphia, 'The Walt's Facelift', 18 November 2016 (read 2026-12-27)",
+      "url": "https://www.cbsnews.com/philadelphia/news/the-walts-facelift",
+      "note": "paint: blue; 'Ben Franklin blue'"
+     },
+     {
+      "title": "City of Philadelphia LiDAR, April 2025 (classified LAS, PASDA), measured by tools/make_bridge_landmarks.py measure",
+      "url": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7158",
+      "note": "x 91.5 to 107.7 m NAVD88 (503 points)"
+     }
+    ],
+    "bottom": {
+     "ref": "water",
+     "h": 91.59
+    },
+    "top": {
+     "ref": "water",
+     "h": 105.79
+    },
+    "depth_m": 14.2,
+    "panels": 1,
+    "pattern": "x",
+    "chord_m": 0.0,
+    "chord_w_m": 2.4,
+    "web_m": 2.0,
+    "web_w_m": 2.4,
+    "web_level": 0,
+    "bridge_material": "paint_blue",
+    "material_note": "R1: steel towers; painted blue (CBS 2016)"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -75.1377067,
+      39.9533811
+     ],
+     [
+      -75.137639,
+      39.9536109
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "Philadelphia tower bracing over the deck 7, lattice",
+    "form": "bridge_truss",
+    "start_year": 1926.5,
+    "end_year": 9999.0,
+    "level": 0,
+    "height_m": 112.09,
+    "height_source": "City LiDAR 2025: the bracing's points between the legs (config.BEN_FRANKLIN_BRACING)",
+    "footprint_method": "between the legs' inner faces, 2.4 m along the bridge (its LiDAR points)",
+    "position_error_m": 2.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "Photograph of the Benjamin Franklin Bridge's towers on Wikimedia Commons (looked at, not copied; docs/sources.md)",
+      "url": "https://commons.wikimedia.org/wiki/File:Ben_Franklin_Bridge-3b.jpg",
+      "note": "tower_bracing: lattice struts and X's; a lattice strut of six X's at the top, three large X's under it with struts between, and a strut arched over the roadway"
+     },
+     {
+      "title": "Photograph of a tower of the Benjamin Franklin Bridge from below on Wikimedia Commons (looked at, not copied)",
+      "url": "https://commons.wikimedia.org/wiki/File:Benjamin_Franklin_Bridge_(19060494190).jpg",
+      "note": "tower_bracing: lattice struts and X's; under the deck a lattice strut, one large X, and a lattice strut; open below it to the pier"
+     },
+     {
+      "title": "Board of Engineers (Modjeski, Webster, Ball), Report to the Delaware River Bridge Joint Commission (1921)",
+      "url": "https://archive.org/download/ReportToTheDelawareRiverBridgeJointCommission/ReportDelawareRiverBridgeJointCommission_36pgs63178127.pdf",
+      "note": "material_towers: steel; p. 21; 'fastening the cables securely to the tops of steel towers'"
+     },
+     {
+      "title": "CBS Philadelphia, 'The Walt's Facelift', 18 November 2016 (read 2026-12-27)",
+      "url": "https://www.cbsnews.com/philadelphia/news/the-walts-facelift",
+      "note": "paint: blue; 'Ben Franklin blue'"
+     },
+     {
+      "title": "City of Philadelphia LiDAR, April 2025 (classified LAS, PASDA), measured by tools/make_bridge_landmarks.py measure",
+      "url": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7158",
+      "note": "lattice 107.7 to 113 m NAVD88 (1852 points)"
+     }
+    ],
+    "bottom": {
+     "ref": "water",
+     "h": 107.34
+    },
+    "top": {
+     "ref": "water",
+     "h": 111.54
+    },
+    "depth_m": 4.2,
+    "panels": 6,
+    "pattern": "x",
+    "chord_m": 1.1,
+    "chord_w_m": 2.4,
+    "web_m": 1.1,
+    "web_w_m": 1.2,
+    "web_level": 2,
+    "bridge_material": "paint_blue",
+    "material_note": "R1: steel towers; painted blue (CBS 2016)"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -75.1377067,
+      39.9533811
+     ],
+     [
+      -75.137639,
+      39.9536109
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "Philadelphia tower bracing under the deck 1, lattice",
+    "form": "bridge_truss",
+    "start_year": 1926.5,
+    "end_year": 9999.0,
+    "level": 1,
+    "height_m": 36.09,
+    "height_source": "by eye from photographs (config.BEN_FRANKLIN_BRACING)",
+    "footprint_method": "between the legs' inner faces, 2.4 m along the bridge (its LiDAR points)",
+    "position_error_m": 2.0,
+    "confidence": 1,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "Photograph of the Benjamin Franklin Bridge's towers on Wikimedia Commons (looked at, not copied; docs/sources.md)",
+      "url": "https://commons.wikimedia.org/wiki/File:Ben_Franklin_Bridge-3b.jpg",
+      "note": "tower_bracing: lattice struts and X's; a lattice strut of six X's at the top, three large X's under it with struts between, and a strut arched over the roadway"
+     },
+     {
+      "title": "Photograph of a tower of the Benjamin Franklin Bridge from below on Wikimedia Commons (looked at, not copied)",
+      "url": "https://commons.wikimedia.org/wiki/File:Benjamin_Franklin_Bridge_(19060494190).jpg",
+      "note": "tower_bracing: lattice struts and X's; under the deck a lattice strut, one large X, and a lattice strut; open below it to the pier"
+     },
+     {
+      "title": "Board of Engineers (Modjeski, Webster, Ball), Report to the Delaware River Bridge Joint Commission (1921)",
+      "url": "https://archive.org/download/ReportToTheDelawareRiverBridgeJointCommission/ReportDelawareRiverBridgeJointCommission_36pgs63178127.pdf",
+      "note": "material_towers: steel; p. 21; 'fastening the cables securely to the tops of steel towers'"
+     },
+     {
+      "title": "CBS Philadelphia, 'The Walt's Facelift', 18 November 2016 (read 2026-12-27)",
+      "url": "https://www.cbsnews.com/philadelphia/news/the-walts-facelift",
+      "note": "paint: blue; 'Ben Franklin blue'"
+     }
+    ],
+    "bottom": {
+     "ref": "water",
+     "h": 31.64
+    },
+    "top": {
+     "ref": "water",
+     "h": 35.54
+    },
+    "depth_m": 3.9,
+    "panels": 6,
+    "pattern": "x",
+    "chord_m": 1.1,
+    "chord_w_m": 2.4,
+    "web_m": 1.07,
+    "web_w_m": 1.2,
+    "web_level": 2,
+    "bridge_material": "paint_blue",
+    "material_note": "R1: steel towers; painted blue (CBS 2016)"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -75.1377067,
+      39.9533811
+     ],
+     [
+      -75.137639,
+      39.9536109
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "Philadelphia tower bracing under the deck 2, x",
+    "form": "bridge_truss",
+    "start_year": 1926.5,
+    "end_year": 9999.0,
+    "level": 1,
+    "height_m": 31.09,
+    "height_source": "by eye from photographs (config.BEN_FRANKLIN_BRACING)",
+    "footprint_method": "between the legs' inner faces, 2.4 m along the bridge (its LiDAR points)",
+    "position_error_m": 2.0,
+    "confidence": 1,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "Photograph of the Benjamin Franklin Bridge's towers on Wikimedia Commons (looked at, not copied; docs/sources.md)",
+      "url": "https://commons.wikimedia.org/wiki/File:Ben_Franklin_Bridge-3b.jpg",
+      "note": "tower_bracing: lattice struts and X's; a lattice strut of six X's at the top, three large X's under it with struts between, and a strut arched over the roadway"
+     },
+     {
+      "title": "Photograph of a tower of the Benjamin Franklin Bridge from below on Wikimedia Commons (looked at, not copied)",
+      "url": "https://commons.wikimedia.org/wiki/File:Benjamin_Franklin_Bridge_(19060494190).jpg",
+      "note": "tower_bracing: lattice struts and X's; under the deck a lattice strut, one large X, and a lattice strut; open below it to the pier"
+     },
+     {
+      "title": "Board of Engineers (Modjeski, Webster, Ball), Report to the Delaware River Bridge Joint Commission (1921)",
+      "url": "https://archive.org/download/ReportToTheDelawareRiverBridgeJointCommission/ReportDelawareRiverBridgeJointCommission_36pgs63178127.pdf",
+      "note": "material_towers: steel; p. 21; 'fastening the cables securely to the tops of steel towers'"
+     },
+     {
+      "title": "CBS Philadelphia, 'The Walt's Facelift', 18 November 2016 (read 2026-12-27)",
+      "url": "https://www.cbsnews.com/philadelphia/news/the-walts-facelift",
+      "note": "paint: blue; 'Ben Franklin blue'"
+     }
+    ],
+    "bottom": {
+     "ref": "water",
+     "h": 20.03
+    },
+    "top": {
+     "ref": "water",
+     "h": 30.15
+    },
+    "depth_m": 10.13,
+    "panels": 1,
+    "pattern": "x",
+    "chord_m": 0.0,
+    "chord_w_m": 2.4,
+    "web_m": 1.87,
+    "web_w_m": 2.4,
+    "web_level": 1,
+    "bridge_material": "paint_blue",
+    "material_note": "R1: steel towers; painted blue (CBS 2016)"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -75.1377067,
+      39.9533811
+     ],
+     [
+      -75.137639,
+      39.9536109
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "Philadelphia tower bracing under the deck 3, lattice",
+    "form": "bridge_truss",
+    "start_year": 1926.5,
+    "end_year": 9999.0,
+    "level": 1,
+    "height_m": 19.09,
+    "height_source": "by eye from photographs (config.BEN_FRANKLIN_BRACING)",
+    "footprint_method": "between the legs' inner faces, 2.4 m along the bridge (its LiDAR points)",
+    "position_error_m": 2.0,
+    "confidence": 1,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "Photograph of the Benjamin Franklin Bridge's towers on Wikimedia Commons (looked at, not copied; docs/sources.md)",
+      "url": "https://commons.wikimedia.org/wiki/File:Ben_Franklin_Bridge-3b.jpg",
+      "note": "tower_bracing: lattice struts and X's; a lattice strut of six X's at the top, three large X's under it with struts between, and a strut arched over the roadway"
+     },
+     {
+      "title": "Photograph of a tower of the Benjamin Franklin Bridge from below on Wikimedia Commons (looked at, not copied)",
+      "url": "https://commons.wikimedia.org/wiki/File:Benjamin_Franklin_Bridge_(19060494190).jpg",
+      "note": "tower_bracing: lattice struts and X's; under the deck a lattice strut, one large X, and a lattice strut; open below it to the pier"
+     },
+     {
+      "title": "Board of Engineers (Modjeski, Webster, Ball), Report to the Delaware River Bridge Joint Commission (1921)",
+      "url": "https://archive.org/download/ReportToTheDelawareRiverBridgeJointCommission/ReportDelawareRiverBridgeJointCommission_36pgs63178127.pdf",
+      "note": "material_towers: steel; p. 21; 'fastening the cables securely to the tops of steel towers'"
+     },
+     {
+      "title": "CBS Philadelphia, 'The Walt's Facelift', 18 November 2016 (read 2026-12-27)",
+      "url": "https://www.cbsnews.com/philadelphia/news/the-walts-facelift",
+      "note": "paint: blue; 'Ben Franklin blue'"
+     }
+    ],
+    "bottom": {
+     "ref": "water",
+     "h": 15.14
+    },
+    "top": {
+     "ref": "water",
+     "h": 18.54
+    },
+    "depth_m": 3.4,
+    "panels": 6,
+    "pattern": "x",
+    "chord_m": 1.1,
+    "chord_w_m": 2.4,
+    "web_m": 1.01,
+    "web_w_m": 1.2,
+    "web_level": 2,
+    "bridge_material": "paint_blue",
+    "material_note": "R1: steel towers; painted blue (CBS 2016)"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -75.1377067,
+      39.9533811
+     ],
+     [
+      -75.137639,
+      39.9536109
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "New Jersey tower, right leg, tier 1",
+    "form": "bridge_block",
+    "start_year": 1926.5,
+    "end_year": 9999.0,
+    "level": 0,
+    "height_m": 27.06,
+    "height_source": "City LiDAR 2025: the leg's top; the tiers split the height evenly",
+    "footprint_method": "R1: the leg tapers along the bridge from 40 ft to 12 ft and is 7 ft across; its outer face from the LiDAR",
+    "position_error_m": 2.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "Board of Engineers (Modjeski, Webster, Ball), Report to the Delaware River Bridge Joint Commission (1921)",
+      "url": "https://archive.org/download/ReportToTheDelawareRiverBridgeJointCommission/ReportDelawareRiverBridgeJointCommission_36pgs63178127.pdf",
+      "note": "tower_leg_base: 40 ft; p. 21; 'of 12 feet at the top, widening to 40 feet at the base'"
+     },
+     {
+      "title": "DRPA, Benjamin Franklin Bridge (owner's page, read 2026-12-09)",
+      "url": "https://www.drpa.org/bridges/ben-franklin-bridge.asp",
+      "note": "tower_height: 382 ft; 'The towers are 382' feet tall.'"
+     },
+     {
+      "title": "CBS Philadelphia, 'The Walt's Facelift', 18 November 2016 (read 2026-12-27)",
+      "url": "https://www.cbsnews.com/philadelphia/news/the-walts-facelift",
+      "note": "paint: blue; 'Ben Franklin blue'"
+     },
+     {
+      "title": "Photograph of the Benjamin Franklin Bridge's towers on Wikimedia Commons (looked at, not copied; docs/sources.md)",
+      "url": "https://commons.wikimedia.org/wiki/File:Ben_Franklin_Bridge-3b.jpg",
+      "note": "paint: blue; towers, trusses, and cables all light blue"
+     },
+     {
+      "title": "City of Philadelphia LiDAR, April 2025 (classified LAS, PASDA), measured by tools/make_bridge_landmarks.py measure",
+      "url": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7158",
+      "note": "New Jersey tower at 65.9 m along the deck, top 114.7 m NAVD88"
+     }
+    ],
+    "bottom": {
+     "ref": "water",
+     "h": 9.71
+    },
+    "top": {
+     "ref": "water",
+     "h": 27.06
+    },
+    "bridge_material": "paint_blue",
+    "material_note": "R1: steel towers; painted blue (CBS 2016)",
+    "suppress": true,
+    "suppress_m": 15.0
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.1316805,
+       39.9523096
+      ],
+      [
+       -75.1315495,
+       39.9522868
+      ],
+      [
+       -75.131544,
+       39.9523055
+      ],
+      [
+       -75.131675,
+       39.9523284
+      ],
+      [
+       -75.1316805,
+       39.9523096
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "New Jersey tower, right leg, tier 2",
+    "form": "bridge_block",
+    "start_year": 1926.5,
+    "end_year": 9999.0,
+    "level": 0,
+    "height_m": 44.4,
+    "height_source": "City LiDAR 2025: the leg's top; the tiers split the height evenly",
+    "footprint_method": "R1: the leg tapers along the bridge from 40 ft to 12 ft and is 7 ft across; its outer face from the LiDAR",
+    "position_error_m": 2.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "Board of Engineers (Modjeski, Webster, Ball), Report to the Delaware River Bridge Joint Commission (1921)",
+      "url": "https://archive.org/download/ReportToTheDelawareRiverBridgeJointCommission/ReportDelawareRiverBridgeJointCommission_36pgs63178127.pdf",
+      "note": "tower_leg_base: 40 ft; p. 21; 'of 12 feet at the top, widening to 40 feet at the base'"
+     },
+     {
+      "title": "DRPA, Benjamin Franklin Bridge (owner's page, read 2026-12-09)",
+      "url": "https://www.drpa.org/bridges/ben-franklin-bridge.asp",
+      "note": "tower_height: 382 ft; 'The towers are 382' feet tall.'"
+     },
+     {
+      "title": "CBS Philadelphia, 'The Walt's Facelift', 18 November 2016 (read 2026-12-27)",
+      "url": "https://www.cbsnews.com/philadelphia/news/the-walts-facelift",
+      "note": "paint: blue; 'Ben Franklin blue'"
+     },
+     {
+      "title": "Photograph of the Benjamin Franklin Bridge's towers on Wikimedia Commons (looked at, not copied; docs/sources.md)",
+      "url": "https://commons.wikimedia.org/wiki/File:Ben_Franklin_Bridge-3b.jpg",
+      "note": "paint: blue; towers, trusses, and cables all light blue"
+     },
+     {
+      "title": "City of Philadelphia LiDAR, April 2025 (classified LAS, PASDA), measured by tools/make_bridge_landmarks.py measure",
+      "url": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7158",
+      "note": "New Jersey tower at 65.9 m along the deck, top 114.7 m NAVD88"
+     }
+    ],
+    "bottom": {
+     "ref": "water",
+     "h": 27.06
+    },
+    "top": {
+     "ref": "water",
+     "h": 44.4
+    },
+    "bridge_material": "paint_blue",
+    "material_note": "R1: steel towers; painted blue (CBS 2016)"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.1316724,
+       39.9523082
+      ],
+      [
+       -75.1315576,
+       39.9522882
+      ],
+      [
+       -75.1315521,
+       39.9523069
+      ],
+      [
+       -75.1316669,
+       39.952327
+      ],
+      [
+       -75.1316724,
+       39.9523082
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "New Jersey tower, right leg, tier 3",
+    "form": "bridge_block",
+    "start_year": 1926.5,
+    "end_year": 9999.0,
+    "level": 0,
+    "height_m": 61.75,
+    "height_source": "City LiDAR 2025: the leg's top; the tiers split the height evenly",
+    "footprint_method": "R1: the leg tapers along the bridge from 40 ft to 12 ft and is 7 ft across; its outer face from the LiDAR",
+    "position_error_m": 2.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "Board of Engineers (Modjeski, Webster, Ball), Report to the Delaware River Bridge Joint Commission (1921)",
+      "url": "https://archive.org/download/ReportToTheDelawareRiverBridgeJointCommission/ReportDelawareRiverBridgeJointCommission_36pgs63178127.pdf",
+      "note": "tower_leg_base: 40 ft; p. 21; 'of 12 feet at the top, widening to 40 feet at the base'"
+     },
+     {
+      "title": "DRPA, Benjamin Franklin Bridge (owner's page, read 2026-12-09)",
+      "url": "https://www.drpa.org/bridges/ben-franklin-bridge.asp",
+      "note": "tower_height: 382 ft; 'The towers are 382' feet tall.'"
+     },
+     {
+      "title": "CBS Philadelphia, 'The Walt's Facelift', 18 November 2016 (read 2026-12-27)",
+      "url": "https://www.cbsnews.com/philadelphia/news/the-walts-facelift",
+      "note": "paint: blue; 'Ben Franklin blue'"
+     },
+     {
+      "title": "Photograph of the Benjamin Franklin Bridge's towers on Wikimedia Commons (looked at, not copied; docs/sources.md)",
+      "url": "https://commons.wikimedia.org/wiki/File:Ben_Franklin_Bridge-3b.jpg",
+      "note": "paint: blue; towers, trusses, and cables all light blue"
+     },
+     {
+      "title": "City of Philadelphia LiDAR, April 2025 (classified LAS, PASDA), measured by tools/make_bridge_landmarks.py measure",
+      "url": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7158",
+      "note": "New Jersey tower at 65.9 m along the deck, top 114.7 m NAVD88"
+     }
+    ],
+    "bottom": {
+     "ref": "water",
+     "h": 44.4
+    },
+    "top": {
+     "ref": "water",
+     "h": 61.75
+    },
+    "bridge_material": "paint_blue",
+    "material_note": "R1: steel towers; painted blue (CBS 2016)"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.1316643,
+       39.9523068
+      ],
+      [
+       -75.1315657,
+       39.9522896
+      ],
+      [
+       -75.1315602,
+       39.9523083
+      ],
+      [
+       -75.1316588,
+       39.9523255
+      ],
+      [
+       -75.1316643,
+       39.9523068
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "New Jersey tower, right leg, tier 4",
+    "form": "bridge_block",
+    "start_year": 1926.5,
+    "end_year": 9999.0,
+    "level": 0,
+    "height_m": 79.09,
+    "height_source": "City LiDAR 2025: the leg's top; the tiers split the height evenly",
+    "footprint_method": "R1: the leg tapers along the bridge from 40 ft to 12 ft and is 7 ft across; its outer face from the LiDAR",
+    "position_error_m": 2.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "Board of Engineers (Modjeski, Webster, Ball), Report to the Delaware River Bridge Joint Commission (1921)",
+      "url": "https://archive.org/download/ReportToTheDelawareRiverBridgeJointCommission/ReportDelawareRiverBridgeJointCommission_36pgs63178127.pdf",
+      "note": "tower_leg_base: 40 ft; p. 21; 'of 12 feet at the top, widening to 40 feet at the base'"
+     },
+     {
+      "title": "DRPA, Benjamin Franklin Bridge (owner's page, read 2026-12-09)",
+      "url": "https://www.drpa.org/bridges/ben-franklin-bridge.asp",
+      "note": "tower_height: 382 ft; 'The towers are 382' feet tall.'"
+     },
+     {
+      "title": "CBS Philadelphia, 'The Walt's Facelift', 18 November 2016 (read 2026-12-27)",
+      "url": "https://www.cbsnews.com/philadelphia/news/the-walts-facelift",
+      "note": "paint: blue; 'Ben Franklin blue'"
+     },
+     {
+      "title": "Photograph of the Benjamin Franklin Bridge's towers on Wikimedia Commons (looked at, not copied; docs/sources.md)",
+      "url": "https://commons.wikimedia.org/wiki/File:Ben_Franklin_Bridge-3b.jpg",
+      "note": "paint: blue; towers, trusses, and cables all light blue"
+     },
+     {
+      "title": "City of Philadelphia LiDAR, April 2025 (classified LAS, PASDA), measured by tools/make_bridge_landmarks.py measure",
+      "url": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7158",
+      "note": "New Jersey tower at 65.9 m along the deck, top 114.7 m NAVD88"
+     }
+    ],
+    "bottom": {
+     "ref": "water",
+     "h": 61.75
+    },
+    "top": {
+     "ref": "water",
+     "h": 79.09
+    },
+    "bridge_material": "paint_blue",
+    "material_note": "R1: steel towers; painted blue (CBS 2016)"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.1316562,
+       39.9523054
+      ],
+      [
+       -75.1315739,
+       39.952291
+      ],
+      [
+       -75.1315683,
+       39.9523098
+      ],
+      [
+       -75.1316507,
+       39.9523241
+      ],
+      [
+       -75.1316562,
+       39.9523054
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "New Jersey tower, right leg, tier 5",
+    "form": "bridge_block",
+    "start_year": 1926.5,
+    "end_year": 9999.0,
+    "level": 0,
+    "height_m": 96.44,
+    "height_source": "City LiDAR 2025: the leg's top; the tiers split the height evenly",
+    "footprint_method": "R1: the leg tapers along the bridge from 40 ft to 12 ft and is 7 ft across; its outer face from the LiDAR",
+    "position_error_m": 2.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "Board of Engineers (Modjeski, Webster, Ball), Report to the Delaware River Bridge Joint Commission (1921)",
+      "url": "https://archive.org/download/ReportToTheDelawareRiverBridgeJointCommission/ReportDelawareRiverBridgeJointCommission_36pgs63178127.pdf",
+      "note": "tower_leg_base: 40 ft; p. 21; 'of 12 feet at the top, widening to 40 feet at the base'"
+     },
+     {
+      "title": "DRPA, Benjamin Franklin Bridge (owner's page, read 2026-12-09)",
+      "url": "https://www.drpa.org/bridges/ben-franklin-bridge.asp",
+      "note": "tower_height: 382 ft; 'The towers are 382' feet tall.'"
+     },
+     {
+      "title": "CBS Philadelphia, 'The Walt's Facelift', 18 November 2016 (read 2026-12-27)",
+      "url": "https://www.cbsnews.com/philadelphia/news/the-walts-facelift",
+      "note": "paint: blue; 'Ben Franklin blue'"
+     },
+     {
+      "title": "Photograph of the Benjamin Franklin Bridge's towers on Wikimedia Commons (looked at, not copied; docs/sources.md)",
+      "url": "https://commons.wikimedia.org/wiki/File:Ben_Franklin_Bridge-3b.jpg",
+      "note": "paint: blue; towers, trusses, and cables all light blue"
+     },
+     {
+      "title": "City of Philadelphia LiDAR, April 2025 (classified LAS, PASDA), measured by tools/make_bridge_landmarks.py measure",
+      "url": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7158",
+      "note": "New Jersey tower at 65.9 m along the deck, top 114.7 m NAVD88"
+     }
+    ],
+    "bottom": {
+     "ref": "water",
+     "h": 79.09
+    },
+    "top": {
+     "ref": "water",
+     "h": 96.44
+    },
+    "bridge_material": "paint_blue",
+    "material_note": "R1: steel towers; painted blue (CBS 2016)"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.1316481,
+       39.952304
+      ],
+      [
+       -75.131582,
+       39.9522924
+      ],
+      [
+       -75.1315765,
+       39.9523112
+      ],
+      [
+       -75.1316425,
+       39.9523227
+      ],
+      [
+       -75.1316481,
+       39.952304
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "New Jersey tower, right leg, tier 6",
+    "form": "bridge_block",
+    "start_year": 1926.5,
+    "end_year": 9999.0,
+    "level": 0,
+    "height_m": 113.78,
+    "height_source": "City LiDAR 2025: the leg's top; the tiers split the height evenly",
+    "footprint_method": "R1: the leg tapers along the bridge from 40 ft to 12 ft and is 7 ft across; its outer face from the LiDAR",
+    "position_error_m": 2.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "Board of Engineers (Modjeski, Webster, Ball), Report to the Delaware River Bridge Joint Commission (1921)",
+      "url": "https://archive.org/download/ReportToTheDelawareRiverBridgeJointCommission/ReportDelawareRiverBridgeJointCommission_36pgs63178127.pdf",
+      "note": "tower_leg_base: 40 ft; p. 21; 'of 12 feet at the top, widening to 40 feet at the base'"
+     },
+     {
+      "title": "DRPA, Benjamin Franklin Bridge (owner's page, read 2026-12-09)",
+      "url": "https://www.drpa.org/bridges/ben-franklin-bridge.asp",
+      "note": "tower_height: 382 ft; 'The towers are 382' feet tall.'"
+     },
+     {
+      "title": "CBS Philadelphia, 'The Walt's Facelift', 18 November 2016 (read 2026-12-27)",
+      "url": "https://www.cbsnews.com/philadelphia/news/the-walts-facelift",
+      "note": "paint: blue; 'Ben Franklin blue'"
+     },
+     {
+      "title": "Photograph of the Benjamin Franklin Bridge's towers on Wikimedia Commons (looked at, not copied; docs/sources.md)",
+      "url": "https://commons.wikimedia.org/wiki/File:Ben_Franklin_Bridge-3b.jpg",
+      "note": "paint: blue; towers, trusses, and cables all light blue"
+     },
+     {
+      "title": "City of Philadelphia LiDAR, April 2025 (classified LAS, PASDA), measured by tools/make_bridge_landmarks.py measure",
+      "url": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7158",
+      "note": "New Jersey tower at 65.9 m along the deck, top 114.7 m NAVD88"
+     }
+    ],
+    "bottom": {
+     "ref": "water",
+     "h": 96.44
+    },
+    "top": {
+     "ref": "water",
+     "h": 113.78
+    },
+    "bridge_material": "paint_blue",
+    "material_note": "R1: steel towers; painted blue (CBS 2016)"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.13164,
+       39.9523026
+      ],
+      [
+       -75.1315901,
+       39.9522938
+      ],
+      [
+       -75.1315846,
+       39.9523126
+      ],
+      [
+       -75.1316344,
+       39.9523213
+      ],
+      [
+       -75.13164,
+       39.9523026
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "New Jersey tower, left leg, tier 1",
+    "form": "bridge_block",
+    "start_year": 1926.5,
+    "end_year": 9999.0,
+    "level": 0,
+    "height_m": 27.06,
+    "height_source": "City LiDAR 2025: the leg's top; the tiers split the height evenly",
+    "footprint_method": "R1: the leg tapers along the bridge from 40 ft to 12 ft and is 7 ft across; its outer face from the LiDAR",
+    "position_error_m": 2.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "Board of Engineers (Modjeski, Webster, Ball), Report to the Delaware River Bridge Joint Commission (1921)",
+      "url": "https://archive.org/download/ReportToTheDelawareRiverBridgeJointCommission/ReportDelawareRiverBridgeJointCommission_36pgs63178127.pdf",
+      "note": "tower_leg_base: 40 ft; p. 21; 'of 12 feet at the top, widening to 40 feet at the base'"
+     },
+     {
+      "title": "DRPA, Benjamin Franklin Bridge (owner's page, read 2026-12-09)",
+      "url": "https://www.drpa.org/bridges/ben-franklin-bridge.asp",
+      "note": "tower_height: 382 ft; 'The towers are 382' feet tall.'"
+     },
+     {
+      "title": "CBS Philadelphia, 'The Walt's Facelift', 18 November 2016 (read 2026-12-27)",
+      "url": "https://www.cbsnews.com/philadelphia/news/the-walts-facelift",
+      "note": "paint: blue; 'Ben Franklin blue'"
+     },
+     {
+      "title": "Photograph of the Benjamin Franklin Bridge's towers on Wikimedia Commons (looked at, not copied; docs/sources.md)",
+      "url": "https://commons.wikimedia.org/wiki/File:Ben_Franklin_Bridge-3b.jpg",
+      "note": "paint: blue; towers, trusses, and cables all light blue"
+     },
+     {
+      "title": "City of Philadelphia LiDAR, April 2025 (classified LAS, PASDA), measured by tools/make_bridge_landmarks.py measure",
+      "url": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7158",
+      "note": "New Jersey tower at 65.9 m along the deck, top 114.7 m NAVD88"
+     }
+    ],
+    "bottom": {
+     "ref": "water",
+     "h": 9.71
+    },
+    "top": {
+     "ref": "water",
+     "h": 27.06
+    },
+    "bridge_material": "paint_blue",
+    "material_note": "R1: steel towers; painted blue (CBS 2016)",
+    "suppress": true,
+    "suppress_m": 15.0
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.1316085,
+       39.9525541
+      ],
+      [
+       -75.1314774,
+       39.9525312
+      ],
+      [
+       -75.1314719,
+       39.95255
+      ],
+      [
+       -75.1316029,
+       39.9525729
+      ],
+      [
+       -75.1316085,
+       39.9525541
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "New Jersey tower, left leg, tier 2",
+    "form": "bridge_block",
+    "start_year": 1926.5,
+    "end_year": 9999.0,
+    "level": 0,
+    "height_m": 44.4,
+    "height_source": "City LiDAR 2025: the leg's top; the tiers split the height evenly",
+    "footprint_method": "R1: the leg tapers along the bridge from 40 ft to 12 ft and is 7 ft across; its outer face from the LiDAR",
+    "position_error_m": 2.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "Board of Engineers (Modjeski, Webster, Ball), Report to the Delaware River Bridge Joint Commission (1921)",
+      "url": "https://archive.org/download/ReportToTheDelawareRiverBridgeJointCommission/ReportDelawareRiverBridgeJointCommission_36pgs63178127.pdf",
+      "note": "tower_leg_base: 40 ft; p. 21; 'of 12 feet at the top, widening to 40 feet at the base'"
+     },
+     {
+      "title": "DRPA, Benjamin Franklin Bridge (owner's page, read 2026-12-09)",
+      "url": "https://www.drpa.org/bridges/ben-franklin-bridge.asp",
+      "note": "tower_height: 382 ft; 'The towers are 382' feet tall.'"
+     },
+     {
+      "title": "CBS Philadelphia, 'The Walt's Facelift', 18 November 2016 (read 2026-12-27)",
+      "url": "https://www.cbsnews.com/philadelphia/news/the-walts-facelift",
+      "note": "paint: blue; 'Ben Franklin blue'"
+     },
+     {
+      "title": "Photograph of the Benjamin Franklin Bridge's towers on Wikimedia Commons (looked at, not copied; docs/sources.md)",
+      "url": "https://commons.wikimedia.org/wiki/File:Ben_Franklin_Bridge-3b.jpg",
+      "note": "paint: blue; towers, trusses, and cables all light blue"
+     },
+     {
+      "title": "City of Philadelphia LiDAR, April 2025 (classified LAS, PASDA), measured by tools/make_bridge_landmarks.py measure",
+      "url": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7158",
+      "note": "New Jersey tower at 65.9 m along the deck, top 114.7 m NAVD88"
+     }
+    ],
+    "bottom": {
+     "ref": "water",
+     "h": 27.06
+    },
+    "top": {
+     "ref": "water",
+     "h": 44.4
+    },
+    "bridge_material": "paint_blue",
+    "material_note": "R1: steel towers; painted blue (CBS 2016)"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.1316004,
+       39.9525527
+      ],
+      [
+       -75.1314856,
+       39.9525327
+      ],
+      [
+       -75.13148,
+       39.9525514
+      ],
+      [
+       -75.1315948,
+       39.9525714
+      ],
+      [
+       -75.1316004,
+       39.9525527
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "New Jersey tower, left leg, tier 3",
+    "form": "bridge_block",
+    "start_year": 1926.5,
+    "end_year": 9999.0,
+    "level": 0,
+    "height_m": 61.75,
+    "height_source": "City LiDAR 2025: the leg's top; the tiers split the height evenly",
+    "footprint_method": "R1: the leg tapers along the bridge from 40 ft to 12 ft and is 7 ft across; its outer face from the LiDAR",
+    "position_error_m": 2.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "Board of Engineers (Modjeski, Webster, Ball), Report to the Delaware River Bridge Joint Commission (1921)",
+      "url": "https://archive.org/download/ReportToTheDelawareRiverBridgeJointCommission/ReportDelawareRiverBridgeJointCommission_36pgs63178127.pdf",
+      "note": "tower_leg_base: 40 ft; p. 21; 'of 12 feet at the top, widening to 40 feet at the base'"
+     },
+     {
+      "title": "DRPA, Benjamin Franklin Bridge (owner's page, read 2026-12-09)",
+      "url": "https://www.drpa.org/bridges/ben-franklin-bridge.asp",
+      "note": "tower_height: 382 ft; 'The towers are 382' feet tall.'"
+     },
+     {
+      "title": "CBS Philadelphia, 'The Walt's Facelift', 18 November 2016 (read 2026-12-27)",
+      "url": "https://www.cbsnews.com/philadelphia/news/the-walts-facelift",
+      "note": "paint: blue; 'Ben Franklin blue'"
+     },
+     {
+      "title": "Photograph of the Benjamin Franklin Bridge's towers on Wikimedia Commons (looked at, not copied; docs/sources.md)",
+      "url": "https://commons.wikimedia.org/wiki/File:Ben_Franklin_Bridge-3b.jpg",
+      "note": "paint: blue; towers, trusses, and cables all light blue"
+     },
+     {
+      "title": "City of Philadelphia LiDAR, April 2025 (classified LAS, PASDA), measured by tools/make_bridge_landmarks.py measure",
+      "url": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7158",
+      "note": "New Jersey tower at 65.9 m along the deck, top 114.7 m NAVD88"
+     }
+    ],
+    "bottom": {
+     "ref": "water",
+     "h": 44.4
+    },
+    "top": {
+     "ref": "water",
+     "h": 61.75
+    },
+    "bridge_material": "paint_blue",
+    "material_note": "R1: steel towers; painted blue (CBS 2016)"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.1315922,
+       39.9525513
+      ],
+      [
+       -75.1314937,
+       39.9525341
+      ],
+      [
+       -75.1314882,
+       39.9525528
+      ],
+      [
+       -75.1315867,
+       39.95257
+      ],
+      [
+       -75.1315922,
+       39.9525513
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "New Jersey tower, left leg, tier 4",
+    "form": "bridge_block",
+    "start_year": 1926.5,
+    "end_year": 9999.0,
+    "level": 0,
+    "height_m": 79.09,
+    "height_source": "City LiDAR 2025: the leg's top; the tiers split the height evenly",
+    "footprint_method": "R1: the leg tapers along the bridge from 40 ft to 12 ft and is 7 ft across; its outer face from the LiDAR",
+    "position_error_m": 2.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "Board of Engineers (Modjeski, Webster, Ball), Report to the Delaware River Bridge Joint Commission (1921)",
+      "url": "https://archive.org/download/ReportToTheDelawareRiverBridgeJointCommission/ReportDelawareRiverBridgeJointCommission_36pgs63178127.pdf",
+      "note": "tower_leg_base: 40 ft; p. 21; 'of 12 feet at the top, widening to 40 feet at the base'"
+     },
+     {
+      "title": "DRPA, Benjamin Franklin Bridge (owner's page, read 2026-12-09)",
+      "url": "https://www.drpa.org/bridges/ben-franklin-bridge.asp",
+      "note": "tower_height: 382 ft; 'The towers are 382' feet tall.'"
+     },
+     {
+      "title": "CBS Philadelphia, 'The Walt's Facelift', 18 November 2016 (read 2026-12-27)",
+      "url": "https://www.cbsnews.com/philadelphia/news/the-walts-facelift",
+      "note": "paint: blue; 'Ben Franklin blue'"
+     },
+     {
+      "title": "Photograph of the Benjamin Franklin Bridge's towers on Wikimedia Commons (looked at, not copied; docs/sources.md)",
+      "url": "https://commons.wikimedia.org/wiki/File:Ben_Franklin_Bridge-3b.jpg",
+      "note": "paint: blue; towers, trusses, and cables all light blue"
+     },
+     {
+      "title": "City of Philadelphia LiDAR, April 2025 (classified LAS, PASDA), measured by tools/make_bridge_landmarks.py measure",
+      "url": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7158",
+      "note": "New Jersey tower at 65.9 m along the deck, top 114.7 m NAVD88"
+     }
+    ],
+    "bottom": {
+     "ref": "water",
+     "h": 61.75
+    },
+    "top": {
+     "ref": "water",
+     "h": 79.09
+    },
+    "bridge_material": "paint_blue",
+    "material_note": "R1: steel towers; painted blue (CBS 2016)"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.1315841,
+       39.9525499
+      ],
+      [
+       -75.1315018,
+       39.9525355
+      ],
+      [
+       -75.1314963,
+       39.9525542
+      ],
+      [
+       -75.1315786,
+       39.9525686
+      ],
+      [
+       -75.1315841,
+       39.9525499
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "New Jersey tower, left leg, tier 5",
+    "form": "bridge_block",
+    "start_year": 1926.5,
+    "end_year": 9999.0,
+    "level": 0,
+    "height_m": 96.44,
+    "height_source": "City LiDAR 2025: the leg's top; the tiers split the height evenly",
+    "footprint_method": "R1: the leg tapers along the bridge from 40 ft to 12 ft and is 7 ft across; its outer face from the LiDAR",
+    "position_error_m": 2.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "Board of Engineers (Modjeski, Webster, Ball), Report to the Delaware River Bridge Joint Commission (1921)",
+      "url": "https://archive.org/download/ReportToTheDelawareRiverBridgeJointCommission/ReportDelawareRiverBridgeJointCommission_36pgs63178127.pdf",
+      "note": "tower_leg_base: 40 ft; p. 21; 'of 12 feet at the top, widening to 40 feet at the base'"
+     },
+     {
+      "title": "DRPA, Benjamin Franklin Bridge (owner's page, read 2026-12-09)",
+      "url": "https://www.drpa.org/bridges/ben-franklin-bridge.asp",
+      "note": "tower_height: 382 ft; 'The towers are 382' feet tall.'"
+     },
+     {
+      "title": "CBS Philadelphia, 'The Walt's Facelift', 18 November 2016 (read 2026-12-27)",
+      "url": "https://www.cbsnews.com/philadelphia/news/the-walts-facelift",
+      "note": "paint: blue; 'Ben Franklin blue'"
+     },
+     {
+      "title": "Photograph of the Benjamin Franklin Bridge's towers on Wikimedia Commons (looked at, not copied; docs/sources.md)",
+      "url": "https://commons.wikimedia.org/wiki/File:Ben_Franklin_Bridge-3b.jpg",
+      "note": "paint: blue; towers, trusses, and cables all light blue"
+     },
+     {
+      "title": "City of Philadelphia LiDAR, April 2025 (classified LAS, PASDA), measured by tools/make_bridge_landmarks.py measure",
+      "url": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7158",
+      "note": "New Jersey tower at 65.9 m along the deck, top 114.7 m NAVD88"
+     }
+    ],
+    "bottom": {
+     "ref": "water",
+     "h": 79.09
+    },
+    "top": {
+     "ref": "water",
+     "h": 96.44
+    },
+    "bridge_material": "paint_blue",
+    "material_note": "R1: steel towers; painted blue (CBS 2016)"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.131576,
+       39.9525484
+      ],
+      [
+       -75.1315099,
+       39.9525369
+      ],
+      [
+       -75.1315044,
+       39.9525556
+      ],
+      [
+       -75.1315705,
+       39.9525672
+      ],
+      [
+       -75.131576,
+       39.9525484
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "New Jersey tower, left leg, tier 6",
+    "form": "bridge_block",
+    "start_year": 1926.5,
+    "end_year": 9999.0,
+    "level": 0,
+    "height_m": 113.78,
+    "height_source": "City LiDAR 2025: the leg's top; the tiers split the height evenly",
+    "footprint_method": "R1: the leg tapers along the bridge from 40 ft to 12 ft and is 7 ft across; its outer face from the LiDAR",
+    "position_error_m": 2.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "Board of Engineers (Modjeski, Webster, Ball), Report to the Delaware River Bridge Joint Commission (1921)",
+      "url": "https://archive.org/download/ReportToTheDelawareRiverBridgeJointCommission/ReportDelawareRiverBridgeJointCommission_36pgs63178127.pdf",
+      "note": "tower_leg_base: 40 ft; p. 21; 'of 12 feet at the top, widening to 40 feet at the base'"
+     },
+     {
+      "title": "DRPA, Benjamin Franklin Bridge (owner's page, read 2026-12-09)",
+      "url": "https://www.drpa.org/bridges/ben-franklin-bridge.asp",
+      "note": "tower_height: 382 ft; 'The towers are 382' feet tall.'"
+     },
+     {
+      "title": "CBS Philadelphia, 'The Walt's Facelift', 18 November 2016 (read 2026-12-27)",
+      "url": "https://www.cbsnews.com/philadelphia/news/the-walts-facelift",
+      "note": "paint: blue; 'Ben Franklin blue'"
+     },
+     {
+      "title": "Photograph of the Benjamin Franklin Bridge's towers on Wikimedia Commons (looked at, not copied; docs/sources.md)",
+      "url": "https://commons.wikimedia.org/wiki/File:Ben_Franklin_Bridge-3b.jpg",
+      "note": "paint: blue; towers, trusses, and cables all light blue"
+     },
+     {
+      "title": "City of Philadelphia LiDAR, April 2025 (classified LAS, PASDA), measured by tools/make_bridge_landmarks.py measure",
+      "url": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7158",
+      "note": "New Jersey tower at 65.9 m along the deck, top 114.7 m NAVD88"
+     }
+    ],
+    "bottom": {
+     "ref": "water",
+     "h": 96.44
+    },
+    "top": {
+     "ref": "water",
+     "h": 113.78
+    },
+    "bridge_material": "paint_blue",
+    "material_note": "R1: steel towers; painted blue (CBS 2016)"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.1315679,
+       39.952547
+      ],
+      [
+       -75.131518,
+       39.9525383
+      ],
+      [
+       -75.1315125,
+       39.9525571
+      ],
+      [
+       -75.1315624,
+       39.9525658
+      ],
+      [
+       -75.1315679,
+       39.952547
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "New Jersey tower bracing over the deck 1, portal",
+    "form": "bridge_block",
+    "start_year": 1926.5,
+    "end_year": 9999.0,
+    "level": 0,
+    "height_m": 56.59,
+    "height_source": "City LiDAR 2025: the bracing's points between the legs (config.BEN_FRANKLIN_BRACING)",
+    "footprint_method": "between the legs' inner faces, 2.4 m along the bridge (its LiDAR points)",
+    "position_error_m": 2.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "Photograph of the Benjamin Franklin Bridge's towers on Wikimedia Commons (looked at, not copied; docs/sources.md)",
+      "url": "https://commons.wikimedia.org/wiki/File:Ben_Franklin_Bridge-3b.jpg",
+      "note": "tower_bracing: lattice struts and X's; a lattice strut of six X's at the top, three large X's under it with struts between, and a strut arched over the roadway"
+     },
+     {
+      "title": "Photograph of a tower of the Benjamin Franklin Bridge from below on Wikimedia Commons (looked at, not copied)",
+      "url": "https://commons.wikimedia.org/wiki/File:Benjamin_Franklin_Bridge_(19060494190).jpg",
+      "note": "tower_bracing: lattice struts and X's; under the deck a lattice strut, one large X, and a lattice strut; open below it to the pier"
+     },
+     {
+      "title": "Board of Engineers (Modjeski, Webster, Ball), Report to the Delaware River Bridge Joint Commission (1921)",
+      "url": "https://archive.org/download/ReportToTheDelawareRiverBridgeJointCommission/ReportDelawareRiverBridgeJointCommission_36pgs63178127.pdf",
+      "note": "material_towers: steel; p. 21; 'fastening the cables securely to the tops of steel towers'"
+     },
+     {
+      "title": "CBS Philadelphia, 'The Walt's Facelift', 18 November 2016 (read 2026-12-27)",
+      "url": "https://www.cbsnews.com/philadelphia/news/the-walts-facelift",
+      "note": "paint: blue; 'Ben Franklin blue'"
+     },
+     {
+      "title": "City of Philadelphia LiDAR, April 2025 (classified LAS, PASDA), measured by tools/make_bridge_landmarks.py measure",
+      "url": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7158",
+      "note": "portal 53 to 57.5 m NAVD88 (16 points)"
+     }
+    ],
+    "bottom": {
+     "ref": "water",
+     "h": 52.09
+    },
+    "top": {
+     "ref": "water",
+     "h": 56.59
+    },
+    "bridge_material": "paint_blue",
+    "material_note": "R1: steel towers; painted blue (CBS 2016)"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.1316221,
+       39.952323
+      ],
+      [
+       -75.1315947,
+       39.9523182
+      ],
+      [
+       -75.1315293,
+       39.9525403
+      ],
+      [
+       -75.1315567,
+       39.9525451
+      ],
+      [
+       -75.1316221,
+       39.952323
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "New Jersey tower bracing over the deck 2, x",
+    "form": "bridge_truss",
+    "start_year": 1926.5,
+    "end_year": 9999.0,
+    "level": 0,
+    "height_m": 73.09,
+    "height_source": "City LiDAR 2025: the bracing's points between the legs (config.BEN_FRANKLIN_BRACING)",
+    "footprint_method": "between the legs' inner faces, 2.4 m along the bridge (its LiDAR points)",
+    "position_error_m": 2.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "Photograph of the Benjamin Franklin Bridge's towers on Wikimedia Commons (looked at, not copied; docs/sources.md)",
+      "url": "https://commons.wikimedia.org/wiki/File:Ben_Franklin_Bridge-3b.jpg",
+      "note": "tower_bracing: lattice struts and X's; a lattice strut of six X's at the top, three large X's under it with struts between, and a strut arched over the roadway"
+     },
+     {
+      "title": "Photograph of a tower of the Benjamin Franklin Bridge from below on Wikimedia Commons (looked at, not copied)",
+      "url": "https://commons.wikimedia.org/wiki/File:Benjamin_Franklin_Bridge_(19060494190).jpg",
+      "note": "tower_bracing: lattice struts and X's; under the deck a lattice strut, one large X, and a lattice strut; open below it to the pier"
+     },
+     {
+      "title": "Board of Engineers (Modjeski, Webster, Ball), Report to the Delaware River Bridge Joint Commission (1921)",
+      "url": "https://archive.org/download/ReportToTheDelawareRiverBridgeJointCommission/ReportDelawareRiverBridgeJointCommission_36pgs63178127.pdf",
+      "note": "material_towers: steel; p. 21; 'fastening the cables securely to the tops of steel towers'"
+     },
+     {
+      "title": "CBS Philadelphia, 'The Walt's Facelift', 18 November 2016 (read 2026-12-27)",
+      "url": "https://www.cbsnews.com/philadelphia/news/the-walts-facelift",
+      "note": "paint: blue; 'Ben Franklin blue'"
+     },
+     {
+      "title": "City of Philadelphia LiDAR, April 2025 (classified LAS, PASDA), measured by tools/make_bridge_landmarks.py measure",
+      "url": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7158",
+      "note": "x 57.5 to 74 m NAVD88 (1881 points)"
+     }
+    ],
+    "bottom": {
+     "ref": "water",
+     "h": 57.61
+    },
+    "top": {
+     "ref": "water",
+     "h": 72.07
+    },
+    "depth_m": 14.47,
+    "panels": 1,
+    "pattern": "x",
+    "chord_m": 0.0,
+    "chord_w_m": 2.4,
+    "web_m": 2.03,
+    "web_w_m": 2.4,
+    "web_level": 0,
+    "bridge_material": "paint_blue",
+    "material_note": "R1: steel towers; painted blue (CBS 2016)"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -75.1316084,
+      39.9523206
+     ],
+     [
+      -75.131543,
+      39.9525427
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "New Jersey tower bracing over the deck 3, strut",
+    "form": "bridge_block",
+    "start_year": 1926.5,
+    "end_year": 9999.0,
+    "level": 0,
+    "height_m": 74.09,
+    "height_source": "City LiDAR 2025: the bracing's points between the legs (config.BEN_FRANKLIN_BRACING)",
+    "footprint_method": "between the legs' inner faces, 2.4 m along the bridge (its LiDAR points)",
+    "position_error_m": 2.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "Photograph of the Benjamin Franklin Bridge's towers on Wikimedia Commons (looked at, not copied; docs/sources.md)",
+      "url": "https://commons.wikimedia.org/wiki/File:Ben_Franklin_Bridge-3b.jpg",
+      "note": "tower_bracing: lattice struts and X's; a lattice strut of six X's at the top, three large X's under it with struts between, and a strut arched over the roadway"
+     },
+     {
+      "title": "Photograph of a tower of the Benjamin Franklin Bridge from below on Wikimedia Commons (looked at, not copied)",
+      "url": "https://commons.wikimedia.org/wiki/File:Benjamin_Franklin_Bridge_(19060494190).jpg",
+      "note": "tower_bracing: lattice struts and X's; under the deck a lattice strut, one large X, and a lattice strut; open below it to the pier"
+     },
+     {
+      "title": "Board of Engineers (Modjeski, Webster, Ball), Report to the Delaware River Bridge Joint Commission (1921)",
+      "url": "https://archive.org/download/ReportToTheDelawareRiverBridgeJointCommission/ReportDelawareRiverBridgeJointCommission_36pgs63178127.pdf",
+      "note": "material_towers: steel; p. 21; 'fastening the cables securely to the tops of steel towers'"
+     },
+     {
+      "title": "CBS Philadelphia, 'The Walt's Facelift', 18 November 2016 (read 2026-12-27)",
+      "url": "https://www.cbsnews.com/philadelphia/news/the-walts-facelift",
+      "note": "paint: blue; 'Ben Franklin blue'"
+     },
+     {
+      "title": "City of Philadelphia LiDAR, April 2025 (classified LAS, PASDA), measured by tools/make_bridge_landmarks.py measure",
+      "url": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7158",
+      "note": "strut 73.5 to 75 m NAVD88 (747 points)"
+     }
+    ],
+    "bottom": {
+     "ref": "water",
+     "h": 72.59
+    },
+    "top": {
+     "ref": "water",
+     "h": 74.09
+    },
+    "bridge_material": "paint_blue",
+    "material_note": "R1: steel towers; painted blue (CBS 2016)"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.1316221,
+       39.952323
+      ],
+      [
+       -75.1315947,
+       39.9523182
+      ],
+      [
+       -75.1315293,
+       39.9525403
+      ],
+      [
+       -75.1315567,
+       39.9525451
+      ],
+      [
+       -75.1316221,
+       39.952323
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "New Jersey tower bracing over the deck 4, x",
+    "form": "bridge_truss",
+    "start_year": 1926.5,
+    "end_year": 9999.0,
+    "level": 0,
+    "height_m": 89.59,
+    "height_source": "City LiDAR 2025: the bracing's points between the legs (config.BEN_FRANKLIN_BRACING)",
+    "footprint_method": "between the legs' inner faces, 2.4 m along the bridge (its LiDAR points)",
+    "position_error_m": 2.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "Photograph of the Benjamin Franklin Bridge's towers on Wikimedia Commons (looked at, not copied; docs/sources.md)",
+      "url": "https://commons.wikimedia.org/wiki/File:Ben_Franklin_Bridge-3b.jpg",
+      "note": "tower_bracing: lattice struts and X's; a lattice strut of six X's at the top, three large X's under it with struts between, and a strut arched over the roadway"
+     },
+     {
+      "title": "Photograph of a tower of the Benjamin Franklin Bridge from below on Wikimedia Commons (looked at, not copied)",
+      "url": "https://commons.wikimedia.org/wiki/File:Benjamin_Franklin_Bridge_(19060494190).jpg",
+      "note": "tower_bracing: lattice struts and X's; under the deck a lattice strut, one large X, and a lattice strut; open below it to the pier"
+     },
+     {
+      "title": "Board of Engineers (Modjeski, Webster, Ball), Report to the Delaware River Bridge Joint Commission (1921)",
+      "url": "https://archive.org/download/ReportToTheDelawareRiverBridgeJointCommission/ReportDelawareRiverBridgeJointCommission_36pgs63178127.pdf",
+      "note": "material_towers: steel; p. 21; 'fastening the cables securely to the tops of steel towers'"
+     },
+     {
+      "title": "CBS Philadelphia, 'The Walt's Facelift', 18 November 2016 (read 2026-12-27)",
+      "url": "https://www.cbsnews.com/philadelphia/news/the-walts-facelift",
+      "note": "paint: blue; 'Ben Franklin blue'"
+     },
+     {
+      "title": "City of Philadelphia LiDAR, April 2025 (classified LAS, PASDA), measured by tools/make_bridge_landmarks.py measure",
+      "url": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7158",
+      "note": "x 75 to 90.5 m NAVD88 (2380 points)"
+     }
+    ],
+    "bottom": {
+     "ref": "water",
+     "h": 75.09
+    },
+    "top": {
+     "ref": "water",
+     "h": 88.59
+    },
+    "depth_m": 13.51,
+    "panels": 1,
+    "pattern": "x",
+    "chord_m": 0.0,
+    "chord_w_m": 2.4,
+    "web_m": 1.99,
+    "web_w_m": 2.4,
+    "web_level": 0,
+    "bridge_material": "paint_blue",
+    "material_note": "R1: steel towers; painted blue (CBS 2016)"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -75.1316084,
+      39.9523206
+     ],
+     [
+      -75.131543,
+      39.9525427
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "New Jersey tower bracing over the deck 5, strut",
+    "form": "bridge_block",
+    "start_year": 1926.5,
+    "end_year": 9999.0,
+    "level": 0,
+    "height_m": 90.59,
+    "height_source": "City LiDAR 2025: the bracing's points between the legs (config.BEN_FRANKLIN_BRACING)",
+    "footprint_method": "between the legs' inner faces, 2.4 m along the bridge (its LiDAR points)",
+    "position_error_m": 2.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "Photograph of the Benjamin Franklin Bridge's towers on Wikimedia Commons (looked at, not copied; docs/sources.md)",
+      "url": "https://commons.wikimedia.org/wiki/File:Ben_Franklin_Bridge-3b.jpg",
+      "note": "tower_bracing: lattice struts and X's; a lattice strut of six X's at the top, three large X's under it with struts between, and a strut arched over the roadway"
+     },
+     {
+      "title": "Photograph of a tower of the Benjamin Franklin Bridge from below on Wikimedia Commons (looked at, not copied)",
+      "url": "https://commons.wikimedia.org/wiki/File:Benjamin_Franklin_Bridge_(19060494190).jpg",
+      "note": "tower_bracing: lattice struts and X's; under the deck a lattice strut, one large X, and a lattice strut; open below it to the pier"
+     },
+     {
+      "title": "Board of Engineers (Modjeski, Webster, Ball), Report to the Delaware River Bridge Joint Commission (1921)",
+      "url": "https://archive.org/download/ReportToTheDelawareRiverBridgeJointCommission/ReportDelawareRiverBridgeJointCommission_36pgs63178127.pdf",
+      "note": "material_towers: steel; p. 21; 'fastening the cables securely to the tops of steel towers'"
+     },
+     {
+      "title": "CBS Philadelphia, 'The Walt's Facelift', 18 November 2016 (read 2026-12-27)",
+      "url": "https://www.cbsnews.com/philadelphia/news/the-walts-facelift",
+      "note": "paint: blue; 'Ben Franklin blue'"
+     },
+     {
+      "title": "City of Philadelphia LiDAR, April 2025 (classified LAS, PASDA), measured by tools/make_bridge_landmarks.py measure",
+      "url": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7158",
+      "note": "strut 90 to 91.5 m NAVD88 (678 points)"
+     }
+    ],
+    "bottom": {
+     "ref": "water",
+     "h": 89.09
+    },
+    "top": {
+     "ref": "water",
+     "h": 90.59
+    },
+    "bridge_material": "paint_blue",
+    "material_note": "R1: steel towers; painted blue (CBS 2016)"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.1316221,
+       39.952323
+      ],
+      [
+       -75.1315947,
+       39.9523182
+      ],
+      [
+       -75.1315293,
+       39.9525403
+      ],
+      [
+       -75.1315567,
+       39.9525451
+      ],
+      [
+       -75.1316221,
+       39.952323
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "New Jersey tower bracing over the deck 6, x",
+    "form": "bridge_truss",
+    "start_year": 1926.5,
+    "end_year": 9999.0,
+    "level": 0,
+    "height_m": 106.79,
+    "height_source": "City LiDAR 2025: the bracing's points between the legs (config.BEN_FRANKLIN_BRACING)",
+    "footprint_method": "between the legs' inner faces, 2.4 m along the bridge (its LiDAR points)",
+    "position_error_m": 2.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "Photograph of the Benjamin Franklin Bridge's towers on Wikimedia Commons (looked at, not copied; docs/sources.md)",
+      "url": "https://commons.wikimedia.org/wiki/File:Ben_Franklin_Bridge-3b.jpg",
+      "note": "tower_bracing: lattice struts and X's; a lattice strut of six X's at the top, three large X's under it with struts between, and a strut arched over the roadway"
+     },
+     {
+      "title": "Photograph of a tower of the Benjamin Franklin Bridge from below on Wikimedia Commons (looked at, not copied)",
+      "url": "https://commons.wikimedia.org/wiki/File:Benjamin_Franklin_Bridge_(19060494190).jpg",
+      "note": "tower_bracing: lattice struts and X's; under the deck a lattice strut, one large X, and a lattice strut; open below it to the pier"
+     },
+     {
+      "title": "Board of Engineers (Modjeski, Webster, Ball), Report to the Delaware River Bridge Joint Commission (1921)",
+      "url": "https://archive.org/download/ReportToTheDelawareRiverBridgeJointCommission/ReportDelawareRiverBridgeJointCommission_36pgs63178127.pdf",
+      "note": "material_towers: steel; p. 21; 'fastening the cables securely to the tops of steel towers'"
+     },
+     {
+      "title": "CBS Philadelphia, 'The Walt's Facelift', 18 November 2016 (read 2026-12-27)",
+      "url": "https://www.cbsnews.com/philadelphia/news/the-walts-facelift",
+      "note": "paint: blue; 'Ben Franklin blue'"
+     },
+     {
+      "title": "City of Philadelphia LiDAR, April 2025 (classified LAS, PASDA), measured by tools/make_bridge_landmarks.py measure",
+      "url": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7158",
+      "note": "x 91.5 to 107.7 m NAVD88 (1 points)"
+     }
+    ],
+    "bottom": {
+     "ref": "water",
+     "h": 91.6
+    },
+    "top": {
+     "ref": "water",
+     "h": 105.78
+    },
+    "depth_m": 14.18,
+    "panels": 1,
+    "pattern": "x",
+    "chord_m": 0.0,
+    "chord_w_m": 2.4,
+    "web_m": 2.02,
+    "web_w_m": 2.4,
+    "web_level": 0,
+    "bridge_material": "paint_blue",
+    "material_note": "R1: steel towers; painted blue (CBS 2016)"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -75.1316084,
+      39.9523206
+     ],
+     [
+      -75.131543,
+      39.9525427
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "New Jersey tower bracing over the deck 7, lattice",
+    "form": "bridge_truss",
+    "start_year": 1926.5,
+    "end_year": 9999.0,
+    "level": 0,
+    "height_m": 112.09,
+    "height_source": "City LiDAR 2025: the bracing's points between the legs (config.BEN_FRANKLIN_BRACING)",
+    "footprint_method": "between the legs' inner faces, 2.4 m along the bridge (its LiDAR points)",
+    "position_error_m": 2.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "Photograph of the Benjamin Franklin Bridge's towers on Wikimedia Commons (looked at, not copied; docs/sources.md)",
+      "url": "https://commons.wikimedia.org/wiki/File:Ben_Franklin_Bridge-3b.jpg",
+      "note": "tower_bracing: lattice struts and X's; a lattice strut of six X's at the top, three large X's under it with struts between, and a strut arched over the roadway"
+     },
+     {
+      "title": "Photograph of a tower of the Benjamin Franklin Bridge from below on Wikimedia Commons (looked at, not copied)",
+      "url": "https://commons.wikimedia.org/wiki/File:Benjamin_Franklin_Bridge_(19060494190).jpg",
+      "note": "tower_bracing: lattice struts and X's; under the deck a lattice strut, one large X, and a lattice strut; open below it to the pier"
+     },
+     {
+      "title": "Board of Engineers (Modjeski, Webster, Ball), Report to the Delaware River Bridge Joint Commission (1921)",
+      "url": "https://archive.org/download/ReportToTheDelawareRiverBridgeJointCommission/ReportDelawareRiverBridgeJointCommission_36pgs63178127.pdf",
+      "note": "material_towers: steel; p. 21; 'fastening the cables securely to the tops of steel towers'"
+     },
+     {
+      "title": "CBS Philadelphia, 'The Walt's Facelift', 18 November 2016 (read 2026-12-27)",
+      "url": "https://www.cbsnews.com/philadelphia/news/the-walts-facelift",
+      "note": "paint: blue; 'Ben Franklin blue'"
+     },
+     {
+      "title": "City of Philadelphia LiDAR, April 2025 (classified LAS, PASDA), measured by tools/make_bridge_landmarks.py measure",
+      "url": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7158",
+      "note": "lattice 107.7 to 113 m NAVD88 (12 points)"
+     }
+    ],
+    "bottom": {
+     "ref": "water",
+     "h": 107.34
+    },
+    "top": {
+     "ref": "water",
+     "h": 111.54
+    },
+    "depth_m": 4.2,
+    "panels": 6,
+    "pattern": "x",
+    "chord_m": 1.1,
+    "chord_w_m": 2.4,
+    "web_m": 1.12,
+    "web_w_m": 1.2,
+    "web_level": 2,
+    "bridge_material": "paint_blue",
+    "material_note": "R1: steel towers; painted blue (CBS 2016)"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -75.1316084,
+      39.9523206
+     ],
+     [
+      -75.131543,
+      39.9525427
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "New Jersey tower bracing under the deck 1, lattice",
+    "form": "bridge_truss",
+    "start_year": 1926.5,
+    "end_year": 9999.0,
+    "level": 1,
+    "height_m": 36.09,
+    "height_source": "by eye from photographs (config.BEN_FRANKLIN_BRACING)",
+    "footprint_method": "between the legs' inner faces, 2.4 m along the bridge (its LiDAR points)",
+    "position_error_m": 2.0,
+    "confidence": 1,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "Photograph of the Benjamin Franklin Bridge's towers on Wikimedia Commons (looked at, not copied; docs/sources.md)",
+      "url": "https://commons.wikimedia.org/wiki/File:Ben_Franklin_Bridge-3b.jpg",
+      "note": "tower_bracing: lattice struts and X's; a lattice strut of six X's at the top, three large X's under it with struts between, and a strut arched over the roadway"
+     },
+     {
+      "title": "Photograph of a tower of the Benjamin Franklin Bridge from below on Wikimedia Commons (looked at, not copied)",
+      "url": "https://commons.wikimedia.org/wiki/File:Benjamin_Franklin_Bridge_(19060494190).jpg",
+      "note": "tower_bracing: lattice struts and X's; under the deck a lattice strut, one large X, and a lattice strut; open below it to the pier"
+     },
+     {
+      "title": "Board of Engineers (Modjeski, Webster, Ball), Report to the Delaware River Bridge Joint Commission (1921)",
+      "url": "https://archive.org/download/ReportToTheDelawareRiverBridgeJointCommission/ReportDelawareRiverBridgeJointCommission_36pgs63178127.pdf",
+      "note": "material_towers: steel; p. 21; 'fastening the cables securely to the tops of steel towers'"
+     },
+     {
+      "title": "CBS Philadelphia, 'The Walt's Facelift', 18 November 2016 (read 2026-12-27)",
+      "url": "https://www.cbsnews.com/philadelphia/news/the-walts-facelift",
+      "note": "paint: blue; 'Ben Franklin blue'"
+     }
+    ],
+    "bottom": {
+     "ref": "water",
+     "h": 31.64
+    },
+    "top": {
+     "ref": "water",
+     "h": 35.54
+    },
+    "depth_m": 3.9,
+    "panels": 6,
+    "pattern": "x",
+    "chord_m": 1.1,
+    "chord_w_m": 2.4,
+    "web_m": 1.09,
+    "web_w_m": 1.2,
+    "web_level": 2,
+    "bridge_material": "paint_blue",
+    "material_note": "R1: steel towers; painted blue (CBS 2016)"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -75.1316084,
+      39.9523206
+     ],
+     [
+      -75.131543,
+      39.9525427
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "New Jersey tower bracing under the deck 2, x",
+    "form": "bridge_truss",
+    "start_year": 1926.5,
+    "end_year": 9999.0,
+    "level": 1,
+    "height_m": 31.09,
+    "height_source": "by eye from photographs (config.BEN_FRANKLIN_BRACING)",
+    "footprint_method": "between the legs' inner faces, 2.4 m along the bridge (its LiDAR points)",
+    "position_error_m": 2.0,
+    "confidence": 1,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "Photograph of the Benjamin Franklin Bridge's towers on Wikimedia Commons (looked at, not copied; docs/sources.md)",
+      "url": "https://commons.wikimedia.org/wiki/File:Ben_Franklin_Bridge-3b.jpg",
+      "note": "tower_bracing: lattice struts and X's; a lattice strut of six X's at the top, three large X's under it with struts between, and a strut arched over the roadway"
+     },
+     {
+      "title": "Photograph of a tower of the Benjamin Franklin Bridge from below on Wikimedia Commons (looked at, not copied)",
+      "url": "https://commons.wikimedia.org/wiki/File:Benjamin_Franklin_Bridge_(19060494190).jpg",
+      "note": "tower_bracing: lattice struts and X's; under the deck a lattice strut, one large X, and a lattice strut; open below it to the pier"
+     },
+     {
+      "title": "Board of Engineers (Modjeski, Webster, Ball), Report to the Delaware River Bridge Joint Commission (1921)",
+      "url": "https://archive.org/download/ReportToTheDelawareRiverBridgeJointCommission/ReportDelawareRiverBridgeJointCommission_36pgs63178127.pdf",
+      "note": "material_towers: steel; p. 21; 'fastening the cables securely to the tops of steel towers'"
+     },
+     {
+      "title": "CBS Philadelphia, 'The Walt's Facelift', 18 November 2016 (read 2026-12-27)",
+      "url": "https://www.cbsnews.com/philadelphia/news/the-walts-facelift",
+      "note": "paint: blue; 'Ben Franklin blue'"
+     }
+    ],
+    "bottom": {
+     "ref": "water",
+     "h": 20.03
+    },
+    "top": {
+     "ref": "water",
+     "h": 30.15
+    },
+    "depth_m": 10.12,
+    "panels": 1,
+    "pattern": "x",
+    "chord_m": 0.0,
+    "chord_w_m": 2.4,
+    "web_m": 1.88,
+    "web_w_m": 2.4,
+    "web_level": 1,
+    "bridge_material": "paint_blue",
+    "material_note": "R1: steel towers; painted blue (CBS 2016)"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -75.1316084,
+      39.9523206
+     ],
+     [
+      -75.131543,
+      39.9525427
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "New Jersey tower bracing under the deck 3, lattice",
+    "form": "bridge_truss",
+    "start_year": 1926.5,
+    "end_year": 9999.0,
+    "level": 1,
+    "height_m": 19.09,
+    "height_source": "by eye from photographs (config.BEN_FRANKLIN_BRACING)",
+    "footprint_method": "between the legs' inner faces, 2.4 m along the bridge (its LiDAR points)",
+    "position_error_m": 2.0,
+    "confidence": 1,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "Photograph of the Benjamin Franklin Bridge's towers on Wikimedia Commons (looked at, not copied; docs/sources.md)",
+      "url": "https://commons.wikimedia.org/wiki/File:Ben_Franklin_Bridge-3b.jpg",
+      "note": "tower_bracing: lattice struts and X's; a lattice strut of six X's at the top, three large X's under it with struts between, and a strut arched over the roadway"
+     },
+     {
+      "title": "Photograph of a tower of the Benjamin Franklin Bridge from below on Wikimedia Commons (looked at, not copied)",
+      "url": "https://commons.wikimedia.org/wiki/File:Benjamin_Franklin_Bridge_(19060494190).jpg",
+      "note": "tower_bracing: lattice struts and X's; under the deck a lattice strut, one large X, and a lattice strut; open below it to the pier"
+     },
+     {
+      "title": "Board of Engineers (Modjeski, Webster, Ball), Report to the Delaware River Bridge Joint Commission (1921)",
+      "url": "https://archive.org/download/ReportToTheDelawareRiverBridgeJointCommission/ReportDelawareRiverBridgeJointCommission_36pgs63178127.pdf",
+      "note": "material_towers: steel; p. 21; 'fastening the cables securely to the tops of steel towers'"
+     },
+     {
+      "title": "CBS Philadelphia, 'The Walt's Facelift', 18 November 2016 (read 2026-12-27)",
+      "url": "https://www.cbsnews.com/philadelphia/news/the-walts-facelift",
+      "note": "paint: blue; 'Ben Franklin blue'"
+     }
+    ],
+    "bottom": {
+     "ref": "water",
+     "h": 15.14
+    },
+    "top": {
+     "ref": "water",
+     "h": 18.54
+    },
+    "depth_m": 3.4,
+    "panels": 6,
+    "pattern": "x",
+    "chord_m": 1.1,
+    "chord_w_m": 2.4,
+    "web_m": 1.02,
+    "web_w_m": 1.2,
+    "web_level": 2,
+    "bridge_material": "paint_blue",
+    "material_note": "R1: steel towers; painted blue (CBS 2016)"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -75.1316084,
+      39.9523206
+     ],
+     [
+      -75.131543,
+      39.9525427
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "Philadelphia anchorage pylon, right, lower stage",
+    "form": "bridge_block",
+    "start_year": 1926.5,
+    "end_year": 9999.0,
+    "level": 0,
+    "height_m": 44.09,
+    "height_source": "City LiDAR 2025: the pylon's top and the setback under it (config.BEN_FRANKLIN_PYLONS)",
+    "footprint_method": "the faces its LiDAR points show; its setbacks drawn as two stages",
+    "position_error_m": 2.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "Photograph of the Philadelphia anchorage's pylon on Wikimedia Commons (looked at, not copied)",
+      "url": "https://commons.wikimedia.org/wiki/File:Philadelphia_anchor_tower,_Benjamin_Franklin_Bridge,_July_2026.jpg",
+      "note": "material_pylons: stone; a pale granite pylon with stepped top beside the roadway"
+     },
+     {
+      "title": "Nemo, 'Philadelphia's Benjamin Franklin Bridge rose above the drama', Civil Engineering (ASCE), June 2026",
+      "url": "https://www.asce.org/publications-and-news/civil-engineering-source/civil-engineering-magazine/issues/magazine-issue/article/2026/06/philadelphias-benjamin-franklin-bridge-rose-above-the-drama",
+      "note": "material_piers: stone; 'Granite blocks for the piers came up from Georgia'"
+     },
+     {
+      "title": "City of Philadelphia LiDAR, April 2025 (classified LAS, PASDA), measured by tools/make_bridge_landmarks.py measure",
+      "url": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7158",
+      "note": "2347 points of the upper stage"
+     }
+    ],
+    "bottom": {
+     "ref": "ground",
+     "h": 0.0
+    },
+    "top": {
+     "ref": "water",
+     "h": 44.09
+    },
+    "bridge_material": "stone",
+    "material_note": "granite (photograph; ASCE 2026 for the piers)"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.1407855,
+       39.9537715
+      ],
+      [
+       -75.1406314,
+       39.9537446
+      ],
+      [
+       -75.140603,
+       39.9538412
+      ],
+      [
+       -75.1407571,
+       39.9538681
+      ],
+      [
+       -75.1407855,
+       39.9537715
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "Philadelphia anchorage pylon, right, upper stage",
+    "form": "bridge_block",
+    "start_year": 1926.5,
+    "end_year": 9999.0,
+    "level": 0,
+    "height_m": 55.39,
+    "height_source": "City LiDAR 2025: the pylon's top and the setback under it (config.BEN_FRANKLIN_PYLONS)",
+    "footprint_method": "the faces its LiDAR points show; its setbacks drawn as two stages",
+    "position_error_m": 2.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "Photograph of the Philadelphia anchorage's pylon on Wikimedia Commons (looked at, not copied)",
+      "url": "https://commons.wikimedia.org/wiki/File:Philadelphia_anchor_tower,_Benjamin_Franklin_Bridge,_July_2026.jpg",
+      "note": "material_pylons: stone; a pale granite pylon with stepped top beside the roadway"
+     },
+     {
+      "title": "Nemo, 'Philadelphia's Benjamin Franklin Bridge rose above the drama', Civil Engineering (ASCE), June 2026",
+      "url": "https://www.asce.org/publications-and-news/civil-engineering-source/civil-engineering-magazine/issues/magazine-issue/article/2026/06/philadelphias-benjamin-franklin-bridge-rose-above-the-drama",
+      "note": "material_piers: stone; 'Granite blocks for the piers came up from Georgia'"
+     },
+     {
+      "title": "City of Philadelphia LiDAR, April 2025 (classified LAS, PASDA), measured by tools/make_bridge_landmarks.py measure",
+      "url": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7158",
+      "note": "2347 points of the upper stage"
+     }
+    ],
+    "bottom": {
+     "ref": "water",
+     "h": 44.09
+    },
+    "top": {
+     "ref": "water",
+     "h": 55.39
+    },
+    "bridge_material": "stone",
+    "material_note": "granite (photograph; ASCE 2026 for the piers)"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.1407702,
+       39.9537826
+      ],
+      [
+       -75.140639,
+       39.9537597
+      ],
+      [
+       -75.1406165,
+       39.9538361
+      ],
+      [
+       -75.1407477,
+       39.953859
+      ],
+      [
+       -75.1407702,
+       39.9537826
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "Philadelphia anchorage pylon, left, lower stage",
+    "form": "bridge_block",
+    "start_year": 1926.5,
+    "end_year": 9999.0,
+    "level": 0,
+    "height_m": 44.09,
+    "height_source": "City LiDAR 2025: the pylon's top and the setback under it (config.BEN_FRANKLIN_PYLONS)",
+    "footprint_method": "the faces its LiDAR points show; its setbacks drawn as two stages",
+    "position_error_m": 2.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "Photograph of the Philadelphia anchorage's pylon on Wikimedia Commons (looked at, not copied)",
+      "url": "https://commons.wikimedia.org/wiki/File:Philadelphia_anchor_tower,_Benjamin_Franklin_Bridge,_July_2026.jpg",
+      "note": "material_pylons: stone; a pale granite pylon with stepped top beside the roadway"
+     },
+     {
+      "title": "Nemo, 'Philadelphia's Benjamin Franklin Bridge rose above the drama', Civil Engineering (ASCE), June 2026",
+      "url": "https://www.asce.org/publications-and-news/civil-engineering-source/civil-engineering-magazine/issues/magazine-issue/article/2026/06/philadelphias-benjamin-franklin-bridge-rose-above-the-drama",
+      "note": "material_piers: stone; 'Granite blocks for the piers came up from Georgia'"
+     },
+     {
+      "title": "City of Philadelphia LiDAR, April 2025 (classified LAS, PASDA), measured by tools/make_bridge_landmarks.py measure",
+      "url": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7158",
+      "note": "2406 points of the upper stage"
+     }
+    ],
+    "bottom": {
+     "ref": "ground",
+     "h": 0.0
+    },
+    "top": {
+     "ref": "water",
+     "h": 44.09
+    },
+    "bridge_material": "stone",
+    "material_note": "granite (photograph; ASCE 2026 for the piers)"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.1406639,
+       39.9541843
+      ],
+      [
+       -75.1405098,
+       39.9541574
+      ],
+      [
+       -75.1404813,
+       39.954254
+      ],
+      [
+       -75.1406354,
+       39.9542809
+      ],
+      [
+       -75.1406639,
+       39.9541843
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "Philadelphia anchorage pylon, left, upper stage",
+    "form": "bridge_block",
+    "start_year": 1926.5,
+    "end_year": 9999.0,
+    "level": 0,
+    "height_m": 55.39,
+    "height_source": "City LiDAR 2025: the pylon's top and the setback under it (config.BEN_FRANKLIN_PYLONS)",
+    "footprint_method": "the faces its LiDAR points show; its setbacks drawn as two stages",
+    "position_error_m": 2.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "Photograph of the Philadelphia anchorage's pylon on Wikimedia Commons (looked at, not copied)",
+      "url": "https://commons.wikimedia.org/wiki/File:Philadelphia_anchor_tower,_Benjamin_Franklin_Bridge,_July_2026.jpg",
+      "note": "material_pylons: stone; a pale granite pylon with stepped top beside the roadway"
+     },
+     {
+      "title": "Nemo, 'Philadelphia's Benjamin Franklin Bridge rose above the drama', Civil Engineering (ASCE), June 2026",
+      "url": "https://www.asce.org/publications-and-news/civil-engineering-source/civil-engineering-magazine/issues/magazine-issue/article/2026/06/philadelphias-benjamin-franklin-bridge-rose-above-the-drama",
+      "note": "material_piers: stone; 'Granite blocks for the piers came up from Georgia'"
+     },
+     {
+      "title": "City of Philadelphia LiDAR, April 2025 (classified LAS, PASDA), measured by tools/make_bridge_landmarks.py measure",
+      "url": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7158",
+      "note": "2406 points of the upper stage"
+     }
+    ],
+    "bottom": {
+     "ref": "water",
+     "h": 44.09
+    },
+    "top": {
+     "ref": "water",
+     "h": 55.39
+    },
+    "bridge_material": "stone",
+    "material_note": "granite (photograph; ASCE 2026 for the piers)"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.1406504,
+       39.9541893
+      ],
+      [
+       -75.1405192,
+       39.9541664
+      ],
+      [
+       -75.1404966,
+       39.9542428
+      ],
+      [
+       -75.1406279,
+       39.9542657
+      ],
+      [
+       -75.1406504,
+       39.9541893
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "New Jersey anchorage pylon, right, lower stage",
+    "form": "bridge_block",
+    "start_year": 1926.5,
+    "end_year": 9999.0,
+    "level": 0,
+    "height_m": 44.09,
+    "height_source": "City LiDAR 2025: the pylon's top and the setback under it (config.BEN_FRANKLIN_PYLONS)",
+    "footprint_method": "the faces its LiDAR points show; its setbacks drawn as two stages",
+    "position_error_m": 2.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "Photograph of the Philadelphia anchorage's pylon on Wikimedia Commons (looked at, not copied)",
+      "url": "https://commons.wikimedia.org/wiki/File:Philadelphia_anchor_tower,_Benjamin_Franklin_Bridge,_July_2026.jpg",
+      "note": "material_pylons: stone; a pale granite pylon with stepped top beside the roadway"
+     },
+     {
+      "title": "Nemo, 'Philadelphia's Benjamin Franklin Bridge rose above the drama', Civil Engineering (ASCE), June 2026",
+      "url": "https://www.asce.org/publications-and-news/civil-engineering-source/civil-engineering-magazine/issues/magazine-issue/article/2026/06/philadelphias-benjamin-franklin-bridge-rose-above-the-drama",
+      "note": "material_piers: stone; 'Granite blocks for the piers came up from Georgia'"
+     },
+     {
+      "title": "City of Philadelphia LiDAR, April 2025 (classified LAS, PASDA), measured by tools/make_bridge_landmarks.py measure",
+      "url": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7158",
+      "note": "2660 points of the upper stage"
+     }
+    ],
+    "bottom": {
+     "ref": "ground",
+     "h": 0.0
+    },
+    "top": {
+     "ref": "water",
+     "h": 44.09
+    },
+    "bridge_material": "stone",
+    "material_note": "granite (photograph; ASCE 2026 for the piers)"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.1287567,
+       39.9516716
+      ],
+      [
+       -75.1286084,
+       39.9516457
+      ],
+      [
+       -75.1285799,
+       39.9517423
+      ],
+      [
+       -75.1287283,
+       39.9517682
+      ],
+      [
+       -75.1287567,
+       39.9516716
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "New Jersey anchorage pylon, right, upper stage",
+    "form": "bridge_block",
+    "start_year": 1926.5,
+    "end_year": 9999.0,
+    "level": 0,
+    "height_m": 55.39,
+    "height_source": "City LiDAR 2025: the pylon's top and the setback under it (config.BEN_FRANKLIN_PYLONS)",
+    "footprint_method": "the faces its LiDAR points show; its setbacks drawn as two stages",
+    "position_error_m": 2.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "Photograph of the Philadelphia anchorage's pylon on Wikimedia Commons (looked at, not copied)",
+      "url": "https://commons.wikimedia.org/wiki/File:Philadelphia_anchor_tower,_Benjamin_Franklin_Bridge,_July_2026.jpg",
+      "note": "material_pylons: stone; a pale granite pylon with stepped top beside the roadway"
+     },
+     {
+      "title": "Nemo, 'Philadelphia's Benjamin Franklin Bridge rose above the drama', Civil Engineering (ASCE), June 2026",
+      "url": "https://www.asce.org/publications-and-news/civil-engineering-source/civil-engineering-magazine/issues/magazine-issue/article/2026/06/philadelphias-benjamin-franklin-bridge-rose-above-the-drama",
+      "note": "material_piers: stone; 'Granite blocks for the piers came up from Georgia'"
+     },
+     {
+      "title": "City of Philadelphia LiDAR, April 2025 (classified LAS, PASDA), measured by tools/make_bridge_landmarks.py measure",
+      "url": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7158",
+      "note": "2660 points of the upper stage"
+     }
+    ],
+    "bottom": {
+     "ref": "water",
+     "h": 44.09
+    },
+    "top": {
+     "ref": "water",
+     "h": 55.39
+    },
+    "bridge_material": "stone",
+    "material_note": "granite (photograph; ASCE 2026 for the piers)"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.1287414,
+       39.9516828
+      ],
+      [
+       -75.1286159,
+       39.9516609
+      ],
+      [
+       -75.1285934,
+       39.9517373
+      ],
+      [
+       -75.1287189,
+       39.9517592
+      ],
+      [
+       -75.1287414,
+       39.9516828
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "New Jersey anchorage pylon, left, lower stage",
+    "form": "bridge_block",
+    "start_year": 1926.5,
+    "end_year": 9999.0,
+    "level": 0,
+    "height_m": 44.09,
+    "height_source": "City LiDAR 2025: the pylon's top and the setback under it (config.BEN_FRANKLIN_PYLONS)",
+    "footprint_method": "the faces its LiDAR points show; its setbacks drawn as two stages",
+    "position_error_m": 2.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "Photograph of the Philadelphia anchorage's pylon on Wikimedia Commons (looked at, not copied)",
+      "url": "https://commons.wikimedia.org/wiki/File:Philadelphia_anchor_tower,_Benjamin_Franklin_Bridge,_July_2026.jpg",
+      "note": "material_pylons: stone; a pale granite pylon with stepped top beside the roadway"
+     },
+     {
+      "title": "Nemo, 'Philadelphia's Benjamin Franklin Bridge rose above the drama', Civil Engineering (ASCE), June 2026",
+      "url": "https://www.asce.org/publications-and-news/civil-engineering-source/civil-engineering-magazine/issues/magazine-issue/article/2026/06/philadelphias-benjamin-franklin-bridge-rose-above-the-drama",
+      "note": "material_piers: stone; 'Granite blocks for the piers came up from Georgia'"
+     },
+     {
+      "title": "City of Philadelphia LiDAR, April 2025 (classified LAS, PASDA), measured by tools/make_bridge_landmarks.py measure",
+      "url": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7158",
+      "note": "3748 points of the upper stage"
+     }
+    ],
+    "bottom": {
+     "ref": "ground",
+     "h": 0.0
+    },
+    "top": {
+     "ref": "water",
+     "h": 44.09
+    },
+    "bridge_material": "stone",
+    "material_note": "granite (photograph; ASCE 2026 for the piers)"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.128635,
+       39.9520844
+      ],
+      [
+       -75.1284867,
+       39.9520585
+      ],
+      [
+       -75.1284582,
+       39.9521551
+      ],
+      [
+       -75.1286066,
+       39.952181
+      ],
+      [
+       -75.128635,
+       39.9520844
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "New Jersey anchorage pylon, left, upper stage",
+    "form": "bridge_block",
+    "start_year": 1926.5,
+    "end_year": 9999.0,
+    "level": 0,
+    "height_m": 55.39,
+    "height_source": "City LiDAR 2025: the pylon's top and the setback under it (config.BEN_FRANKLIN_PYLONS)",
+    "footprint_method": "the faces its LiDAR points show; its setbacks drawn as two stages",
+    "position_error_m": 2.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "Photograph of the Philadelphia anchorage's pylon on Wikimedia Commons (looked at, not copied)",
+      "url": "https://commons.wikimedia.org/wiki/File:Philadelphia_anchor_tower,_Benjamin_Franklin_Bridge,_July_2026.jpg",
+      "note": "material_pylons: stone; a pale granite pylon with stepped top beside the roadway"
+     },
+     {
+      "title": "Nemo, 'Philadelphia's Benjamin Franklin Bridge rose above the drama', Civil Engineering (ASCE), June 2026",
+      "url": "https://www.asce.org/publications-and-news/civil-engineering-source/civil-engineering-magazine/issues/magazine-issue/article/2026/06/philadelphias-benjamin-franklin-bridge-rose-above-the-drama",
+      "note": "material_piers: stone; 'Granite blocks for the piers came up from Georgia'"
+     },
+     {
+      "title": "City of Philadelphia LiDAR, April 2025 (classified LAS, PASDA), measured by tools/make_bridge_landmarks.py measure",
+      "url": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7158",
+      "note": "3748 points of the upper stage"
+     }
+    ],
+    "bottom": {
+     "ref": "water",
+     "h": 44.09
+    },
+    "top": {
+     "ref": "water",
+     "h": 55.39
+    },
+    "bridge_material": "stone",
+    "material_note": "granite (photograph; ASCE 2026 for the piers)"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.1286216,
+       39.9520894
+      ],
+      [
+       -75.128496,
+       39.9520675
+      ],
+      [
+       -75.1284735,
+       39.9521439
+      ],
+      [
+       -75.128599,
+       39.9521659
+      ],
+      [
+       -75.1286216,
+       39.9520894
+      ]
+     ]
+    ]
+   }
+  }
+ ]
+}

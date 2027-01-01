@@ -1,0 +1,1949 @@
+{
+ "type": "FeatureCollection",
+ "name": "one-liberty-place",
+ "landmark": "One Liberty Place",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "shaft",
+    "height_m": 176.0,
+    "start_year": 1987.0,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 1,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "CTBUH Skyscraper Center, Philadelphia list (building id 593): architectural height 288.04 m",
+      "url": "https://www.skyscrapercenter.com/city/philadelphia/map"
+     }
+    ],
+    "material": "glass",
+    "material_source": "https://homepages.bluffton.edu/~sullivanm/pennsylvania/philadelphia/liberty/jahn.html",
+    "material_note": "Both towers have blue and silver metallic glass and masonry bands in gray granite.",
+    "footprint_method": "rectangle or ring read from the 2025 LiDAR roof grid (tools/make_landmark_roofs.py)",
+    "height_source": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+    "notes": "The flat shoulder at each corner, read from the roof grid (its cells' middle half lie within 1 m)."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.16843791,
+       39.95244693
+      ],
+      [
+       -75.16836514,
+       39.95243782
+      ],
+      [
+       -75.16837697,
+       39.95238182
+      ],
+      [
+       -75.16796346,
+       39.95233007
+      ],
+      [
+       -75.16795163,
+       39.95238608
+      ],
+      [
+       -75.16787886,
+       39.95237697
+      ],
+      [
+       -75.16781162,
+       39.95269522
+      ],
+      [
+       -75.16788439,
+       39.95270432
+      ],
+      [
+       -75.16787256,
+       39.95276033
+      ],
+      [
+       -75.16828608,
+       39.95281207
+      ],
+      [
+       -75.16829791,
+       39.95275607
+      ],
+      [
+       -75.16837068,
+       39.95276517
+      ],
+      [
+       -75.16843791,
+       39.95244693
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "arm u+",
+    "height_m": 233.3,
+    "start_year": 1987.0,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 1,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "CTBUH Skyscraper Center, Philadelphia list (building id 593): architectural height 288.04 m",
+      "url": "https://www.skyscrapercenter.com/city/philadelphia/map"
+     }
+    ],
+    "material": "glass",
+    "material_source": "https://homepages.bluffton.edu/~sullivanm/pennsylvania/philadelphia/liberty/jahn.html",
+    "material_note": "Both towers have blue and silver metallic glass and masonry bands in gray granite.",
+    "form": "loft",
+    "eave_m": 197.0,
+    "top": [
+     [
+      -75.16786778,
+      39.95242942,
+      197.10000000000002
+     ],
+     [
+      -75.16784524,
+      39.95253609,
+      209.10000000000002
+     ],
+     [
+      -75.1678227,
+      39.95264277,
+      197.10000000000002
+     ],
+     [
+      -75.16810223,
+      39.95267775,
+      221.3
+     ],
+     [
+      -75.16812477,
+      39.95257107,
+      233.3
+     ],
+     [
+      -75.1681473,
+      39.9524644,
+      221.3
+     ]
+    ],
+    "top_faces": [
+     [
+      0,
+      1,
+      4
+     ],
+     [
+      0,
+      4,
+      5
+     ],
+     [
+      1,
+      2,
+      3
+     ],
+     [
+      1,
+      3,
+      4
+     ]
+    ],
+    "footprint_method": "rectangle or ring read from the 2025 LiDAR roof grid (tools/make_landmark_roofs.py)",
+    "height_source": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+    "notes": "A gabled arm of the shaft: the grid's roofs fit 233.3 m less the distance from the axis each way."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.16786778,
+       39.95242942
+      ],
+      [
+       -75.16784524,
+       39.95253609
+      ],
+      [
+       -75.1678227,
+       39.95264277
+      ],
+      [
+       -75.16810223,
+       39.95267775
+      ],
+      [
+       -75.16812477,
+       39.95257107
+      ],
+      [
+       -75.1681473,
+       39.9524644
+      ],
+      [
+       -75.16786778,
+       39.95242942
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "arm u-",
+    "height_m": 233.3,
+    "start_year": 1987.0,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 1,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "CTBUH Skyscraper Center, Philadelphia list (building id 593): architectural height 288.04 m",
+      "url": "https://www.skyscrapercenter.com/city/philadelphia/map"
+     }
+    ],
+    "material": "glass",
+    "material_source": "https://homepages.bluffton.edu/~sullivanm/pennsylvania/philadelphia/liberty/jahn.html",
+    "material_note": "Both towers have blue and silver metallic glass and masonry bands in gray granite.",
+    "form": "loft",
+    "eave_m": 197.0,
+    "top": [
+     [
+      -75.1681473,
+      39.9524644,
+      221.3
+     ],
+     [
+      -75.16812477,
+      39.95257107,
+      233.3
+     ],
+     [
+      -75.16810223,
+      39.95267775,
+      221.3
+     ],
+     [
+      -75.16838176,
+      39.95271273,
+      197.10000000000002
+     ],
+     [
+      -75.16840429,
+      39.95260605,
+      209.10000000000002
+     ],
+     [
+      -75.16842683,
+      39.95249938,
+      197.10000000000002
+     ]
+    ],
+    "top_faces": [
+     [
+      0,
+      1,
+      4
+     ],
+     [
+      0,
+      4,
+      5
+     ],
+     [
+      1,
+      2,
+      3
+     ],
+     [
+      1,
+      3,
+      4
+     ]
+    ],
+    "footprint_method": "rectangle or ring read from the 2025 LiDAR roof grid (tools/make_landmark_roofs.py)",
+    "height_source": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+    "notes": "A gabled arm of the shaft: the grid's roofs fit 233.3 m less the distance from the axis each way."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.1681473,
+       39.9524644
+      ],
+      [
+       -75.16812477,
+       39.95257107
+      ],
+      [
+       -75.16810223,
+       39.95267775
+      ],
+      [
+       -75.16838176,
+       39.95271273
+      ],
+      [
+       -75.16840429,
+       39.95260605
+      ],
+      [
+       -75.16842683,
+       39.95249938
+      ],
+      [
+       -75.1681473,
+       39.9524644
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "arm v+",
+    "height_m": 233.3,
+    "start_year": 1987.0,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 1,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "CTBUH Skyscraper Center, Philadelphia list (building id 593): architectural height 288.04 m",
+      "url": "https://www.skyscrapercenter.com/city/philadelphia/map"
+     }
+    ],
+    "material": "glass",
+    "material_source": "https://homepages.bluffton.edu/~sullivanm/pennsylvania/philadelphia/liberty/jahn.html",
+    "material_note": "Both towers have blue and silver metallic glass and masonry bands in gray granite.",
+    "form": "loft",
+    "eave_m": 197.0,
+    "top": [
+     [
+      -75.16826338,
+      39.95258842,
+      221.3
+     ],
+     [
+      -75.16812477,
+      39.95257107,
+      233.3
+     ],
+     [
+      -75.16798616,
+      39.95255373,
+      221.3
+     ],
+     [
+      -75.16794071,
+      39.95276886,
+      197.10000000000002
+     ],
+     [
+      -75.16807932,
+      39.9527862,
+      209.10000000000002
+     ],
+     [
+      -75.16821793,
+      39.95280354,
+      197.10000000000002
+     ]
+    ],
+    "top_faces": [
+     [
+      0,
+      1,
+      4
+     ],
+     [
+      0,
+      4,
+      5
+     ],
+     [
+      1,
+      2,
+      3
+     ],
+     [
+      1,
+      3,
+      4
+     ]
+    ],
+    "footprint_method": "rectangle or ring read from the 2025 LiDAR roof grid (tools/make_landmark_roofs.py)",
+    "height_source": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+    "notes": "A gabled arm of the shaft: the grid's roofs fit 233.3 m less the distance from the axis each way."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.16826338,
+       39.95258842
+      ],
+      [
+       -75.16812477,
+       39.95257107
+      ],
+      [
+       -75.16798616,
+       39.95255373
+      ],
+      [
+       -75.16794071,
+       39.95276886
+      ],
+      [
+       -75.16807932,
+       39.9527862
+      ],
+      [
+       -75.16821793,
+       39.95280354
+      ],
+      [
+       -75.16826338,
+       39.95258842
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "arm v-",
+    "height_m": 233.3,
+    "start_year": 1987.0,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 1,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "CTBUH Skyscraper Center, Philadelphia list (building id 593): architectural height 288.04 m",
+      "url": "https://www.skyscrapercenter.com/city/philadelphia/map"
+     }
+    ],
+    "material": "glass",
+    "material_source": "https://homepages.bluffton.edu/~sullivanm/pennsylvania/philadelphia/liberty/jahn.html",
+    "material_note": "Both towers have blue and silver metallic glass and masonry bands in gray granite.",
+    "form": "loft",
+    "eave_m": 197.0,
+    "top": [
+     [
+      -75.16830882,
+      39.95237329,
+      197.10000000000002
+     ],
+     [
+      -75.16817022,
+      39.95235594,
+      209.10000000000002
+     ],
+     [
+      -75.16803161,
+      39.9523386,
+      197.10000000000002
+     ],
+     [
+      -75.16798616,
+      39.95255373,
+      221.3
+     ],
+     [
+      -75.16812477,
+      39.95257107,
+      233.3
+     ],
+     [
+      -75.16826338,
+      39.95258842,
+      221.3
+     ]
+    ],
+    "top_faces": [
+     [
+      0,
+      1,
+      4
+     ],
+     [
+      0,
+      4,
+      5
+     ],
+     [
+      1,
+      2,
+      3
+     ],
+     [
+      1,
+      3,
+      4
+     ]
+    ],
+    "footprint_method": "rectangle or ring read from the 2025 LiDAR roof grid (tools/make_landmark_roofs.py)",
+    "height_source": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+    "notes": "A gabled arm of the shaft: the grid's roofs fit 233.3 m less the distance from the axis each way."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.16830882,
+       39.95237329
+      ],
+      [
+       -75.16817022,
+       39.95235594
+      ],
+      [
+       -75.16803161,
+       39.9523386
+      ],
+      [
+       -75.16798616,
+       39.95255373
+      ],
+      [
+       -75.16812477,
+       39.95257107
+      ],
+      [
+       -75.16826338,
+       39.95258842
+      ],
+      [
+       -75.16830882,
+       39.95237329
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "middle stage u+",
+    "height_m": 239.8,
+    "start_year": 1987.0,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 1,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "CTBUH Skyscraper Center, Philadelphia list (building id 593): architectural height 288.04 m",
+      "url": "https://www.skyscrapercenter.com/city/philadelphia/map"
+     }
+    ],
+    "material": "glass",
+    "material_source": "https://homepages.bluffton.edu/~sullivanm/pennsylvania/philadelphia/liberty/jahn.html",
+    "material_note": "Both towers have blue and silver metallic glass and masonry bands in gray granite.",
+    "form": "loft",
+    "eave_m": 203.7,
+    "top": [
+     [
+      -75.16795066,
+      39.95238504,
+      203.8
+     ],
+     [
+      -75.16791685,
+      39.95254506,
+      221.8
+     ],
+     [
+      -75.16788305,
+      39.95270507,
+      203.8
+     ],
+     [
+      -75.16809096,
+      39.95273108,
+      221.8
+     ],
+     [
+      -75.16812477,
+      39.95257107,
+      239.8
+     ],
+     [
+      -75.16815857,
+      39.95241106,
+      221.8
+     ]
+    ],
+    "top_faces": [
+     [
+      0,
+      1,
+      4
+     ],
+     [
+      0,
+      4,
+      5
+     ],
+     [
+      1,
+      2,
+      3
+     ],
+     [
+      1,
+      3,
+      4
+     ]
+    ],
+    "footprint_method": "rectangle or ring read from the 2025 LiDAR roof grid (tools/make_landmark_roofs.py)",
+    "height_source": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+    "notes": "The grid's roofs fit 239.8 m less the distance from the axis each way."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.16795066,
+       39.95238504
+      ],
+      [
+       -75.16791685,
+       39.95254506
+      ],
+      [
+       -75.16788305,
+       39.95270507
+      ],
+      [
+       -75.16809096,
+       39.95273108
+      ],
+      [
+       -75.16812477,
+       39.95257107
+      ],
+      [
+       -75.16815857,
+       39.95241106
+      ],
+      [
+       -75.16795066,
+       39.95238504
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "middle stage u-",
+    "height_m": 239.8,
+    "start_year": 1987.0,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 1,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "CTBUH Skyscraper Center, Philadelphia list (building id 593): architectural height 288.04 m",
+      "url": "https://www.skyscrapercenter.com/city/philadelphia/map"
+     }
+    ],
+    "material": "glass",
+    "material_source": "https://homepages.bluffton.edu/~sullivanm/pennsylvania/philadelphia/liberty/jahn.html",
+    "material_note": "Both towers have blue and silver metallic glass and masonry bands in gray granite.",
+    "form": "loft",
+    "eave_m": 203.7,
+    "top": [
+     [
+      -75.16815857,
+      39.95241106,
+      221.8
+     ],
+     [
+      -75.16812477,
+      39.95257107,
+      239.8
+     ],
+     [
+      -75.16809096,
+      39.95273108,
+      221.8
+     ],
+     [
+      -75.16829888,
+      39.9527571,
+      203.8
+     ],
+     [
+      -75.16833268,
+      39.95259709,
+      221.8
+     ],
+     [
+      -75.16836648,
+      39.95243708,
+      203.8
+     ]
+    ],
+    "top_faces": [
+     [
+      0,
+      1,
+      4
+     ],
+     [
+      0,
+      4,
+      5
+     ],
+     [
+      1,
+      2,
+      3
+     ],
+     [
+      1,
+      3,
+      4
+     ]
+    ],
+    "footprint_method": "rectangle or ring read from the 2025 LiDAR roof grid (tools/make_landmark_roofs.py)",
+    "height_source": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+    "notes": "The grid's roofs fit 239.8 m less the distance from the axis each way."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.16815857,
+       39.95241106
+      ],
+      [
+       -75.16812477,
+       39.95257107
+      ],
+      [
+       -75.16809096,
+       39.95273108
+      ],
+      [
+       -75.16829888,
+       39.9527571
+      ],
+      [
+       -75.16833268,
+       39.95259709
+      ],
+      [
+       -75.16836648,
+       39.95243708
+      ],
+      [
+       -75.16815857,
+       39.95241106
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "upper stage u+",
+    "height_m": 254.0,
+    "start_year": 1987.0,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 1,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "CTBUH Skyscraper Center, Philadelphia list (building id 593): architectural height 288.04 m",
+      "url": "https://www.skyscrapercenter.com/city/philadelphia/map"
+     }
+    ],
+    "material": "glass",
+    "material_source": "https://homepages.bluffton.edu/~sullivanm/pennsylvania/philadelphia/liberty/jahn.html",
+    "material_note": "Both towers have blue and silver metallic glass and masonry bands in gray granite.",
+    "form": "loft",
+    "eave_m": 229.9,
+    "top": [
+     [
+      -75.1680087,
+      39.95244705,
+      230.0
+     ],
+     [
+      -75.16798616,
+      39.95255373,
+      242.0
+     ],
+     [
+      -75.16796362,
+      39.9526604,
+      230.0
+     ],
+     [
+      -75.16810223,
+      39.95267775,
+      242.0
+     ],
+     [
+      -75.16812477,
+      39.95257107,
+      254.0
+     ],
+     [
+      -75.1681473,
+      39.9524644,
+      242.0
+     ]
+    ],
+    "top_faces": [
+     [
+      0,
+      1,
+      4
+     ],
+     [
+      0,
+      4,
+      5
+     ],
+     [
+      1,
+      2,
+      3
+     ],
+     [
+      1,
+      3,
+      4
+     ]
+    ],
+    "footprint_method": "rectangle or ring read from the 2025 LiDAR roof grid (tools/make_landmark_roofs.py)",
+    "height_source": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+    "notes": "The grid's roofs fit 254.0 m less the distance from the axis each way. The stage's edge lies where the grid has few points, between 9 and 12 m out; drawn at 12 m (# heuristic)."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.1680087,
+       39.95244705
+      ],
+      [
+       -75.16798616,
+       39.95255373
+      ],
+      [
+       -75.16796362,
+       39.9526604
+      ],
+      [
+       -75.16810223,
+       39.95267775
+      ],
+      [
+       -75.16812477,
+       39.95257107
+      ],
+      [
+       -75.1681473,
+       39.9524644
+      ],
+      [
+       -75.1680087,
+       39.95244705
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "upper stage u-",
+    "height_m": 254.0,
+    "start_year": 1987.0,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 1,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "CTBUH Skyscraper Center, Philadelphia list (building id 593): architectural height 288.04 m",
+      "url": "https://www.skyscrapercenter.com/city/philadelphia/map"
+     }
+    ],
+    "material": "glass",
+    "material_source": "https://homepages.bluffton.edu/~sullivanm/pennsylvania/philadelphia/liberty/jahn.html",
+    "material_note": "Both towers have blue and silver metallic glass and masonry bands in gray granite.",
+    "form": "loft",
+    "eave_m": 229.9,
+    "top": [
+     [
+      -75.1681473,
+      39.9524644,
+      242.0
+     ],
+     [
+      -75.16812477,
+      39.95257107,
+      254.0
+     ],
+     [
+      -75.16810223,
+      39.95267775,
+      242.0
+     ],
+     [
+      -75.16824084,
+      39.95269509,
+      230.0
+     ],
+     [
+      -75.16826338,
+      39.95258842,
+      242.0
+     ],
+     [
+      -75.16828591,
+      39.95248174,
+      230.0
+     ]
+    ],
+    "top_faces": [
+     [
+      0,
+      1,
+      4
+     ],
+     [
+      0,
+      4,
+      5
+     ],
+     [
+      1,
+      2,
+      3
+     ],
+     [
+      1,
+      3,
+      4
+     ]
+    ],
+    "footprint_method": "rectangle or ring read from the 2025 LiDAR roof grid (tools/make_landmark_roofs.py)",
+    "height_source": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+    "notes": "The grid's roofs fit 254.0 m less the distance from the axis each way. The stage's edge lies where the grid has few points, between 9 and 12 m out; drawn at 12 m (# heuristic)."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.1681473,
+       39.9524644
+      ],
+      [
+       -75.16812477,
+       39.95257107
+      ],
+      [
+       -75.16810223,
+       39.95267775
+      ],
+      [
+       -75.16824084,
+       39.95269509
+      ],
+      [
+       -75.16826338,
+       39.95258842
+      ],
+      [
+       -75.16828591,
+       39.95248174
+      ],
+      [
+       -75.1681473,
+       39.9524644
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "spire",
+    "height_m": 288.0,
+    "start_year": 1987.0,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 1,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "CTBUH Skyscraper Center, Philadelphia list (building id 593): architectural height 288.04 m",
+      "url": "https://www.skyscrapercenter.com/city/philadelphia/map"
+     },
+     {
+      "title": "OpenStreetMap contributors, building:part way 333012830, the spire (ODbL)",
+      "url": "https://www.openstreetmap.org/way/333012830"
+     },
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     }
+    ],
+    "material": "glass",
+    "material_source": "https://homepages.bluffton.edu/~sullivanm/pennsylvania/philadelphia/liberty/jahn.html",
+    "material_note": "Both towers have blue and silver metallic glass and masonry bands in gray granite.",
+    "form": "loft",
+    "eave_m": 249.0,
+    "top": [
+     [
+      -75.16812477,
+      39.95257107,
+      288.0
+     ],
+     [
+      -75.16812477,
+      39.95257107,
+      288.0
+     ],
+     [
+      -75.16812477,
+      39.95257107,
+      288.0
+     ],
+     [
+      -75.16812477,
+      39.95257107,
+      288.0
+     ]
+    ],
+    "height_source": "CTBUH Skyscraper Center, Philadelphia list (building id 593): architectural height 288.04 m",
+    "footprint_method": "rectangle or ring read from the 2025 LiDAR roof grid (tools/make_landmark_roofs.py)",
+    "notes": "The survey's grid does not hold the spire: its width and shape are OpenStreetMap's (way 333012830, pyramidal), its tip the published height."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.16815028,
+       39.95255693
+      ],
+      [
+       -75.16810639,
+       39.95255144
+      ],
+      [
+       -75.16809925,
+       39.95258522
+      ],
+      [
+       -75.16814315,
+       39.95259071
+      ],
+      [
+       -75.16815028,
+       39.95255693
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "base 1",
+    "height_m": 15.5,
+    "start_year": 1987.0,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 1,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "CTBUH Skyscraper Center, Philadelphia list (building id 593): architectural height 288.04 m",
+      "url": "https://www.skyscrapercenter.com/city/philadelphia/map"
+     }
+    ],
+    "footprint_method": "City of Philadelphia building footprint less the parts beside it (tools/make_landmark_roofs.py)",
+    "height_source": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+    "notes": "The rest of the City's outline, at the median of the roof grid's cells in it."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.1684945435097,
+       39.95229784935431
+      ],
+      [
+       -75.1684042040051,
+       39.952727102538
+      ],
+      [
+       -75.168396658038,
+       39.95272616145181
+      ],
+      [
+       -75.1683728109024,
+       39.95283946804138
+      ],
+      [
+       -75.16811578511698,
+       39.95280742793359
+      ],
+      [
+       -75.16811639812899,
+       39.95279129566743
+      ],
+      [
+       -75.16828598610662,
+       39.95281251448027
+      ],
+      [
+       -75.16828604316737,
+       39.952812519422785
+      ],
+      [
+       -75.16828610058283,
+       39.952812520037185
+      ],
+      [
+       -75.16828615780007,
+       39.952812516317486
+      ],
+      [
+       -75.16828621426806,
+       39.952812508299544
+      ],
+      [
+       -75.16828626944299,
+       39.95281249606057
+      ],
+      [
+       -75.16828632279349,
+       39.9528124797184
+      ],
+      [
+       -75.16828637380577,
+       39.95281245943046
+      ],
+      [
+       -75.16828642198855,
+       39.952812435392126
+      ],
+      [
+       -75.16828646687783,
+       39.95281240783488
+      ],
+      [
+       -75.16828650804126,
+       39.952812377024124
+      ],
+      [
+       -75.16828654508248,
+       39.95281234325658
+      ],
+      [
+       -75.16828657764472,
+       39.952812306857446
+      ],
+      [
+       -75.1682866054144,
+       39.952812268177276
+      ],
+      [
+       -75.16828662812411,
+       39.95281222758851
+      ],
+      [
+       -75.16828664555509,
+       39.95281218548217
+      ],
+      [
+       -75.1682866575395,
+       39.952812142263596
+      ],
+      [
+       -75.16829839365123,
+       39.95275658670329
+      ],
+      [
+       -75.16837058615633,
+       39.95276561448646
+      ],
+      [
+       -75.16837064321336,
+       39.952765619425016
+      ],
+      [
+       -75.16837070062465,
+       39.952765620036025
+      ],
+      [
+       -75.16837075783731,
+       39.952765616313606
+      ],
+      [
+       -75.16837081430049,
+       39.95276560829362
+      ],
+      [
+       -75.16837086947046,
+       39.952765596053254
+      ],
+      [
+       -75.16837092281604,
+       39.95276557971041
+      ],
+      [
+       -75.1683709738235,
+       39.95276555942241
+      ],
+      [
+       -75.16837102200172,
+       39.952765535384664
+      ],
+      [
+       -75.1683710668868,
+       39.95276550782857
+      ],
+      [
+       -75.1683711080465,
+       39.95276547701955
+      ],
+      [
+       -75.1683711450845,
+       39.95276544325419
+      ],
+      [
+       -75.1683711776442,
+       39.95276540685762
+      ],
+      [
+       -75.16837120541203,
+       39.95276536818037
+      ],
+      [
+       -75.16837122812063,
+       39.952765327594825
+      ],
+      [
+       -75.16837124555134,
+       39.95276528549179
+      ],
+      [
+       -75.16837125753634,
+       39.952765242276634
+      ],
+      [
+       -75.16838233752209,
+       39.95271280234201
+      ],
+      [
+       -75.16838801037267,
+       39.95268594131214
+      ],
+      [
+       -75.16842609050312,
+       39.95250568510319
+      ],
+      [
+       -75.1684274075183,
+       39.95249945235138
+      ],
+      [
+       -75.168438487536,
+       39.95244700226546
+      ],
+      [
+       -75.16843849395848,
+       39.952446958353065
+      ],
+      [
+       -75.16843849475767,
+       39.952446914167616
+      ],
+      [
+       -75.16843848992589,
+       39.952446870134665
+      ],
+      [
+       -75.16843847950965,
+       39.952446826678134
+      ],
+      [
+       -75.16843846360926,
+       39.95244678421658
+      ],
+      [
+       -75.16843844237785,
+       39.95244674315887
+      ],
+      [
+       -75.16843841601985,
+       39.95244670390034
+      ],
+      [
+       -75.16843838478908,
+       39.952446666819085
+      ],
+      [
+       -75.1684383489863,
+       39.952446632272135
+      ],
+      [
+       -75.16843830895625,
+       39.9524466005922
+      ],
+      [
+       -75.16843826508442,
+       39.95244657208431
+      ],
+      [
+       -75.16843821779325,
+       39.95244654702303
+      ],
+      [
+       -75.16843816753817,
+       39.95244652564964
+      ],
+      [
+       -75.1684381148031,
+       39.952446508169984
+      ],
+      [
+       -75.16843806009587,
+       39.952446494752394
+      ],
+      [
+       -75.16843800394327,
+       39.952446485526046
+      ],
+      [
+       -75.16836581142499,
+       39.952437447820564
+      ],
+      [
+       -75.16837754753577,
+       39.95238189226391
+      ],
+      [
+       -75.16837755395811,
+       39.952381848350726
+      ],
+      [
+       -75.16837755475697,
+       39.95238180416453
+      ],
+      [
+       -75.16837754992467,
+       39.952381760130834
+      ],
+      [
+       -75.16837753950774,
+       39.95238171667364
+      ],
+      [
+       -75.1683775236065,
+       39.95238167421154
+      ],
+      [
+       -75.16837750237406,
+       39.9523816331533
+      ],
+      [
+       -75.1683774760149,
+       39.95238159389439
+      ],
+      [
+       -75.16837744478286,
+       39.952381556812895
+      ],
+      [
+       -75.16837740897869,
+       39.95238152226584
+      ],
+      [
+       -75.1683773689472,
+       39.952381490585964
+      ],
+      [
+       -75.16837732507388,
+       39.9523814620783
+      ],
+      [
+       -75.1683772777812,
+       39.95238143701743
+      ],
+      [
+       -75.16837722752464,
+       39.95238141564462
+      ],
+      [
+       -75.16837717478812,
+       39.95238139816572
+      ],
+      [
+       -75.16837712007951,
+       39.95238138474906
+      ],
+      [
+       -75.16837706392565,
+       39.952381375523835
+      ],
+      [
+       -75.16830891397518,
+       39.95237284553003
+      ],
+      [
+       -75.16817031405668,
+       39.952355495540246
+      ],
+      [
+       -75.16813313477729,
+       39.95235084445948
+      ],
+      [
+       -75.16813682591649,
+       39.95225370556028
+      ],
+      [
+       -75.1684945435097,
+       39.95229784935431
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "base 2",
+    "height_m": 15.5,
+    "start_year": 1987.0,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 1,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "CTBUH Skyscraper Center, Philadelphia list (building id 593): architectural height 288.04 m",
+      "url": "https://www.skyscrapercenter.com/city/philadelphia/map"
+     }
+    ],
+    "footprint_method": "City of Philadelphia building footprint less the parts beside it (tools/make_landmark_roofs.py)",
+    "height_source": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+    "notes": "The rest of the City's outline, at the median of the roof grid's cells in it."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.1678106016613,
+       39.95265033162318
+      ],
+      [
+       -75.1678015482839,
+       39.9526507639523
+      ],
+      [
+       -75.1678493108235,
+       39.95242384705901
+      ],
+      [
+       -75.1677605644641,
+       39.9524127833926
+      ],
+      [
+       -75.1677692239214,
+       39.95237163973592
+      ],
+      [
+       -75.1677659321809,
+       39.95237122956009
+      ],
+      [
+       -75.1677826809192,
+       39.9522916531802
+      ],
+      [
+       -75.1677994322657,
+       39.95221206874819
+      ],
+      [
+       -75.16813682591649,
+       39.95225370556028
+      ],
+      [
+       -75.16813313477729,
+       39.95235084445948
+      ],
+      [
+       -75.16805283990229,
+       39.952340799628985
+      ],
+      [
+       -75.16796355391473,
+       39.95232962552251
+      ],
+      [
+       -75.16796349685224,
+       39.952329620578176
+      ],
+      [
+       -75.16796343943481,
+       39.95232961996236
+      ],
+      [
+       -75.16796338221546,
+       39.95232962368099
+      ],
+      [
+       -75.16796332574528,
+       39.95232963169824
+      ],
+      [
+       -75.16796327056814,
+       39.9523296439369
+      ],
+      [
+       -75.16796321721546,
+       39.9523296602791
+      ],
+      [
+       -75.1679631662011,
+       39.952329680567416
+      ],
+      [
+       -75.16796311801642,
+       39.95232970460648
+      ],
+      [
+       -75.16796307312549,
+       39.95232973216475
+      ],
+      [
+       -75.16796303196065,
+       39.95232976297681
+      ],
+      [
+       -75.16796299491835,
+       39.952329796745914
+      ],
+      [
+       -75.16796296235542,
+       39.952329833146806
+      ],
+      [
+       -75.16796293458545,
+       39.952329871828866
+      ],
+      [
+       -75.16796291187586,
+       39.952329912419614
+      ],
+      [
+       -75.16796289444544,
+       39.95232995452803
+      ],
+      [
+       -75.16796288246202,
+       39.9523299977486
+      ],
+      [
+       -75.16795114635191,
+       39.952385563218186
+      ],
+      [
+       -75.16787895394356,
+       39.952376525526084
+      ],
+      [
+       -75.16787889688138,
+       39.95237652057957
+      ],
+      [
+       -75.16787883946398,
+       39.95237651996157
+      ],
+      [
+       -75.16787878224436,
+       39.952376523678
+      ],
+      [
+       -75.16787872577363,
+       39.952376531693076
+      ],
+      [
+       -75.16787867059567,
+       39.95237654392961
+      ],
+      [
+       -75.16787861724193,
+       39.95237656026973
+      ],
+      [
+       -75.16787856622625,
+       39.952376580556084
+      ],
+      [
+       -75.16787851803998,
+       39.9523766045933
+      ],
+      [
+       -75.16787847314723,
+       39.95237663214983
+      ],
+      [
+       -75.16787843198036,
+       39.9523766629603
+      ],
+      [
+       -75.16787839493587,
+       39.95237669672793
+      ],
+      [
+       -75.16787836237053,
+       39.952376733127565
+      ],
+      [
+       -75.16787833459803,
+       39.95237677180854
+      ],
+      [
+       -75.16787831188579,
+       39.95237681239839
+      ],
+      [
+       -75.16787829445259,
+       39.952376854506106
+      ],
+      [
+       -75.16787828246636,
+       39.952376897726225
+      ],
+      [
+       -75.16785397070093,
+       39.95249196676977
+      ],
+      [
+       -75.16784466246543,
+       39.95253601772425
+      ],
+      [
+       -75.16782212247699,
+       39.95264269766518
+      ],
+      [
+       -75.16781104246371,
+       39.95269514772586
+      ],
+      [
+       -75.16781103603965,
+       39.952695191643556
+      ],
+      [
+       -75.16781103524026,
+       39.952695235834405
+      ],
+      [
+       -75.16781104007326,
+       39.95269527987272
+      ],
+      [
+       -75.16781105049208,
+       39.95269532333437
+      ],
+      [
+       -75.16781106639637,
+       39.952695365800686
+      ],
+      [
+       -75.16781108763294,
+       39.952695406862624
+      ],
+      [
+       -75.16781111399725,
+       39.952695446124785
+      ],
+      [
+       -75.16781114523532,
+       39.95269548320888
+      ],
+      [
+       -75.16781118104632,
+       39.952695517757746
+      ],
+      [
+       -75.1678112210853,
+       39.95269554943866
+      ],
+      [
+       -75.1678112649666,
+       39.95269557794642
+      ],
+      [
+       -75.16781131226757,
+       39.952695603006475
+      ],
+      [
+       -75.16781136253262,
+       39.95269562437741
+      ],
+      [
+       -75.16781141527754,
+       39.95269564185342
+      ],
+      [
+       -75.16781146999436,
+       39.95269565526615
+      ],
+      [
+       -75.16781152615602,
+       39.95269566448643
+      ],
+      [
+       -75.16788371857287,
+       39.95270469225897
+      ],
+      [
+       -75.16787198245831,
+       39.95276025774891
+      ],
+      [
+       -75.16787197603765,
+       39.95276030166138
+      ],
+      [
+       -75.1678719752403,
+       39.95276034584672
+      ],
+      [
+       -75.16787198007391,
+       39.95276038987949
+      ],
+      [
+       -75.16787199049195,
+       39.952760433335634
+      ],
+      [
+       -75.1678720063941,
+       39.9527604757967
+      ],
+      [
+       -75.16787202762723,
+       39.95276051685385
+      ],
+      [
+       -75.16787205398686,
+       39.95276055611161
+      ],
+      [
+       -75.16787208521916,
+       39.95276059319205
+      ],
+      [
+       -75.16787212102341,
+       39.95276062773807
+      ],
+      [
+       -75.16787216105477,
+       39.95276065941702
+      ],
+      [
+       -75.16787220492782,
+       39.952760687923806
+      ],
+      [
+       -75.16787225222006,
+       39.952760712983974
+      ],
+      [
+       -75.16787230247607,
+       39.95276073435617
+      ],
+      [
+       -75.16787235521191,
+       39.952760751834596
+      ],
+      [
+       -75.16787240991978,
+       39.95276076525094
+      ],
+      [
+       -75.16787246607286,
+       39.95276077447601
+      ],
+      [
+       -75.16794061597936,
+       39.952769304464326
+      ],
+      [
+       -75.16807045080805,
+       39.95278554670266
+      ],
+      [
+       -75.16811639812899,
+       39.95279129566743
+      ],
+      [
+       -75.16811578511698,
+       39.95280742793359
+      ],
+      [
+       -75.1679415825201,
+       39.9527857119858
+      ],
+      [
+       -75.1679423439992,
+       39.95278209443
+      ],
+      [
+       -75.1679394305974,
+       39.95278177116379
+      ],
+      [
+       -75.16778693699017,
+       39.95276276105011
+      ],
+      [
+       -75.1678106016613,
+       39.95265033162318
+      ]
+     ]
+    ]
+   }
+  }
+ ]
+}

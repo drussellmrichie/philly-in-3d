@@ -1,0 +1,507 @@
+{
+ "type": "FeatureCollection",
+ "_note": "Written by tools/make_bridge_landmarks.py parts (do not edit by hand); figures and sources in data/manual/landmarks/bridges.yaml; positions from the City's 2025 LiDAR",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "arches of 1915",
+    "form": "bridge_arcade",
+    "start_year": 1915.074,
+    "end_year": 9999.0,
+    "level": 0,
+    "height_m": 21.62,
+    "height_source": "hung from the drawn rail deck; the rise of each arch is a heuristic (config.BRIDGE_HEURISTICS arch_rise_ratio): no source gives it",
+    "footprint_method": "the channel piers where the LiDAR sees their faces; the sourced spans and piers laid out from the mid-river pier",
+    "position_error_m": 2.0,
+    "confidence": 1,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "HAER PA-37, Connecting Railway, Schuylkill River Bridge, data pages (Library of Congress)",
+      "url": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa1600/pa1646/data/pa1646data.pdf",
+      "note": "spans_1915_channel: [103, 103] ft; p. 7; 'two 103'-0\" spans with a single 22'-0\" pier at mid-river'"
+     },
+     {
+      "title": "HAER PA-37, Connecting Railway, Schuylkill River Bridge, data pages (Library of Congress)",
+      "url": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa1600/pa1646/data/pa1646data.pdf",
+      "note": "arches_60: [4, 3] count; p. 6; p. 6 lists, from the west: girders over Girard Ave, five 21 ft arches, four 60 ft arches with 7 ft piers, the truss, three 60 ft arches, three 14 ft arches"
+     },
+     {
+      "title": "'Schuylkill River Railroad Bridge', Engineering Record 69, no. 7 (14 Feb. 1914): 196-97",
+      "url": "https://archive.org/details/engineering-record_1914-02-14_69_7",
+      "note": "width_1915: 71 ft; p. 196; 'a continuous platform about 71 ft. wide under the coping'"
+     },
+     {
+      "title": "City of Philadelphia LiDAR, April 2025 (classified LAS, PASDA), measured by tools/make_bridge_landmarks.py measure",
+      "url": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7158",
+      "note": "the three channel piers' faces over the water; the deck's edges"
+     }
+    ],
+    "spans": [
+     18.29,
+     18.29,
+     18.29,
+     18.29,
+     31.39,
+     31.39,
+     18.29,
+     18.29,
+     18.29
+    ],
+    "piers": [
+     2.13,
+     2.13,
+     2.13,
+     8.3,
+     6.71,
+     7.8,
+     2.13,
+     2.13
+    ],
+    "start_m": 5.0,
+    "rise_m": [
+     5.49,
+     5.49,
+     5.49,
+     5.49,
+     9.42,
+     9.42,
+     5.49,
+     5.49,
+     5.49
+    ],
+    "width_m": 21.64,
+    "crown": {
+     "ref": "deck",
+     "h": -1.82
+    },
+    "top": {
+     "ref": "deck",
+     "h": -0.3
+    },
+    "crown_d_m": 1.52,
+    "haunch_level": 1,
+    "rise_scales": true,
+    "suppress": true,
+    "suppress_m": 14.820400000000001,
+    "bridge_material": "stone",
+    "material_note": "HAER: Clearfield County sandstone arches (Engineering Record 1914: granite sheeting)",
+    "bridge_axis": [
+     [
+      -75.1952956,
+      39.9753921
+     ],
+     [
+      -75.1927785,
+      39.977067
+     ]
+    ],
+    "deck_layer": 1,
+    "deck_near_m": 15.0
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -75.1950744,
+      39.9755395
+     ],
+     [
+      -75.193,
+      39.9769198
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "arches of 1867, west",
+    "form": "bridge_arcade",
+    "start_year": 1867.418,
+    "end_year": 1915.074,
+    "level": 0,
+    "height_m": 21.62,
+    "height_source": "as the arches of 1915; the rise is a heuristic",
+    "footprint_method": "the 60 ft arches where the 1915 ones stand (HAER: they were taken down and rebuilt); the double-track width is 71 ft less the 46\u00bd ft the rebuilding added (derived)",
+    "position_error_m": 2.0,
+    "confidence": 0,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "HAER PA-37, Connecting Railway, Schuylkill River Bridge, data pages (Library of Congress)",
+      "url": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa1600/pa1646/data/pa1646data.pdf",
+      "note": "arches_60: [4, 3] count; p. 6; p. 6 lists, from the west: girders over Girard Ave, five 21 ft arches, four 60 ft arches with 7 ft piers, the truss, three 60 ft arches, three 14 ft arches"
+     },
+     {
+      "title": "HAER PA-37, Connecting Railway, Schuylkill River Bridge, data pages (Library of Congress)",
+      "url": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa1600/pa1646/data/pa1646data.pdf",
+      "note": "arch_60: 60 ft; p. 7; 'varied erratically from 60'-0\" to 60'-8\"'"
+     },
+     {
+      "title": "'Schuylkill River Railroad Bridge', Engineering Record 69, no. 7 (14 Feb. 1914): 196-97",
+      "url": "https://archive.org/details/engineering-record_1914-02-14_69_7",
+      "note": "width_1915: 71 ft; p. 196; 'a continuous platform about 71 ft. wide under the coping'"
+     },
+     {
+      "title": "HAER PA-37, Connecting Railway, Schuylkill River Bridge, data pages (Library of Congress)",
+      "url": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa1600/pa1646/data/pa1646data.pdf",
+      "note": "opened: 1867.418; p. 5; 'Opened to traffic on 2 June 1867'"
+     }
+    ],
+    "spans": [
+     18.29,
+     18.29,
+     18.29,
+     18.29
+    ],
+    "piers": [
+     2.13,
+     2.13,
+     2.13
+    ],
+    "rise_m": [
+     5.49,
+     5.49,
+     5.49,
+     5.49
+    ],
+    "width_m": 7.47,
+    "crown": {
+     "ref": "deck",
+     "h": -1.52
+    },
+    "top": {
+     "ref": "deck",
+     "h": -0.3
+    },
+    "crown_d_m": 1.22,
+    "haunch_level": 1,
+    "rise_scales": true,
+    "bridge_material": "stone",
+    "material_note": "HAER: stone-faced brick and stone arches"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -75.1950784,
+      39.9756119
+     ],
+     [
+      -75.194374,
+      39.9760806
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "arches of 1867, east",
+    "form": "bridge_arcade",
+    "start_year": 1867.418,
+    "end_year": 1915.074,
+    "level": 0,
+    "height_m": 21.62,
+    "height_source": "as the arches of 1915; the rise is a heuristic",
+    "footprint_method": "the 60 ft arches where the 1915 ones stand (HAER: they were taken down and rebuilt); the double-track width is 71 ft less the 46\u00bd ft the rebuilding added (derived)",
+    "position_error_m": 2.0,
+    "confidence": 0,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "HAER PA-37, Connecting Railway, Schuylkill River Bridge, data pages (Library of Congress)",
+      "url": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa1600/pa1646/data/pa1646data.pdf",
+      "note": "arches_60: [4, 3] count; p. 6; p. 6 lists, from the west: girders over Girard Ave, five 21 ft arches, four 60 ft arches with 7 ft piers, the truss, three 60 ft arches, three 14 ft arches"
+     },
+     {
+      "title": "HAER PA-37, Connecting Railway, Schuylkill River Bridge, data pages (Library of Congress)",
+      "url": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa1600/pa1646/data/pa1646data.pdf",
+      "note": "arch_60: 60 ft; p. 7; 'varied erratically from 60'-0\" to 60'-8\"'"
+     },
+     {
+      "title": "'Schuylkill River Railroad Bridge', Engineering Record 69, no. 7 (14 Feb. 1914): 196-97",
+      "url": "https://archive.org/details/engineering-record_1914-02-14_69_7",
+      "note": "width_1915: 71 ft; p. 196; 'a continuous platform about 71 ft. wide under the coping'"
+     },
+     {
+      "title": "HAER PA-37, Connecting Railway, Schuylkill River Bridge, data pages (Library of Congress)",
+      "url": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa1600/pa1646/data/pa1646data.pdf",
+      "note": "opened: 1867.418; p. 5; 'Opened to traffic on 2 June 1867'"
+     }
+    ],
+    "spans": [
+     18.29,
+     18.29,
+     18.29
+    ],
+    "piers": [
+     2.13,
+     2.13
+    ],
+    "rise_m": [
+     5.49,
+     5.49,
+     5.49
+    ],
+    "width_m": 7.47,
+    "crown": {
+     "ref": "deck",
+     "h": -1.52
+    },
+    "top": {
+     "ref": "deck",
+     "h": -0.3
+    },
+    "crown_d_m": 1.22,
+    "haunch_level": 1,
+    "rise_scales": true,
+    "bridge_material": "stone",
+    "material_note": "HAER: stone-faced brick and stone arches"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -75.1936161,
+      39.9765849
+     ],
+     [
+      -75.1930925,
+      39.9769333
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "Whipple truss of 1867, south truss",
+    "form": "bridge_truss",
+    "start_year": 1867.418,
+    "end_year": 1897.79,
+    "level": 0,
+    "height_m": 21.62,
+    "height_source": "a deck truss under the rail: its depth and panels are heuristics (no source gives them)",
+    "footprint_method": "the sourced length (236 ft 3 in) centred between the channel piers the LiDAR sees",
+    "position_error_m": 2.0,
+    "confidence": 0,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "HAER PA-37, Connecting Railway, Schuylkill River Bridge, data pages (Library of Congress)",
+      "url": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa1600/pa1646/data/pa1646data.pdf",
+      "note": "truss_1867: 236.25 ft; p. 6; 'the 236'-3\" Whipple truss'"
+     },
+     {
+      "title": "'Schuylkill River Railroad Bridge', Engineering Record 69, no. 7 (14 Feb. 1914): 196-97",
+      "url": "https://archive.org/details/engineering-record_1914-02-14_69_7",
+      "note": "truss_1867: 236.25 ft; p. 196; 'a double-track bridge about 800 ft. long, with a 236-ft. deck-truss'"
+     },
+     {
+      "title": "HAER PA-37, Connecting Railway, Schuylkill River Bridge, data pages (Library of Congress)",
+      "url": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa1600/pa1646/data/pa1646data.pdf",
+      "note": "opened: 1867.418; p. 5; 'Opened to traffic on 2 June 1867'"
+     }
+    ],
+    "bottom": {
+     "ref": "deck",
+     "h": -6.3
+    },
+    "depth_m": 6.0,
+    "panels": 10,
+    "pattern": "warren_verticals",
+    "chord_m": 0.9,
+    "web_m": 0.45,
+    "bridge_material": "steel",
+    "material_note": "HAER: an iron Whipple truss (1867), replaced by a Pratt truss of the same length (1897)"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -75.1942891,
+      39.9760986
+     ],
+     [
+      -75.1936515,
+      39.9765229
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "Whipple truss of 1867, north truss",
+    "form": "bridge_truss",
+    "start_year": 1867.418,
+    "end_year": 1897.79,
+    "level": 0,
+    "height_m": 21.62,
+    "height_source": "a deck truss under the rail: its depth and panels are heuristics (no source gives them)",
+    "footprint_method": "the sourced length (236 ft 3 in) centred between the channel piers the LiDAR sees",
+    "position_error_m": 2.0,
+    "confidence": 0,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "HAER PA-37, Connecting Railway, Schuylkill River Bridge, data pages (Library of Congress)",
+      "url": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa1600/pa1646/data/pa1646data.pdf",
+      "note": "truss_1867: 236.25 ft; p. 6; 'the 236'-3\" Whipple truss'"
+     },
+     {
+      "title": "'Schuylkill River Railroad Bridge', Engineering Record 69, no. 7 (14 Feb. 1914): 196-97",
+      "url": "https://archive.org/details/engineering-record_1914-02-14_69_7",
+      "note": "truss_1867: 236.25 ft; p. 196; 'a double-track bridge about 800 ft. long, with a 236-ft. deck-truss'"
+     },
+     {
+      "title": "HAER PA-37, Connecting Railway, Schuylkill River Bridge, data pages (Library of Congress)",
+      "url": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa1600/pa1646/data/pa1646data.pdf",
+      "note": "opened: 1867.418; p. 5; 'Opened to traffic on 2 June 1867'"
+     }
+    ],
+    "bottom": {
+     "ref": "deck",
+     "h": -6.3
+    },
+    "depth_m": 6.0,
+    "panels": 10,
+    "pattern": "warren_verticals",
+    "chord_m": 0.9,
+    "web_m": 0.45,
+    "bridge_material": "steel",
+    "material_note": "HAER: an iron Whipple truss (1867), replaced by a Pratt truss of the same length (1897)"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -75.1943386,
+      39.9761427
+     ],
+     [
+      -75.193701,
+      39.9765669
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "Pratt truss of 1897, south truss",
+    "form": "bridge_truss",
+    "start_year": 1897.79,
+    "end_year": 1915.074,
+    "level": 0,
+    "height_m": 21.62,
+    "height_source": "a deck truss under the rail: its depth and panels are heuristics (no source gives them)",
+    "footprint_method": "the sourced length (236 ft 3 in) centred between the channel piers the LiDAR sees",
+    "position_error_m": 2.0,
+    "confidence": 0,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "HAER PA-37, Connecting Railway, Schuylkill River Bridge, data pages (Library of Congress)",
+      "url": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa1600/pa1646/data/pa1646data.pdf",
+      "note": "truss_1867: 236.25 ft; p. 6; 'the 236'-3\" Whipple truss'"
+     },
+     {
+      "title": "'Schuylkill River Railroad Bridge', Engineering Record 69, no. 7 (14 Feb. 1914): 196-97",
+      "url": "https://archive.org/details/engineering-record_1914-02-14_69_7",
+      "note": "truss_1867: 236.25 ft; p. 196; 'a double-track bridge about 800 ft. long, with a 236-ft. deck-truss'"
+     },
+     {
+      "title": "HAER PA-37, Connecting Railway, Schuylkill River Bridge, data pages (Library of Congress)",
+      "url": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa1600/pa1646/data/pa1646data.pdf",
+      "note": "opened: 1867.418; p. 5; 'Opened to traffic on 2 June 1867'"
+     }
+    ],
+    "bottom": {
+     "ref": "deck",
+     "h": -6.3
+    },
+    "depth_m": 6.0,
+    "panels": 10,
+    "pattern": "pratt",
+    "chord_m": 0.9,
+    "web_m": 0.45,
+    "bridge_material": "steel",
+    "material_note": "HAER: an iron Whipple truss (1867), replaced by a Pratt truss of the same length (1897)"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -75.1942891,
+      39.9760986
+     ],
+     [
+      -75.1936515,
+      39.9765229
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "Pratt truss of 1897, north truss",
+    "form": "bridge_truss",
+    "start_year": 1897.79,
+    "end_year": 1915.074,
+    "level": 0,
+    "height_m": 21.62,
+    "height_source": "a deck truss under the rail: its depth and panels are heuristics (no source gives them)",
+    "footprint_method": "the sourced length (236 ft 3 in) centred between the channel piers the LiDAR sees",
+    "position_error_m": 2.0,
+    "confidence": 0,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "HAER PA-37, Connecting Railway, Schuylkill River Bridge, data pages (Library of Congress)",
+      "url": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa1600/pa1646/data/pa1646data.pdf",
+      "note": "truss_1867: 236.25 ft; p. 6; 'the 236'-3\" Whipple truss'"
+     },
+     {
+      "title": "'Schuylkill River Railroad Bridge', Engineering Record 69, no. 7 (14 Feb. 1914): 196-97",
+      "url": "https://archive.org/details/engineering-record_1914-02-14_69_7",
+      "note": "truss_1867: 236.25 ft; p. 196; 'a double-track bridge about 800 ft. long, with a 236-ft. deck-truss'"
+     },
+     {
+      "title": "HAER PA-37, Connecting Railway, Schuylkill River Bridge, data pages (Library of Congress)",
+      "url": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa1600/pa1646/data/pa1646data.pdf",
+      "note": "opened: 1867.418; p. 5; 'Opened to traffic on 2 June 1867'"
+     }
+    ],
+    "bottom": {
+     "ref": "deck",
+     "h": -6.3
+    },
+    "depth_m": 6.0,
+    "panels": 10,
+    "pattern": "pratt",
+    "chord_m": 0.9,
+    "web_m": 0.45,
+    "bridge_material": "steel",
+    "material_note": "HAER: an iron Whipple truss (1867), replaced by a Pratt truss of the same length (1897)"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -75.1943386,
+      39.9761427
+     ],
+     [
+      -75.193701,
+      39.9765669
+     ]
+    ]
+   }
+  }
+ ]
+}

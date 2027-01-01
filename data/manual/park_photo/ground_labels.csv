@@ -1,0 +1,261 @@
+park,x_ft,y_ft,under_lidar_tree,label
+Hunting Park,2698188.1,260264.5,1,lawn
+Rittenhouse Square,2691156.9,235155.1,1,paved
+Horticulture Center,2680193.7,247708.3,0,lawn
+Markward Playground,2688107.9,234406.3,0,planting
+Cobbs Creek Park,2671310.8,226874.2,1,trees
+Horticulture Center,2679703.5,246443.6,0,lawn
+Rittenhouse Square,2691363.7,235027.7,0,lawn
+Hunting Park,2698289.6,260325.0,1,trees
+Rittenhouse Square,2691100.2,235275.5,1,unreadable
+FDR Park,2688020.5,216057.1,0,paved
+Horticulture Center,2679672.4,247226.6,0,unreadable
+Horticulture Center,2679198.8,246777.3,0,rough
+Franklin Square,2697275.7,237470.2,0,unreadable
+Pennypack Park,2731885.8,273515.5,1,trees
+FDR Park,2686287.0,217956.1,1,rough
+Horticulture Center,2679806.2,246776.8,0,trees
+Pennypack Park,2728235.8,272699.7,0,planting
+Horticulture Center,2680303.4,247222.6,1,trees
+Franklin Square,2696971.6,237699.7,0,lawn
+Rittenhouse Square,2691181.5,235193.6,0,lawn
+Pennypack Park,2719885.0,284051.4,0,trees
+Washington Square,2696551.2,234197.8,1,lawn
+Pennypack Park,2722184.7,282165.4,0,trees
+Cobbs Creek Park,2673855.0,230113.9,0,trees
+Horticulture Center,2679258.9,247129.0,0,bare
+Cobbs Creek Park,2672133.8,231343.4,0,lawn
+West Fairmount Park,2680366.7,250058.0,0,trees
+Hunting Park,2698391.0,260115.0,0,lawn
+Franklin Square,2697365.9,237192.6,0,unreadable
+Franklin Square,2697005.1,237248.6,0,paved
+Hunting Park,2698593.5,260492.8,0,lawn
+Franklin Square,2697314.7,237478.9,0,lawn
+West Fairmount Park,2681812.5,246230.8,1,lawn
+Franklin Square,2697255.0,237554.6,0,lawn
+Horticulture Center,2679330.0,246932.5,1,trees
+Hunting Park,2698310.3,260085.0,0,lawn
+Franklin Square,2697050.5,237386.7,1,lawn
+Rittenhouse Square,2691417.2,234723.8,0,roof
+Markward Playground,2687980.2,234369.5,0,lawn
+Horticulture Center,2680303.8,247915.4,0,trees
+Hunting Park,2698270.5,260213.8,0,lawn
+Hunting Park,2698328.8,260358.9,1,trees
+Markward Playground,2688005.3,234295.2,0,lawn
+Washington Square,2696464.5,234239.6,1,unreadable
+Markward Playground,2688113.4,233696.3,1,lawn
+FDR Park,2688152.5,218828.2,1,trees
+Cobbs Creek Park,2660867.8,242950.4,0,trees
+Cobbs Creek Park,2667583.9,242900.4,1,trees
+Rittenhouse Square,2691336.3,234987.4,0,lawn
+FDR Park,2689887.6,217869.1,0,trees
+Hunting Park,2698588.8,260486.9,0,lawn
+Franklin Square,2697050.7,237632.2,0,lawn
+FDR Park,2690538.5,216801.2,0,lawn
+Hunting Park,2698180.5,260235.9,1,lawn
+FDR Park,2686229.2,217508.8,0,rough
+Markward Playground,2687983.1,234198.5,0,unreadable
+Rittenhouse Square,2691496.4,235226.3,0,paved
+Hunting Park,2698299.4,260294.6,0,lawn
+Washington Square,2696732.1,234502.8,0,lawn
+FDR Park,2688296.1,218549.8,0,bare
+FDR Park,2686930.1,217149.4,0,rough
+Pennypack Park,2720217.6,285268.5,0,trees
+Hunting Park,2698709.8,260489.8,0,lawn
+West Fairmount Park,2682950.9,253646.9,0,trees
+Markward Playground,2687868.2,234130.5,0,unreadable
+Hunting Park,2698322.8,260070.6,0,lawn
+Cobbs Creek Park,2670855.4,226177.7,1,trees
+Markward Playground,2687649.5,234163.1,1,unreadable
+Franklin Square,2697175.1,237532.1,1,unreadable
+Washington Square,2696514.8,234332.3,0,bare
+Pennypack Park,2726769.8,273451.3,1,trees
+Horticulture Center,2680469.8,247314.6,1,trees
+Rittenhouse Square,2691275.9,235193.2,0,lawn
+Rittenhouse Square,2691405.6,235263.7,0,paved
+Rittenhouse Square,2691427.2,235065.4,1,lawn
+Hunting Park,2698190.1,260274.9,1,lawn
+West Fairmount Park,2684572.7,253315.0,0,rough
+Cobbs Creek Park,2668992.8,234922.4,0,trees
+Hunting Park,2698609.1,260476.9,0,paved
+Rittenhouse Square,2691020.0,234831.0,0,lawn
+Washington Square,2696751.9,234510.3,0,lawn
+Washington Square,2696944.9,234255.4,1,lawn
+West Fairmount Park,2677788.5,248768.2,0,bare
+Washington Square,2696601.9,234122.9,0,lawn
+FDR Park,2687337.5,215782.1,1,rough
+Markward Playground,2687900.2,234415.1,1,lawn
+Horticulture Center,2679127.0,247239.9,1,trees
+Franklin Square,2697110.8,237436.6,0,paved
+Washington Square,2696972.6,234279.6,0,lawn
+FDR Park,2686844.0,218598.7,0,rough
+Hunting Park,2698589.5,260219.8,0,lawn
+Pennypack Park,2731659.4,274003.0,0,trees
+Pennypack Park,2720205.0,282128.3,0,trees
+Rittenhouse Square,2690973.9,234970.2,0,lawn
+Washington Square,2696856.1,234008.3,0,unreadable
+FDR Park,2686650.1,218691.7,0,rough
+Markward Playground,2688055.5,233663.7,0,roof
+Pennypack Park,2719707.3,284329.5,0,trees
+Washington Square,2696948.4,234168.0,0,unreadable
+West Fairmount Park,2678535.3,246898.3,0,lawn
+Markward Playground,2688059.4,234481.8,0,planting
+West Fairmount Park,2683007.2,254965.6,1,trees
+Washington Square,2696642.3,234316.7,1,lawn
+Cobbs Creek Park,2669935.7,238461.5,0,lawn
+Horticulture Center,2679455.8,246707.7,0,lawn
+Franklin Square,2697273.8,237577.7,1,lawn
+Franklin Square,2697049.6,237457.7,0,lawn
+Hunting Park,2698579.8,260488.3,0,lawn
+Hunting Park,2698218.9,260274.0,1,lawn
+West Fairmount Park,2681682.9,244598.4,1,paved
+Cobbs Creek Park,2668857.3,234319.8,0,unreadable
+Franklin Square,2697115.6,237721.5,1,lawn
+West Fairmount Park,2676741.4,247929.0,0,lawn
+Hunting Park,2698569.0,260473.1,0,lawn
+West Fairmount Park,2679375.4,252052.6,0,trees
+West Fairmount Park,2681388.4,251227.8,0,bare
+West Fairmount Park,2682048.3,255822.5,0,trees
+Franklin Square,2697093.7,237335.2,1,lawn
+Washington Square,2696467.6,234189.9,0,unreadable
+Franklin Square,2697148.5,237318.2,0,lawn
+Horticulture Center,2679741.5,246892.6,1,trees
+West Fairmount Park,2678058.9,247449.2,1,trees
+Horticulture Center,2680419.0,247095.4,0,bare
+Horticulture Center,2679244.3,246483.0,0,rough
+Cobbs Creek Park,2668902.4,239991.6,0,bare
+Franklin Square,2697255.0,237167.2,0,lawn
+Washington Square,2696947.6,234362.7,1,lawn
+Markward Playground,2688000.3,234409.4,0,paved
+Rittenhouse Square,2691450.8,234828.5,0,unreadable
+Rittenhouse Square,2691021.2,234820.8,0,lawn
+Franklin Square,2697193.6,237247.3,0,lawn
+Horticulture Center,2680262.8,247618.6,0,lawn
+Franklin Square,2697350.2,237522.9,0,lawn
+Horticulture Center,2680463.6,247774.7,0,trees
+Cobbs Creek Park,2669039.3,238130.9,0,trees
+FDR Park,2687604.7,219218.7,0,bare
+Washington Square,2696843.3,234291.0,0,lawn
+Pennypack Park,2718983.1,287393.5,1,trees
+West Fairmount Park,2687499.3,240454.1,0,unreadable
+Pennypack Park,2720026.0,282885.1,0,lawn
+West Fairmount Park,2675913.7,248269.1,1,trees
+Horticulture Center,2679240.7,246265.2,0,paved
+Markward Playground,2688096.3,234620.1,1,unreadable
+Cobbs Creek Park,2672960.8,228618.9,0,lawn
+Washington Square,2696720.8,234388.0,0,lawn
+Hunting Park,2698643.0,260111.2,0,paved
+Markward Playground,2688069.4,233612.6,0,paved
+Markward Playground,2688088.8,234384.3,0,paved
+Washington Square,2696879.3,234472.0,0,lawn
+Cobbs Creek Park,2670426.0,223617.2,1,trees
+FDR Park,2690230.7,216544.2,0,lawn
+Washington Square,2696740.1,234531.2,0,lawn
+West Fairmount Park,2681207.1,247018.1,0,lawn
+Washington Square,2696934.1,234082.7,1,unreadable
+Cobbs Creek Park,2669886.6,239695.3,1,trees
+FDR Park,2686634.1,216844.8,0,rough
+Markward Playground,2687994.4,234174.6,0,lawn
+FDR Park,2688007.0,218683.4,0,bare
+Rittenhouse Square,2691436.5,234821.1,1,unreadable
+Horticulture Center,2679861.3,246725.4,1,lawn
+Cobbs Creek Park,2669338.9,236760.2,0,trees
+Cobbs Creek Park,2671549.2,232028.3,0,trees
+Franklin Square,2697280.3,237452.0,0,unreadable
+FDR Park,2688655.1,216893.1,1,trees
+West Fairmount Park,2684865.4,254455.0,0,paved
+Horticulture Center,2679961.7,247233.2,0,lawn
+Pennypack Park,2718985.9,285584.4,1,trees
+Rittenhouse Square,2691004.6,235259.6,0,unreadable
+Rittenhouse Square,2691305.3,235067.7,0,lawn
+Washington Square,2696931.3,234062.1,1,unreadable
+Pennypack Park,2719271.9,287634.9,0,trees
+Horticulture Center,2679641.8,246358.3,0,trees
+Rittenhouse Square,2691185.7,234786.7,1,unreadable
+Markward Playground,2688055.3,233668.6,0,roof
+West Fairmount Park,2679318.9,247338.7,0,lawn
+Markward Playground,2688017.5,234330.3,0,paved
+Pennypack Park,2728295.6,277013.1,1,trees
+Cobbs Creek Park,2660574.4,243242.5,0,trees
+FDR Park,2687543.4,216021.9,1,water
+Washington Square,2696845.8,234473.5,0,lawn
+Pennypack Park,2722389.7,283390.5,0,bare
+Washington Square,2696774.3,234483.0,0,lawn
+Cobbs Creek Park,2673703.0,229442.7,0,unreadable
+West Fairmount Park,2681106.0,251839.2,0,bare
+Markward Playground,2687740.1,234143.2,1,planting
+West Fairmount Park,2680632.0,246288.1,1,paved
+Horticulture Center,2680383.3,247370.4,1,unreadable
+Cobbs Creek Park,2669219.7,235050.0,1,trees
+Franklin Square,2697141.7,237642.3,0,paved
+Hunting Park,2698684.0,260513.8,1,lawn
+Markward Playground,2688176.8,234706.8,1,unreadable
+Pennypack Park,2721325.4,287153.2,1,trees
+Cobbs Creek Park,2670852.0,227818.9,1,trees
+Cobbs Creek Park,2668525.8,241297.5,0,trees
+FDR Park,2687127.7,217048.2,0,rough
+West Fairmount Park,2681204.6,247665.5,0,lawn
+Washington Square,2696620.0,234028.8,0,lawn
+Rittenhouse Square,2690999.0,235131.8,0,lawn
+Cobbs Creek Park,2672183.5,231423.5,0,lawn
+FDR Park,2686337.3,219331.7,1,unreadable
+Cobbs Creek Park,2670833.9,225924.7,1,trees
+Cobbs Creek Park,2666601.5,240489.7,0,rough
+Hunting Park,2698525.9,260010.9,0,lawn
+Franklin Square,2697020.7,237220.9,0,planting
+Horticulture Center,2679120.8,246402.1,0,paved
+Markward Playground,2688095.5,233668.6,0,paved
+West Fairmount Park,2683775.8,251354.0,0,paved
+Rittenhouse Square,2691115.9,234843.3,0,unreadable
+Cobbs Creek Park,2672170.0,231694.7,0,rough
+Hunting Park,2698439.3,259907.7,0,unreadable
+Cobbs Creek Park,2672979.8,230667.8,0,bare
+Pennypack Park,2722949.3,282834.4,0,trees
+Hunting Park,2698564.1,260235.1,0,paved
+Markward Playground,2688044.7,234350.8,0,paved
+Rittenhouse Square,2691338.8,235012.1,0,lawn
+Washington Square,2696596.2,234499.8,0,unreadable
+Pennypack Park,2725123.2,282940.8,1,trees
+Pennypack Park,2721696.8,285952.2,1,trees
+West Fairmount Park,2676722.9,248746.7,1,trees
+Washington Square,2696607.6,234126.1,0,lawn
+Pennypack Park,2719335.4,287161.9,0,trees
+Pennypack Park,2717344.9,286004.9,0,trees
+Horticulture Center,2680506.1,247936.6,0,rough
+Franklin Square,2697196.1,237172.7,1,lawn
+Pennypack Park,2720354.1,286576.5,0,trees
+Markward Playground,2688113.0,233673.7,1,paved
+FDR Park,2687635.2,218399.7,0,lawn
+FDR Park,2690160.4,217629.8,0,trees
+Pennypack Park,2719399.7,285830.6,0,trees
+Washington Square,2696888.0,234131.3,1,unreadable
+Pennypack Park,2727472.4,278084.0,0,trees
+Rittenhouse Square,2691404.7,234904.9,1,lawn
+Rittenhouse Square,2691444.7,235078.1,0,lawn
+FDR Park,2688349.6,216510.5,0,bare
+FDR Park,2686012.6,216433.6,1,lawn
+Rittenhouse Square,2691191.5,234760.5,0,unreadable
+Franklin Square,2697129.7,237405.9,0,lawn
+Markward Playground,2687926.8,234123.5,0,unreadable
+Horticulture Center,2679282.6,246884.6,1,lawn
+Franklin Square,2697048.4,237239.4,1,paved
+FDR Park,2686577.6,218670.7,0,rough
+West Fairmount Park,2683580.1,253802.5,1,trees
+Franklin Square,2697329.2,237348.6,0,unreadable
+Markward Playground,2688044.9,233664.0,0,roof
+West Fairmount Park,2680444.0,244966.6,0,lawn
+Washington Square,2696983.6,234230.1,0,lawn
+Horticulture Center,2680209.1,247588.8,0,trees
+Hunting Park,2698521.0,260443.1,0,lawn
+FDR Park,2689113.4,217278.3,1,lawn
+Rittenhouse Square,2691316.0,235011.9,1,lawn
+Markward Playground,2688020.0,233628.3,0,paved
+Pennypack Park,2724814.6,283583.4,0,trees
+Hunting Park,2698424.0,259904.5,0,unreadable
+Hunting Park,2698221.4,260293.9,1,lawn
+Markward Playground,2687924.5,234458.8,1,lawn
+West Fairmount Park,2677194.9,247571.6,0,lawn
+FDR Park,2689160.3,217018.6,0,lawn
+Rittenhouse Square,2691433.4,234878.6,1,lawn
+Pennypack Park,2719036.0,285790.6,0,trees
+Franklin Square,2697027.1,237501.9,1,unreadable

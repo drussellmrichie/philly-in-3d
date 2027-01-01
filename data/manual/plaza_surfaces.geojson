@@ -1,0 +1,7250 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.1643881,
+       39.9524496
+      ],
+      [
+       -75.1645363,
+       39.9517944
+      ],
+      [
+       -75.1648791,
+       39.951836
+      ],
+      [
+       -75.1650327,
+       39.9518838
+      ],
+      [
+       -75.1650663,
+       39.951903
+      ],
+      [
+       -75.1651118,
+       39.951929
+      ],
+      [
+       -75.165152,
+       39.9519845
+      ],
+      [
+       -75.1651554,
+       39.9520477
+      ],
+      [
+       -75.165142,
+       39.9521094
+      ],
+      [
+       -75.1651032,
+       39.9523802
+      ],
+      [
+       -75.1649428,
+       39.9532244
+      ],
+      [
+       -75.1649536,
+       39.9532531
+      ],
+      [
+       -75.1649457,
+       39.9532878
+      ],
+      [
+       -75.1649241,
+       39.953323
+      ],
+      [
+       -75.1648785,
+       39.9533683
+      ],
+      [
+       -75.1648275,
+       39.9534012
+      ],
+      [
+       -75.1647846,
+       39.9534217
+      ],
+      [
+       -75.1647524,
+       39.953432
+      ],
+      [
+       -75.1647175,
+       39.9534402
+      ],
+      [
+       -75.1646692,
+       39.9534464
+      ],
+      [
+       -75.1646263,
+       39.9534433
+      ],
+      [
+       -75.1646069,
+       39.9534366
+      ],
+      [
+       -75.1645366,
+       39.9534153
+      ],
+      [
+       -75.1644588,
+       39.9533999
+      ],
+      [
+       -75.164201,
+       39.9533673
+      ],
+      [
+       -75.1643675,
+       39.9525447
+      ],
+      [
+       -75.1643798,
+       39.9524878
+      ],
+      [
+       -75.1643881,
+       39.9524496
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "place": "Dilworth Park",
+    "name": "plaza",
+    "kind": "paved",
+    "source": "https://www.stoneworld.com/articles/88352-dilworth-plaza-in-philadelphia-gets-a-much-needed-makeover",
+    "traced_on": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.1642022,
+       39.9533673
+      ],
+      [
+       -75.1641001,
+       39.9530893
+      ],
+      [
+       -75.1641994,
+       39.9525958
+      ],
+      [
+       -75.1643117,
+       39.9522885
+      ],
+      [
+       -75.1644063,
+       39.9519189
+      ],
+      [
+       -75.1644917,
+       39.9517892
+      ],
+      [
+       -75.1645377,
+       39.9517979
+      ],
+      [
+       -75.1642022,
+       39.9533673
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "place": "Dilworth Park",
+    "name": "paving by City Hall",
+    "kind": "paved",
+    "source": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer",
+    "traced_on": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.164635,
+       39.952996
+      ],
+      [
+       -75.1642965,
+       39.9529543
+      ],
+      [
+       -75.1643544,
+       39.9526489
+      ],
+      [
+       -75.164404,
+       39.9525075
+      ],
+      [
+       -75.1647244,
+       39.9525519
+      ],
+      [
+       -75.164683,
+       39.9527926
+      ],
+      [
+       -75.164635,
+       39.952996
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "place": "Dilworth Park",
+    "name": "fountain",
+    "kind": "flush_fountain",
+    "source": "https://www.stoneworld.com/articles/88352-dilworth-plaza-in-philadelphia-gets-a-much-needed-makeover",
+    "traced_on": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer",
+    "no_trees": true
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.1647384,
+       39.9524995
+      ],
+      [
+       -75.1645299,
+       39.9524793
+      ],
+      [
+       -75.1645539,
+       39.9523776
+      ],
+      [
+       -75.1647623,
+       39.9524009
+      ],
+      [
+       -75.1647384,
+       39.9524995
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "place": "Dilworth Park",
+    "name": "small fountain",
+    "kind": "flush_fountain",
+    "source": "https://www.stoneworld.com/articles/88352-dilworth-plaza-in-philadelphia-gets-a-much-needed-makeover",
+    "traced_on": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer",
+    "no_trees": true
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.1647442,
+       39.9523479
+      ],
+      [
+       -75.1645379,
+       39.9523215
+      ],
+      [
+       -75.1646039,
+       39.9520163
+      ],
+      [
+       -75.1648039,
+       39.9520487
+      ],
+      [
+       -75.1647442,
+       39.9523479
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "place": "Dilworth Park",
+    "name": "lawn",
+    "kind": "lawn",
+    "source": "https://www.theolinstudio.com/dilworth-park",
+    "traced_on": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.1647681,
+       39.9534141
+      ],
+      [
+       -75.1646708,
+       39.9534305
+      ],
+      [
+       -75.164551,
+       39.9534061
+      ],
+      [
+       -75.1642149,
+       39.9533521
+      ],
+      [
+       -75.1642383,
+       39.9532659
+      ],
+      [
+       -75.1643105,
+       39.9532737
+      ],
+      [
+       -75.1643094,
+       39.9533016
+      ],
+      [
+       -75.1645587,
+       39.9533103
+      ],
+      [
+       -75.1646942,
+       39.9533443
+      ],
+      [
+       -75.1647573,
+       39.9533798
+      ],
+      [
+       -75.1647681,
+       39.9534141
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "place": "Dilworth Park",
+    "name": "planting, north",
+    "kind": "lawn",
+    "source": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer",
+    "traced_on": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.1648197,
+       39.9532217
+      ],
+      [
+       -75.164762,
+       39.9531507
+      ],
+      [
+       -75.1647414,
+       39.9530573
+      ],
+      [
+       -75.1647737,
+       39.9529495
+      ],
+      [
+       -75.1648329,
+       39.9528734
+      ],
+      [
+       -75.1649033,
+       39.9528223
+      ],
+      [
+       -75.1648823,
+       39.952952
+      ],
+      [
+       -75.1648402,
+       39.9531059
+      ],
+      [
+       -75.1648197,
+       39.9532217
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "place": "Dilworth Park",
+    "name": "planting, north-west",
+    "kind": "lawn",
+    "source": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer",
+    "traced_on": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.1648,
+       39.9527859
+      ],
+      [
+       -75.1648859,
+       39.9527507
+      ],
+      [
+       -75.1649325,
+       39.9526898
+      ],
+      [
+       -75.164918,
+       39.9526461
+      ],
+      [
+       -75.164826,
+       39.9526316
+      ],
+      [
+       -75.1648,
+       39.9527859
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "place": "Dilworth Park",
+    "name": "planting, middle",
+    "kind": "lawn",
+    "source": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer",
+    "traced_on": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.1648645,
+       39.9524652
+      ],
+      [
+       -75.1649651,
+       39.9524675
+      ],
+      [
+       -75.1649908,
+       39.9524278
+      ],
+      [
+       -75.1649691,
+       39.9523622
+      ],
+      [
+       -75.1649032,
+       39.9522957
+      ],
+      [
+       -75.1648645,
+       39.9524652
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "place": "Dilworth Park",
+    "name": "planting, south of middle",
+    "kind": "lawn",
+    "source": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer",
+    "traced_on": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.1650208,
+       39.9522735
+      ],
+      [
+       -75.1649519,
+       39.952179
+      ],
+      [
+       -75.1649388,
+       39.9521013
+      ],
+      [
+       -75.1649976,
+       39.9520376
+      ],
+      [
+       -75.1650749,
+       39.9520145
+      ],
+      [
+       -75.1650536,
+       39.9521504
+      ],
+      [
+       -75.1650208,
+       39.9522735
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "place": "Dilworth Park",
+    "name": "planting, south-west",
+    "kind": "lawn",
+    "source": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer",
+    "traced_on": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.1649172,
+       39.9519273
+      ],
+      [
+       -75.1648268,
+       39.9519749
+      ],
+      [
+       -75.164626,
+       39.9519641
+      ],
+      [
+       -75.1645276,
+       39.9519062
+      ],
+      [
+       -75.1645453,
+       39.9518632
+      ],
+      [
+       -75.1647301,
+       39.9518735
+      ],
+      [
+       -75.1649172,
+       39.9519273
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "place": "Dilworth Park",
+    "name": "planting, south",
+    "kind": "lawn",
+    "source": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer",
+    "traced_on": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.1660136,
+       39.9545883
+      ],
+      [
+       -75.1650547,
+       39.9545273
+      ],
+      [
+       -75.165102,
+       39.9538201
+      ],
+      [
+       -75.1663721,
+       39.9538724
+      ],
+      [
+       -75.1663099,
+       39.954595
+      ],
+      [
+       -75.1660136,
+       39.9545883
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "place": "LOVE Park",
+    "name": "plaza",
+    "kind": "paved",
+    "source": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer",
+    "traced_on": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.1661637,
+       39.954513
+      ],
+      [
+       -75.1659635,
+       39.9545085
+      ],
+      [
+       -75.1659705,
+       39.9544299
+      ],
+      [
+       -75.1659207,
+       39.9543422
+      ],
+      [
+       -75.1657823,
+       39.9542179
+      ],
+      [
+       -75.1658843,
+       39.9542234
+      ],
+      [
+       -75.1661937,
+       39.9542618
+      ],
+      [
+       -75.1661637,
+       39.954513
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "place": "LOVE Park",
+    "name": "west lawn",
+    "kind": "lawn",
+    "source": "https://en.wikipedia.org/wiki/Love_Park",
+    "traced_on": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.165659,
+       39.9544481
+      ],
+      [
+       -75.1654245,
+       39.9544302
+      ],
+      [
+       -75.1654486,
+       39.9542797
+      ],
+      [
+       -75.1654922,
+       39.9543153
+      ],
+      [
+       -75.1655709,
+       39.9543973
+      ],
+      [
+       -75.165659,
+       39.9544481
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "place": "LOVE Park",
+    "name": "east lawn",
+    "kind": "lawn",
+    "source": "https://en.wikipedia.org/wiki/Love_Park",
+    "traced_on": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.1659077,
+       39.9541452
+      ],
+      [
+       -75.1654167,
+       39.9540964
+      ],
+      [
+       -75.165452,
+       39.9538674
+      ],
+      [
+       -75.1659544,
+       39.953885
+      ],
+      [
+       -75.1659077,
+       39.9541452
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "place": "LOVE Park",
+    "name": "south lawn",
+    "kind": "lawn",
+    "source": "https://en.wikipedia.org/wiki/Love_Park",
+    "traced_on": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.1654966,
+       39.9541763
+      ],
+      [
+       -75.1654828,
+       39.9541903
+      ],
+      [
+       -75.1654731,
+       39.9542069
+      ],
+      [
+       -75.1654675,
+       39.9542257
+      ],
+      [
+       -75.1654663,
+       39.9542465
+      ],
+      [
+       -75.1654693,
+       39.9542688
+      ],
+      [
+       -75.1654767,
+       39.9542924
+      ],
+      [
+       -75.1654881,
+       39.9543168
+      ],
+      [
+       -75.1655035,
+       39.9543415
+      ],
+      [
+       -75.1655226,
+       39.9543662
+      ],
+      [
+       -75.165545,
+       39.9543905
+      ],
+      [
+       -75.1655704,
+       39.9544139
+      ],
+      [
+       -75.1655983,
+       39.954436
+      ],
+      [
+       -75.1656283,
+       39.9544564
+      ],
+      [
+       -75.1656598,
+       39.9544749
+      ],
+      [
+       -75.1656923,
+       39.954491
+      ],
+      [
+       -75.1657253,
+       39.9545045
+      ],
+      [
+       -75.1657581,
+       39.9545152
+      ],
+      [
+       -75.1657903,
+       39.9545229
+      ],
+      [
+       -75.1658212,
+       39.9545274
+      ],
+      [
+       -75.1658504,
+       39.9545287
+      ],
+      [
+       -75.1658773,
+       39.9545268
+      ],
+      [
+       -75.1659015,
+       39.9545217
+      ],
+      [
+       -75.1659226,
+       39.9545135
+      ],
+      [
+       -75.1659401,
+       39.9545022
+      ],
+      [
+       -75.1659539,
+       39.9544882
+      ],
+      [
+       -75.1659636,
+       39.9544716
+      ],
+      [
+       -75.1659692,
+       39.9544528
+      ],
+      [
+       -75.1659704,
+       39.954432
+      ],
+      [
+       -75.1659673,
+       39.9544097
+      ],
+      [
+       -75.16596,
+       39.9543861
+      ],
+      [
+       -75.1659485,
+       39.9543617
+      ],
+      [
+       -75.1659331,
+       39.954337
+      ],
+      [
+       -75.1659141,
+       39.9543123
+      ],
+      [
+       -75.1658916,
+       39.954288
+      ],
+      [
+       -75.1658663,
+       39.9542646
+      ],
+      [
+       -75.1658383,
+       39.9542425
+      ],
+      [
+       -75.1658084,
+       39.9542221
+      ],
+      [
+       -75.1657768,
+       39.9542037
+      ],
+      [
+       -75.1657443,
+       39.9541875
+      ],
+      [
+       -75.1657114,
+       39.954174
+      ],
+      [
+       -75.1656785,
+       39.9541633
+      ],
+      [
+       -75.1656464,
+       39.9541556
+      ],
+      [
+       -75.1656154,
+       39.9541511
+      ],
+      [
+       -75.1655863,
+       39.9541498
+      ],
+      [
+       -75.1655594,
+       39.9541517
+      ],
+      [
+       -75.1655352,
+       39.9541568
+      ],
+      [
+       -75.1655141,
+       39.9541651
+      ],
+      [
+       -75.1654966,
+       39.9541763
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "place": "LOVE Park",
+    "name": "oval fountain",
+    "kind": "flush_fountain",
+    "source": "https://en.wikipedia.org/wiki/Love_Park",
+    "traced_on": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer",
+    "no_trees": true
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.1792499,
+       39.964426
+      ],
+      [
+       -75.1790021,
+       39.9644146
+      ],
+      [
+       -75.1789022,
+       39.9643301
+      ],
+      [
+       -75.1789236,
+       39.964169
+      ],
+      [
+       -75.1790337,
+       39.9640833
+      ],
+      [
+       -75.1792623,
+       39.9640972
+      ],
+      [
+       -75.179362,
+       39.9641876
+      ],
+      [
+       -75.1793448,
+       39.96434
+      ],
+      [
+       -75.1792499,
+       39.964426
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "place": "Eakins Oval",
+    "name": "Washington Monument",
+    "kind": "paved",
+    "source": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer",
+    "traced_on": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer",
+    "no_trees": true
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.178472,
+       39.9645995
+      ],
+      [
+       -75.1784778,
+       39.9645647
+      ],
+      [
+       -75.1784923,
+       39.9645314
+      ],
+      [
+       -75.178515,
+       39.9645009
+      ],
+      [
+       -75.178545,
+       39.9644745
+      ],
+      [
+       -75.1785811,
+       39.964453
+      ],
+      [
+       -75.1786219,
+       39.9644373
+      ],
+      [
+       -75.178666,
+       39.9644281
+      ],
+      [
+       -75.1787115,
+       39.9644257
+      ],
+      [
+       -75.1787568,
+       39.9644302
+      ],
+      [
+       -75.1788001,
+       39.9644413
+      ],
+      [
+       -75.1788397,
+       39.9644588
+      ],
+      [
+       -75.1788741,
+       39.9644818
+      ],
+      [
+       -75.178902,
+       39.9645096
+      ],
+      [
+       -75.1789223,
+       39.9645411
+      ],
+      [
+       -75.1789343,
+       39.9645749
+      ],
+      [
+       -75.1789375,
+       39.96461
+      ],
+      [
+       -75.1789317,
+       39.9646448
+      ],
+      [
+       -75.1789171,
+       39.9646781
+      ],
+      [
+       -75.1788945,
+       39.9647086
+      ],
+      [
+       -75.1788645,
+       39.9647351
+      ],
+      [
+       -75.1788284,
+       39.9647565
+      ],
+      [
+       -75.1787875,
+       39.9647722
+      ],
+      [
+       -75.1787435,
+       39.9647814
+      ],
+      [
+       -75.178698,
+       39.9647838
+      ],
+      [
+       -75.1786527,
+       39.9647794
+      ],
+      [
+       -75.1786094,
+       39.9647682
+      ],
+      [
+       -75.1785698,
+       39.9647507
+      ],
+      [
+       -75.1785354,
+       39.9647277
+      ],
+      [
+       -75.1785075,
+       39.9646999
+      ],
+      [
+       -75.1784872,
+       39.9646685
+      ],
+      [
+       -75.1784752,
+       39.9646346
+      ],
+      [
+       -75.178472,
+       39.9645995
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "place": "Eakins Oval",
+    "name": "north fountain, walk",
+    "kind": "paved",
+    "source": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer",
+    "traced_on": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.1785102,
+       39.9646004
+      ],
+      [
+       -75.178515,
+       39.9645713
+      ],
+      [
+       -75.1785272,
+       39.9645434
+      ],
+      [
+       -75.1785461,
+       39.964518
+      ],
+      [
+       -75.1785712,
+       39.9644958
+      ],
+      [
+       -75.1786014,
+       39.9644779
+      ],
+      [
+       -75.1786355,
+       39.9644648
+      ],
+      [
+       -75.1786723,
+       39.9644571
+      ],
+      [
+       -75.1787104,
+       39.964455
+      ],
+      [
+       -75.1787483,
+       39.9644588
+      ],
+      [
+       -75.1787844,
+       39.9644681
+      ],
+      [
+       -75.1788175,
+       39.9644827
+      ],
+      [
+       -75.1788463,
+       39.964502
+      ],
+      [
+       -75.1788697,
+       39.9645252
+      ],
+      [
+       -75.1788867,
+       39.9645515
+      ],
+      [
+       -75.1788967,
+       39.9645798
+      ],
+      [
+       -75.1788993,
+       39.9646091
+      ],
+      [
+       -75.1788945,
+       39.9646382
+      ],
+      [
+       -75.1788823,
+       39.9646661
+      ],
+      [
+       -75.1788634,
+       39.9646916
+      ],
+      [
+       -75.1788383,
+       39.9647137
+      ],
+      [
+       -75.1788081,
+       39.9647317
+      ],
+      [
+       -75.178774,
+       39.9647447
+      ],
+      [
+       -75.1787371,
+       39.9647524
+      ],
+      [
+       -75.1786991,
+       39.9647545
+      ],
+      [
+       -75.1786612,
+       39.9647507
+      ],
+      [
+       -75.1786251,
+       39.9647414
+      ],
+      [
+       -75.1785919,
+       39.9647268
+      ],
+      [
+       -75.1785632,
+       39.9647075
+      ],
+      [
+       -75.1785398,
+       39.9646843
+      ],
+      [
+       -75.1785228,
+       39.964658
+      ],
+      [
+       -75.1785128,
+       39.9646297
+      ],
+      [
+       -75.1785102,
+       39.9646004
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "place": "Eakins Oval",
+    "name": "north fountain, grass ring",
+    "kind": "lawn",
+    "source": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer",
+    "traced_on": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.1785712,
+       39.9646018
+      ],
+      [
+       -75.1785745,
+       39.9645818
+      ],
+      [
+       -75.1785829,
+       39.9645627
+      ],
+      [
+       -75.1785959,
+       39.9645452
+      ],
+      [
+       -75.1786131,
+       39.96453
+      ],
+      [
+       -75.1786338,
+       39.9645177
+      ],
+      [
+       -75.1786572,
+       39.9645087
+      ],
+      [
+       -75.1786825,
+       39.9645034
+      ],
+      [
+       -75.1787086,
+       39.964502
+      ],
+      [
+       -75.1787346,
+       39.9645046
+      ],
+      [
+       -75.1787594,
+       39.964511
+      ],
+      [
+       -75.1787822,
+       39.964521
+      ],
+      [
+       -75.1788019,
+       39.9645342
+      ],
+      [
+       -75.1788179,
+       39.9645502
+      ],
+      [
+       -75.1788296,
+       39.9645682
+      ],
+      [
+       -75.1788365,
+       39.9645877
+      ],
+      [
+       -75.1788383,
+       39.9646078
+      ],
+      [
+       -75.1788349,
+       39.9646277
+      ],
+      [
+       -75.1788266,
+       39.9646468
+      ],
+      [
+       -75.1788136,
+       39.9646643
+      ],
+      [
+       -75.1787964,
+       39.9646795
+      ],
+      [
+       -75.1787757,
+       39.9646918
+      ],
+      [
+       -75.1787522,
+       39.9647008
+      ],
+      [
+       -75.178727,
+       39.9647061
+      ],
+      [
+       -75.1787009,
+       39.9647075
+      ],
+      [
+       -75.1786749,
+       39.9647049
+      ],
+      [
+       -75.1786501,
+       39.9646985
+      ],
+      [
+       -75.1786273,
+       39.9646885
+      ],
+      [
+       -75.1786076,
+       39.9646753
+      ],
+      [
+       -75.1785916,
+       39.9646594
+      ],
+      [
+       -75.1785799,
+       39.9646413
+      ],
+      [
+       -75.178573,
+       39.9646219
+      ],
+      [
+       -75.1785712,
+       39.9646018
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "place": "Eakins Oval",
+    "name": "north fountain, inner walk",
+    "kind": "paved",
+    "source": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer",
+    "traced_on": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.1786208,
+       39.9646029
+      ],
+      [
+       -75.1786229,
+       39.9645903
+      ],
+      [
+       -75.1786281,
+       39.9645783
+      ],
+      [
+       -75.1786363,
+       39.9645673
+      ],
+      [
+       -75.1786471,
+       39.9645578
+      ],
+      [
+       -75.1786601,
+       39.96455
+      ],
+      [
+       -75.1786749,
+       39.9645444
+      ],
+      [
+       -75.1786908,
+       39.9645411
+      ],
+      [
+       -75.1787072,
+       39.9645402
+      ],
+      [
+       -75.1787235,
+       39.9645418
+      ],
+      [
+       -75.1787391,
+       39.9645458
+      ],
+      [
+       -75.1787534,
+       39.9645521
+      ],
+      [
+       -75.1787658,
+       39.9645604
+      ],
+      [
+       -75.1787759,
+       39.9645704
+      ],
+      [
+       -75.1787832,
+       39.9645818
+      ],
+      [
+       -75.1787875,
+       39.964594
+      ],
+      [
+       -75.1787887,
+       39.9646066
+      ],
+      [
+       -75.1787866,
+       39.9646192
+      ],
+      [
+       -75.1787813,
+       39.9646312
+      ],
+      [
+       -75.1787732,
+       39.9646422
+      ],
+      [
+       -75.1787624,
+       39.9646518
+      ],
+      [
+       -75.1787493,
+       39.9646595
+      ],
+      [
+       -75.1787346,
+       39.9646651
+      ],
+      [
+       -75.1787187,
+       39.9646685
+      ],
+      [
+       -75.1787023,
+       39.9646693
+      ],
+      [
+       -75.178686,
+       39.9646677
+      ],
+      [
+       -75.1786704,
+       39.9646637
+      ],
+      [
+       -75.1786561,
+       39.9646574
+      ],
+      [
+       -75.1786437,
+       39.9646491
+      ],
+      [
+       -75.1786336,
+       39.9646391
+      ],
+      [
+       -75.1786263,
+       39.9646277
+      ],
+      [
+       -75.1786219,
+       39.9646155
+      ],
+      [
+       -75.1786208,
+       39.9646029
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "place": "Eakins Oval",
+    "name": "north fountain, basin",
+    "kind": "water",
+    "source": "https://en.wikipedia.org/wiki/Eakins_Oval",
+    "traced_on": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer",
+    "no_trees": true
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.1703907,
+       39.9744657
+      ],
+      [
+       -75.169645,
+       39.9743773
+      ],
+      [
+       -75.1697894,
+       39.9736555
+      ],
+      [
+       -75.1705422,
+       39.9737427
+      ],
+      [
+       -75.1703907,
+       39.9744657
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "place": "Girard College",
+    "name": "flagstones round Founder's Hall",
+    "kind": "paved",
+    "source": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer",
+    "traced_on": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.1705422,
+       39.9737427
+      ],
+      [
+       -75.1697894,
+       39.9736555
+      ],
+      [
+       -75.1697843,
+       39.9736268
+      ],
+      [
+       -75.1697543,
+       39.9735988
+      ],
+      [
+       -75.1697099,
+       39.9736012
+      ],
+      [
+       -75.1696288,
+       39.9736369
+      ],
+      [
+       -75.1695569,
+       39.9736626
+      ],
+      [
+       -75.1694484,
+       39.9736704
+      ],
+      [
+       -75.1694498,
+       39.9736329
+      ],
+      [
+       -75.1695496,
+       39.9736215
+      ],
+      [
+       -75.1696217,
+       39.973589
+      ],
+      [
+       -75.1696629,
+       39.9735545
+      ],
+      [
+       -75.1699791,
+       39.9735616
+      ],
+      [
+       -75.1700032,
+       39.9735806
+      ],
+      [
+       -75.170064,
+       39.973614
+      ],
+      [
+       -75.170134,
+       39.9736381
+      ],
+      [
+       -75.1702132,
+       39.9736521
+      ],
+      [
+       -75.1703109,
+       39.9736475
+      ],
+      [
+       -75.1703826,
+       39.9736266
+      ],
+      [
+       -75.1704456,
+       39.9736021
+      ],
+      [
+       -75.1704928,
+       39.9735731
+      ],
+      [
+       -75.1706726,
+       39.9735772
+      ],
+      [
+       -75.170693,
+       39.9736233
+      ],
+      [
+       -75.170735,
+       39.9736618
+      ],
+      [
+       -75.170734,
+       39.9736891
+      ],
+      [
+       -75.1706829,
+       39.9736572
+      ],
+      [
+       -75.1706388,
+       39.9736494
+      ],
+      [
+       -75.1705894,
+       39.9736688
+      ],
+      [
+       -75.170554,
+       39.9737123
+      ],
+      [
+       -75.1705422,
+       39.9737427
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "place": "Girard College",
+    "name": "drive south of Founder's Hall",
+    "kind": "paved",
+    "source": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer",
+    "traced_on": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.1725587,
+       39.960742
+      ],
+      [
+       -75.172503,
+       39.9607905
+      ],
+      [
+       -75.1724458,
+       39.9607581
+      ],
+      [
+       -75.1723406,
+       39.9606887
+      ],
+      [
+       -75.1724173,
+       39.9606323
+      ],
+      [
+       -75.1725587,
+       39.960742
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "place": "Barnes Foundation",
+    "name": "reflecting pool, west",
+    "kind": "still_water",
+    "source": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer",
+    "traced_on": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer",
+    "no_trees": true
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.1723752,
+       39.9606065
+      ],
+      [
+       -75.1723241,
+       39.9606482
+      ],
+      [
+       -75.1722495,
+       39.9606036
+      ],
+      [
+       -75.1721441,
+       39.960539
+      ],
+      [
+       -75.172096,
+       39.9605047
+      ],
+      [
+       -75.1720256,
+       39.9604651
+      ],
+      [
+       -75.1720356,
+       39.9604377
+      ],
+      [
+       -75.1720821,
+       39.9603973
+      ],
+      [
+       -75.172161,
+       39.9604474
+      ],
+      [
+       -75.1723752,
+       39.9606065
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "place": "Barnes Foundation",
+    "name": "reflecting pool, east",
+    "kind": "still_water",
+    "source": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer",
+    "traced_on": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer",
+    "no_trees": true
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.1724285,
+       39.9606229
+      ],
+      [
+       -75.172285,
+       39.9607337
+      ],
+      [
+       -75.1722456,
+       39.9607052
+      ],
+      [
+       -75.1723891,
+       39.9605943
+      ],
+      [
+       -75.1724285,
+       39.9606229
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "place": "Barnes Foundation",
+    "name": "walk to the door",
+    "kind": "paved",
+    "source": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer",
+    "traced_on": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.2081756,
+       39.9788958
+      ],
+      [
+       -75.2078588,
+       39.978802
+      ],
+      [
+       -75.2075916,
+       39.9793348
+      ],
+      [
+       -75.2079084,
+       39.9794293
+      ],
+      [
+       -75.2081756,
+       39.9788958
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "place": "Memorial Hall",
+    "name": "pool deck",
+    "kind": "paved",
+    "source": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer",
+    "traced_on": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer",
+    "no_trees": true
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.2081,
+       39.9789366
+      ],
+      [
+       -75.2078792,
+       39.9788715
+      ],
+      [
+       -75.2076672,
+       39.9792939
+      ],
+      [
+       -75.207888,
+       39.9793598
+      ],
+      [
+       -75.2081,
+       39.9789366
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "place": "Memorial Hall",
+    "name": "swimming pool",
+    "kind": "pool",
+    "source": "https://www.openstreetmap.org/ (leisure=swimming_pool)",
+    "traced_on": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer",
+    "no_trees": true
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.1727819,
+       39.9498747
+      ],
+      [
+       -75.172839,
+       39.9496379
+      ],
+      [
+       -75.1728391,
+       39.9496372
+      ],
+      [
+       -75.1729455,
+       39.949108
+      ],
+      [
+       -75.1729457,
+       39.9491071
+      ],
+      [
+       -75.1729806,
+       39.9488687
+      ],
+      [
+       -75.1729784,
+       39.9488571
+      ],
+      [
+       -75.1729689,
+       39.948848
+      ],
+      [
+       -75.1729548,
+       39.9488437
+      ],
+      [
+       -75.1729398,
+       39.9488454
+      ],
+      [
+       -75.1729279,
+       39.9488527
+      ],
+      [
+       -75.1729223,
+       39.9488636
+      ],
+      [
+       -75.1728874,
+       39.9491016
+      ],
+      [
+       -75.1727812,
+       39.94963
+      ],
+      [
+       -75.1727239,
+       39.9498676
+      ],
+      [
+       -75.1727235,
+       39.9498698
+      ],
+      [
+       -75.1726868,
+       39.9502012
+      ],
+      [
+       -75.1726894,
+       39.9502127
+      ],
+      [
+       -75.1726992,
+       39.9502217
+      ],
+      [
+       -75.1727135,
+       39.9502256
+      ],
+      [
+       -75.1727285,
+       39.9502236
+      ],
+      [
+       -75.1727401,
+       39.9502161
+      ],
+      [
+       -75.1727452,
+       39.9502051
+      ],
+      [
+       -75.1727819,
+       39.9498747
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "place": "Rittenhouse Square",
+    "name": "walk along the street, west",
+    "kind": "paved",
+    "source": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer",
+    "traced_on": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.1709344,
+       39.9495944
+      ],
+      [
+       -75.170991,
+       39.9493307
+      ],
+      [
+       -75.1709911,
+       39.9493301
+      ],
+      [
+       -75.1710408,
+       39.9490655
+      ],
+      [
+       -75.1710409,
+       39.9490647
+      ],
+      [
+       -75.1710804,
+       39.9487998
+      ],
+      [
+       -75.1710777,
+       39.9487862
+      ],
+      [
+       -75.1710666,
+       39.9487754
+      ],
+      [
+       -75.17105,
+       39.9487703
+      ],
+      [
+       -75.1710323,
+       39.9487724
+      ],
+      [
+       -75.1710183,
+       39.9487809
+      ],
+      [
+       -75.1710118,
+       39.9487937
+      ],
+      [
+       -75.1709724,
+       39.9490582
+      ],
+      [
+       -75.1709228,
+       39.9493223
+      ],
+      [
+       -75.1708662,
+       39.9495865
+      ],
+      [
+       -75.1708659,
+       39.9495881
+      ],
+      [
+       -75.1708111,
+       39.9499855
+      ],
+      [
+       -75.1708139,
+       39.9499991
+      ],
+      [
+       -75.1708251,
+       39.9500098
+      ],
+      [
+       -75.1708418,
+       39.9500148
+      ],
+      [
+       -75.1708594,
+       39.9500126
+      ],
+      [
+       -75.1708733,
+       39.950004
+      ],
+      [
+       -75.1708798,
+       39.9499911
+      ],
+      [
+       -75.1709344,
+       39.9495944
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "place": "Rittenhouse Square",
+    "name": "walk along the street, east",
+    "kind": "paved",
+    "source": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer",
+    "traced_on": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.1722119,
+       39.9502385
+      ],
+      [
+       -75.1718682,
+       39.9502015
+      ],
+      [
+       -75.1715247,
+       39.9501606
+      ],
+      [
+       -75.1712671,
+       39.9501283
+      ],
+      [
+       -75.1712661,
+       39.9501281
+      ],
+      [
+       -75.170922,
+       39.9500938
+      ],
+      [
+       -75.170907,
+       39.9500954
+      ],
+      [
+       -75.170895,
+       39.9501025
+      ],
+      [
+       -75.1708892,
+       39.9501133
+      ],
+      [
+       -75.1708912,
+       39.9501249
+      ],
+      [
+       -75.1709005,
+       39.9501342
+      ],
+      [
+       -75.1709145,
+       39.9501386
+      ],
+      [
+       -75.1712581,
+       39.9501729
+      ],
+      [
+       -75.1715154,
+       39.9502052
+      ],
+      [
+       -75.1715156,
+       39.9502052
+      ],
+      [
+       -75.1718594,
+       39.9502462
+      ],
+      [
+       -75.1718599,
+       39.9502462
+      ],
+      [
+       -75.1722038,
+       39.9502832
+      ],
+      [
+       -75.172204,
+       39.9502832
+      ],
+      [
+       -75.172548,
+       39.9503189
+      ],
+      [
+       -75.172563,
+       39.9503174
+      ],
+      [
+       -75.1725751,
+       39.9503103
+      ],
+      [
+       -75.172581,
+       39.9502995
+      ],
+      [
+       -75.172579,
+       39.9502879
+      ],
+      [
+       -75.1725698,
+       39.9502786
+      ],
+      [
+       -75.1725558,
+       39.9502741
+      ],
+      [
+       -75.1722119,
+       39.9502385
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "place": "Rittenhouse Square",
+    "name": "walk along the street, north",
+    "kind": "paved",
+    "source": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer",
+    "traced_on": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.1725237,
+       39.9487994
+      ],
+      [
+       -75.1720944,
+       39.9487672
+      ],
+      [
+       -75.171614,
+       39.9487074
+      ],
+      [
+       -75.1716139,
+       39.9487073
+      ],
+      [
+       -75.1712358,
+       39.9486616
+      ],
+      [
+       -75.1712224,
+       39.9486627
+      ],
+      [
+       -75.1712116,
+       39.9486688
+      ],
+      [
+       -75.1712062,
+       39.9486782
+      ],
+      [
+       -75.1712076,
+       39.9486885
+      ],
+      [
+       -75.1712155,
+       39.9486968
+      ],
+      [
+       -75.1712277,
+       39.948701
+      ],
+      [
+       -75.1716058,
+       39.9487467
+      ],
+      [
+       -75.172087,
+       39.9488067
+      ],
+      [
+       -75.1720886,
+       39.9488068
+      ],
+      [
+       -75.1725191,
+       39.9488391
+      ],
+      [
+       -75.1725199,
+       39.9488392
+      ],
+      [
+       -75.1729163,
+       39.9488587
+      ],
+      [
+       -75.1729295,
+       39.9488567
+      ],
+      [
+       -75.1729395,
+       39.9488499
+      ],
+      [
+       -75.1729438,
+       39.9488401
+      ],
+      [
+       -75.1729412,
+       39.94883
+      ],
+      [
+       -75.1729323,
+       39.9488222
+      ],
+      [
+       -75.1729196,
+       39.9488189
+      ],
+      [
+       -75.1725237,
+       39.9487994
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "place": "Rittenhouse Square",
+    "name": "walk along the street, south",
+    "kind": "paved",
+    "source": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer",
+    "traced_on": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.1727114,
+       39.9502801
+      ],
+      [
+       -75.1726544,
+       39.950324
+      ],
+      [
+       -75.1725302,
+       39.9503212
+      ],
+      [
+       -75.172492,
+       39.9502805
+      ],
+      [
+       -75.1725245,
+       39.9501988
+      ],
+      [
+       -75.1725824,
+       39.9501736
+      ],
+      [
+       -75.1726623,
+       39.9502086
+      ],
+      [
+       -75.1727114,
+       39.9502801
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "place": "Rittenhouse Square",
+    "name": "north-west corner",
+    "kind": "paved",
+    "source": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer",
+    "traced_on": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.1709437,
+       39.9501301
+      ],
+      [
+       -75.1708054,
+       39.9501336
+      ],
+      [
+       -75.170823,
+       39.9499878
+      ],
+      [
+       -75.170903,
+       39.9499737
+      ],
+      [
+       -75.1709827,
+       39.9500114
+      ],
+      [
+       -75.1709373,
+       39.9500701
+      ],
+      [
+       -75.1709437,
+       39.9501301
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "place": "Rittenhouse Square",
+    "name": "north-east corner",
+    "kind": "paved",
+    "source": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer",
+    "traced_on": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.1730145,
+       39.948934
+      ],
+      [
+       -75.1729216,
+       39.9489718
+      ],
+      [
+       -75.1728609,
+       39.9489771
+      ],
+      [
+       -75.1727977,
+       39.9489132
+      ],
+      [
+       -75.172848,
+       39.9488638
+      ],
+      [
+       -75.1729355,
+       39.9488326
+      ],
+      [
+       -75.1729949,
+       39.9488605
+      ],
+      [
+       -75.1730145,
+       39.948934
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "place": "Rittenhouse Square",
+    "name": "south-west corner",
+    "kind": "paved",
+    "source": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer",
+    "traced_on": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.1712562,
+       39.9487191
+      ],
+      [
+       -75.1711416,
+       39.9487829
+      ],
+      [
+       -75.1710369,
+       39.9488098
+      ],
+      [
+       -75.1710684,
+       39.9486643
+      ],
+      [
+       -75.1712185,
+       39.9486677
+      ],
+      [
+       -75.1712562,
+       39.9487191
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "place": "Rittenhouse Square",
+    "name": "south-east corner",
+    "kind": "paved",
+    "source": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer",
+    "traced_on": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.1521238,
+       39.9477488
+      ],
+      [
+       -75.1517792,
+       39.9477104
+      ],
+      [
+       -75.1517785,
+       39.9477103
+      ],
+      [
+       -75.1513646,
+       39.9476716
+      ],
+      [
+       -75.1513495,
+       39.9476733
+      ],
+      [
+       -75.1513375,
+       39.9476805
+      ],
+      [
+       -75.1513319,
+       39.9476914
+      ],
+      [
+       -75.151334,
+       39.947703
+      ],
+      [
+       -75.1513434,
+       39.9477122
+      ],
+      [
+       -75.1513575,
+       39.9477166
+      ],
+      [
+       -75.1517711,
+       39.9477552
+      ],
+      [
+       -75.1521155,
+       39.9477936
+      ],
+      [
+       -75.1521156,
+       39.9477937
+      ],
+      [
+       -75.1525725,
+       39.9478426
+      ],
+      [
+       -75.1525876,
+       39.9478412
+      ],
+      [
+       -75.1525997,
+       39.9478341
+      ],
+      [
+       -75.1526057,
+       39.9478233
+      ],
+      [
+       -75.1526038,
+       39.9478117
+      ],
+      [
+       -75.1525946,
+       39.9478024
+      ],
+      [
+       -75.1525806,
+       39.9477978
+      ],
+      [
+       -75.1521238,
+       39.9477488
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "place": "Washington Square",
+    "name": "brick walk, north",
+    "kind": "brick",
+    "source": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer",
+    "traced_on": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.1513289,
+       39.9472168
+      ],
+      [
+       -75.1513289,
+       39.9472167
+      ],
+      [
+       -75.1513843,
+       39.9468988
+      ],
+      [
+       -75.1514462,
+       39.9466344
+      ],
+      [
+       -75.1514462,
+       39.9466341
+      ],
+      [
+       -75.1514986,
+       39.9463955
+      ],
+      [
+       -75.1514969,
+       39.9463811
+      ],
+      [
+       -75.151486,
+       39.9463693
+      ],
+      [
+       -75.1514689,
+       39.9463632
+      ],
+      [
+       -75.1514502,
+       39.9463646
+      ],
+      [
+       -75.1514348,
+       39.946373
+      ],
+      [
+       -75.151427,
+       39.9463862
+      ],
+      [
+       -75.1513746,
+       39.9466246
+      ],
+      [
+       -75.1513126,
+       39.9468895
+      ],
+      [
+       -75.1513124,
+       39.9468908
+      ],
+      [
+       -75.1512569,
+       39.9472092
+      ],
+      [
+       -75.1511953,
+       39.9475541
+      ],
+      [
+       -75.1511976,
+       39.9475685
+      ],
+      [
+       -75.151209,
+       39.94758
+      ],
+      [
+       -75.1512263,
+       39.9475856
+      ],
+      [
+       -75.151245,
+       39.9475838
+      ],
+      [
+       -75.1512599,
+       39.9475751
+      ],
+      [
+       -75.1512672,
+       39.9475617
+      ],
+      [
+       -75.1513289,
+       39.9472168
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "place": "Washington Square",
+    "name": "brick walk, east",
+    "kind": "brick",
+    "source": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer",
+    "traced_on": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.1528702,
+       39.9463229
+      ],
+      [
+       -75.1524397,
+       39.9462825
+      ],
+      [
+       -75.152009,
+       39.9462368
+      ],
+      [
+       -75.1520084,
+       39.9462368
+      ],
+      [
+       -75.151629,
+       39.9462015
+      ],
+      [
+       -75.1516112,
+       39.9462035
+      ],
+      [
+       -75.1515972,
+       39.946212
+      ],
+      [
+       -75.1515905,
+       39.9462248
+      ],
+      [
+       -75.151593,
+       39.9462384
+      ],
+      [
+       -75.1516041,
+       39.9462493
+      ],
+      [
+       -75.1516207,
+       39.9462544
+      ],
+      [
+       -75.1519998,
+       39.9462896
+      ],
+      [
+       -75.1524305,
+       39.9463353
+      ],
+      [
+       -75.1524311,
+       39.9463354
+      ],
+      [
+       -75.1528622,
+       39.9463758
+      ],
+      [
+       -75.152863,
+       39.9463758
+      ],
+      [
+       -75.1532428,
+       39.9464044
+      ],
+      [
+       -75.1532604,
+       39.9464022
+      ],
+      [
+       -75.1532743,
+       39.9463934
+      ],
+      [
+       -75.1532806,
+       39.9463805
+      ],
+      [
+       -75.1532776,
+       39.9463669
+      ],
+      [
+       -75.1532663,
+       39.9463563
+      ],
+      [
+       -75.1532495,
+       39.9463514
+      ],
+      [
+       -75.1528702,
+       39.9463229
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "place": "Washington Square",
+    "name": "brick walk, south",
+    "kind": "brick",
+    "source": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer",
+    "traced_on": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.1533002,
+       39.9472102
+      ],
+      [
+       -75.1533005,
+       39.9472092
+      ],
+      [
+       -75.1533517,
+       39.946998
+      ],
+      [
+       -75.1534201,
+       39.9467872
+      ],
+      [
+       -75.1534206,
+       39.9467852
+      ],
+      [
+       -75.153473,
+       39.9465466
+      ],
+      [
+       -75.1534713,
+       39.9465329
+      ],
+      [
+       -75.1534609,
+       39.9465216
+      ],
+      [
+       -75.1534447,
+       39.9465159
+      ],
+      [
+       -75.1534268,
+       39.9465172
+      ],
+      [
+       -75.1534122,
+       39.9465252
+      ],
+      [
+       -75.1534048,
+       39.9465377
+      ],
+      [
+       -75.1533526,
+       39.9467753
+      ],
+      [
+       -75.1532843,
+       39.9469859
+      ],
+      [
+       -75.1532838,
+       39.9469875
+      ],
+      [
+       -75.1532326,
+       39.947199
+      ],
+      [
+       -75.153163,
+       39.9474367
+      ],
+      [
+       -75.1531637,
+       39.9474505
+      ],
+      [
+       -75.1531733,
+       39.9474622
+      ],
+      [
+       -75.1531892,
+       39.9474686
+      ],
+      [
+       -75.1532071,
+       39.947468
+      ],
+      [
+       -75.1532222,
+       39.9474606
+      ],
+      [
+       -75.1532305,
+       39.9474484
+      ],
+      [
+       -75.1533002,
+       39.9472102
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "place": "Washington Square",
+    "name": "brick walk, west",
+    "kind": "brick",
+    "source": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer",
+    "traced_on": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.1513708,
+       39.947665
+      ],
+      [
+       -75.151223,
+       39.9476843
+      ],
+      [
+       -75.1511729,
+       39.9476365
+      ],
+      [
+       -75.1511933,
+       39.9475544
+      ],
+      [
+       -75.1513489,
+       39.9475606
+      ],
+      [
+       -75.1513708,
+       39.947665
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "place": "Washington Square",
+    "name": "north-east corner",
+    "kind": "paved",
+    "source": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer",
+    "traced_on": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.1534478,
+       39.9465357
+      ],
+      [
+       -75.1533592,
+       39.9464977
+      ],
+      [
+       -75.1532693,
+       39.9464517
+      ],
+      [
+       -75.1532975,
+       39.9463924
+      ],
+      [
+       -75.1532209,
+       39.9463574
+      ],
+      [
+       -75.1533935,
+       39.9463706
+      ],
+      [
+       -75.153443,
+       39.9464357
+      ],
+      [
+       -75.1534478,
+       39.9465357
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "place": "Washington Square",
+    "name": "south-west corner",
+    "kind": "paved",
+    "source": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer",
+    "traced_on": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.1860839,
+       39.9062272
+      ],
+      [
+       -75.1848755,
+       39.9062002
+      ],
+      [
+       -75.184728,
+       39.9059715
+      ],
+      [
+       -75.184825,
+       39.9054704
+      ],
+      [
+       -75.1846256,
+       39.9050678
+      ],
+      [
+       -75.1840638,
+       39.9049651
+      ],
+      [
+       -75.1837842,
+       39.9046208
+      ],
+      [
+       -75.1832402,
+       39.9040453
+      ],
+      [
+       -75.1837434,
+       39.9031176
+      ],
+      [
+       -75.1855873,
+       39.9033617
+      ],
+      [
+       -75.1877252,
+       39.9035672
+      ],
+      [
+       -75.1885201,
+       39.9036977
+      ],
+      [
+       -75.1884259,
+       39.9043866
+      ],
+      [
+       -75.1883052,
+       39.9049999
+      ],
+      [
+       -75.1872636,
+       39.9049466
+      ],
+      [
+       -75.1879511,
+       39.9053375
+      ],
+      [
+       -75.1880994,
+       39.9055436
+      ],
+      [
+       -75.1877393,
+       39.9057835
+      ],
+      [
+       -75.1864605,
+       39.9060704
+      ],
+      [
+       -75.1860839,
+       39.9062272
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "place": "FDR Park",
+    "name": "cleared ground for the fields",
+    "kind": "cleared",
+    "source": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer",
+    "traced_on": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.1844968,
+       39.9017598
+      ],
+      [
+       -75.184409,
+       39.9015025
+      ],
+      [
+       -75.185272,
+       39.9008607
+      ],
+      [
+       -75.1857714,
+       39.9005489
+      ],
+      [
+       -75.1862761,
+       39.9006128
+      ],
+      [
+       -75.1862115,
+       39.901032
+      ],
+      [
+       -75.1856385,
+       39.9014849
+      ],
+      [
+       -75.1844968,
+       39.9017598
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "place": "FDR Park",
+    "name": "planted wetland",
+    "kind": "wetland",
+    "source": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer",
+    "traced_on": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.1919659,
+       39.8997333
+      ],
+      [
+       -75.191462,
+       39.899647
+      ],
+      [
+       -75.1910027,
+       39.8994114
+      ],
+      [
+       -75.1904556,
+       39.8994367
+      ],
+      [
+       -75.1908649,
+       39.8978909
+      ],
+      [
+       -75.1911823,
+       39.8977478
+      ],
+      [
+       -75.1920167,
+       39.8983824
+      ],
+      [
+       -75.1923295,
+       39.8991405
+      ],
+      [
+       -75.1919659,
+       39.8997333
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "place": "FDR Park",
+    "name": "cleared ground, west corner",
+    "kind": "cleared",
+    "source": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer",
+    "traced_on": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.18815,
+       39.9010011
+      ],
+      [
+       -75.1881405,
+       39.9009969
+      ],
+      [
+       -75.1876463,
+       39.9008825
+      ],
+      [
+       -75.1873056,
+       39.9004823
+      ],
+      [
+       -75.1873039,
+       39.9004806
+      ],
+      [
+       -75.1869458,
+       39.9001496
+      ],
+      [
+       -75.1869433,
+       39.9001476
+      ],
+      [
+       -75.1864683,
+       39.8998217
+      ],
+      [
+       -75.1859024,
+       39.8993983
+      ],
+      [
+       -75.1856734,
+       39.8990578
+      ],
+      [
+       -75.1856683,
+       39.8990527
+      ],
+      [
+       -75.1852884,
+       39.8987813
+      ],
+      [
+       -75.1852777,
+       39.8987768
+      ],
+      [
+       -75.1849679,
+       39.8987173
+      ],
+      [
+       -75.1849553,
+       39.8987175
+      ],
+      [
+       -75.1849445,
+       39.8987225
+      ],
+      [
+       -75.1849384,
+       39.898731
+      ],
+      [
+       -75.1849386,
+       39.8987407
+      ],
+      [
+       -75.1849451,
+       39.898749
+      ],
+      [
+       -75.1849561,
+       39.8987537
+      ],
+      [
+       -75.1852599,
+       39.8988121
+      ],
+      [
+       -75.185632,
+       39.899078
+      ],
+      [
+       -75.185861,
+       39.8994183
+      ],
+      [
+       -75.1858656,
+       39.8994231
+      ],
+      [
+       -75.1864347,
+       39.899849
+      ],
+      [
+       -75.1864355,
+       39.8998495
+      ],
+      [
+       -75.1869095,
+       39.9001747
+      ],
+      [
+       -75.1872656,
+       39.9005038
+      ],
+      [
+       -75.1876104,
+       39.9009088
+      ],
+      [
+       -75.1876237,
+       39.9009164
+      ],
+      [
+       -75.1881211,
+       39.9010316
+      ],
+      [
+       -75.188478,
+       39.9012846
+      ],
+      [
+       -75.1884891,
+       39.9012891
+      ],
+      [
+       -75.1885018,
+       39.9012887
+      ],
+      [
+       -75.1885124,
+       39.9012835
+      ],
+      [
+       -75.1885183,
+       39.9012749
+      ],
+      [
+       -75.1885177,
+       39.9012652
+      ],
+      [
+       -75.188511,
+       39.901257
+      ],
+      [
+       -75.18815,
+       39.9010011
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "place": "FDR Park",
+    "name": "gravel way along the marsh",
+    "kind": "earth",
+    "source": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer",
+    "traced_on": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.185873,
+       39.8998594
+      ],
+      [
+       -75.1858176,
+       39.9003042
+      ],
+      [
+       -75.1855964,
+       39.9005585
+      ],
+      [
+       -75.1855962,
+       39.9005588
+      ],
+      [
+       -75.1854226,
+       39.9007652
+      ],
+      [
+       -75.1854191,
+       39.9007735
+      ],
+      [
+       -75.1854215,
+       39.9007821
+      ],
+      [
+       -75.1854291,
+       39.9007886
+      ],
+      [
+       -75.1854399,
+       39.9007913
+      ],
+      [
+       -75.185451,
+       39.9007894
+      ],
+      [
+       -75.1854594,
+       39.9007836
+      ],
+      [
+       -75.1856329,
+       39.9005772
+      ],
+      [
+       -75.1858571,
+       39.9003194
+      ],
+      [
+       -75.1858607,
+       39.9003117
+      ],
+      [
+       -75.1859167,
+       39.8998622
+      ],
+      [
+       -75.1859168,
+       39.8998615
+      ],
+      [
+       -75.1859392,
+       39.8995239
+      ],
+      [
+       -75.1859369,
+       39.8995154
+      ],
+      [
+       -75.1859293,
+       39.8995089
+      ],
+      [
+       -75.1859185,
+       39.8995062
+      ],
+      [
+       -75.1859073,
+       39.899508
+      ],
+      [
+       -75.1858989,
+       39.8995139
+      ],
+      [
+       -75.1858954,
+       39.8995222
+      ],
+      [
+       -75.185873,
+       39.8998594
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "place": "FDR Park",
+    "name": "gravel way to the wetland",
+    "kind": "earth",
+    "source": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer",
+    "traced_on": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.208069,
+       39.9789391
+      ],
+      [
+       -75.2080657,
+       39.9789381
+      ],
+      [
+       -75.2078638,
+       39.9793411
+      ],
+      [
+       -75.2078671,
+       39.9793421
+      ],
+      [
+       -75.208069,
+       39.9789391
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "place": "Memorial Hall",
+    "name": "lane line 1",
+    "kind": "pool_line",
+    "source": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer",
+    "traced_on": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.2080414,
+       39.9789309
+      ],
+      [
+       -75.2080381,
+       39.97893
+      ],
+      [
+       -75.2078362,
+       39.979333
+      ],
+      [
+       -75.2078395,
+       39.9793339
+      ],
+      [
+       -75.2080414,
+       39.9789309
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "place": "Memorial Hall",
+    "name": "lane line 2",
+    "kind": "pool_line",
+    "source": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer",
+    "traced_on": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.2080138,
+       39.9789228
+      ],
+      [
+       -75.2080105,
+       39.9789218
+      ],
+      [
+       -75.2078086,
+       39.9793248
+      ],
+      [
+       -75.2078119,
+       39.9793258
+      ],
+      [
+       -75.2080138,
+       39.9789228
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "place": "Memorial Hall",
+    "name": "lane line 3",
+    "kind": "pool_line",
+    "source": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer",
+    "traced_on": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.2079862,
+       39.9789147
+      ],
+      [
+       -75.2079829,
+       39.9789137
+      ],
+      [
+       -75.207781,
+       39.9793167
+      ],
+      [
+       -75.2077843,
+       39.9793177
+      ],
+      [
+       -75.2079862,
+       39.9789147
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "place": "Memorial Hall",
+    "name": "lane line 4",
+    "kind": "pool_line",
+    "source": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer",
+    "traced_on": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.2079586,
+       39.9789065
+      ],
+      [
+       -75.2079553,
+       39.9789055
+      ],
+      [
+       -75.2077534,
+       39.9793086
+      ],
+      [
+       -75.2077567,
+       39.9793095
+      ],
+      [
+       -75.2079586,
+       39.9789065
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "place": "Memorial Hall",
+    "name": "lane line 5",
+    "kind": "pool_line",
+    "source": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer",
+    "traced_on": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.207931,
+       39.9788984
+      ],
+      [
+       -75.2079277,
+       39.9788974
+      ],
+      [
+       -75.2077258,
+       39.9793004
+      ],
+      [
+       -75.2077291,
+       39.9793014
+      ],
+      [
+       -75.207931,
+       39.9788984
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "place": "Memorial Hall",
+    "name": "lane line 6",
+    "kind": "pool_line",
+    "source": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer",
+    "traced_on": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.2079034,
+       39.9788902
+      ],
+      [
+       -75.2079001,
+       39.9788893
+      ],
+      [
+       -75.2076982,
+       39.9792923
+      ],
+      [
+       -75.2077015,
+       39.9792932
+      ],
+      [
+       -75.2079034,
+       39.9788902
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "place": "Memorial Hall",
+    "name": "lane line 7",
+    "kind": "pool_line",
+    "source": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer",
+    "traced_on": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.1828462,
+       39.9564139
+      ],
+      [
+       -75.1823833,
+       39.9563689
+      ],
+      [
+       -75.1824426,
+       39.9559896
+      ],
+      [
+       -75.1827192,
+       39.9560073
+      ],
+      [
+       -75.182795,
+       39.955588
+      ],
+      [
+       -75.182549,
+       39.9555536
+      ],
+      [
+       -75.1825915,
+       39.955321
+      ],
+      [
+       -75.1826132,
+       39.9552173
+      ],
+      [
+       -75.1826359,
+       39.9551389
+      ],
+      [
+       -75.1826594,
+       39.9550857
+      ],
+      [
+       -75.1826839,
+       39.9550578
+      ],
+      [
+       -75.1827095,
+       39.9550428
+      ],
+      [
+       -75.1827365,
+       39.9550287
+      ],
+      [
+       -75.1827649,
+       39.9550152
+      ],
+      [
+       -75.1827946,
+       39.9550026
+      ],
+      [
+       -75.1828255,
+       39.9549915
+      ],
+      [
+       -75.1828572,
+       39.9549831
+      ],
+      [
+       -75.1828897,
+       39.9549771
+      ],
+      [
+       -75.1829231,
+       39.9549737
+      ],
+      [
+       -75.1829564,
+       39.9549732
+      ],
+      [
+       -75.1829886,
+       39.9549759
+      ],
+      [
+       -75.1830198,
+       39.9549818
+      ],
+      [
+       -75.1830499,
+       39.954991
+      ],
+      [
+       -75.1830775,
+       39.9550026
+      ],
+      [
+       -75.183101,
+       39.9550159
+      ],
+      [
+       -75.1831206,
+       39.955031
+      ],
+      [
+       -75.1831362,
+       39.9550477
+      ],
+      [
+       -75.183148,
+       39.9550658
+      ],
+      [
+       -75.1831561,
+       39.9550849
+      ],
+      [
+       -75.1831607,
+       39.955105
+      ],
+      [
+       -75.1831617,
+       39.9551261
+      ],
+      [
+       -75.1831592,
+       39.9551508
+      ],
+      [
+       -75.1831534,
+       39.9551815
+      ],
+      [
+       -75.1831443,
+       39.9552182
+      ],
+      [
+       -75.1831319,
+       39.955261
+      ],
+      [
+       -75.1831037,
+       39.9553527
+      ],
+      [
+       -75.1830575,
+       39.9555823
+      ],
+      [
+       -75.1830135,
+       39.9557544
+      ],
+      [
+       -75.1829502,
+       39.9560413
+      ],
+      [
+       -75.182923,
+       39.9561676
+      ],
+      [
+       -75.1829095,
+       39.9562266
+      ],
+      [
+       -75.1828964,
+       39.9562773
+      ],
+      [
+       -75.1828835,
+       39.9563197
+      ],
+      [
+       -75.182871,
+       39.9563539
+      ],
+      [
+       -75.1828462,
+       39.9564139
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "place": "30th Street Station",
+    "name": "forecourt",
+    "kind": "paved",
+    "source": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer",
+    "traced_on": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.1826402,
+       39.9551231
+      ],
+      [
+       -75.1814469,
+       39.9549695
+      ],
+      [
+       -75.1814638,
+       39.954918
+      ],
+      [
+       -75.1826573,
+       39.9550681
+      ],
+      [
+       -75.1826402,
+       39.9551231
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "place": "30th Street Station",
+    "name": "walk south of the building",
+    "kind": "paved",
+    "source": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer",
+    "traced_on": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.1812637,
+       39.9562458
+      ],
+      [
+       -75.1811593,
+       39.9562319
+      ],
+      [
+       -75.1811742,
+       39.9558401
+      ],
+      [
+       -75.1810248,
+       39.9558252
+      ],
+      [
+       -75.1810775,
+       39.9554227
+      ],
+      [
+       -75.1811795,
+       39.9554019
+      ],
+      [
+       -75.1812255,
+       39.9553928
+      ],
+      [
+       -75.1812616,
+       39.9553864
+      ],
+      [
+       -75.1812877,
+       39.9553827
+      ],
+      [
+       -75.1813039,
+       39.9553816
+      ],
+      [
+       -75.1813264,
+       39.9553821
+      ],
+      [
+       -75.1813532,
+       39.9551693
+      ],
+      [
+       -75.181367,
+       39.9550752
+      ],
+      [
+       -75.1813818,
+       39.9550055
+      ],
+      [
+       -75.1813976,
+       39.9549605
+      ],
+      [
+       -75.1814143,
+       39.9549399
+      ],
+      [
+       -75.1814302,
+       39.9549331
+      ],
+      [
+       -75.1814437,
+       39.9549291
+      ],
+      [
+       -75.1814548,
+       39.9549279
+      ],
+      [
+       -75.1814634,
+       39.9549295
+      ],
+      [
+       -75.1814781,
+       39.9549356
+      ],
+      [
+       -75.1814542,
+       39.9551715
+      ],
+      [
+       -75.1814391,
+       39.9552884
+      ],
+      [
+       -75.1814174,
+       39.9554029
+      ],
+      [
+       -75.1813893,
+       39.9555151
+      ],
+      [
+       -75.1813547,
+       39.955625
+      ],
+      [
+       -75.1813211,
+       39.9557327
+      ],
+      [
+       -75.181296,
+       39.9558385
+      ],
+      [
+       -75.1812794,
+       39.9559423
+      ],
+      [
+       -75.1812714,
+       39.9560441
+      ],
+      [
+       -75.1812637,
+       39.9562458
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "place": "30th Street Station",
+    "name": "walk east of the building",
+    "kind": "paved",
+    "source": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer",
+    "traced_on": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.181008,
+       39.9560446
+      ],
+      [
+       -75.1806901,
+       39.9560375
+      ],
+      [
+       -75.1808163,
+       39.955504
+      ],
+      [
+       -75.1808999,
+       39.955296
+      ],
+      [
+       -75.1810156,
+       39.9550421
+      ],
+      [
+       -75.1811148,
+       39.9548228
+      ],
+      [
+       -75.1811677,
+       39.954824
+      ],
+      [
+       -75.1811932,
+       39.9548253
+      ],
+      [
+       -75.1812168,
+       39.954828
+      ],
+      [
+       -75.1812384,
+       39.9548321
+      ],
+      [
+       -75.1812581,
+       39.9548377
+      ],
+      [
+       -75.1812955,
+       39.9548502
+      ],
+      [
+       -75.1812805,
+       39.955048
+      ],
+      [
+       -75.181266,
+       39.9551293
+      ],
+      [
+       -75.1812525,
+       39.9551684
+      ],
+      [
+       -75.1812263,
+       39.9552042
+      ],
+      [
+       -75.1811874,
+       39.9552369
+      ],
+      [
+       -75.1811359,
+       39.9552663
+      ],
+      [
+       -75.1810836,
+       39.9552965
+      ],
+      [
+       -75.1810425,
+       39.9553313
+      ],
+      [
+       -75.1810126,
+       39.9553707
+      ],
+      [
+       -75.1809939,
+       39.9554147
+      ],
+      [
+       -75.1809677,
+       39.9555074
+      ],
+      [
+       -75.1809308,
+       39.9556815
+      ],
+      [
+       -75.1809178,
+       39.9557613
+      ],
+      [
+       -75.1809158,
+       39.9558269
+      ],
+      [
+       -75.1809248,
+       39.9558781
+      ],
+      [
+       -75.1809447,
+       39.955915
+      ],
+      [
+       -75.1809673,
+       39.9559432
+      ],
+      [
+       -75.1809843,
+       39.9559683
+      ],
+      [
+       -75.1809958,
+       39.9559904
+      ],
+      [
+       -75.1810017,
+       39.9560095
+      ],
+      [
+       -75.181008,
+       39.9560446
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "place": "30th Street Station",
+    "name": "walk by Schuylkill Avenue",
+    "kind": "paved",
+    "source": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer",
+    "traced_on": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.1831608,
+       39.9550309
+      ],
+      [
+       -75.1831128,
+       39.9550114
+      ],
+      [
+       -75.183089,
+       39.9550025
+      ],
+      [
+       -75.1830657,
+       39.9549951
+      ],
+      [
+       -75.1830427,
+       39.9549893
+      ],
+      [
+       -75.1830201,
+       39.9549851
+      ],
+      [
+       -75.1829968,
+       39.9549824
+      ],
+      [
+       -75.1829716,
+       39.9549812
+      ],
+      [
+       -75.1829444,
+       39.9549813
+      ],
+      [
+       -75.1829153,
+       39.9549828
+      ],
+      [
+       -75.1828852,
+       39.954986
+      ],
+      [
+       -75.182855,
+       39.9549911
+      ],
+      [
+       -75.1828248,
+       39.9549982
+      ],
+      [
+       -75.1827945,
+       39.9550072
+      ],
+      [
+       -75.1827651,
+       39.955015
+      ],
+      [
+       -75.1827378,
+       39.9550183
+      ],
+      [
+       -75.1827126,
+       39.9550172
+      ],
+      [
+       -75.1826894,
+       39.9550117
+      ],
+      [
+       -75.182663,
+       39.9550041
+      ],
+      [
+       -75.1826281,
+       39.9549964
+      ],
+      [
+       -75.1825848,
+       39.9549888
+      ],
+      [
+       -75.1825331,
+       39.9549811
+      ],
+      [
+       -75.1824213,
+       39.954966
+      ],
+      [
+       -75.1824271,
+       39.9548115
+      ],
+      [
+       -75.1825867,
+       39.9548335
+      ],
+      [
+       -75.1831654,
+       39.9549099
+      ],
+      [
+       -75.1831608,
+       39.9550309
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "place": "30th Street Station",
+    "name": "south plaza, west end",
+    "kind": "paved",
+    "source": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer",
+    "traced_on": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.1825806,
+       39.954983
+      ],
+      [
+       -75.1820368,
+       39.9549145
+      ],
+      [
+       -75.1817648,
+       39.9548829
+      ],
+      [
+       -75.1816437,
+       39.9548697
+      ],
+      [
+       -75.1815522,
+       39.9548616
+      ],
+      [
+       -75.1814904,
+       39.9548588
+      ],
+      [
+       -75.1814583,
+       39.954861
+      ],
+      [
+       -75.1814238,
+       39.9548708
+      ],
+      [
+       -75.1813649,
+       39.9548807
+      ],
+      [
+       -75.181351,
+       39.9548616
+      ],
+      [
+       -75.1813434,
+       39.9548519
+      ],
+      [
+       -75.1813346,
+       39.9548416
+      ],
+      [
+       -75.1813247,
+       39.9548308
+      ],
+      [
+       -75.1813135,
+       39.9548195
+      ],
+      [
+       -75.1813008,
+       39.9548082
+      ],
+      [
+       -75.1812863,
+       39.9547973
+      ],
+      [
+       -75.1812699,
+       39.9547869
+      ],
+      [
+       -75.1812517,
+       39.9547768
+      ],
+      [
+       -75.1812335,
+       39.954768
+      ],
+      [
+       -75.181217,
+       39.954761
+      ],
+      [
+       -75.1812022,
+       39.954756
+      ],
+      [
+       -75.1811892,
+       39.9547529
+      ],
+      [
+       -75.181165,
+       39.9547486
+      ],
+      [
+       -75.1811809,
+       39.9547152
+      ],
+      [
+       -75.1811897,
+       39.9547001
+      ],
+      [
+       -75.1812002,
+       39.9546884
+      ],
+      [
+       -75.1812124,
+       39.95468
+      ],
+      [
+       -75.1812263,
+       39.9546749
+      ],
+      [
+       -75.1812465,
+       39.9546729
+      ],
+      [
+       -75.1812776,
+       39.9546737
+      ],
+      [
+       -75.1813195,
+       39.9546773
+      ],
+      [
+       -75.1813723,
+       39.9546838
+      ],
+      [
+       -75.1814888,
+       39.9546995
+      ],
+      [
+       -75.1820034,
+       39.9547659
+      ],
+      [
+       -75.1825862,
+       39.954833
+      ],
+      [
+       -75.1825806,
+       39.954983
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "place": "30th Street Station",
+    "name": "south plaza",
+    "kind": "paved",
+    "source": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer",
+    "traced_on": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.1828736,
+       39.956403
+      ],
+      [
+       -75.1828467,
+       39.9564024
+      ],
+      [
+       -75.1828337,
+       39.9564006
+      ],
+      [
+       -75.1828216,
+       39.956396
+      ],
+      [
+       -75.1828105,
+       39.9563886
+      ],
+      [
+       -75.1828004,
+       39.9563783
+      ],
+      [
+       -75.1827889,
+       39.9563674
+      ],
+      [
+       -75.1827738,
+       39.9563582
+      ],
+      [
+       -75.182755,
+       39.9563508
+      ],
+      [
+       -75.1827327,
+       39.956345
+      ],
+      [
+       -75.182708,
+       39.9563408
+      ],
+      [
+       -75.1826823,
+       39.956338
+      ],
+      [
+       -75.1826557,
+       39.9563365
+      ],
+      [
+       -75.1826281,
+       39.9563363
+      ],
+      [
+       -75.1826011,
+       39.956338
+      ],
+      [
+       -75.1825763,
+       39.9563421
+      ],
+      [
+       -75.1825538,
+       39.9563485
+      ],
+      [
+       -75.1825336,
+       39.9563573
+      ],
+      [
+       -75.182515,
+       39.9563658
+      ],
+      [
+       -75.1824973,
+       39.9563712
+      ],
+      [
+       -75.1824806,
+       39.9563736
+      ],
+      [
+       -75.1824648,
+       39.9563731
+      ],
+      [
+       -75.1824342,
+       39.9563689
+      ],
+      [
+       -75.182461,
+       39.9562149
+      ],
+      [
+       -75.1824827,
+       39.9561174
+      ],
+      [
+       -75.1824928,
+       39.9560742
+      ],
+      [
+       -75.1825015,
+       39.9560421
+      ],
+      [
+       -75.1825087,
+       39.9560212
+      ],
+      [
+       -75.1825144,
+       39.9560114
+      ],
+      [
+       -75.1825249,
+       39.956008
+      ],
+      [
+       -75.1825463,
+       39.9560063
+      ],
+      [
+       -75.1825786,
+       39.9560063
+      ],
+      [
+       -75.1826217,
+       39.956008
+      ],
+      [
+       -75.182719,
+       39.9560131
+      ],
+      [
+       -75.1827397,
+       39.9559616
+      ],
+      [
+       -75.1827493,
+       39.9559348
+      ],
+      [
+       -75.1827577,
+       39.9559058
+      ],
+      [
+       -75.1827647,
+       39.9558746
+      ],
+      [
+       -75.1827704,
+       39.9558412
+      ],
+      [
+       -75.1827805,
+       39.9557722
+      ],
+      [
+       -75.1828055,
+       39.9555882
+      ],
+      [
+       -75.1827131,
+       39.9555746
+      ],
+      [
+       -75.1826059,
+       39.9555549
+      ],
+      [
+       -75.1826251,
+       39.955365
+      ],
+      [
+       -75.182641,
+       39.9552616
+      ],
+      [
+       -75.1826493,
+       39.9552142
+      ],
+      [
+       -75.1826585,
+       39.9551754
+      ],
+      [
+       -75.1826684,
+       39.9551454
+      ],
+      [
+       -75.1826791,
+       39.955124
+      ],
+      [
+       -75.1826913,
+       39.9551075
+      ],
+      [
+       -75.1827054,
+       39.9550921
+      ],
+      [
+       -75.1827216,
+       39.9550779
+      ],
+      [
+       -75.1827398,
+       39.9550648
+      ],
+      [
+       -75.18276,
+       39.9550526
+      ],
+      [
+       -75.1827819,
+       39.9550412
+      ],
+      [
+       -75.1828058,
+       39.9550306
+      ],
+      [
+       -75.1828314,
+       39.9550207
+      ],
+      [
+       -75.182858,
+       39.9550122
+      ],
+      [
+       -75.1828845,
+       39.9550056
+      ],
+      [
+       -75.1829109,
+       39.955001
+      ],
+      [
+       -75.1829372,
+       39.9549983
+      ],
+      [
+       -75.182963,
+       39.9549976
+      ],
+      [
+       -75.1829877,
+       39.9549992
+      ],
+      [
+       -75.1830115,
+       39.9550031
+      ],
+      [
+       -75.1830342,
+       39.9550091
+      ],
+      [
+       -75.1830554,
+       39.955017
+      ],
+      [
+       -75.1830744,
+       39.9550264
+      ],
+      [
+       -75.1830913,
+       39.9550374
+      ],
+      [
+       -75.1831061,
+       39.9550499
+      ],
+      [
+       -75.183119,
+       39.9550634
+      ],
+      [
+       -75.1831302,
+       39.9550771
+      ],
+      [
+       -75.1831397,
+       39.9550912
+      ],
+      [
+       -75.1831475,
+       39.9551056
+      ],
+      [
+       -75.1831525,
+       39.9551216
+      ],
+      [
+       -75.1831537,
+       39.9551404
+      ],
+      [
+       -75.183151,
+       39.9551619
+      ],
+      [
+       -75.1831444,
+       39.9551863
+      ],
+      [
+       -75.1831275,
+       39.9552378
+      ],
+      [
+       -75.1830404,
+       39.9556396
+      ],
+      [
+       -75.1829502,
+       39.9560413
+      ],
+      [
+       -75.1828882,
+       39.9562937
+      ],
+      [
+       -75.1828736,
+       39.956403
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "place": "30th Street Station",
+    "name": "west drive",
+    "kind": "drive",
+    "source": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer",
+    "traced_on": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.1827475,
+       39.9550829
+      ],
+      [
+       -75.1825776,
+       39.9550603
+      ],
+      [
+       -75.1820922,
+       39.9549984
+      ],
+      [
+       -75.1817764,
+       39.9549631
+      ],
+      [
+       -75.1816367,
+       39.9549479
+      ],
+      [
+       -75.1815335,
+       39.9549375
+      ],
+      [
+       -75.1814666,
+       39.9549319
+      ],
+      [
+       -75.1814361,
+       39.9549311
+      ],
+      [
+       -75.1814246,
+       39.9549332
+      ],
+      [
+       -75.1814146,
+       39.9549363
+      ],
+      [
+       -75.1814061,
+       39.9549403
+      ],
+      [
+       -75.181399,
+       39.9549453
+      ],
+      [
+       -75.1813864,
+       39.9549563
+      ],
+      [
+       -75.1812855,
+       39.9549165
+      ],
+      [
+       -75.1812966,
+       39.9548792
+      ],
+      [
+       -75.1813308,
+       39.95488
+      ],
+      [
+       -75.1813475,
+       39.95488
+      ],
+      [
+       -75.1813637,
+       39.9548793
+      ],
+      [
+       -75.1813793,
+       39.9548779
+      ],
+      [
+       -75.1813943,
+       39.9548758
+      ],
+      [
+       -75.1814238,
+       39.9548708
+      ],
+      [
+       -75.1814583,
+       39.954861
+      ],
+      [
+       -75.1814904,
+       39.9548588
+      ],
+      [
+       -75.1815522,
+       39.9548616
+      ],
+      [
+       -75.1816437,
+       39.9548697
+      ],
+      [
+       -75.1817648,
+       39.9548829
+      ],
+      [
+       -75.1820368,
+       39.9549145
+      ],
+      [
+       -75.1825806,
+       39.954983
+      ],
+      [
+       -75.1826338,
+       39.9549947
+      ],
+      [
+       -75.1826591,
+       39.9549998
+      ],
+      [
+       -75.1826816,
+       39.9550033
+      ],
+      [
+       -75.1827015,
+       39.9550053
+      ],
+      [
+       -75.1827187,
+       39.9550056
+      ],
+      [
+       -75.1827505,
+       39.9550048
+      ],
+      [
+       -75.1827475,
+       39.9550829
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "place": "30th Street Station",
+    "name": "south drive",
+    "kind": "drive",
+    "source": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer",
+    "traced_on": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.1811723,
+       39.956088
+      ],
+      [
+       -75.1809787,
+       39.9560549
+      ],
+      [
+       -75.1809872,
+       39.9560262
+      ],
+      [
+       -75.1809899,
+       39.9560115
+      ],
+      [
+       -75.1809893,
+       39.955996
+      ],
+      [
+       -75.1809855,
+       39.9559797
+      ],
+      [
+       -75.1809784,
+       39.9559626
+      ],
+      [
+       -75.1809686,
+       39.9559443
+      ],
+      [
+       -75.1809564,
+       39.9559246
+      ],
+      [
+       -75.180942,
+       39.9559034
+      ],
+      [
+       -75.1809253,
+       39.9558807
+      ],
+      [
+       -75.1809106,
+       39.9558544
+      ],
+      [
+       -75.1809022,
+       39.9558225
+      ],
+      [
+       -75.1809001,
+       39.9557849
+      ],
+      [
+       -75.1809043,
+       39.9557418
+      ],
+      [
+       -75.180919,
+       39.9556498
+      ],
+      [
+       -75.180948,
+       39.9554774
+      ],
+      [
+       -75.1809615,
+       39.9554201
+      ],
+      [
+       -75.1809695,
+       39.9553932
+      ],
+      [
+       -75.1809802,
+       39.95537
+      ],
+      [
+       -75.1809936,
+       39.9553505
+      ],
+      [
+       -75.1810097,
+       39.9553346
+      ],
+      [
+       -75.1810301,
+       39.9553198
+      ],
+      [
+       -75.1810567,
+       39.9553032
+      ],
+      [
+       -75.1810895,
+       39.955285
+      ],
+      [
+       -75.1811284,
+       39.9552652
+      ],
+      [
+       -75.1811657,
+       39.9552455
+      ],
+      [
+       -75.1811936,
+       39.9552277
+      ],
+      [
+       -75.181212,
+       39.9552119
+      ],
+      [
+       -75.1812209,
+       39.955198
+      ],
+      [
+       -75.1812294,
+       39.9551723
+      ],
+      [
+       -75.1812597,
+       39.9549653
+      ],
+      [
+       -75.1812626,
+       39.9549481
+      ],
+      [
+       -75.1812648,
+       39.9549392
+      ],
+      [
+       -75.1812687,
+       39.9549296
+      ],
+      [
+       -75.1812742,
+       39.9549195
+      ],
+      [
+       -75.1812813,
+       39.9549087
+      ],
+      [
+       -75.1812971,
+       39.9548866
+      ],
+      [
+       -75.1812733,
+       39.9548635
+      ],
+      [
+       -75.1812607,
+       39.9548528
+      ],
+      [
+       -75.1812469,
+       39.9548438
+      ],
+      [
+       -75.1812317,
+       39.9548363
+      ],
+      [
+       -75.1812153,
+       39.9548305
+      ],
+      [
+       -75.1811986,
+       39.9548265
+      ],
+      [
+       -75.1811824,
+       39.9548243
+      ],
+      [
+       -75.1811668,
+       39.954824
+      ],
+      [
+       -75.1811518,
+       39.9548256
+      ],
+      [
+       -75.1811224,
+       39.9548307
+      ],
+      [
+       -75.1811555,
+       39.9547484
+      ],
+      [
+       -75.1811889,
+       39.9547567
+      ],
+      [
+       -75.1812059,
+       39.9547615
+      ],
+      [
+       -75.1812237,
+       39.9547678
+      ],
+      [
+       -75.1812421,
+       39.9547756
+      ],
+      [
+       -75.1812613,
+       39.9547848
+      ],
+      [
+       -75.1812798,
+       39.9547952
+      ],
+      [
+       -75.1812962,
+       39.9548064
+      ],
+      [
+       -75.1813107,
+       39.9548184
+      ],
+      [
+       -75.1813232,
+       39.9548312
+      ],
+      [
+       -75.1813341,
+       39.9548444
+      ],
+      [
+       -75.181344,
+       39.9548576
+      ],
+      [
+       -75.1813526,
+       39.9548708
+      ],
+      [
+       -75.1813602,
+       39.9548839
+      ],
+      [
+       -75.1813665,
+       39.9548972
+      ],
+      [
+       -75.1813714,
+       39.9549109
+      ],
+      [
+       -75.1813748,
+       39.9549248
+      ],
+      [
+       -75.1813768,
+       39.9549391
+      ],
+      [
+       -75.1813771,
+       39.9549571
+      ],
+      [
+       -75.1813752,
+       39.9549823
+      ],
+      [
+       -75.1813712,
+       39.9550147
+      ],
+      [
+       -75.181365,
+       39.9550542
+      ],
+      [
+       -75.1813505,
+       39.9551404
+      ],
+      [
+       -75.181311,
+       39.9553933
+      ],
+      [
+       -75.1812361,
+       39.9553916
+      ],
+      [
+       -75.1811838,
+       39.9553875
+      ],
+      [
+       -75.1811592,
+       39.9553877
+      ],
+      [
+       -75.1811377,
+       39.9553923
+      ],
+      [
+       -75.1811193,
+       39.9554012
+      ],
+      [
+       -75.1811041,
+       39.9554146
+      ],
+      [
+       -75.1810908,
+       39.9554365
+      ],
+      [
+       -75.1810785,
+       39.955471
+      ],
+      [
+       -75.1810671,
+       39.9555181
+      ],
+      [
+       -75.1810567,
+       39.9555779
+      ],
+      [
+       -75.1810367,
+       39.9557101
+      ],
+      [
+       -75.1810248,
+       39.9558252
+      ],
+      [
+       -75.1810694,
+       39.9558349
+      ],
+      [
+       -75.1810917,
+       39.9558393
+      ],
+      [
+       -75.1811141,
+       39.9558431
+      ],
+      [
+       -75.1811365,
+       39.9558461
+      ],
+      [
+       -75.1811589,
+       39.9558484
+      ],
+      [
+       -75.1812037,
+       39.9558523
+      ],
+      [
+       -75.1811723,
+       39.956088
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "place": "30th Street Station",
+    "name": "east drive",
+    "kind": "drive",
+    "source": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer",
+    "traced_on": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.181138,
+       39.9562108
+      ],
+      [
+       -75.180671,
+       39.956142
+      ],
+      [
+       -75.1807204,
+       39.9560382
+      ],
+      [
+       -75.1808566,
+       39.9560412
+      ],
+      [
+       -75.1809209,
+       39.956044
+      ],
+      [
+       -75.1809775,
+       39.956049
+      ],
+      [
+       -75.1810264,
+       39.9560565
+      ],
+      [
+       -75.1810677,
+       39.9560664
+      ],
+      [
+       -75.1811427,
+       39.9560884
+      ],
+      [
+       -75.181138,
+       39.9562108
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "place": "30th Street Station",
+    "name": "north-east lot",
+    "kind": "drive",
+    "source": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer",
+    "traced_on": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.1828617,
+       39.956322
+      ],
+      [
+       -75.1828039,
+       39.9563034
+      ],
+      [
+       -75.182773,
+       39.9562949
+      ],
+      [
+       -75.1827378,
+       39.9562882
+      ],
+      [
+       -75.1826985,
+       39.9562832
+      ],
+      [
+       -75.1826549,
+       39.9562798
+      ],
+      [
+       -75.1825637,
+       39.9562749
+      ],
+      [
+       -75.1825597,
+       39.9562604
+      ],
+      [
+       -75.1825594,
+       39.9562525
+      ],
+      [
+       -75.1825623,
+       39.9562432
+      ],
+      [
+       -75.1825684,
+       39.9562325
+      ],
+      [
+       -75.1825777,
+       39.9562204
+      ],
+      [
+       -75.1825902,
+       39.9562079
+      ],
+      [
+       -75.1826057,
+       39.9561958
+      ],
+      [
+       -75.1826241,
+       39.9561842
+      ],
+      [
+       -75.1826455,
+       39.9561729
+      ],
+      [
+       -75.1826913,
+       39.9561509
+      ],
+      [
+       -75.1827411,
+       39.9561232
+      ],
+      [
+       -75.182764,
+       39.9561093
+      ],
+      [
+       -75.182783,
+       39.9560953
+      ],
+      [
+       -75.182798,
+       39.9560812
+      ],
+      [
+       -75.1828091,
+       39.956067
+      ],
+      [
+       -75.1828176,
+       39.956051
+      ],
+      [
+       -75.1828247,
+       39.9560313
+      ],
+      [
+       -75.1828305,
+       39.956008
+      ],
+      [
+       -75.1828349,
+       39.9559811
+      ],
+      [
+       -75.1828392,
+       39.9559549
+      ],
+      [
+       -75.1828449,
+       39.9559337
+      ],
+      [
+       -75.1828519,
+       39.9559177
+      ],
+      [
+       -75.1828602,
+       39.9559067
+      ],
+      [
+       -75.1828679,
+       39.9558975
+      ],
+      [
+       -75.1828733,
+       39.9558868
+      ],
+      [
+       -75.1828763,
+       39.9558746
+      ],
+      [
+       -75.1828769,
+       39.9558609
+      ],
+      [
+       -75.1828773,
+       39.9558471
+      ],
+      [
+       -75.1828799,
+       39.9558347
+      ],
+      [
+       -75.1828846,
+       39.9558237
+      ],
+      [
+       -75.1828914,
+       39.9558139
+      ],
+      [
+       -75.1829006,
+       39.9558058
+      ],
+      [
+       -75.1829125,
+       39.9557994
+      ],
+      [
+       -75.1829272,
+       39.9557948
+      ],
+      [
+       -75.1829447,
+       39.955792
+      ],
+      [
+       -75.1829823,
+       39.9557883
+      ],
+      [
+       -75.1829824,
+       39.955846
+      ],
+      [
+       -75.1829813,
+       39.9558724
+      ],
+      [
+       -75.1829779,
+       39.9558942
+      ],
+      [
+       -75.1829723,
+       39.9559112
+      ],
+      [
+       -75.1829644,
+       39.9559234
+      ],
+      [
+       -75.1829562,
+       39.9559366
+      ],
+      [
+       -75.1829493,
+       39.9559562
+      ],
+      [
+       -75.1829439,
+       39.9559824
+      ],
+      [
+       -75.18294,
+       39.9560152
+      ],
+      [
+       -75.1829335,
+       39.9560871
+      ],
+      [
+       -75.1828983,
+       39.9562247
+      ],
+      [
+       -75.1828617,
+       39.956322
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "place": "30th Street Station",
+    "name": "island, north-west",
+    "kind": "paved",
+    "source": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer",
+    "traced_on": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.1828815,
+       39.9558783
+      ],
+      [
+       -75.182765,
+       39.9558665
+      ],
+      [
+       -75.1827769,
+       39.9557894
+      ],
+      [
+       -75.1828963,
+       39.9558037
+      ],
+      [
+       -75.1828815,
+       39.9558783
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "place": "30th Street Station",
+    "name": "crossing to the west door",
+    "kind": "paved",
+    "source": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer",
+    "traced_on": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.1829897,
+       39.9557907
+      ],
+      [
+       -75.1829071,
+       39.9557958
+      ],
+      [
+       -75.1829101,
+       39.9557163
+      ],
+      [
+       -75.1829108,
+       39.9556786
+      ],
+      [
+       -75.1829099,
+       39.9556451
+      ],
+      [
+       -75.1829075,
+       39.9556157
+      ],
+      [
+       -75.1829036,
+       39.9555904
+      ],
+      [
+       -75.1828976,
+       39.9555678
+      ],
+      [
+       -75.1828893,
+       39.9555461
+      ],
+      [
+       -75.1828786,
+       39.9555255
+      ],
+      [
+       -75.1828656,
+       39.9555059
+      ],
+      [
+       -75.182851,
+       39.9554876
+      ],
+      [
+       -75.182836,
+       39.9554707
+      ],
+      [
+       -75.1828204,
+       39.9554552
+      ],
+      [
+       -75.1828043,
+       39.9554411
+      ],
+      [
+       -75.1827903,
+       39.9554262
+      ],
+      [
+       -75.1827812,
+       39.9554082
+      ],
+      [
+       -75.1827768,
+       39.955387
+      ],
+      [
+       -75.1827773,
+       39.9553627
+      ],
+      [
+       -75.182783,
+       39.9553109
+      ],
+      [
+       -75.1827968,
+       39.955242
+      ],
+      [
+       -75.1828041,
+       39.9552101
+      ],
+      [
+       -75.1828122,
+       39.9551832
+      ],
+      [
+       -75.182821,
+       39.9551614
+      ],
+      [
+       -75.1828305,
+       39.9551447
+      ],
+      [
+       -75.1828413,
+       39.9551309
+      ],
+      [
+       -75.182854,
+       39.9551178
+      ],
+      [
+       -75.1828685,
+       39.9551055
+      ],
+      [
+       -75.1828849,
+       39.955094
+      ],
+      [
+       -75.1829026,
+       39.9550841
+      ],
+      [
+       -75.1829211,
+       39.9550768
+      ],
+      [
+       -75.1829405,
+       39.955072
+      ],
+      [
+       -75.1829607,
+       39.9550697
+      ],
+      [
+       -75.1829809,
+       39.95507
+      ],
+      [
+       -75.183,
+       39.9550728
+      ],
+      [
+       -75.183018,
+       39.955078
+      ],
+      [
+       -75.1830351,
+       39.9550858
+      ],
+      [
+       -75.1830507,
+       39.9550957
+      ],
+      [
+       -75.1830646,
+       39.9551074
+      ],
+      [
+       -75.1830767,
+       39.9551208
+      ],
+      [
+       -75.1830871,
+       39.955136
+      ],
+      [
+       -75.1830947,
+       39.9551558
+      ],
+      [
+       -75.1830983,
+       39.9551831
+      ],
+      [
+       -75.1830979,
+       39.9552179
+      ],
+      [
+       -75.1830937,
+       39.9552602
+      ],
+      [
+       -75.1830812,
+       39.9553522
+      ],
+      [
+       -75.1830359,
+       39.9555588
+      ],
+      [
+       -75.1830074,
+       39.9557196
+      ],
+      [
+       -75.1829897,
+       39.9557907
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "place": "30th Street Station",
+    "name": "island, south-west",
+    "kind": "paved",
+    "source": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer",
+    "traced_on": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.1829853,
+       39.9554308
+      ],
+      [
+       -75.1829009,
+       39.9554231
+      ],
+      [
+       -75.1828633,
+       39.9554183
+      ],
+      [
+       -75.182835,
+       39.9554115
+      ],
+      [
+       -75.182816,
+       39.9554028
+      ],
+      [
+       -75.1828061,
+       39.9553921
+      ],
+      [
+       -75.1828025,
+       39.9553776
+      ],
+      [
+       -75.1828018,
+       39.9553574
+      ],
+      [
+       -75.1828042,
+       39.9553315
+      ],
+      [
+       -75.1828096,
+       39.9552999
+      ],
+      [
+       -75.1828235,
+       39.955231
+      ],
+      [
+       -75.1828494,
+       39.9551393
+      ],
+      [
+       -75.1829391,
+       39.9551471
+      ],
+      [
+       -75.1830432,
+       39.9551667
+      ],
+      [
+       -75.1830156,
+       39.9553045
+      ],
+      [
+       -75.1829853,
+       39.9554308
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "place": "30th Street Station",
+    "name": "south-west lot",
+    "kind": "drive",
+    "source": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer",
+    "traced_on": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.1825703,
+       39.9560997
+      ],
+      [
+       -75.1825795,
+       39.9560157
+      ],
+      [
+       -75.1826956,
+       39.9560356
+      ],
+      [
+       -75.1825703,
+       39.9560997
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "place": "30th Street Station",
+    "name": "kerb by the north-west portico",
+    "kind": "paved",
+    "source": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer",
+    "traced_on": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.1811102,
+       39.9559448
+      ],
+      [
+       -75.1810724,
+       39.9559139
+      ],
+      [
+       -75.1810558,
+       39.9558989
+      ],
+      [
+       -75.1810436,
+       39.9558847
+      ],
+      [
+       -75.1810358,
+       39.9558714
+      ],
+      [
+       -75.1810325,
+       39.9558588
+      ],
+      [
+       -75.1810305,
+       39.9558346
+      ],
+      [
+       -75.1811409,
+       39.9558486
+      ],
+      [
+       -75.1811102,
+       39.9559448
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "place": "30th Street Station",
+    "name": "kerb by the north-east portico",
+    "kind": "paved",
+    "source": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer",
+    "traced_on": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.1812392,
+       39.9553894
+      ],
+      [
+       -75.181124,
+       39.9553822
+      ],
+      [
+       -75.1812241,
+       39.9553129
+      ],
+      [
+       -75.1812329,
+       39.9553177
+      ],
+      [
+       -75.1812367,
+       39.9553219
+      ],
+      [
+       -75.1812392,
+       39.9553297
+      ],
+      [
+       -75.1812404,
+       39.955341
+      ],
+      [
+       -75.1812404,
+       39.9553559
+      ],
+      [
+       -75.1812392,
+       39.9553894
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "place": "30th Street Station",
+    "name": "kerb by the south-east portico",
+    "kind": "paved",
+    "source": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer",
+    "traced_on": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.1809517,
+       39.9560107
+      ],
+      [
+       -75.1807519,
+       39.9560039
+      ],
+      [
+       -75.1807973,
+       39.9558067
+      ],
+      [
+       -75.180873,
+       39.9558084
+      ],
+      [
+       -75.180922,
+       39.9559145
+      ],
+      [
+       -75.1809398,
+       39.955944
+      ],
+      [
+       -75.1809474,
+       39.9559581
+      ],
+      [
+       -75.1809524,
+       39.9559708
+      ],
+      [
+       -75.1809548,
+       39.9559822
+      ],
+      [
+       -75.1809546,
+       39.9559921
+      ],
+      [
+       -75.1809517,
+       39.9560107
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "place": "30th Street Station",
+    "name": "bed, north-east",
+    "kind": "planting",
+    "source": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer",
+    "traced_on": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.1809834,
+       39.9552921
+      ],
+      [
+       -75.1810516,
+       39.9550896
+      ],
+      [
+       -75.1810968,
+       39.9549973
+      ],
+      [
+       -75.1811185,
+       39.9549553
+      ],
+      [
+       -75.1811385,
+       39.9549217
+      ],
+      [
+       -75.1811567,
+       39.9548964
+      ],
+      [
+       -75.1811732,
+       39.9548795
+      ],
+      [
+       -75.1812045,
+       39.954854
+      ],
+      [
+       -75.1812327,
+       39.9548692
+      ],
+      [
+       -75.1812442,
+       39.9548809
+      ],
+      [
+       -75.1812506,
+       39.9549009
+      ],
+      [
+       -75.1812519,
+       39.9549292
+      ],
+      [
+       -75.181248,
+       39.9549657
+      ],
+      [
+       -75.181235,
+       39.955047
+      ],
+      [
+       -75.1812208,
+       39.9551225
+      ],
+      [
+       -75.1812076,
+       39.9551585
+      ],
+      [
+       -75.1811823,
+       39.9551909
+      ],
+      [
+       -75.1811447,
+       39.9552197
+      ],
+      [
+       -75.181095,
+       39.955245
+      ],
+      [
+       -75.1809834,
+       39.9552921
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "place": "30th Street Station",
+    "name": "bed, south-east",
+    "kind": "planting",
+    "source": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer",
+    "traced_on": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.1825183,
+       39.9548622
+      ],
+      [
+       -75.182474,
+       39.9548567
+      ],
+      [
+       -75.1824771,
+       39.9548419
+      ],
+      [
+       -75.1825214,
+       39.9548474
+      ],
+      [
+       -75.1825183,
+       39.9548622
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "place": "30th Street Station",
+    "name": "planter 1",
+    "kind": "planting",
+    "source": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer",
+    "traced_on": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.1824328,
+       39.9548528
+      ],
+      [
+       -75.1823885,
+       39.9548473
+      ],
+      [
+       -75.1823916,
+       39.9548324
+      ],
+      [
+       -75.1824359,
+       39.9548379
+      ],
+      [
+       -75.1824328,
+       39.9548528
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "place": "30th Street Station",
+    "name": "planter 2",
+    "kind": "planting",
+    "source": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer",
+    "traced_on": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.1823493,
+       39.9548419
+      ],
+      [
+       -75.182305,
+       39.9548364
+      ],
+      [
+       -75.1823081,
+       39.9548216
+      ],
+      [
+       -75.1823524,
+       39.9548271
+      ],
+      [
+       -75.1823493,
+       39.9548419
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "place": "30th Street Station",
+    "name": "planter 3",
+    "kind": "planting",
+    "source": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer",
+    "traced_on": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.1822658,
+       39.9548318
+      ],
+      [
+       -75.1822215,
+       39.9548263
+      ],
+      [
+       -75.1822246,
+       39.9548114
+      ],
+      [
+       -75.1822689,
+       39.9548169
+      ],
+      [
+       -75.1822658,
+       39.9548318
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "place": "30th Street Station",
+    "name": "planter 4",
+    "kind": "planting",
+    "source": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer",
+    "traced_on": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.1821833,
+       39.9548209
+      ],
+      [
+       -75.182139,
+       39.9548154
+      ],
+      [
+       -75.1821421,
+       39.9548006
+      ],
+      [
+       -75.1821864,
+       39.9548061
+      ],
+      [
+       -75.1821833,
+       39.9548209
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "place": "30th Street Station",
+    "name": "planter 5",
+    "kind": "planting",
+    "source": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer",
+    "traced_on": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.1821007,
+       39.9548108
+      ],
+      [
+       -75.1820564,
+       39.9548053
+      ],
+      [
+       -75.1820595,
+       39.9547905
+      ],
+      [
+       -75.1821038,
+       39.954796
+      ],
+      [
+       -75.1821007,
+       39.9548108
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "place": "30th Street Station",
+    "name": "planter 6",
+    "kind": "planting",
+    "source": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer",
+    "traced_on": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.1820182,
+       39.9548007
+      ],
+      [
+       -75.1819739,
+       39.9547952
+      ],
+      [
+       -75.181977,
+       39.9547804
+      ],
+      [
+       -75.1820213,
+       39.9547859
+      ],
+      [
+       -75.1820182,
+       39.9548007
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "place": "30th Street Station",
+    "name": "planter 7",
+    "kind": "planting",
+    "source": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer",
+    "traced_on": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.1819356,
+       39.9547906
+      ],
+      [
+       -75.1818913,
+       39.9547851
+      ],
+      [
+       -75.1818944,
+       39.9547703
+      ],
+      [
+       -75.1819387,
+       39.9547758
+      ],
+      [
+       -75.1819356,
+       39.9547906
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "place": "30th Street Station",
+    "name": "planter 8",
+    "kind": "planting",
+    "source": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer",
+    "traced_on": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.1818531,
+       39.9547805
+      ],
+      [
+       -75.1818088,
+       39.954775
+      ],
+      [
+       -75.1818119,
+       39.9547602
+      ],
+      [
+       -75.1818562,
+       39.9547657
+      ],
+      [
+       -75.1818531,
+       39.9547805
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "place": "30th Street Station",
+    "name": "planter 9",
+    "kind": "planting",
+    "source": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer",
+    "traced_on": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.1817734,
+       39.9547704
+      ],
+      [
+       -75.1817292,
+       39.9547649
+      ],
+      [
+       -75.1817323,
+       39.9547501
+      ],
+      [
+       -75.1817766,
+       39.9547556
+      ],
+      [
+       -75.1817734,
+       39.9547704
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "place": "30th Street Station",
+    "name": "planter 10",
+    "kind": "planting",
+    "source": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer",
+    "traced_on": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.1816928,
+       39.9547604
+      ],
+      [
+       -75.1816486,
+       39.9547549
+      ],
+      [
+       -75.1816517,
+       39.95474
+      ],
+      [
+       -75.181696,
+       39.9547455
+      ],
+      [
+       -75.1816928,
+       39.9547604
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "place": "30th Street Station",
+    "name": "planter 11",
+    "kind": "planting",
+    "source": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer",
+    "traced_on": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.1816103,
+       39.9547495
+      ],
+      [
+       -75.181566,
+       39.954744
+      ],
+      [
+       -75.1815691,
+       39.9547292
+      ],
+      [
+       -75.1816134,
+       39.9547347
+      ],
+      [
+       -75.1816103,
+       39.9547495
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "place": "30th Street Station",
+    "name": "planter 12",
+    "kind": "planting",
+    "source": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer",
+    "traced_on": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.1815278,
+       39.9547394
+      ],
+      [
+       -75.1814835,
+       39.9547339
+      ],
+      [
+       -75.1814866,
+       39.9547191
+      ],
+      [
+       -75.1815309,
+       39.9547246
+      ],
+      [
+       -75.1815278,
+       39.9547394
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "place": "30th Street Station",
+    "name": "planter 13",
+    "kind": "planting",
+    "source": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer",
+    "traced_on": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.1822923,
+       39.9549158
+      ],
+      [
+       -75.1822576,
+       39.9549115
+      ],
+      [
+       -75.182267,
+       39.9548671
+      ],
+      [
+       -75.1823016,
+       39.9548714
+      ],
+      [
+       -75.1822923,
+       39.9549158
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "place": "30th Street Station",
+    "name": "planter 14",
+    "kind": "planting",
+    "source": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer",
+    "traced_on": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.1819301,
+       39.9548692
+      ],
+      [
+       -75.1818858,
+       39.9548637
+      ],
+      [
+       -75.1818951,
+       39.9548192
+      ],
+      [
+       -75.1819394,
+       39.9548247
+      ],
+      [
+       -75.1819301,
+       39.9548692
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "place": "30th Street Station",
+    "name": "planter 15",
+    "kind": "planting",
+    "source": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer",
+    "traced_on": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.1818009,
+       39.9548547
+      ],
+      [
+       -75.1817624,
+       39.9548499
+      ],
+      [
+       -75.1817717,
+       39.9548055
+      ],
+      [
+       -75.1818102,
+       39.9548103
+      ],
+      [
+       -75.1818009,
+       39.9548547
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "place": "30th Street Station",
+    "name": "planter 16",
+    "kind": "planting",
+    "source": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer",
+    "traced_on": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.1816631,
+       39.9548366
+      ],
+      [
+       -75.1816245,
+       39.9548318
+      ],
+      [
+       -75.1816339,
+       39.9547874
+      ],
+      [
+       -75.1816724,
+       39.9547922
+      ],
+      [
+       -75.1816631,
+       39.9548366
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "place": "30th Street Station",
+    "name": "planter 17",
+    "kind": "planting",
+    "source": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer",
+    "traced_on": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.1815231,
+       39.9548215
+      ],
+      [
+       -75.1814846,
+       39.9548167
+      ],
+      [
+       -75.1814939,
+       39.9547722
+      ],
+      [
+       -75.1815325,
+       39.954777
+      ],
+      [
+       -75.1815231,
+       39.9548215
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "place": "30th Street Station",
+    "name": "planter 18",
+    "kind": "planting",
+    "source": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer",
+    "traced_on": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.1814034,
+       39.9548246
+      ],
+      [
+       -75.1813687,
+       39.9548203
+      ],
+      [
+       -75.1813796,
+       39.9547684
+      ],
+      [
+       -75.1814142,
+       39.9547727
+      ],
+      [
+       -75.1814034,
+       39.9548246
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "place": "30th Street Station",
+    "name": "planter 19",
+    "kind": "planting",
+    "source": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer",
+    "traced_on": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer"
+   }
+  }
+ ]
+}

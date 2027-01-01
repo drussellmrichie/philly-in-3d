@@ -1,0 +1,22 @@
+# OpenStreetMap ways tagged as bridges that a survey shows carry their road or track on the ground: the terrain step
+# (pipeline/terrain.py `_structure_chains`) reads them as no structure, so the line is drawn on the ground there. Each
+# entry needs a survey that measured the line's own surface, not a judgement from a map or a photograph.
+#
+# Schema:
+#   osm_id:  the way's id in data/raw/osm_structures.json or osm_street_bridges.json.
+#   name:    what the way carries, in plain words.
+#   basis:   the survey and what it shows along the way.
+entries:
+  - osm_id: 62634019
+    name: Schuylkill Expressway (I-76) along the Schuylkill's west bank, from University Avenue to Locust Street
+    basis: >-
+      City of Philadelphia LiDAR, April 2025 (tiles 26848E233112N and 26875E233112N): bare-earth points (class 2)
+      within 4 m of the way at all 30 of its samples 20 m apart, 4.5 to 6.6 m NAVD88; bridge-deck points (class 17)
+      at 2 samples only, where the ramps and South Street cross over it. The USGS 3DEP bare earth lies within 0.7 m of
+      that surface at 9 samples in 10.
+  - osm_id: 1000549498
+    name: Schuylkill Expressway (I-76) along the Schuylkill's west bank, from Locust Street to Walnut Street
+    basis: >-
+      City of Philadelphia LiDAR, April 2025 (tile 26875E233112N): bare-earth points (class 2) within 4 m of the way
+      at all 15 of its samples 20 m apart, 5.6 to 6.8 m NAVD88; bridge-deck points (class 17) at 1 sample, where a
+      ramp crosses over it. The USGS 3DEP bare earth lies within 0.3 m of that surface.

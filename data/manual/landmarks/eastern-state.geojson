@@ -1,0 +1,6314 @@
+{
+ "type": "FeatureCollection",
+ "name": "eastern-state",
+ "landmark": "Eastern State Penitentiary",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "cellblock, north",
+    "height_m": 10.2,
+    "start_year": 1829.81,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 1,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "HABS PA-1729, data pages (first prisoner received 22 October 1829; construction 1823-36)",
+      "url": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa1200/pa1207/data/pa1207data.pdf"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     }
+    ],
+    "material": "stone_dark",
+    "material_source": "https://scalar.usc.edu/works/pandemonium/media/ESP%20HSR%20v1.pdf",
+    "material_note": "Eastern State Penitentiary Historic Structure Report, vol. I, p. 309: 'the earlier blocks, built of rough, dark gray stone'; HABS PA-1729 p. 13: Wissahickon schist and Media stone",
+    "form": "gable",
+    "eave_m": 6.2,
+    "roof_material": "membrane_grey",
+    "roof_material_source": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer",
+    "roof_material_note": "2025 aerial photo: a pale to mid grey roof; its covering is not known",
+    "footprint_method": "rectangle or ring read from the 2025 LiDAR roof grid (tools/make_landmark_roofs.py)",
+    "height_source": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+    "notes": "Its line, eave, and ridge are read from the roof grid."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.17256731,
+       39.96848679
+      ],
+      [
+       -75.17255289,
+       39.96914415
+      ],
+      [
+       -75.17270738,
+       39.96914616
+      ],
+      [
+       -75.1727218,
+       39.96848879
+      ],
+      [
+       -75.17256731,
+       39.96848679
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "cellblock, north-west",
+    "height_m": 10.2,
+    "start_year": 1829.81,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 1,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "HABS PA-1729, data pages (first prisoner received 22 October 1829; construction 1823-36)",
+      "url": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa1200/pa1207/data/pa1207data.pdf"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     }
+    ],
+    "material": "stone_dark",
+    "material_source": "https://scalar.usc.edu/works/pandemonium/media/ESP%20HSR%20v1.pdf",
+    "material_note": "Eastern State Penitentiary Historic Structure Report, vol. I, p. 309: 'the earlier blocks, built of rough, dark gray stone'; HABS PA-1729 p. 13: Wissahickon schist and Media stone",
+    "form": "gable",
+    "eave_m": 6.4,
+    "roof_material": "slate",
+    "roof_material_source": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer",
+    "roof_material_note": "2025 aerial photo: a dark grey pitched roof; its covering is not known",
+    "footprint_method": "rectangle or ring read from the 2025 LiDAR roof grid (tools/make_landmark_roofs.py)",
+    "height_source": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+    "notes": "Its line, eave, and ridge are read from the roof grid."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.17275644,
+       39.96847895
+      ],
+      [
+       -75.17352665,
+       39.96912399
+      ],
+      [
+       -75.17362319,
+       39.96905574
+      ],
+      [
+       -75.17285298,
+       39.96841071
+      ],
+      [
+       -75.17275644,
+       39.96847895
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "cellblock, west",
+    "height_m": 10.4,
+    "start_year": 1829.81,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 1,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "HABS PA-1729, data pages (first prisoner received 22 October 1829; construction 1823-36)",
+      "url": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa1200/pa1207/data/pa1207data.pdf"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     }
+    ],
+    "material": "stone_dark",
+    "material_source": "https://scalar.usc.edu/works/pandemonium/media/ESP%20HSR%20v1.pdf",
+    "material_note": "Eastern State Penitentiary Historic Structure Report, vol. I, p. 309: 'the earlier blocks, built of rough, dark gray stone'; HABS PA-1729 p. 13: Wissahickon schist and Media stone",
+    "form": "gable",
+    "eave_m": 6.4,
+    "roof_material": "slate",
+    "roof_material_source": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer",
+    "roof_material_note": "2025 aerial photo: a dark grey pitched roof; its covering is not known",
+    "footprint_method": "rectangle or ring read from the 2025 LiDAR roof grid (tools/make_landmark_roofs.py)",
+    "height_source": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+    "notes": "Its line, eave, and ridge are read from the roof grid."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.1728173,
+       39.96840446
+      ],
+      [
+       -75.17369506,
+       39.96841586
+      ],
+      [
+       -75.17369751,
+       39.96830419
+      ],
+      [
+       -75.17281975,
+       39.9682928
+      ],
+      [
+       -75.1728173,
+       39.96840446
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "cellblock, south-west",
+    "height_m": 11.2,
+    "start_year": 1829.81,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 1,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "HABS PA-1729, data pages (first prisoner received 22 October 1829; construction 1823-36)",
+      "url": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa1200/pa1207/data/pa1207data.pdf"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     }
+    ],
+    "material": "stone_dark",
+    "material_source": "https://scalar.usc.edu/works/pandemonium/media/ESP%20HSR%20v1.pdf",
+    "material_note": "Eastern State Penitentiary Historic Structure Report, vol. I, p. 309: 'the earlier blocks, built of rough, dark gray stone'; HABS PA-1729 p. 13: Wissahickon schist and Media stone",
+    "form": "gable",
+    "eave_m": 6.6,
+    "roof_material": "membrane_grey",
+    "roof_material_source": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer",
+    "roof_material_note": "2025 aerial photo: a pale to mid grey roof; its covering is not known",
+    "footprint_method": "rectangle or ring read from the 2025 LiDAR roof grid (tools/make_landmark_roofs.py)",
+    "height_source": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+    "notes": "Its line, eave, and ridge are read from the roof grid."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.17280583,
+       39.96830135
+      ],
+      [
+       -75.1736739,
+       39.96768659
+      ],
+      [
+       -75.17356293,
+       39.96759382
+      ],
+      [
+       -75.17269485,
+       39.96820858
+      ],
+      [
+       -75.17280583,
+       39.96830135
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "cellblock, west-south-west",
+    "height_m": 10.4,
+    "start_year": 1829.81,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 1,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "HABS PA-1729, data pages (first prisoner received 22 October 1829; construction 1823-36)",
+      "url": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa1200/pa1207/data/pa1207data.pdf"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     }
+    ],
+    "material": "stone_dark",
+    "material_source": "https://scalar.usc.edu/works/pandemonium/media/ESP%20HSR%20v1.pdf",
+    "material_note": "Eastern State Penitentiary Historic Structure Report, vol. I, p. 309: 'the earlier blocks, built of rough, dark gray stone'; HABS PA-1729 p. 13: Wissahickon schist and Media stone",
+    "form": "gable",
+    "eave_m": 9.0,
+    "roof_material": "slate",
+    "roof_material_source": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer",
+    "roof_material_note": "2025 aerial photo: a dark grey pitched roof; its covering is not known",
+    "footprint_method": "rectangle or ring read from the 2025 LiDAR roof grid (tools/make_landmark_roofs.py)",
+    "height_source": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+    "notes": "Its line, eave, and ridge are read from the roof grid."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.17303502,
+       39.96828901
+      ],
+      [
+       -75.1736651,
+       39.96811704
+      ],
+      [
+       -75.17361188,
+       39.9680016
+      ],
+      [
+       -75.1729818,
+       39.96817357
+      ],
+      [
+       -75.17303502,
+       39.96828901
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "cellblock, east-north-east",
+    "height_m": 10.2,
+    "start_year": 1829.81,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 1,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "HABS PA-1729, data pages (first prisoner received 22 October 1829; construction 1823-36)",
+      "url": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa1200/pa1207/data/pa1207data.pdf"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     }
+    ],
+    "material": "stone_dark",
+    "material_source": "https://scalar.usc.edu/works/pandemonium/media/ESP%20HSR%20v1.pdf",
+    "material_note": "Eastern State Penitentiary Historic Structure Report, vol. I, p. 309: 'the earlier blocks, built of rough, dark gray stone'; HABS PA-1729 p. 13: Wissahickon schist and Media stone",
+    "form": "gable",
+    "eave_m": 8.8,
+    "roof_material": "slate",
+    "roof_material_source": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer",
+    "roof_material_note": "2025 aerial photo: a dark grey pitched roof; its covering is not known",
+    "footprint_method": "rectangle or ring read from the 2025 LiDAR roof grid (tools/make_landmark_roofs.py)",
+    "height_source": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+    "notes": "Its line, eave, and ridge are read from the roof grid."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.17217426,
+       39.96850695
+      ],
+      [
+       -75.17159308,
+       39.96885069
+      ],
+      [
+       -75.17167869,
+       39.96893638
+      ],
+      [
+       -75.17225987,
+       39.96859264
+      ],
+      [
+       -75.17217426,
+       39.96850695
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "cellblock, north-east",
+    "height_m": 6.8,
+    "start_year": 1829.81,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 1,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "HABS PA-1729, data pages (first prisoner received 22 October 1829; construction 1823-36)",
+      "url": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa1200/pa1207/data/pa1207data.pdf"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     }
+    ],
+    "material": "stone_dark",
+    "material_source": "https://scalar.usc.edu/works/pandemonium/media/ESP%20HSR%20v1.pdf",
+    "material_note": "Eastern State Penitentiary Historic Structure Report, vol. I, p. 309: 'the earlier blocks, built of rough, dark gray stone'; HABS PA-1729 p. 13: Wissahickon schist and Media stone",
+    "form": "gable",
+    "eave_m": 5.2,
+    "roof_material": "slate",
+    "roof_material_source": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer",
+    "roof_material_note": "2025 aerial photo: a dark grey pitched roof; its covering is not known",
+    "footprint_method": "rectangle or ring read from the 2025 LiDAR roof grid (tools/make_landmark_roofs.py)",
+    "height_source": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+    "notes": "Its line, eave, and ridge are read from the roof grid."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.17235406,
+       39.96851376
+      ],
+      [
+       -75.1718906,
+       39.96882751
+      ],
+      [
+       -75.17196792,
+       39.96889513
+      ],
+      [
+       -75.17243138,
+       39.96858138
+      ],
+      [
+       -75.17235406,
+       39.96851376
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "cellblock, north-east, cross block",
+    "height_m": 9.3,
+    "start_year": 1829.81,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 1,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "HABS PA-1729, data pages (first prisoner received 22 October 1829; construction 1823-36)",
+      "url": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa1200/pa1207/data/pa1207data.pdf"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     }
+    ],
+    "material": "stone_dark",
+    "material_source": "https://scalar.usc.edu/works/pandemonium/media/ESP%20HSR%20v1.pdf",
+    "material_note": "Eastern State Penitentiary Historic Structure Report, vol. I, p. 309: 'the earlier blocks, built of rough, dark gray stone'; HABS PA-1729 p. 13: Wissahickon schist and Media stone",
+    "roof_material": "membrane_grey",
+    "roof_material_source": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer",
+    "roof_material_note": "2025 aerial photo: a pale to mid grey roof; its covering is not known",
+    "footprint_method": "rectangle or ring read from the 2025 LiDAR roof grid (tools/make_landmark_roofs.py)",
+    "height_source": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+    "notes": "Its line, eave, and ridge are read from the roof grid."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.1720233,
+       39.9689331
+      ],
+      [
+       -75.17185071,
+       39.96879574
+      ],
+      [
+       -75.17173963,
+       39.96887837
+      ],
+      [
+       -75.17191221,
+       39.96901573
+      ],
+      [
+       -75.1720233,
+       39.9689331
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "cellblock, north-east, end",
+    "height_m": 6.8,
+    "start_year": 1829.81,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 1,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "HABS PA-1729, data pages (first prisoner received 22 October 1829; construction 1823-36)",
+      "url": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa1200/pa1207/data/pa1207data.pdf"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     }
+    ],
+    "material": "stone_dark",
+    "material_source": "https://scalar.usc.edu/works/pandemonium/media/ESP%20HSR%20v1.pdf",
+    "material_note": "Eastern State Penitentiary Historic Structure Report, vol. I, p. 309: 'the earlier blocks, built of rough, dark gray stone'; HABS PA-1729 p. 13: Wissahickon schist and Media stone",
+    "form": "gable",
+    "eave_m": 5.2,
+    "roof_material": "roof_red",
+    "roof_material_source": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer",
+    "roof_material_note": "2025 aerial photo: a faded red roof; its covering is not known",
+    "footprint_method": "rectangle or ring read from the 2025 LiDAR roof grid (tools/make_landmark_roofs.py)",
+    "height_source": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+    "notes": "Its line, eave, and ridge are read from the roof grid."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.17176846,
+       39.96889826
+      ],
+      [
+       -75.17159589,
+       39.96902663
+      ],
+      [
+       -75.17170328,
+       39.9691121
+      ],
+      [
+       -75.17187585,
+       39.96898373
+      ],
+      [
+       -75.17176846,
+       39.96889826
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "cellblock, east",
+    "height_m": 7.4,
+    "start_year": 1829.81,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 1,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "HABS PA-1729, data pages (first prisoner received 22 October 1829; construction 1823-36)",
+      "url": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa1200/pa1207/data/pa1207data.pdf"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     }
+    ],
+    "material": "stone_dark",
+    "material_source": "https://scalar.usc.edu/works/pandemonium/media/ESP%20HSR%20v1.pdf",
+    "material_note": "Eastern State Penitentiary Historic Structure Report, vol. I, p. 309: 'the earlier blocks, built of rough, dark gray stone'; HABS PA-1729 p. 13: Wissahickon schist and Media stone",
+    "form": "gable",
+    "eave_m": 5.2,
+    "roof_material": "roof_red",
+    "roof_material_source": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer",
+    "roof_material_note": "2025 aerial photo: a faded red roof; its covering is not known",
+    "footprint_method": "rectangle or ring read from the 2025 LiDAR roof grid (tools/make_landmark_roofs.py)",
+    "height_source": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+    "notes": "Its line, eave, and ridge are read from the roof grid."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.17229324,
+       39.96827965
+      ],
+      [
+       -75.17162614,
+       39.96827098
+      ],
+      [
+       -75.17162377,
+       39.96837904
+      ],
+      [
+       -75.17229086,
+       39.96838771
+      ],
+      [
+       -75.17229324,
+       39.96827965
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "cellblock, south-east",
+    "height_m": 7.8,
+    "start_year": 1829.81,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 1,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "HABS PA-1729, data pages (first prisoner received 22 October 1829; construction 1823-36)",
+      "url": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa1200/pa1207/data/pa1207data.pdf"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     }
+    ],
+    "material": "stone_dark",
+    "material_source": "https://scalar.usc.edu/works/pandemonium/media/ESP%20HSR%20v1.pdf",
+    "material_note": "Eastern State Penitentiary Historic Structure Report, vol. I, p. 309: 'the earlier blocks, built of rough, dark gray stone'; HABS PA-1729 p. 13: Wissahickon schist and Media stone",
+    "form": "gable",
+    "eave_m": 5.2,
+    "roof_material": "slate",
+    "roof_material_source": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer",
+    "roof_material_note": "2025 aerial photo: a dark grey pitched roof; its covering is not known",
+    "footprint_method": "rectangle or ring read from the 2025 LiDAR roof grid (tools/make_landmark_roofs.py)",
+    "height_source": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+    "notes": "Its line, eave, and ridge are read from the roof grid."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.17246158,
+       39.96804185
+      ],
+      [
+       -75.1717763,
+       39.96752852
+      ],
+      [
+       -75.17165872,
+       39.96762145
+      ],
+      [
+       -75.17234401,
+       39.96813478
+      ],
+      [
+       -75.17246158,
+       39.96804185
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "cellblock, south-south-east",
+    "height_m": 6.4,
+    "start_year": 1829.81,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 1,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "HABS PA-1729, data pages (first prisoner received 22 October 1829; construction 1823-36)",
+      "url": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa1200/pa1207/data/pa1207data.pdf"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     }
+    ],
+    "material": "stone_dark",
+    "material_source": "https://scalar.usc.edu/works/pandemonium/media/ESP%20HSR%20v1.pdf",
+    "material_note": "Eastern State Penitentiary Historic Structure Report, vol. I, p. 309: 'the earlier blocks, built of rough, dark gray stone'; HABS PA-1729 p. 13: Wissahickon schist and Media stone",
+    "form": "gable",
+    "eave_m": 4.7,
+    "roof_material": "roof_red",
+    "roof_material_source": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer",
+    "roof_material_note": "2025 aerial photo: a faded red roof; its covering is not known",
+    "footprint_method": "rectangle or ring read from the 2025 LiDAR roof grid (tools/make_landmark_roofs.py)",
+    "height_source": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+    "notes": "Its line, eave, and ridge are read from the roof grid."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.1725303,
+       39.96785949
+      ],
+      [
+       -75.17210439,
+       39.96752969
+      ],
+      [
+       -75.17199812,
+       39.96761094
+      ],
+      [
+       -75.17242403,
+       39.96794075
+      ],
+      [
+       -75.1725303,
+       39.96785949
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "cellblock, east end",
+    "height_m": 6.0,
+    "start_year": 1829.81,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 1,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "HABS PA-1729, data pages (first prisoner received 22 October 1829; construction 1823-36)",
+      "url": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa1200/pa1207/data/pa1207data.pdf"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     }
+    ],
+    "material": "stone_dark",
+    "material_source": "https://scalar.usc.edu/works/pandemonium/media/ESP%20HSR%20v1.pdf",
+    "material_note": "Eastern State Penitentiary Historic Structure Report, vol. I, p. 309: 'the earlier blocks, built of rough, dark gray stone'; HABS PA-1729 p. 13: Wissahickon schist and Media stone",
+    "roof_material": "slate",
+    "roof_material_source": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer",
+    "roof_material_note": "2025 aerial photo: a dark grey pitched roof; its covering is not known",
+    "footprint_method": "rectangle or ring read from the 2025 LiDAR roof grid (tools/make_landmark_roofs.py)",
+    "height_source": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+    "notes": "The height is read from the roof grid."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.17177589,
+       39.96838192
+      ],
+      [
+       -75.17162375,
+       39.96837995
+      ],
+      [
+       -75.17161831,
+       39.96862758
+      ],
+      [
+       -75.17177046,
+       39.96862956
+      ],
+      [
+       -75.17177589,
+       39.96838192
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "cellblock, north, passage",
+    "height_m": 11.4,
+    "start_year": 1829.81,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 1,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "HABS PA-1729, data pages (first prisoner received 22 October 1829; construction 1823-36)",
+      "url": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa1200/pa1207/data/pa1207data.pdf"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     }
+    ],
+    "material": "stone_dark",
+    "material_source": "https://scalar.usc.edu/works/pandemonium/media/ESP%20HSR%20v1.pdf",
+    "material_note": "Eastern State Penitentiary Historic Structure Report, vol. I, p. 309: 'the earlier blocks, built of rough, dark gray stone'; HABS PA-1729 p. 13: Wissahickon schist and Media stone",
+    "roof_material": "roof_red",
+    "roof_material_source": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer",
+    "roof_material_note": "2025 aerial photo: a faded red roof; its covering is not known",
+    "footprint_method": "rectangle or ring read from the 2025 LiDAR roof grid (tools/make_landmark_roofs.py)",
+    "height_source": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+    "notes": "Its line, eave, and ridge are read from the roof grid."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.17262546,
+       39.96839746
+      ],
+      [
+       -75.17262349,
+       39.96848751
+      ],
+      [
+       -75.17268435,
+       39.96848831
+      ],
+      [
+       -75.17268632,
+       39.96839826
+      ],
+      [
+       -75.17262546,
+       39.96839746
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "cellblock, west, passage",
+    "height_m": 11.4,
+    "start_year": 1829.81,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 1,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "HABS PA-1729, data pages (first prisoner received 22 October 1829; construction 1823-36)",
+      "url": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa1200/pa1207/data/pa1207data.pdf"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     }
+    ],
+    "material": "stone_dark",
+    "material_source": "https://scalar.usc.edu/works/pandemonium/media/ESP%20HSR%20v1.pdf",
+    "material_note": "Eastern State Penitentiary Historic Structure Report, vol. I, p. 309: 'the earlier blocks, built of rough, dark gray stone'; HABS PA-1729 p. 13: Wissahickon schist and Media stone",
+    "roof_material": "roof_red",
+    "roof_material_source": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer",
+    "roof_material_note": "2025 aerial photo: a faded red roof; its covering is not known",
+    "footprint_method": "rectangle or ring read from the 2025 LiDAR roof grid (tools/make_landmark_roofs.py)",
+    "height_source": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+    "notes": "Its line, eave, and ridge are read from the roof grid."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.17273619,
+       39.96836648
+      ],
+      [
+       -75.17281811,
+       39.96836754
+      ],
+      [
+       -75.17281914,
+       39.96832071
+      ],
+      [
+       -75.17273722,
+       39.96831965
+      ],
+      [
+       -75.17273619,
+       39.96836648
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "cellblock, north-west, passage",
+    "height_m": 11.4,
+    "start_year": 1829.81,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 1,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "HABS PA-1729, data pages (first prisoner received 22 October 1829; construction 1823-36)",
+      "url": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa1200/pa1207/data/pa1207data.pdf"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     }
+    ],
+    "material": "stone_dark",
+    "material_source": "https://scalar.usc.edu/works/pandemonium/media/ESP%20HSR%20v1.pdf",
+    "material_note": "Eastern State Penitentiary Historic Structure Report, vol. I, p. 309: 'the earlier blocks, built of rough, dark gray stone'; HABS PA-1729 p. 13: Wissahickon schist and Media stone",
+    "roof_material": "roof_red",
+    "roof_material_source": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer",
+    "roof_material_note": "2025 aerial photo: a faded red roof; its covering is not known",
+    "footprint_method": "rectangle or ring read from the 2025 LiDAR roof grid (tools/make_landmark_roofs.py)",
+    "height_source": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+    "notes": "Its line, eave, and ridge are read from the roof grid."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.17269654,
+       39.96839243
+      ],
+      [
+       -75.17278283,
+       39.96846111
+      ],
+      [
+       -75.17282659,
+       39.96842855
+      ],
+      [
+       -75.1727403,
+       39.96835988
+      ],
+      [
+       -75.17269654,
+       39.96839243
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "cellblock, south-west, passage",
+    "height_m": 11.4,
+    "start_year": 1829.81,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 1,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "HABS PA-1729, data pages (first prisoner received 22 October 1829; construction 1823-36)",
+      "url": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa1200/pa1207/data/pa1207data.pdf"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     }
+    ],
+    "material": "stone_dark",
+    "material_source": "https://scalar.usc.edu/works/pandemonium/media/ESP%20HSR%20v1.pdf",
+    "material_note": "Eastern State Penitentiary Historic Structure Report, vol. I, p. 309: 'the earlier blocks, built of rough, dark gray stone'; HABS PA-1729 p. 13: Wissahickon schist and Media stone",
+    "roof_material": "roof_red",
+    "roof_material_source": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer",
+    "roof_material_note": "2025 aerial photo: a faded red roof; its covering is not known",
+    "footprint_method": "rectangle or ring read from the 2025 LiDAR roof grid (tools/make_landmark_roofs.py)",
+    "height_source": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+    "notes": "Its line, eave, and ridge are read from the roof grid."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.17271794,
+       39.96831164
+      ],
+      [
+       -75.1727715,
+       39.9682718
+      ],
+      [
+       -75.17272919,
+       39.96823813
+      ],
+      [
+       -75.17267563,
+       39.96827797
+      ],
+      [
+       -75.17271794,
+       39.96831164
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "centre, rotunda",
+    "height_m": 9.6,
+    "start_year": 1829.81,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 1,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "HABS PA-1729, data pages (first prisoner received 22 October 1829; construction 1823-36)",
+      "url": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa1200/pa1207/data/pa1207data.pdf"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     }
+    ],
+    "material": "stone_dark",
+    "material_source": "https://scalar.usc.edu/works/pandemonium/media/ESP%20HSR%20v1.pdf",
+    "material_note": "Eastern State Penitentiary Historic Structure Report, vol. I, p. 309: 'the earlier blocks, built of rough, dark gray stone'; HABS PA-1729 p. 13: Wissahickon schist and Media stone",
+    "roof_material": "roof_red",
+    "roof_material_source": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer",
+    "roof_material_note": "2025 aerial photo: a faded red roof; its covering is not known",
+    "footprint_method": "rectangle or ring read from the 2025 LiDAR roof grid (tools/make_landmark_roofs.py)",
+    "height_source": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+    "notes": "The hub's size and height are read from the roof grid."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.17257671,
+       39.96836718
+      ],
+      [
+       -75.17262403,
+       39.96840485
+      ],
+      [
+       -75.17269211,
+       39.96840573
+      ],
+      [
+       -75.17274106,
+       39.96836932
+      ],
+      [
+       -75.17274221,
+       39.96831694
+      ],
+      [
+       -75.17269488,
+       39.96827927
+      ],
+      [
+       -75.17262681,
+       39.96827839
+      ],
+      [
+       -75.17257786,
+       39.9683148
+      ],
+      [
+       -75.17257671,
+       39.96836718
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "centre, tower",
+    "height_m": 18.8,
+    "start_year": 1829.81,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 1,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "HABS PA-1729, data pages (first prisoner received 22 October 1829; construction 1823-36)",
+      "url": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa1200/pa1207/data/pa1207data.pdf"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     }
+    ],
+    "material": "stone_dark",
+    "material_source": "https://scalar.usc.edu/works/pandemonium/media/ESP%20HSR%20v1.pdf",
+    "material_note": "Eastern State Penitentiary Historic Structure Report, vol. I, p. 309: 'the earlier blocks, built of rough, dark gray stone'; HABS PA-1729 p. 13: Wissahickon schist and Media stone",
+    "form": "loft",
+    "eave_m": 14.0,
+    "top": [
+     [
+      -75.17264204,
+      39.96834735,
+      18.8
+     ],
+     [
+      -75.172652,
+      39.96835528,
+      18.8
+     ],
+     [
+      -75.17266633,
+      39.96835546,
+      18.8
+     ],
+     [
+      -75.17267664,
+      39.9683478,
+      18.8
+     ],
+     [
+      -75.17267688,
+      39.96833677,
+      18.8
+     ],
+     [
+      -75.17266692,
+      39.96832884,
+      18.8
+     ],
+     [
+      -75.17265259,
+      39.96832865,
+      18.8
+     ],
+     [
+      -75.17264228,
+      39.96833632,
+      18.8
+     ]
+    ],
+    "roof_material": "roof_red",
+    "roof_material_source": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer",
+    "roof_material_note": "2025 aerial photo: a faded red roof; its covering is not known",
+    "footprint_method": "rectangle or ring read from the 2025 LiDAR roof grid (tools/make_landmark_roofs.py)",
+    "height_source": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+    "notes": "The hub's size and height are read from the roof grid."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.17261917,
+       39.96835429
+      ],
+      [
+       -75.17264221,
+       39.96837263
+      ],
+      [
+       -75.17267536,
+       39.96837306
+      ],
+      [
+       -75.17269919,
+       39.96835533
+      ],
+      [
+       -75.17269975,
+       39.96832983
+      ],
+      [
+       -75.17267671,
+       39.96831149
+      ],
+      [
+       -75.17264356,
+       39.96831106
+      ],
+      [
+       -75.17261973,
+       39.96832879
+      ],
+      [
+       -75.17261917,
+       39.96835429
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "cells and yards 1",
+    "height_m": 4.6,
+    "start_year": 1829.81,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 1,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "HABS PA-1729, data pages (first prisoner received 22 October 1829; construction 1823-36)",
+      "url": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa1200/pa1207/data/pa1207data.pdf"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     }
+    ],
+    "material": "stone_dark",
+    "material_source": "https://scalar.usc.edu/works/pandemonium/media/ESP%20HSR%20v1.pdf",
+    "material_note": "Eastern State Penitentiary Historic Structure Report, vol. I, p. 309: 'the earlier blocks, built of rough, dark gray stone'; HABS PA-1729 p. 13: Wissahickon schist and Media stone",
+    "footprint_method": "City of Philadelphia building footprint less the parts beside it (tools/make_landmark_roofs.py)",
+    "roof_material": "slate",
+    "roof_material_source": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer",
+    "roof_material_note": "2025 aerial photo: a dark grey pitched roof; its covering is not known",
+    "height_source": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+    "notes": "The low cells and walled yards beside the corridors, at the median of the roof grid's cells there."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.1734228567134,
+       39.9676042562299
+      ],
+      [
+       -75.17342813131985,
+       39.96760850954873
+      ],
+      [
+       -75.1726964492122,
+       39.96814555862328
+      ],
+      [
+       -75.17269030323105,
+       39.9682664291521
+      ],
+      [
+       -75.17267522321218,
+       39.968277646227314
+      ],
+      [
+       -75.172674120388,
+       39.96827855124103
+      ],
+      [
+       -75.17263926441365,
+       39.96827810063121
+      ],
+      [
+       -75.1726392663008,
+       39.96823439444766
+      ],
+      [
+       -75.17259461012576,
+       39.96821923555918
+      ],
+      [
+       -75.17256393479221,
+       39.9682413232247
+      ],
+      [
+       -75.17261706771136,
+       39.96828501016901
+      ],
+      [
+       -75.17258286346322,
+       39.96831045198879
+      ],
+      [
+       -75.17252960387422,
+       39.9682669832599
+      ],
+      [
+       -75.17250210743552,
+       39.968286765455346
+      ],
+      [
+       -75.17257715240645,
+       39.96832036761413
+      ],
+      [
+       -75.17257620102214,
+       39.96836370229015
+      ],
+      [
+       -75.17243212832219,
+       39.96842069843741
+      ],
+      [
+       -75.17243566792021,
+       39.968327414267485
+      ],
+      [
+       -75.17247533059727,
+       39.968328722421305
+      ],
+      [
+       -75.17247533126624,
+       39.968325895950365
+      ],
+      [
+       -75.17243636335957,
+       39.96830908631398
+      ],
+      [
+       -75.17244265833254,
+       39.968143185021376
+      ],
+      [
+       -75.17244809127078,
+       39.96814757803947
+      ],
+      [
+       -75.17244833662681,
+       39.96814777727474
+      ],
+      [
+       -75.17245007724917,
+       39.96814918411293
+      ],
+      [
+       -75.17245014079784,
+       39.96814913759016
+      ],
+      [
+       -75.17247996221573,
+       39.968173911607565
+      ],
+      [
+       -75.17249891246539,
+       39.96818965453454
+      ],
+      [
+       -75.17255612208439,
+       39.96823718144776
+      ],
+      [
+       -75.17258573786947,
+       39.96821607551202
+      ],
+      [
+       -75.17247938831454,
+       39.96812772474972
+      ],
+      [
+       -75.17248651351913,
+       39.96812250819566
+      ],
+      [
+       -75.17248477764053,
+       39.968121104265805
+      ],
+      [
+       -75.17247827418767,
+       39.9681158457279
+      ],
+      [
+       -75.17244270766513,
+       39.96814188487909
+      ],
+      [
+       -75.17244601197385,
+       39.968054800922914
+      ],
+      [
+       -75.17246199936282,
+       39.96804216410228
+      ],
+      [
+       -75.17246203734786,
+       39.96804213095646
+      ],
+      [
+       -75.17246207093733,
+       39.96804209513037
+      ],
+      [
+       -75.17246209979889,
+       39.96804205691865
+      ],
+      [
+       -75.17246212366724,
+       39.96804201672729
+      ],
+      [
+       -75.17246214227927,
+       39.968041974907386
+      ],
+      [
+       -75.17246215547458,
+       39.968041931922194
+      ],
+      [
+       -75.17246216316833,
+       39.96804188812685
+      ],
+      [
+       -75.17246216520121,
+       39.96804184395719
+      ],
+      [
+       -75.17246216162789,
+       39.968041799853815
+      ],
+      [
+       -75.17246215243274,
+       39.96804175622834
+      ],
+      [
+       -75.17246213770714,
+       39.96804171349478
+      ],
+      [
+       -75.17246211764842,
+       39.96804167209692
+      ],
+      [
+       -75.17246209238462,
+       39.968041632422185
+      ],
+      [
+       -75.17246206222423,
+       39.968041594807
+      ],
+      [
+       -75.17246202740124,
+       39.9680415596686
+      ],
+      [
+       -75.1724619882598,
+       39.968041527344255
+      ],
+      [
+       -75.17244694324498,
+       39.96803025754202
+      ],
+      [
+       -75.17244760056982,
+       39.96801293392521
+      ],
+      [
+       -75.1725278169109,
+       39.96807764199771
+      ],
+      [
+       -75.17249689113217,
+       39.96810034481844
+      ],
+      [
+       -75.17250461821028,
+       39.96810658108744
+      ],
+      [
+       -75.17250666937737,
+       39.96810823569576
+      ],
+      [
+       -75.17253884158295,
+       39.96808462562067
+      ],
+      [
+       -75.1726076629491,
+       39.96814014037391
+      ],
+      [
+       -75.1726102525058,
+       39.96814222950887
+      ],
+      [
+       -75.1726242060347,
+       39.96813198665261
+      ],
+      [
+       -75.17244846200441,
+       39.96799023103859
+      ],
+      [
+       -75.17245110084374,
+       39.96792068501363
+      ],
+      [
+       -75.17253071254657,
+       39.96785980941927
+      ],
+      [
+       -75.17253075126266,
+       39.9678597767567
+      ],
+      [
+       -75.1725307855853,
+       39.967859741359
+      ],
+      [
+       -75.17253081528908,
+       39.96785970352321
+      ],
+      [
+       -75.1725308400028,
+       39.96785966362544
+      ],
+      [
+       -75.17253085953257,
+       39.967859622073306
+      ],
+      [
+       -75.17253087364979,
+       39.967859579246145
+      ],
+      [
+       -75.17253088226757,
+       39.96785953555395
+      ],
+      [
+       -75.17253088526326,
+       39.9678594914059
+      ],
+      [
+       -75.1725308826192,
+       39.9678594472685
+      ],
+      [
+       -75.17253087435645,
+       39.96785940352665
+      ],
+      [
+       -75.17253086059996,
+       39.967859360650074
+      ],
+      [
+       -75.17253084140755,
+       39.967859318997064
+      ],
+      [
+       -75.1725308170132,
+       39.96785927898486
+      ],
+      [
+       -75.17253078765198,
+       39.967859241003154
+      ],
+      [
+       -75.17253075359564,
+       39.96785920541513
+      ],
+      [
+       -75.17253071515161,
+       39.96785917258468
+      ],
+      [
+       -75.17245564063138,
+       39.96780103958404
+      ],
+      [
+       -75.17245715069322,
+       39.967761242035266
+      ],
+      [
+       -75.17292785836227,
+       39.96776861576624
+      ],
+      [
+       -75.17321272295587,
+       39.96755952527669
+      ],
+      [
+       -75.17322903725625,
+       39.96755989077519
+      ],
+      [
+       -75.17337182066463,
+       39.96756309000201
+      ],
+      [
+       -75.1734228567134,
+       39.9676042562299
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "cells and yards 2",
+    "height_m": 4.6,
+    "start_year": 1829.81,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 1,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "HABS PA-1729, data pages (first prisoner received 22 October 1829; construction 1823-36)",
+      "url": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa1200/pa1207/data/pa1207data.pdf"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     }
+    ],
+    "material": "stone_dark",
+    "material_source": "https://scalar.usc.edu/works/pandemonium/media/ESP%20HSR%20v1.pdf",
+    "material_note": "Eastern State Penitentiary Historic Structure Report, vol. I, p. 309: 'the earlier blocks, built of rough, dark gray stone'; HABS PA-1729 p. 13: Wissahickon schist and Media stone",
+    "footprint_method": "City of Philadelphia building footprint less the parts beside it (tools/make_landmark_roofs.py)",
+    "roof_material": "slate",
+    "roof_material_source": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer",
+    "roof_material_note": "2025 aerial photo: a dark grey pitched roof; its covering is not known",
+    "height_source": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+    "notes": "The low cells and walled yards beside the corridors, at the median of the roof grid's cells there."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.17245288519244,
+       39.96844428588768
+      ],
+      [
+       -75.17246752639225,
+       39.96846619585046
+      ],
+      [
+       -75.17249740274946,
+       39.96844479935322
+      ],
+      [
+       -75.17247695061589,
+       39.968429379515975
+      ],
+      [
+       -75.1725212127515,
+       39.96839675154837
+      ],
+      [
+       -75.17254065864817,
+       39.96841319849057
+      ],
+      [
+       -75.1725913362558,
+       39.96837947147053
+      ],
+      [
+       -75.17262159987742,
+       39.968403563424346
+      ],
+      [
+       -75.17250342497046,
+       39.96849029797442
+      ],
+      [
+       -75.17254572593554,
+       39.96852441900043
+      ],
+      [
+       -75.17247267922905,
+       39.9686479307084
+      ],
+      [
+       -75.17242209741359,
+       39.968685056152886
+      ],
+      [
+       -75.17242586698266,
+       39.96858571198692
+      ],
+      [
+       -75.17243176660203,
+       39.968581718072514
+      ],
+      [
+       -75.1724318078165,
+       39.96858168730613
+      ],
+      [
+       -75.17243184489647,
+       39.96858165356325
+      ],
+      [
+       -75.17243187750748,
+       39.96858161719339
+      ],
+      [
+       -75.17243190531607,
+       39.9685815785186
+      ],
+      [
+       -75.17243192809266,
+       39.9685815379457
+      ],
+      [
+       -75.17243194557301,
+       39.96858149585321
+      ],
+      [
+       -75.1724319575989,
+       39.968581452649524
+      ],
+      [
+       -75.17243196408437,
+       39.968581408717185
+      ],
+      [
+       -75.17243196490372,
+       39.968581364547724
+      ],
+      [
+       -75.17243196011476,
+       39.96858132049943
+      ],
+      [
+       -75.1724319497711,
+       39.96858127704041
+      ],
+      [
+       -75.1724319338938,
+       39.9685812345556
+      ],
+      [
+       -75.17243191271588,
+       39.96858119348961
+      ],
+      [
+       -75.17243188636537,
+       39.96858115422985
+      ],
+      [
+       -75.17243185518642,
+       39.9685811171136
+      ],
+      [
+       -75.17243181941306,
+       39.968581082558025
+      ],
+      [
+       -75.17242622818445,
+       39.968576192769724
+      ],
+      [
+       -75.17243106155104,
+       39.96844881255702
+      ],
+      [
+       -75.17245288519244,
+       39.96844428588768
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "cells and yards 3",
+    "height_m": 4.6,
+    "start_year": 1829.81,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 1,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "HABS PA-1729, data pages (first prisoner received 22 October 1829; construction 1823-36)",
+      "url": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa1200/pa1207/data/pa1207data.pdf"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     }
+    ],
+    "material": "stone_dark",
+    "material_source": "https://scalar.usc.edu/works/pandemonium/media/ESP%20HSR%20v1.pdf",
+    "material_note": "Eastern State Penitentiary Historic Structure Report, vol. I, p. 309: 'the earlier blocks, built of rough, dark gray stone'; HABS PA-1729 p. 13: Wissahickon schist and Media stone",
+    "footprint_method": "City of Philadelphia building footprint less the parts beside it (tools/make_landmark_roofs.py)",
+    "roof_material": "slate",
+    "roof_material_source": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer",
+    "roof_material_note": "2025 aerial photo: a dark grey pitched roof; its covering is not known",
+    "height_source": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+    "notes": "The low cells and walled yards beside the corridors, at the median of the roof grid's cells there."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.17236864917282,
+       39.96844581113607
+      ],
+      [
+       -75.17237367757738,
+       39.96846071514346
+      ],
+      [
+       -75.17243106155104,
+       39.96844881255702
+      ],
+      [
+       -75.17242622818445,
+       39.968576192769724
+      ],
+      [
+       -75.17235449939929,
+       39.968513462539406
+      ],
+      [
+       -75.17235445937777,
+       39.968513430826924
+      ],
+      [
+       -75.1723544155235,
+       39.96851340229641
+      ],
+      [
+       -75.17235436825503,
+       39.96851337720447
+      ],
+      [
+       -75.17235431802662,
+       39.968513355808454
+      ],
+      [
+       -75.17235426529561,
+       39.96851333828343
+      ],
+      [
+       -75.17235421055399,
+       39.96851332483267
+      ],
+      [
+       -75.17235415440385,
+       39.968513315579536
+      ],
+      [
+       -75.17235409734238,
+       39.96851331059019
+      ],
+      [
+       -75.17235403990138,
+       39.96851330995888
+      ],
+      [
+       -75.1723539826892,
+       39.96851331364443
+      ],
+      [
+       -75.17235392617151,
+       39.96851332160233
+      ],
+      [
+       -75.1723538709913,
+       39.96851333381958
+      ],
+      [
+       -75.17235381758378,
+       39.96851335011369
+      ],
+      [
+       -75.17235376655937,
+       39.96851337038853
+      ],
+      [
+       -75.17235371832078,
+       39.96851339437855
+      ],
+      [
+       -75.17235367341023,
+       39.968513421903644
+      ],
+      [
+       -75.17230782012507,
+       39.96854446356227
+      ],
+      [
+       -75.17232048655477,
+       39.96821066226951
+      ],
+      [
+       -75.17241359199129,
+       39.968249487973594
+      ],
+      [
+       -75.17242935120933,
+       39.968245636041814
+      ],
+      [
+       -75.17236962177488,
+       39.96819823085613
+      ],
+      [
+       -75.17234386134909,
+       39.96817778661489
+      ],
+      [
+       -75.17232120251235,
+       39.96819361386158
+      ],
+      [
+       -75.17232113454608,
+       39.9681935855196
+      ],
+      [
+       -75.17232391334079,
+       39.96812035483702
+      ],
+      [
+       -75.17234360173897,
+       39.96813510265521
+      ],
+      [
+       -75.17234364481598,
+       39.96813513190976
+      ],
+      [
+       -75.17234369141312,
+       39.96813515775559
+      ],
+      [
+       -75.17234374107508,
+       39.96813517996281
+      ],
+      [
+       -75.17234379331096,
+       39.968135198300615
+      ],
+      [
+       -75.1723438476613,
+       39.96813521264886
+      ],
+      [
+       -75.17234390352712,
+       39.96813522280189
+      ],
+      [
+       -75.17234396044692,
+       39.968135228694365
+      ],
+      [
+       -75.17234401785117,
+       39.96813523028602
+      ],
+      [
+       -75.17234407517131,
+       39.968135227509194
+      ],
+      [
+       -75.17234413186934,
+       39.96813522043418
+      ],
+      [
+       -75.17234418740718,
+       39.968135209131276
+      ],
+      [
+       -75.1723442412111,
+       39.96813519366995
+      ],
+      [
+       -75.1723442928092,
+       39.968135174259345
+      ],
+      [
+       -75.17234434166133,
+       39.96813515102464
+      ],
+      [
+       -75.17234438732913,
+       39.968135124230606
+      ],
+      [
+       -75.17234442937529,
+       39.96813509411457
+      ],
+      [
+       -75.17244601197385,
+       39.968054800922914
+      ],
+      [
+       -75.17244270766513,
+       39.96814188487909
+      ],
+      [
+       -75.17244183791803,
+       39.968142521642555
+      ],
+      [
+       -75.17244265833254,
+       39.968143185021376
+      ],
+      [
+       -75.17243636335957,
+       39.96830908631398
+      ],
+      [
+       -75.17241397578704,
+       39.968299428948065
+      ],
+      [
+       -75.17241296925263,
+       39.9683266656142
+      ],
+      [
+       -75.17243566792021,
+       39.968327414267485
+      ],
+      [
+       -75.17243212832219,
+       39.96842069843741
+      ],
+      [
+       -75.17236864917282,
+       39.96844581113607
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "cells and yards 4",
+    "height_m": 4.6,
+    "start_year": 1829.81,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 1,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "HABS PA-1729, data pages (first prisoner received 22 October 1829; construction 1823-36)",
+      "url": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa1200/pa1207/data/pa1207data.pdf"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     }
+    ],
+    "material": "stone_dark",
+    "material_source": "https://scalar.usc.edu/works/pandemonium/media/ESP%20HSR%20v1.pdf",
+    "material_note": "Eastern State Penitentiary Historic Structure Report, vol. I, p. 309: 'the earlier blocks, built of rough, dark gray stone'; HABS PA-1729 p. 13: Wissahickon schist and Media stone",
+    "footprint_method": "City of Philadelphia building footprint less the parts beside it (tools/make_landmark_roofs.py)",
+    "roof_material": "slate",
+    "roof_material_source": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer",
+    "roof_material_note": "2025 aerial photo: a dark grey pitched roof; its covering is not known",
+    "height_source": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+    "notes": "The low cells and walled yards beside the corridors, at the median of the roof grid's cells there."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.17234079889226,
+       39.96874472655115
+      ],
+      [
+       -75.17233675167864,
+       39.968741460448534
+      ],
+      [
+       -75.17229930178515,
+       39.9687689474575
+      ],
+      [
+       -75.17230310120154,
+       39.96866882158351
+      ],
+      [
+       -75.17242586698266,
+       39.96858571198692
+      ],
+      [
+       -75.17242209741359,
+       39.968685056152886
+      ],
+      [
+       -75.17234079889226,
+       39.96874472655115
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "cells and yards 5",
+    "height_m": 4.6,
+    "start_year": 1829.81,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 1,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "HABS PA-1729, data pages (first prisoner received 22 October 1829; construction 1823-36)",
+      "url": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa1200/pa1207/data/pa1207data.pdf"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     }
+    ],
+    "material": "stone_dark",
+    "material_source": "https://scalar.usc.edu/works/pandemonium/media/ESP%20HSR%20v1.pdf",
+    "material_note": "Eastern State Penitentiary Historic Structure Report, vol. I, p. 309: 'the earlier blocks, built of rough, dark gray stone'; HABS PA-1729 p. 13: Wissahickon schist and Media stone",
+    "footprint_method": "City of Philadelphia building footprint less the parts beside it (tools/make_landmark_roofs.py)",
+    "roof_material": "slate",
+    "roof_material_source": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer",
+    "roof_material_note": "2025 aerial photo: a dark grey pitched roof; its covering is not known",
+    "height_source": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+    "notes": "The low cells and walled yards beside the corridors, at the median of the roof grid's cells there."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.17233063800879,
+       39.96794313633084
+      ],
+      [
+       -75.17233171526061,
+       39.9679147468939
+      ],
+      [
+       -75.17243174644956,
+       39.96799543345749
+      ],
+      [
+       -75.17242921515869,
+       39.96799810295027
+      ],
+      [
+       -75.17244760056982,
+       39.96801293392521
+      ],
+      [
+       -75.17244694324498,
+       39.96803025754202
+      ],
+      [
+       -75.17233063800879,
+       39.96794313633084
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "cells and yards 6",
+    "height_m": 4.6,
+    "start_year": 1829.81,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 1,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "HABS PA-1729, data pages (first prisoner received 22 October 1829; construction 1823-36)",
+      "url": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa1200/pa1207/data/pa1207data.pdf"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     }
+    ],
+    "material": "stone_dark",
+    "material_source": "https://scalar.usc.edu/works/pandemonium/media/ESP%20HSR%20v1.pdf",
+    "material_note": "Eastern State Penitentiary Historic Structure Report, vol. I, p. 309: 'the earlier blocks, built of rough, dark gray stone'; HABS PA-1729 p. 13: Wissahickon schist and Media stone",
+    "footprint_method": "City of Philadelphia building footprint less the parts beside it (tools/make_landmark_roofs.py)",
+    "roof_material": "slate",
+    "roof_material_source": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer",
+    "roof_material_note": "2025 aerial photo: a dark grey pitched roof; its covering is not known",
+    "height_source": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+    "notes": "The low cells and walled yards beside the corridors, at the median of the roof grid's cells there."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.17233240320004,
+       39.967896617218415
+      ],
+      [
+       -75.17233336827553,
+       39.96787118399508
+      ],
+      [
+       -75.17242361483491,
+       39.967941067417854
+      ],
+      [
+       -75.1724236572858,
+       39.9679410971801
+      ],
+      [
+       -75.17242370328934,
+       39.967941123616754
+      ],
+      [
+       -75.17242375246259,
+       39.96794114647205
+      ],
+      [
+       -75.1724238043157,
+       39.967941165487815
+      ],
+      [
+       -75.17242385835456,
+       39.96794118051562
+      ],
+      [
+       -75.17242391401487,
+       39.96794119137799
+      ],
+      [
+       -75.17242397079943,
+       39.96794119800891
+      ],
+      [
+       -75.17242402814077,
+       39.96794120031316
+      ],
+      [
+       -75.17242408553963,
+       39.96794119827957
+      ],
+      [
+       -75.17242414238768,
+       39.96794119194939
+      ],
+      [
+       -75.17242419811328,
+       39.96794118133723
+      ],
+      [
+       -75.17242425228329,
+       39.96794116657068
+      ],
+      [
+       -75.17242430428522,
+       39.96794114780077
+      ],
+      [
+       -75.17242435361248,
+       39.96794112520835
+      ],
+      [
+       -75.17242439986555,
+       39.96794109897668
+      ],
+      [
+       -75.17242444253266,
+       39.967941069423844
+      ],
+      [
+       -75.17245110084374,
+       39.96792068501363
+      ],
+      [
+       -75.17244846200441,
+       39.96799023103859
+      ],
+      [
+       -75.17233240320004,
+       39.967896617218415
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "cells and yards 7",
+    "height_m": 4.6,
+    "start_year": 1829.81,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 1,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "HABS PA-1729, data pages (first prisoner received 22 October 1829; construction 1823-36)",
+      "url": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa1200/pa1207/data/pa1207data.pdf"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     }
+    ],
+    "material": "stone_dark",
+    "material_source": "https://scalar.usc.edu/works/pandemonium/media/ESP%20HSR%20v1.pdf",
+    "material_note": "Eastern State Penitentiary Historic Structure Report, vol. I, p. 309: 'the earlier blocks, built of rough, dark gray stone'; HABS PA-1729 p. 13: Wissahickon schist and Media stone",
+    "footprint_method": "City of Philadelphia building footprint less the parts beside it (tools/make_landmark_roofs.py)",
+    "roof_material": "slate",
+    "roof_material_source": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer",
+    "roof_material_note": "2025 aerial photo: a dark grey pitched roof; its covering is not known",
+    "height_source": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+    "notes": "The low cells and walled yards beside the corridors, at the median of the roof grid's cells there."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.17233944408765,
+       39.96771106397396
+      ],
+      [
+       -75.17234046216838,
+       39.96768423372424
+      ],
+      [
+       -75.1724355127886,
+       39.96776090302665
+      ],
+      [
+       -75.17245715069322,
+       39.967761242035266
+      ],
+      [
+       -75.17245564063138,
+       39.96780103958404
+      ],
+      [
+       -75.17233944408765,
+       39.96771106397396
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "cells and yards 8",
+    "height_m": 4.6,
+    "start_year": 1829.81,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 1,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "HABS PA-1729, data pages (first prisoner received 22 October 1829; construction 1823-36)",
+      "url": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa1200/pa1207/data/pa1207data.pdf"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     }
+    ],
+    "material": "stone_dark",
+    "material_source": "https://scalar.usc.edu/works/pandemonium/media/ESP%20HSR%20v1.pdf",
+    "material_note": "Eastern State Penitentiary Historic Structure Report, vol. I, p. 309: 'the earlier blocks, built of rough, dark gray stone'; HABS PA-1729 p. 13: Wissahickon schist and Media stone",
+    "footprint_method": "City of Philadelphia building footprint less the parts beside it (tools/make_landmark_roofs.py)",
+    "roof_material": "slate",
+    "roof_material_source": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer",
+    "roof_material_note": "2025 aerial photo: a dark grey pitched roof; its covering is not known",
+    "height_source": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+    "notes": "The low cells and walled yards beside the corridors, at the median of the roof grid's cells there."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.17213848351943,
+       39.96888698246422
+      ],
+      [
+       -75.17214264016751,
+       39.968777449490354
+      ],
+      [
+       -75.17230310120154,
+       39.96866882158351
+      ],
+      [
+       -75.17229930178515,
+       39.9687689474575
+      ],
+      [
+       -75.17213848351943,
+       39.96888698246422
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "cells and yards 9",
+    "height_m": 4.6,
+    "start_year": 1829.81,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 1,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "HABS PA-1729, data pages (first prisoner received 22 October 1829; construction 1823-36)",
+      "url": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa1200/pa1207/data/pa1207data.pdf"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     }
+    ],
+    "material": "stone_dark",
+    "material_source": "https://scalar.usc.edu/works/pandemonium/media/ESP%20HSR%20v1.pdf",
+    "material_note": "Eastern State Penitentiary Historic Structure Report, vol. I, p. 309: 'the earlier blocks, built of rough, dark gray stone'; HABS PA-1729 p. 13: Wissahickon schist and Media stone",
+    "footprint_method": "City of Philadelphia building footprint less the parts beside it (tools/make_landmark_roofs.py)",
+    "roof_material": "slate",
+    "roof_material_source": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer",
+    "roof_material_note": "2025 aerial photo: a dark grey pitched roof; its covering is not known",
+    "height_source": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+    "notes": "The low cells and walled yards beside the corridors, at the median of the roof grid's cells there."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.17223253725899,
+       39.968564542868485
+      ],
+      [
+       -75.17223464353599,
+       39.96850903753952
+      ],
+      [
+       -75.17225394863766,
+       39.96849620405479
+      ],
+      [
+       -75.17229589695074,
+       39.96848024162448
+      ],
+      [
+       -75.17229422461682,
+       39.96847536923146
+      ],
+      [
+       -75.17223506691357,
+       39.96849788053829
+      ],
+      [
+       -75.17223925593017,
+       39.96838748983988
+      ],
+      [
+       -75.17229085010764,
+       39.96838816025901
+      ],
+      [
+       -75.17229090751964,
+       39.96838815882997
+      ],
+      [
+       -75.17229096445318,
+       39.96838815307848
+      ],
+      [
+       -75.17229102040591,
+       39.96838814307566
+      ],
+      [
+       -75.17229107480406,
+       39.96838812889102
+      ],
+      [
+       -75.1722911271065,
+       39.96838811067716
+      ],
+      [
+       -75.17229117687903,
+       39.96838808858912
+      ],
+      [
+       -75.17229122357627,
+       39.968388062889275
+      ],
+      [
+       -75.17229126676301,
+       39.96838803376011
+      ],
+      [
+       -75.17229130607015,
+       39.96838800152283
+      ],
+      [
+       -75.17229134105827,
+       39.968387966469706
+      ],
+      [
+       -75.17229137139184,
+       39.968387928977684
+      ],
+      [
+       -75.17229139684544,
+       39.96838788934375
+      ],
+      [
+       -75.17229141708145,
+       39.96838784799975
+      ],
+      [
+       -75.1722914319783,
+       39.96838780532745
+      ],
+      [
+       -75.17229144137772,
+       39.96838776173521
+      ],
+      [
+       -75.17229144515713,
+       39.96838771763223
+      ],
+      [
+       -75.17229382518963,
+       39.96827965762118
+      ],
+      [
+       -75.17229382333234,
+       39.96827961344652
+      ],
+      [
+       -75.17229381585737,
+       39.96827956963996
+      ],
+      [
+       -75.17229380285715,
+       39.968279526588105
+      ],
+      [
+       -75.172293784422,
+       39.968279484732385
+      ],
+      [
+       -75.17229376075127,
+       39.96827944446172
+      ],
+      [
+       -75.17229373204337,
+       39.96827940619257
+      ],
+      [
+       -75.1722936986424,
+       39.968279370262174
+      ],
+      [
+       -75.17229366078551,
+       39.96827933700544
+      ],
+      [
+       -75.1722936188871,
+       39.96827930678868
+      ],
+      [
+       -75.17229357333008,
+       39.96827927986765
+      ],
+      [
+       -75.17229352456869,
+       39.968279256499784
+      ],
+      [
+       -75.17229347305714,
+       39.968279236942415
+      ],
+      [
+       -75.1722934193252,
+       39.96827922134471
+      ],
+      [
+       -75.17229336386585,
+       39.96827920988259
+      ],
+      [
+       -75.17229330721092,
+       39.96827920265036
+      ],
+      [
+       -75.1722932498922,
+       39.968279199742355
+      ],
+      [
+       -75.17227782770982,
+       39.96827899935302
+      ],
+      [
+       -75.17227818717981,
+       39.968268374985286
+      ],
+      [
+       -75.17226445450173,
+       39.96826256388886
+      ],
+      [
+       -75.17227884022634,
+       39.968242679232944
+      ],
+      [
+       -75.17224529629316,
+       39.96822831106306
+      ],
+      [
+       -75.17224712686962,
+       39.968180070615574
+      ],
+      [
+       -75.17232048655477,
+       39.96821066226951
+      ],
+      [
+       -75.17230782012507,
+       39.96854446356227
+      ],
+      [
+       -75.17225094434752,
+       39.968582967139206
+      ],
+      [
+       -75.17223253725899,
+       39.968564542868485
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "cells and yards 10",
+    "height_m": 4.6,
+    "start_year": 1829.81,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 1,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "HABS PA-1729, data pages (first prisoner received 22 October 1829; construction 1823-36)",
+      "url": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa1200/pa1207/data/pa1207data.pdf"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     }
+    ],
+    "material": "stone_dark",
+    "material_source": "https://scalar.usc.edu/works/pandemonium/media/ESP%20HSR%20v1.pdf",
+    "material_note": "Eastern State Penitentiary Historic Structure Report, vol. I, p. 309: 'the earlier blocks, built of rough, dark gray stone'; HABS PA-1729 p. 13: Wissahickon schist and Media stone",
+    "footprint_method": "City of Philadelphia building footprint less the parts beside it (tools/make_landmark_roofs.py)",
+    "roof_material": "slate",
+    "roof_material_source": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer",
+    "roof_material_note": "2025 aerial photo: a dark grey pitched roof; its covering is not known",
+    "height_source": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+    "notes": "The low cells and walled yards beside the corridors, at the median of the roof grid's cells there."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.17232391334079,
+       39.96812035483702
+      ],
+      [
+       -75.17232113454608,
+       39.9681935855196
+      ],
+      [
+       -75.1722501898284,
+       39.96816400149854
+      ],
+      [
+       -75.17225192382706,
+       39.968161540145225
+      ],
+      [
+       -75.17224789381547,
+       39.96815985957843
+      ],
+      [
+       -75.17225145255914,
+       39.968066077181554
+      ],
+      [
+       -75.17232391334079,
+       39.96812035483702
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "cells and yards 11",
+    "height_m": 4.6,
+    "start_year": 1829.81,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 1,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "HABS PA-1729, data pages (first prisoner received 22 October 1829; construction 1823-36)",
+      "url": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa1200/pa1207/data/pa1207data.pdf"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     }
+    ],
+    "material": "stone_dark",
+    "material_source": "https://scalar.usc.edu/works/pandemonium/media/ESP%20HSR%20v1.pdf",
+    "material_note": "Eastern State Penitentiary Historic Structure Report, vol. I, p. 309: 'the earlier blocks, built of rough, dark gray stone'; HABS PA-1729 p. 13: Wissahickon schist and Media stone",
+    "footprint_method": "City of Philadelphia building footprint less the parts beside it (tools/make_landmark_roofs.py)",
+    "roof_material": "slate",
+    "roof_material_source": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer",
+    "roof_material_note": "2025 aerial photo: a dark grey pitched roof; its covering is not known",
+    "height_source": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+    "notes": "The low cells and walled yards beside the corridors, at the median of the roof grid's cells there."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.17217472399973,
+       39.96850667555883
+      ],
+      [
+       -75.17217468680134,
+       39.96850664187742
+      ],
+      [
+       -75.17217464549218,
+       39.96850661117954
+      ],
+      [
+       -75.1721746004908,
+       39.9685065837217
+      ],
+      [
+       -75.17217455217806,
+       39.968506559814585
+      ],
+      [
+       -75.17217450108159,
+       39.96850653966228
+      ],
+      [
+       -75.17217444765768,
+       39.96850652346728
+      ],
+      [
+       -75.17217439240147,
+       39.968506511350554
+      ],
+      [
+       -75.1721743358773,
+       39.96850650348958
+      ],
+      [
+       -75.17217427865471,
+       39.968506499924565
+      ],
+      [
+       -75.17217422123299,
+       39.96850650066678
+      ],
+      [
+       -75.17217416418165,
+       39.968506505756444
+      ],
+      [
+       -75.1721741080388,
+       39.96850651512328
+      ],
+      [
+       -75.17217405337918,
+       39.968506528670346
+      ],
+      [
+       -75.17217400070619,
+       39.96850654629911
+      ],
+      [
+       -75.1721739505275,
+       39.968506567801235
+      ],
+      [
+       -75.17217390331497,
+       39.968506592967685
+      ],
+      [
+       -75.17215243698817,
+       39.968519289382506
+      ],
+      [
+       -75.1721537525869,
+       39.96848462134226
+      ],
+      [
+       -75.17223084986034,
+       39.968453510502464
+      ],
+      [
+       -75.17215497454742,
+       39.96845242077967
+      ],
+      [
+       -75.17215747889698,
+       39.96838642717462
+      ],
+      [
+       -75.17223925593017,
+       39.96838748983988
+      ],
+      [
+       -75.17223506691357,
+       39.96849788053829
+      ],
+      [
+       -75.17219229276284,
+       39.968514157376376
+      ],
+      [
+       -75.17220838511255,
+       39.968526493382576
+      ],
+      [
+       -75.17223464353599,
+       39.96850903753952
+      ],
+      [
+       -75.17223253725899,
+       39.968564542868485
+      ],
+      [
+       -75.17217472399973,
+       39.96850667555883
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "cells and yards 12",
+    "height_m": 4.6,
+    "start_year": 1829.81,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 1,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "HABS PA-1729, data pages (first prisoner received 22 October 1829; construction 1823-36)",
+      "url": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa1200/pa1207/data/pa1207data.pdf"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     }
+    ],
+    "material": "stone_dark",
+    "material_source": "https://scalar.usc.edu/works/pandemonium/media/ESP%20HSR%20v1.pdf",
+    "material_note": "Eastern State Penitentiary Historic Structure Report, vol. I, p. 309: 'the earlier blocks, built of rough, dark gray stone'; HABS PA-1729 p. 13: Wissahickon schist and Media stone",
+    "footprint_method": "City of Philadelphia building footprint less the parts beside it (tools/make_landmark_roofs.py)",
+    "roof_material": "slate",
+    "roof_material_source": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer",
+    "roof_material_note": "2025 aerial photo: a dark grey pitched roof; its covering is not known",
+    "height_source": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+    "notes": "The low cells and walled yards beside the corridors, at the median of the roof grid's cells there."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.17216931965983,
+       39.96819576726032
+      ],
+      [
+       -75.17216445917023,
+       39.968202485163715
+      ],
+      [
+       -75.17217189698987,
+       39.96800648493398
+      ],
+      [
+       -75.17225145255914,
+       39.968066077181554
+      ],
+      [
+       -75.17224789381547,
+       39.96815985957843
+      ],
+      [
+       -75.17221086813082,
+       39.968144419380145
+      ],
+      [
+       -75.17219969055924,
+       39.96816028920437
+      ],
+      [
+       -75.17224712686962,
+       39.968180070615574
+      ],
+      [
+       -75.17224529629316,
+       39.96822831106306
+      ],
+      [
+       -75.17216931965983,
+       39.96819576726032
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "cells and yards 13",
+    "height_m": 4.6,
+    "start_year": 1829.81,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 1,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "HABS PA-1729, data pages (first prisoner received 22 October 1829; construction 1823-36)",
+      "url": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa1200/pa1207/data/pa1207data.pdf"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     }
+    ],
+    "material": "stone_dark",
+    "material_source": "https://scalar.usc.edu/works/pandemonium/media/ESP%20HSR%20v1.pdf",
+    "material_note": "Eastern State Penitentiary Historic Structure Report, vol. I, p. 309: 'the earlier blocks, built of rough, dark gray stone'; HABS PA-1729 p. 13: Wissahickon schist and Media stone",
+    "footprint_method": "City of Philadelphia building footprint less the parts beside it (tools/make_landmark_roofs.py)",
+    "roof_material": "slate",
+    "roof_material_source": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer",
+    "roof_material_note": "2025 aerial photo: a dark grey pitched roof; its covering is not known",
+    "height_source": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+    "notes": "The low cells and walled yards beside the corridors, at the median of the roof grid's cells there."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.17217862210968,
+       39.96782926468102
+      ],
+      [
+       -75.17218002149306,
+       39.967792388035626
+      ],
+      [
+       -75.17233171526061,
+       39.9679147468939
+      ],
+      [
+       -75.17233063800879,
+       39.96794313633084
+      ],
+      [
+       -75.17217862210968,
+       39.96782926468102
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "cells and yards 14",
+    "height_m": 4.6,
+    "start_year": 1829.81,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 1,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "HABS PA-1729, data pages (first prisoner received 22 October 1829; construction 1823-36)",
+      "url": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa1200/pa1207/data/pa1207data.pdf"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     }
+    ],
+    "material": "stone_dark",
+    "material_source": "https://scalar.usc.edu/works/pandemonium/media/ESP%20HSR%20v1.pdf",
+    "material_note": "Eastern State Penitentiary Historic Structure Report, vol. I, p. 309: 'the earlier blocks, built of rough, dark gray stone'; HABS PA-1729 p. 13: Wissahickon schist and Media stone",
+    "footprint_method": "City of Philadelphia building footprint less the parts beside it (tools/make_landmark_roofs.py)",
+    "roof_material": "slate",
+    "roof_material_source": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer",
+    "roof_material_note": "2025 aerial photo: a dark grey pitched roof; its covering is not known",
+    "height_source": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+    "notes": "The low cells and walled yards beside the corridors, at the median of the roof grid's cells there."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.17218070943123,
+       39.96777425942764
+      ],
+      [
+       -75.1721814942362,
+       39.96775357816566
+      ],
+      [
+       -75.17233336827553,
+       39.96787118399508
+      ],
+      [
+       -75.17233240320004,
+       39.967896617218415
+      ],
+      [
+       -75.17218070943123,
+       39.96777425942764
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "cells and yards 15",
+    "height_m": 4.6,
+    "start_year": 1829.81,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 1,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "HABS PA-1729, data pages (first prisoner received 22 October 1829; construction 1823-36)",
+      "url": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa1200/pa1207/data/pa1207data.pdf"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     }
+    ],
+    "material": "stone_dark",
+    "material_source": "https://scalar.usc.edu/works/pandemonium/media/ESP%20HSR%20v1.pdf",
+    "material_note": "Eastern State Penitentiary Historic Structure Report, vol. I, p. 309: 'the earlier blocks, built of rough, dark gray stone'; HABS PA-1729 p. 13: Wissahickon schist and Media stone",
+    "footprint_method": "City of Philadelphia building footprint less the parts beside it (tools/make_landmark_roofs.py)",
+    "roof_material": "slate",
+    "roof_material_source": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer",
+    "roof_material_note": "2025 aerial photo: a dark grey pitched roof; its covering is not known",
+    "height_source": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+    "notes": "The low cells and walled yards beside the corridors, at the median of the roof grid's cells there."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.17218757026892,
+       39.967593461492456
+      ],
+      [
+       -75.17218876889284,
+       39.967561875056965
+      ],
+      [
+       -75.17234046216838,
+       39.96768423372424
+      ],
+      [
+       -75.17233944408765,
+       39.96771106397396
+      ],
+      [
+       -75.17218757026892,
+       39.967593461492456
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "cells and yards 16",
+    "height_m": 4.6,
+    "start_year": 1829.81,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 1,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "HABS PA-1729, data pages (first prisoner received 22 October 1829; construction 1823-36)",
+      "url": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa1200/pa1207/data/pa1207data.pdf"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     }
+    ],
+    "material": "stone_dark",
+    "material_source": "https://scalar.usc.edu/works/pandemonium/media/ESP%20HSR%20v1.pdf",
+    "material_note": "Eastern State Penitentiary Historic Structure Report, vol. I, p. 309: 'the earlier blocks, built of rough, dark gray stone'; HABS PA-1729 p. 13: Wissahickon schist and Media stone",
+    "footprint_method": "City of Philadelphia building footprint less the parts beside it (tools/make_landmark_roofs.py)",
+    "roof_material": "slate",
+    "roof_material_source": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer",
+    "roof_material_note": "2025 aerial photo: a dark grey pitched roof; its covering is not known",
+    "height_source": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+    "notes": "The low cells and walled yards beside the corridors, at the median of the roof grid's cells there."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.17219841599531,
+       39.96822862317094
+      ],
+      [
+       -75.17221377714765,
+       39.96823520307787
+      ],
+      [
+       -75.17218988456892,
+       39.96823472238427
+      ],
+      [
+       -75.17216325610809,
+       39.96823418795778
+      ],
+      [
+       -75.17216347564673,
+       39.96822840273271
+      ],
+      [
+       -75.17219841599531,
+       39.96822862317094
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "cells and yards 17",
+    "height_m": 4.6,
+    "start_year": 1829.81,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 1,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "HABS PA-1729, data pages (first prisoner received 22 October 1829; construction 1823-36)",
+      "url": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa1200/pa1207/data/pa1207data.pdf"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     }
+    ],
+    "material": "stone_dark",
+    "material_source": "https://scalar.usc.edu/works/pandemonium/media/ESP%20HSR%20v1.pdf",
+    "material_note": "Eastern State Penitentiary Historic Structure Report, vol. I, p. 309: 'the earlier blocks, built of rough, dark gray stone'; HABS PA-1729 p. 13: Wissahickon schist and Media stone",
+    "footprint_method": "City of Philadelphia building footprint less the parts beside it (tools/make_landmark_roofs.py)",
+    "roof_material": "slate",
+    "roof_material_source": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer",
+    "roof_material_note": "2025 aerial photo: a dark grey pitched roof; its covering is not known",
+    "height_source": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+    "notes": "The low cells and walled yards beside the corridors, at the median of the roof grid's cells there."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.17201313584974,
+       39.96897898284778
+      ],
+      [
+       -75.17198882172445,
+       39.968959371681
+      ],
+      [
+       -75.17202370676432,
+       39.968933423773166
+      ],
+      [
+       -75.17202374607189,
+       39.968933391536005
+      ],
+      [
+       -75.17202378106043,
+       39.96893335648298
+      ],
+      [
+       -75.17202381139543,
+       39.96893331896358
+      ],
+      [
+       -75.17202383684939,
+       39.96893327932971
+      ],
+      [
+       -75.17202385712139,
+       39.968933237986555
+      ],
+      [
+       -75.17202387201851,
+       39.968933195314285
+      ],
+      [
+       -75.17202388138253,
+       39.96893315172129
+      ],
+      [
+       -75.17202388516213,
+       39.96893310761831
+      ],
+      [
+       -75.17202388334069,
+       39.968933063444425
+      ],
+      [
+       -75.17202387586582,
+       39.96893301963787
+      ],
+      [
+       -75.17202386286564,
+       39.96893297658599
+      ],
+      [
+       -75.17202384443047,
+       39.968932934730205
+      ],
+      [
+       -75.17202382075969,
+       39.96893289445951
+      ],
+      [
+       -75.17202379205166,
+       39.96893285619028
+      ],
+      [
+       -75.1720237586159,
+       39.96893282023157
+      ],
+      [
+       -75.17202372075772,
+       39.96893278700219
+      ],
+      [
+       -75.17197291248951,
+       39.96889235004936
+      ],
+      [
+       -75.17214264016751,
+       39.968777449490354
+      ],
+      [
+       -75.17213848351943,
+       39.96888698246422
+      ],
+      [
+       -75.17201313584974,
+       39.96897898284778
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "cells and yards 18",
+    "height_m": 4.6,
+    "start_year": 1829.81,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 1,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "HABS PA-1729, data pages (first prisoner received 22 October 1829; construction 1823-36)",
+      "url": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa1200/pa1207/data/pa1207data.pdf"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     }
+    ],
+    "material": "stone_dark",
+    "material_source": "https://scalar.usc.edu/works/pandemonium/media/ESP%20HSR%20v1.pdf",
+    "material_note": "Eastern State Penitentiary Historic Structure Report, vol. I, p. 309: 'the earlier blocks, built of rough, dark gray stone'; HABS PA-1729 p. 13: Wissahickon schist and Media stone",
+    "footprint_method": "City of Philadelphia building footprint less the parts beside it (tools/make_landmark_roofs.py)",
+    "roof_material": "slate",
+    "roof_material_source": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer",
+    "roof_material_note": "2025 aerial photo: a dark grey pitched roof; its covering is not known",
+    "height_source": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+    "notes": "The low cells and walled yards beside the corridors, at the median of the roof grid's cells there."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.17179666436802,
+       39.968729712405434
+      ],
+      [
+       -75.1717900994359,
+       39.96873231698416
+      ],
+      [
+       -75.17161235246047,
+       39.968802837627955
+      ],
+      [
+       -75.17161774046389,
+       39.96862802295586
+      ],
+      [
+       -75.17177045010881,
+       39.96863001026228
+      ],
+      [
+       -75.17177050752103,
+       39.96863000883348
+      ],
+      [
+       -75.17177056445483,
+       39.96863000308226
+      ],
+      [
+       -75.17177062040783,
+       39.96862999307971
+      ],
+      [
+       -75.17177067480628,
+       39.96862997889531
+      ],
+      [
+       -75.17177072714472,
+       39.968629960682485
+      ],
+      [
+       -75.17177077688191,
+       39.96862993859387
+      ],
+      [
+       -75.17177082358056,
+       39.96862991286682
+      ],
+      [
+       -75.1717708668023,
+       39.96862988376606
+      ],
+      [
+       -75.17177090607416,
+       39.968629851528185
+      ],
+      [
+       -75.17177094106266,
+       39.968629816475215
+      ],
+      [
+       -75.17177097143333,
+       39.968629778956675
+      ],
+      [
+       -75.17177099685166,
+       39.96862973932206
+      ],
+      [
+       -75.17177101712373,
+       39.96862969797896
+      ],
+      [
+       -75.17177103202201,
+       39.96862965527928
+      ],
+      [
+       -75.17177104138614,
+       39.968629611686275
+      ],
+      [
+       -75.17177104516588,
+       39.968629567583335
+      ],
+      [
+       -75.17177224187722,
+       39.96857499041554
+      ],
+      [
+       -75.1719401457967,
+       39.96851467960815
+      ],
+      [
+       -75.17207394748445,
+       39.96846661817554
+      ],
+      [
+       -75.17205751903559,
+       39.968466102202385
+      ],
+      [
+       -75.17205785507747,
+       39.96845042761405
+      ],
+      [
+       -75.17205609596355,
+       39.96845040341585
+      ],
+      [
+       -75.17205573902672,
+       39.96845039808782
+      ],
+      [
+       -75.17177505913966,
+       39.96844650781568
+      ],
+      [
+       -75.17177648508185,
+       39.96838147551859
+      ],
+      [
+       -75.17215747889698,
+       39.96838642717462
+      ],
+      [
+       -75.17215497454742,
+       39.96845242077967
+      ],
+      [
+       -75.17208665049701,
+       39.96845143946529
+      ],
+      [
+       -75.17208639060941,
+       39.96846214859657
+      ],
+      [
+       -75.17208634726082,
+       39.96846393513082
+      ],
+      [
+       -75.17213448240744,
+       39.968464626435726
+      ],
+      [
+       -75.17214937032305,
+       39.968486389702086
+      ],
+      [
+       -75.1721537525869,
+       39.96848462134226
+      ],
+      [
+       -75.17215243698817,
+       39.968519289382506
+      ],
+      [
+       -75.17179666436802,
+       39.968729712405434
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "cells and yards 19",
+    "height_m": 4.6,
+    "start_year": 1829.81,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 1,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "HABS PA-1729, data pages (first prisoner received 22 October 1829; construction 1823-36)",
+      "url": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa1200/pa1207/data/pa1207data.pdf"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     }
+    ],
+    "material": "stone_dark",
+    "material_source": "https://scalar.usc.edu/works/pandemonium/media/ESP%20HSR%20v1.pdf",
+    "material_note": "Eastern State Penitentiary Historic Structure Report, vol. I, p. 309: 'the earlier blocks, built of rough, dark gray stone'; HABS PA-1729 p. 13: Wissahickon schist and Media stone",
+    "footprint_method": "City of Philadelphia building footprint less the parts beside it (tools/make_landmark_roofs.py)",
+    "roof_material": "slate",
+    "roof_material_source": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer",
+    "roof_material_note": "2025 aerial photo: a dark grey pitched roof; its covering is not known",
+    "height_source": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+    "notes": "The low cells and walled yards beside the corridors, at the median of the roof grid's cells there."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.17215838263188,
+       39.968210883821186
+      ],
+      [
+       -75.17215742883914,
+       39.9682283645824
+      ],
+      [
+       -75.17216347564673,
+       39.96822840273271
+      ],
+      [
+       -75.17216325610809,
+       39.96823418795778
+      ],
+      [
+       -75.17209413083047,
+       39.96823280060207
+      ],
+      [
+       -75.17209413401014,
+       39.968232703646905
+      ],
+      [
+       -75.17204810828554,
+       39.96823180779712
+      ],
+      [
+       -75.1720489423665,
+       39.96820814482677
+      ],
+      [
+       -75.17204894252255,
+       39.96820810967769
+      ],
+      [
+       -75.171819625999,
+       39.968109113105385
+      ],
+      [
+       -75.1717954751518,
+       39.96814533633055
+      ],
+      [
+       -75.17162617375655,
+       39.96807461556165
+      ],
+      [
+       -75.17162901439953,
+       39.9679655910106
+      ],
+      [
+       -75.17163002091951,
+       39.96792691772797
+      ],
+      [
+       -75.17163153726194,
+       39.9678686727862
+      ],
+      [
+       -75.1716315999835,
+       39.96786623227253
+      ],
+      [
+       -75.17165254987275,
+       39.96769386048961
+      ],
+      [
+       -75.17165255679923,
+       39.967693801187984
+      ],
+      [
+       -75.17161260192654,
+       39.967661572383264
+      ],
+      [
+       -75.17161456589491,
+       39.96765320008341
+      ],
+      [
+       -75.17161925802297,
+       39.96764857978
+      ],
+      [
+       -75.17161763073928,
+       39.967639826280106
+      ],
+      [
+       -75.17173153947044,
+       39.96755622104531
+      ],
+      [
+       -75.17173602393116,
+       39.967559706896026
+      ],
+      [
+       -75.17165830065515,
+       39.96762113586552
+      ],
+      [
+       -75.17165826266998,
+       39.967621169011075
+      ],
+      [
+       -75.17165822907923,
+       39.967621204864365
+      ],
+      [
+       -75.17165820021742,
+       39.96762124307589
+      ],
+      [
+       -75.17165817634871,
+       39.967621283267064
+      ],
+      [
+       -75.17165815773737,
+       39.96762132505941
+      ],
+      [
+       -75.17165814450492,
+       39.967621368071136
+      ],
+      [
+       -75.17165813684636,
+       39.96762141186723
+      ],
+      [
+       -75.17165813481297,
+       39.96762145603687
+      ],
+      [
+       -75.17165813838575,
+       39.96762150014029
+      ],
+      [
+       -75.17165814758032,
+       39.9676215437658
+      ],
+      [
+       -75.17165816226965,
+       39.96762158649869
+      ],
+      [
+       -75.17165818236343,
+       39.96762162789748
+      ],
+      [
+       -75.17165820759095,
+       39.96762166757163
+      ],
+      [
+       -75.17165823778637,
+       39.96762170518781
+      ],
+      [
+       -75.17165827260872,
+       39.96762174032645
+      ],
+      [
+       -75.17165831174955,
+       39.96762177265104
+      ],
+      [
+       -75.17217189698987,
+       39.96800648493398
+      ],
+      [
+       -75.17216445917023,
+       39.968202485163715
+      ],
+      [
+       -75.17215838263188,
+       39.968210883821186
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "cells and yards 20",
+    "height_m": 4.6,
+    "start_year": 1829.81,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 1,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "HABS PA-1729, data pages (first prisoner received 22 October 1829; construction 1823-36)",
+      "url": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa1200/pa1207/data/pa1207data.pdf"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     }
+    ],
+    "material": "stone_dark",
+    "material_source": "https://scalar.usc.edu/works/pandemonium/media/ESP%20HSR%20v1.pdf",
+    "material_note": "Eastern State Penitentiary Historic Structure Report, vol. I, p. 309: 'the earlier blocks, built of rough, dark gray stone'; HABS PA-1729 p. 13: Wissahickon schist and Media stone",
+    "footprint_method": "City of Philadelphia building footprint less the parts beside it (tools/make_landmark_roofs.py)",
+    "roof_material": "slate",
+    "roof_material_source": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer",
+    "roof_material_note": "2025 aerial photo: a dark grey pitched roof; its covering is not known",
+    "height_source": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+    "notes": "The low cells and walled yards beside the corridors, at the median of the roof grid's cells there."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.17177670823341,
+       39.967528197334694
+      ],
+      [
+       -75.17177666519164,
+       39.96752816810817
+      ],
+      [
+       -75.17177661859516,
+       39.96752814226209
+      ],
+      [
+       -75.17177237911207,
+       39.967526246035426
+      ],
+      [
+       -75.17178488929638,
+       39.967517063956684
+      ],
+      [
+       -75.17179838828149,
+       39.9675173483557
+      ],
+      [
+       -75.17181967510875,
+       39.96750172373833
+      ],
+      [
+       -75.17218002149306,
+       39.967792388035626
+      ],
+      [
+       -75.17217862210968,
+       39.96782926468102
+      ],
+      [
+       -75.17177670823341,
+       39.967528197334694
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "cells and yards 21",
+    "height_m": 4.6,
+    "start_year": 1829.81,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 1,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "HABS PA-1729, data pages (first prisoner received 22 October 1829; construction 1823-36)",
+      "url": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa1200/pa1207/data/pa1207data.pdf"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     }
+    ],
+    "material": "stone_dark",
+    "material_source": "https://scalar.usc.edu/works/pandemonium/media/ESP%20HSR%20v1.pdf",
+    "material_note": "Eastern State Penitentiary Historic Structure Report, vol. I, p. 309: 'the earlier blocks, built of rough, dark gray stone'; HABS PA-1729 p. 13: Wissahickon schist and Media stone",
+    "footprint_method": "City of Philadelphia building footprint less the parts beside it (tools/make_landmark_roofs.py)",
+    "roof_material": "slate",
+    "roof_material_source": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer",
+    "roof_material_note": "2025 aerial photo: a dark grey pitched roof; its covering is not known",
+    "height_source": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+    "notes": "The low cells and walled yards beside the corridors, at the median of the roof grid's cells there."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.17194001092052,
+       39.96758010815847
+      ],
+      [
+       -75.17200023851049,
+       39.96753589446643
+      ],
+      [
+       -75.17209481781153,
+       39.967536373726084
+      ],
+      [
+       -75.17199770748455,
+       39.96761062057596
+      ],
+      [
+       -75.1719976687694,
+       39.967610653210905
+      ],
+      [
+       -75.1719976344099,
+       39.967610688635055
+      ],
+      [
+       -75.17199760474159,
+       39.96761072647152
+      ],
+      [
+       -75.17199758002867,
+       39.967610766341735
+      ],
+      [
+       -75.17199756049763,
+       39.96761080792122
+      ],
+      [
+       -75.17199754634446,
+       39.96761085074751
+      ],
+      [
+       -75.17199753776202,
+       39.96761089444048
+      ],
+      [
+       -75.17199753476704,
+       39.96761093856106
+      ],
+      [
+       -75.17199753737508,
+       39.96761098269768
+      ],
+      [
+       -75.17199754563747,
+       39.967611026439556
+      ],
+      [
+       -75.17199755942818,
+       39.96761106934444
+      ],
+      [
+       -75.17199757858454,
+       39.96761111099673
+      ],
+      [
+       -75.1719976029785,
+       39.96761115100905
+      ],
+      [
+       -75.17199763233931,
+       39.9676111889909
+      ],
+      [
+       -75.17199766639627,
+       39.96761122455164
+      ],
+      [
+       -75.17199770483886,
+       39.9676112574097
+      ],
+      [
+       -75.1721814942362,
+       39.96775357816566
+      ],
+      [
+       -75.17218070943123,
+       39.96777425942764
+      ],
+      [
+       -75.17194001092052,
+       39.96758010815847
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "cells and yards 22",
+    "height_m": 4.6,
+    "start_year": 1829.81,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 1,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "HABS PA-1729, data pages (first prisoner received 22 October 1829; construction 1823-36)",
+      "url": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa1200/pa1207/data/pa1207data.pdf"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     }
+    ],
+    "material": "stone_dark",
+    "material_source": "https://scalar.usc.edu/works/pandemonium/media/ESP%20HSR%20v1.pdf",
+    "material_note": "Eastern State Penitentiary Historic Structure Report, vol. I, p. 309: 'the earlier blocks, built of rough, dark gray stone'; HABS PA-1729 p. 13: Wissahickon schist and Media stone",
+    "footprint_method": "City of Philadelphia building footprint less the parts beside it (tools/make_landmark_roofs.py)",
+    "roof_material": "slate",
+    "roof_material_source": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer",
+    "roof_material_note": "2025 aerial photo: a dark grey pitched roof; its covering is not known",
+    "height_source": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+    "notes": "The low cells and walled yards beside the corridors, at the median of the roof grid's cells there."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.17211397177759,
+       39.96753647077131
+      ],
+      [
+       -75.172157547908,
+       39.96753669154004
+      ],
+      [
+       -75.17218876889284,
+       39.967561875056965
+      ],
+      [
+       -75.17218757026892,
+       39.967593461492456
+      ],
+      [
+       -75.17211397177759,
+       39.96753647077131
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "cells and yards 23",
+    "height_m": 4.6,
+    "start_year": 1829.81,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 1,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "HABS PA-1729, data pages (first prisoner received 22 October 1829; construction 1823-36)",
+      "url": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa1200/pa1207/data/pa1207data.pdf"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     }
+    ],
+    "material": "stone_dark",
+    "material_source": "https://scalar.usc.edu/works/pandemonium/media/ESP%20HSR%20v1.pdf",
+    "material_note": "Eastern State Penitentiary Historic Structure Report, vol. I, p. 309: 'the earlier blocks, built of rough, dark gray stone'; HABS PA-1729 p. 13: Wissahickon schist and Media stone",
+    "footprint_method": "City of Philadelphia building footprint less the parts beside it (tools/make_landmark_roofs.py)",
+    "roof_material": "slate",
+    "roof_material_source": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer",
+    "roof_material_note": "2025 aerial photo: a dark grey pitched roof; its covering is not known",
+    "height_source": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+    "notes": "The low cells and walled yards beside the corridors, at the median of the roof grid's cells there."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.17184032176881,
+       39.96822776319144
+      ],
+      [
+       -75.17183882605357,
+       39.96827329423899
+      ],
+      [
+       -75.17162846472586,
+       39.968270559849564
+      ],
+      [
+       -75.17162968463843,
+       39.9682178859721
+      ],
+      [
+       -75.17185464483028,
+       39.968222667925154
+      ],
+      [
+       -75.17185446013693,
+       39.96822803841139
+      ],
+      [
+       -75.17184032176881,
+       39.96822776319144
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "cells and yards 24",
+    "height_m": 4.6,
+    "start_year": 1829.81,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 1,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "HABS PA-1729, data pages (first prisoner received 22 October 1829; construction 1823-36)",
+      "url": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa1200/pa1207/data/pa1207data.pdf"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     }
+    ],
+    "material": "stone_dark",
+    "material_source": "https://scalar.usc.edu/works/pandemonium/media/ESP%20HSR%20v1.pdf",
+    "material_note": "Eastern State Penitentiary Historic Structure Report, vol. I, p. 309: 'the earlier blocks, built of rough, dark gray stone'; HABS PA-1729 p. 13: Wissahickon schist and Media stone",
+    "footprint_method": "City of Philadelphia building footprint less the parts beside it (tools/make_landmark_roofs.py)",
+    "roof_material": "slate",
+    "roof_material_source": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer",
+    "roof_material_note": "2025 aerial photo: a dark grey pitched roof; its covering is not known",
+    "height_source": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+    "notes": "The low cells and walled yards beside the corridors, at the median of the roof grid's cells there."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.17161771595505,
+       39.96896985749598
+      ],
+      [
+       -75.17161134591454,
+       39.96896728814074
+      ],
+      [
+       -75.17161338862844,
+       39.968884162144114
+      ],
+      [
+       -75.17161368629304,
+       39.96887205445919
+      ],
+      [
+       -75.17167699563257,
+       39.96893542293282
+      ],
+      [
+       -75.17161771595505,
+       39.96896985749598
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "cells and yards 25",
+    "height_m": 4.6,
+    "start_year": 1829.81,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 1,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "HABS PA-1729, data pages (first prisoner received 22 October 1829; construction 1823-36)",
+      "url": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa1200/pa1207/data/pa1207data.pdf"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     }
+    ],
+    "material": "stone_dark",
+    "material_source": "https://scalar.usc.edu/works/pandemonium/media/ESP%20HSR%20v1.pdf",
+    "material_note": "Eastern State Penitentiary Historic Structure Report, vol. I, p. 309: 'the earlier blocks, built of rough, dark gray stone'; HABS PA-1729 p. 13: Wissahickon schist and Media stone",
+    "footprint_method": "City of Philadelphia building footprint less the parts beside it (tools/make_landmark_roofs.py)",
+    "roof_material": "slate",
+    "roof_material_source": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer",
+    "roof_material_note": "2025 aerial photo: a dark grey pitched roof; its covering is not known",
+    "height_source": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+    "notes": "The low cells and walled yards beside the corridors, at the median of the roof grid's cells there."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.17173389033681,
+       39.96914504635839
+      ],
+      [
+       -75.17168692736257,
+       39.96910716377731
+      ],
+      [
+       -75.17168747078397,
+       39.96910659489963
+      ],
+      [
+       -75.17170304691197,
+       39.96911251306637
+      ],
+      [
+       -75.1717031006801,
+       39.96911252866512
+      ],
+      [
+       -75.17170315614003,
+       39.96911254012753
+      ],
+      [
+       -75.17170321279664,
+       39.969112547332614
+      ],
+      [
+       -75.17170327011603,
+       39.9691125502409
+      ],
+      [
+       -75.1717033275276,
+       39.969112548839604
+      ],
+      [
+       -75.17170338446182,
+       39.96911254308839
+      ],
+      [
+       -75.17170344041627,
+       39.96911253305842
+      ],
+      [
+       -75.1717034948141,
+       39.96911251890149
+      ],
+      [
+       -75.17170354711827,
+       39.96911250066047
+      ],
+      [
+       -75.17170359689047,
+       39.96911247860013
+      ],
+      [
+       -75.17170364358947,
+       39.9691124528731
+      ],
+      [
+       -75.1717036868126,
+       39.969112423744946
+      ],
+      [
+       -75.1718738484729,
+       39.96898584525113
+      ],
+      [
+       -75.17191076498385,
+       39.96901522779944
+      ],
+      [
+       -75.17173389033681,
+       39.96914504635839
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "cells and yards 26",
+    "height_m": 4.6,
+    "start_year": 1829.81,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 1,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "HABS PA-1729, data pages (first prisoner received 22 October 1829; construction 1823-36)",
+      "url": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa1200/pa1207/data/pa1207data.pdf"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     }
+    ],
+    "material": "stone_dark",
+    "material_source": "https://scalar.usc.edu/works/pandemonium/media/ESP%20HSR%20v1.pdf",
+    "material_note": "Eastern State Penitentiary Historic Structure Report, vol. I, p. 309: 'the earlier blocks, built of rough, dark gray stone'; HABS PA-1729 p. 13: Wissahickon schist and Media stone",
+    "footprint_method": "City of Philadelphia building footprint less the parts beside it (tools/make_landmark_roofs.py)",
+    "roof_material": "slate",
+    "roof_material_source": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer",
+    "roof_material_note": "2025 aerial photo: a dark grey pitched roof; its covering is not known",
+    "height_source": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+    "notes": "The low cells and walled yards beside the corridors, at the median of the roof grid's cells there."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.17187962531335,
+       39.96881810515082
+      ],
+      [
+       -75.17199922663103,
+       39.9687473667851
+      ],
+      [
+       -75.17200295238194,
+       39.968750851065835
+      ],
+      [
+       -75.17189064792667,
+       39.968826877752264
+      ],
+      [
+       -75.17187962531335,
+       39.96881810515082
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "cells and yards 27",
+    "height_m": 4.6,
+    "start_year": 1829.81,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 1,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "HABS PA-1729, data pages (first prisoner received 22 October 1829; construction 1823-36)",
+      "url": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa1200/pa1207/data/pa1207data.pdf"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     }
+    ],
+    "material": "stone_dark",
+    "material_source": "https://scalar.usc.edu/works/pandemonium/media/ESP%20HSR%20v1.pdf",
+    "material_note": "Eastern State Penitentiary Historic Structure Report, vol. I, p. 309: 'the earlier blocks, built of rough, dark gray stone'; HABS PA-1729 p. 13: Wissahickon schist and Media stone",
+    "footprint_method": "City of Philadelphia building footprint less the parts beside it (tools/make_landmark_roofs.py)",
+    "roof_material": "slate",
+    "roof_material_source": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer",
+    "roof_material_note": "2025 aerial photo: a dark grey pitched roof; its covering is not known",
+    "height_source": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+    "notes": "The low cells and walled yards beside the corridors, at the median of the roof grid's cells there."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.1725522525131,
+       39.96914652739247
+      ],
+      [
+       -75.1724927055255,
+       39.969144604745615
+      ],
+      [
+       -75.172487516276,
+       39.96914443190648
+      ],
+      [
+       -75.17248988266962,
+       39.9690515432208
+      ],
+      [
+       -75.1724603699496,
+       39.969051405547226
+      ],
+      [
+       -75.1724612181521,
+       39.96901645988248
+      ],
+      [
+       -75.17246770948589,
+       39.96901641109844
+      ],
+      [
+       -75.17249209284385,
+       39.96901622447281
+      ],
+      [
+       -75.17250152066663,
+       39.96863964593597
+      ],
+      [
+       -75.17255149743055,
+       39.96855486053684
+      ],
+      [
+       -75.1725652201544,
+       39.968555376600825
+      ],
+      [
+       -75.1725522525131,
+       39.96914652739247
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "cells and yards 28",
+    "height_m": 4.6,
+    "start_year": 1829.81,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 1,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "HABS PA-1729, data pages (first prisoner received 22 October 1829; construction 1823-36)",
+      "url": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa1200/pa1207/data/pa1207data.pdf"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     }
+    ],
+    "material": "stone_dark",
+    "material_source": "https://scalar.usc.edu/works/pandemonium/media/ESP%20HSR%20v1.pdf",
+    "material_note": "Eastern State Penitentiary Historic Structure Report, vol. I, p. 309: 'the earlier blocks, built of rough, dark gray stone'; HABS PA-1729 p. 13: Wissahickon schist and Media stone",
+    "footprint_method": "City of Philadelphia building footprint less the parts beside it (tools/make_landmark_roofs.py)",
+    "roof_material": "slate",
+    "roof_material_source": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer",
+    "roof_material_note": "2025 aerial photo: a dark grey pitched roof; its covering is not known",
+    "height_source": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+    "notes": "The low cells and walled yards beside the corridors, at the median of the roof grid's cells there."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.17270309048406,
+       39.96914655458493
+      ],
+      [
+       -75.17270266035135,
+       39.969153469071976
+      ],
+      [
+       -75.17266307249382,
+       39.96915285828479
+      ],
+      [
+       -75.17260397875307,
+       39.969151947175405
+      ],
+      [
+       -75.1725594613995,
+       39.9691512571795
+      ],
+      [
+       -75.17255920131025,
+       39.969144682503945
+      ],
+      [
+       -75.17270309048406,
+       39.96914655458493
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "cells and yards 29",
+    "height_m": 4.6,
+    "start_year": 1829.81,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 1,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "HABS PA-1729, data pages (first prisoner received 22 October 1829; construction 1823-36)",
+      "url": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa1200/pa1207/data/pa1207data.pdf"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     }
+    ],
+    "material": "stone_dark",
+    "material_source": "https://scalar.usc.edu/works/pandemonium/media/ESP%20HSR%20v1.pdf",
+    "material_note": "Eastern State Penitentiary Historic Structure Report, vol. I, p. 309: 'the earlier blocks, built of rough, dark gray stone'; HABS PA-1729 p. 13: Wissahickon schist and Media stone",
+    "footprint_method": "City of Philadelphia building footprint less the parts beside it (tools/make_landmark_roofs.py)",
+    "roof_material": "slate",
+    "roof_material_source": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer",
+    "roof_material_note": "2025 aerial photo: a dark grey pitched roof; its covering is not known",
+    "height_source": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+    "notes": "The low cells and walled yards beside the corridors, at the median of the roof grid's cells there."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.17352877515073,
+       39.969126234976976
+      ],
+      [
+       -75.17348113614722,
+       39.96916120119565
+      ],
+      [
+       -75.17347237892257,
+       39.96916762713126
+      ],
+      [
+       -75.17344143866039,
+       39.969142669036614
+      ],
+      [
+       -75.17286535376033,
+       39.96867801030749
+      ],
+      [
+       -75.17285092608465,
+       39.968682734468466
+      ],
+      [
+       -75.17279358119642,
+       39.96870149600952
+      ],
+      [
+       -75.17278692042632,
+       39.968912462800056
+      ],
+      [
+       -75.17277944620486,
+       39.969148851529766
+      ],
+      [
+       -75.17271992018318,
+       39.96914704599715
+      ],
+      [
+       -75.17271991408559,
+       39.96914896593156
+      ],
+      [
+       -75.17270791178377,
+       39.96914860121232
+      ],
+      [
+       -75.17272186840718,
+       39.96851235573431
+      ],
+      [
+       -75.17272332401062,
+       39.9685121950902
+      ],
+      [
+       -75.17273381816162,
+       39.968538134329684
+      ],
+      [
+       -75.17273482338265,
+       39.9685607462194
+      ],
+      [
+       -75.17274695780759,
+       39.96856197022772
+      ],
+      [
+       -75.17275828128729,
+       39.96857132751463
+      ],
+      [
+       -75.17277505600372,
+       39.96860648519825
+      ],
+      [
+       -75.17280422599468,
+       39.96859774912699
+      ],
+      [
+       -75.17282264876579,
+       39.96863085798178
+      ],
+      [
+       -75.1728665777654,
+       39.96859938474094
+      ],
+      [
+       -75.1727361658863,
+       39.968491625379436
+      ],
+      [
+       -75.17273145290655,
+       39.968483128383106
+      ],
+      [
+       -75.17272910630248,
+       39.96847516297062
+      ],
+      [
+       -75.17272810037842,
+       39.968464113786276
+      ],
+      [
+       -75.17272953926866,
+       39.96845557116001
+      ],
+      [
+       -75.17273919322629,
+       39.96844865376124
+      ],
+      [
+       -75.17268983010642,
+       39.96840786463862
+      ],
+      [
+       -75.17269251674522,
+       39.96840605379789
+      ],
+      [
+       -75.17270302376657,
+       39.96839823846611
+      ],
+      [
+       -75.17278145034489,
+       39.96846065978617
+      ],
+      [
+       -75.17275604407055,
+       39.968478618378896
+      ],
+      [
+       -75.17275600372183,
+       39.96847864985142
+      ],
+      [
+       -75.17275596758309,
+       39.968478684192256
+      ],
+      [
+       -75.1727559359867,
+       39.9684787211068
+      ],
+      [
+       -75.17275590926825,
+       39.96847876021807
+      ],
+      [
+       -75.17275588765625,
+       39.96847880114675
+      ],
+      [
+       -75.17275587134256,
+       39.96847884354013
+      ],
+      [
+       -75.17275586052317,
+       39.96847888693573
+      ],
+      [
+       -75.17275585528506,
+       39.96847893092355
+      ],
+      [
+       -75.17275585564275,
+       39.96847897511945
+      ],
+      [
+       -75.17275586168425,
+       39.968479019086004
+      ],
+      [
+       -75.17275587324896,
+       39.96847906235273
+      ],
+      [
+       -75.17275589031473,
+       39.96847910456209
+      ],
+      [
+       -75.17275591264858,
+       39.968479145269484
+      ],
+      [
+       -75.1727559400501,
+       39.968479184113356
+      ],
+      [
+       -75.17275597228523,
+       39.96847922067653
+      ],
+      [
+       -75.17275600900884,
+       39.96847925464917
+      ],
+      [
+       -75.1735262187267,
+       39.9691242944412
+      ],
+      [
+       -75.17352877515073,
+       39.969126234976976
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "cells and yards 30",
+    "height_m": 4.6,
+    "start_year": 1829.81,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 1,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "HABS PA-1729, data pages (first prisoner received 22 October 1829; construction 1823-36)",
+      "url": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa1200/pa1207/data/pa1207data.pdf"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     }
+    ],
+    "material": "stone_dark",
+    "material_source": "https://scalar.usc.edu/works/pandemonium/media/ESP%20HSR%20v1.pdf",
+    "material_note": "Eastern State Penitentiary Historic Structure Report, vol. I, p. 309: 'the earlier blocks, built of rough, dark gray stone'; HABS PA-1729 p. 13: Wissahickon schist and Media stone",
+    "footprint_method": "City of Philadelphia building footprint less the parts beside it (tools/make_landmark_roofs.py)",
+    "roof_material": "slate",
+    "roof_material_source": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer",
+    "roof_material_note": "2025 aerial photo: a dark grey pitched roof; its covering is not known",
+    "height_source": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+    "notes": "The low cells and walled yards beside the corridors, at the median of the roof grid's cells there."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.17281869911878,
+       39.968314017340035
+      ],
+      [
+       -75.17281856230393,
+       39.96832025214405
+      ],
+      [
+       -75.17280733976602,
+       39.96832010693585
+      ],
+      [
+       -75.17280959896149,
+       39.96831664459255
+      ],
+      [
+       -75.17279802380168,
+       39.96831998639688
+      ],
+      [
+       -75.17274319776485,
+       39.968319276958965
+      ],
+      [
+       -75.172742785858,
+       39.96831685961914
+      ],
+      [
+       -75.17274277285749,
+       39.96831681656734
+      ],
+      [
+       -75.17274275442101,
+       39.968316774739094
+      ],
+      [
+       -75.17274273075002,
+       39.96831673446854
+      ],
+      [
+       -75.1727427020429,
+       39.96831669617207
+      ],
+      [
+       -75.17274266860599,
+       39.968316660240994
+      ],
+      [
+       -75.17274263078349,
+       39.96831662701264
+      ],
+      [
+       -75.17273787728733,
+       39.96831284369652
+      ],
+      [
+       -75.17273683256468,
+       39.968312012215975
+      ],
+      [
+       -75.17273375397153,
+       39.96830956194717
+      ],
+      [
+       -75.17272787073162,
+       39.96830487949406
+      ],
+      [
+       -75.17277093560818,
+       39.968272846165966
+      ],
+      [
+       -75.17278505060305,
+       39.96828464512892
+      ],
+      [
+       -75.17274958106174,
+       39.96830584760237
+      ],
+      [
+       -75.17279707971745,
+       39.96829470044163
+      ],
+      [
+       -75.17280539939301,
+       39.96830165497314
+      ],
+      [
+       -75.17280544029757,
+       39.968301685991285
+      ],
+      [
+       -75.17280548500231,
+       39.96830171374429
+      ],
+      [
+       -75.1728055329796,
+       39.968301738028075
+      ],
+      [
+       -75.17280558384756,
+       39.96830175855944
+      ],
+      [
+       -75.17280563707858,
+       39.96830177513431
+      ],
+      [
+       -75.17280569217645,
+       39.96830178765912
+      ],
+      [
+       -75.17280574857793,
+       39.968301795929
+      ],
+      [
+       -75.17280580578374,
+       39.9683017999327
+      ],
+      [
+       -75.17280586318967,
+       39.96830179960176
+      ],
+      [
+       -75.17280592029648,
+       39.96830179492498
+      ],
+      [
+       -75.17280597656611,
+       39.968301785972635
+      ],
+      [
+       -75.17280603138919,
+       39.968301772813426
+      ],
+      [
+       -75.17280608426019,
+       39.96830175560077
+      ],
+      [
+       -75.17280613471031,
+       39.968301734461484
+      ],
+      [
+       -75.17280618223093,
+       39.968301709631284
+      ],
+      [
+       -75.17280622634904,
+       39.96830168134672
+      ],
+      [
+       -75.17281917094839,
+       39.96829251421303
+      ],
+      [
+       -75.17281869911878,
+       39.968314017340035
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "cells and yards 31",
+    "height_m": 4.6,
+    "start_year": 1829.81,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 1,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "HABS PA-1729, data pages (first prisoner received 22 October 1829; construction 1823-36)",
+      "url": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa1200/pa1207/data/pa1207data.pdf"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     }
+    ],
+    "material": "stone_dark",
+    "material_source": "https://scalar.usc.edu/works/pandemonium/media/ESP%20HSR%20v1.pdf",
+    "material_note": "Eastern State Penitentiary Historic Structure Report, vol. I, p. 309: 'the earlier blocks, built of rough, dark gray stone'; HABS PA-1729 p. 13: Wissahickon schist and Media stone",
+    "footprint_method": "City of Philadelphia building footprint less the parts beside it (tools/make_landmark_roofs.py)",
+    "roof_material": "slate",
+    "roof_material_source": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer",
+    "roof_material_note": "2025 aerial photo: a dark grey pitched roof; its covering is not known",
+    "height_source": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+    "notes": "The low cells and walled yards beside the corridors, at the median of the roof grid's cells there."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.17290720214763,
+       39.96825371604359
+      ],
+      [
+       -75.17291601708953,
+       39.96825134618671
+      ],
+      [
+       -75.17293786985974,
+       39.96824546949305
+      ],
+      [
+       -75.17296399409453,
+       39.96822629431403
+      ],
+      [
+       -75.17300055723103,
+       39.96821560352731
+      ],
+      [
+       -75.17302485686858,
+       39.96826831207373
+      ],
+      [
+       -75.17298927193406,
+       39.96827934425978
+      ],
+      [
+       -75.17295692252598,
+       39.968278055464225
+      ],
+      [
+       -75.17289166380203,
+       39.968293283032075
+      ],
+      [
+       -75.1728194095748,
+       39.968292345210536
+      ],
+      [
+       -75.17298264314566,
+       39.96817674585615
+      ],
+      [
+       -75.17299008268992,
+       39.96819288310773
+      ],
+      [
+       -75.17290720214763,
+       39.96825371604359
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "cells and yards 32",
+    "height_m": 4.6,
+    "start_year": 1829.81,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 1,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "HABS PA-1729, data pages (first prisoner received 22 October 1829; construction 1823-36)",
+      "url": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa1200/pa1207/data/pa1207data.pdf"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     }
+    ],
+    "material": "stone_dark",
+    "material_source": "https://scalar.usc.edu/works/pandemonium/media/ESP%20HSR%20v1.pdf",
+    "material_note": "Eastern State Penitentiary Historic Structure Report, vol. I, p. 309: 'the earlier blocks, built of rough, dark gray stone'; HABS PA-1729 p. 13: Wissahickon schist and Media stone",
+    "footprint_method": "City of Philadelphia building footprint less the parts beside it (tools/make_landmark_roofs.py)",
+    "roof_material": "slate",
+    "roof_material_source": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer",
+    "roof_material_note": "2025 aerial photo: a dark grey pitched roof; its covering is not known",
+    "height_source": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+    "notes": "The low cells and walled yards beside the corridors, at the median of the roof grid's cells there."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.17369609138456,
+       39.96841632376377
+      ],
+      [
+       -75.17369424921785,
+       39.96847799899415
+      ],
+      [
+       -75.17304241016713,
+       39.96846769798751
+      ],
+      [
+       -75.17294663923602,
+       39.96843691735779
+      ],
+      [
+       -75.17292441549547,
+       39.96841899172362
+      ],
+      [
+       -75.1729239798635,
+       39.96840629625928
+      ],
+      [
+       -75.17369609138456,
+       39.96841632376377
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "cells and yards 33",
+    "height_m": 4.6,
+    "start_year": 1829.81,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 1,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "HABS PA-1729, data pages (first prisoner received 22 October 1829; construction 1823-36)",
+      "url": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa1200/pa1207/data/pa1207data.pdf"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     }
+    ],
+    "material": "stone_dark",
+    "material_source": "https://scalar.usc.edu/works/pandemonium/media/ESP%20HSR%20v1.pdf",
+    "material_note": "Eastern State Penitentiary Historic Structure Report, vol. I, p. 309: 'the earlier blocks, built of rough, dark gray stone'; HABS PA-1729 p. 13: Wissahickon schist and Media stone",
+    "footprint_method": "City of Philadelphia building footprint less the parts beside it (tools/make_landmark_roofs.py)",
+    "roof_material": "slate",
+    "roof_material_source": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer",
+    "roof_material_note": "2025 aerial photo: a dark grey pitched roof; its covering is not known",
+    "height_source": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+    "notes": "The low cells and walled yards beside the corridors, at the median of the roof grid's cells there."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.17369945402211,
+       39.9683037648337
+      ],
+      [
+       -75.17294554645657,
+       39.968293982388964
+      ],
+      [
+       -75.17294618952354,
+       39.96828576044985
+      ],
+      [
+       -75.17303363078638,
+       39.96828734361993
+      ],
+      [
+       -75.17303446841186,
+       39.96828916054032
+      ],
+      [
+       -75.17303449023926,
+       39.96828920142852
+      ],
+      [
+       -75.17303451720562,
+       39.968289240454794
+      ],
+      [
+       -75.17303454896785,
+       39.96828927725445
+      ],
+      [
+       -75.17303458528879,
+       39.96828931149255
+      ],
+      [
+       -75.17303462578867,
+       39.968289342831085
+      ],
+      [
+       -75.17303467008665,
+       39.968289370959326
+      ],
+      [
+       -75.17303471772848,
+       39.968289395619976
+      ],
+      [
+       -75.17303476833126,
+       39.96828941655723
+      ],
+      [
+       -75.17303482133167,
+       39.96828943356621
+      ],
+      [
+       -75.17303487623464,
+       39.96828944652595
+      ],
+      [
+       -75.17303493254711,
+       39.96828945526058
+      ],
+      [
+       -75.17303498966493,
+       39.96828945970159
+      ],
+      [
+       -75.17303504712449,
+       39.96828945983863
+      ],
+      [
+       -75.17303510428489,
+       39.96828945562981
+      ],
+      [
+       -75.17303516064482,
+       39.96828944711877
+      ],
+      [
+       -75.17303521566515,
+       39.968289434403296
+      ],
+      [
+       -75.1730423010452,
+       39.968287500581866
+      ],
+      [
+       -75.17333111423171,
+       39.96829272915521
+      ],
+      [
+       -75.17333178743397,
+       39.968247505323106
+      ],
+      [
+       -75.17370095111254,
+       39.96825367645733
+      ],
+      [
+       -75.17370072705474,
+       39.968261158782646
+      ],
+      [
+       -75.17369945402211,
+       39.9683037648337
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "cells and yards 34",
+    "height_m": 4.6,
+    "start_year": 1829.81,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 1,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "HABS PA-1729, data pages (first prisoner received 22 October 1829; construction 1823-36)",
+      "url": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa1200/pa1207/data/pa1207data.pdf"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     }
+    ],
+    "material": "stone_dark",
+    "material_source": "https://scalar.usc.edu/works/pandemonium/media/ESP%20HSR%20v1.pdf",
+    "material_note": "Eastern State Penitentiary Historic Structure Report, vol. I, p. 309: 'the earlier blocks, built of rough, dark gray stone'; HABS PA-1729 p. 13: Wissahickon schist and Media stone",
+    "footprint_method": "City of Philadelphia building footprint less the parts beside it (tools/make_landmark_roofs.py)",
+    "roof_material": "slate",
+    "roof_material_source": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer",
+    "roof_material_note": "2025 aerial photo: a dark grey pitched roof; its covering is not known",
+    "height_source": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+    "notes": "The low cells and walled yards beside the corridors, at the median of the roof grid's cells there."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.17375934629827,
+       39.96784324079241
+      ],
+      [
+       -75.17375687099921,
+       39.96784505752812
+      ],
+      [
+       -75.17376939244366,
+       39.9678551560881
+      ],
+      [
+       -75.17374251696486,
+       39.96787488223356
+      ],
+      [
+       -75.17372892410464,
+       39.96786391806768
+      ],
+      [
+       -75.17372676194553,
+       39.96786550573488
+      ],
+      [
+       -75.1737098000547,
+       39.967851825937906
+      ],
+      [
+       -75.17373719837785,
+       39.96783171420572
+      ],
+      [
+       -75.17372103190905,
+       39.967818674881855
+      ],
+      [
+       -75.17371288567234,
+       39.967824653996814
+      ],
+      [
+       -75.1736920052577,
+       39.967807812178265
+      ],
+      [
+       -75.17369093117665,
+       39.96780694629536
+      ],
+      [
+       -75.17368924364028,
+       39.96780818512888
+      ],
+      [
+       -75.17369034579801,
+       39.9678090739421
+      ],
+      [
+       -75.17369059001369,
+       39.96780927130906
+      ],
+      [
+       -75.17371591468675,
+       39.96782969650539
+      ],
+      [
+       -75.17369521244369,
+       39.96784489216476
+      ],
+      [
+       -75.17369495344033,
+       39.96784508188538
+      ],
+      [
+       -75.17369424271858,
+       39.96784560472264
+      ],
+      [
+       -75.17370599941081,
+       39.96785508693236
+      ],
+      [
+       -75.17370624483844,
+       39.96785528528768
+      ],
+      [
+       -75.17371499844134,
+       39.96786234572558
+      ],
+      [
+       -75.17362025840279,
+       39.967931885120976
+      ],
+      [
+       -75.17362060786643,
+       39.9679321664711
+      ],
+      [
+       -75.17362085495665,
+       39.96793236522095
+      ],
+      [
+       -75.17364164818284,
+       39.96794913775513
+      ],
+      [
+       -75.17361378972484,
+       39.9679695860186
+      ],
+      [
+       -75.1735932476048,
+       39.96795301646637
+      ],
+      [
+       -75.17357887985708,
+       39.96796356192212
+      ],
+      [
+       -75.1735723044726,
+       39.967958258633395
+      ],
+      [
+       -75.17357104098109,
+       39.96795918619238
+      ],
+      [
+       -75.17355681541432,
+       39.96796962844665
+      ],
+      [
+       -75.17353875935558,
+       39.967982880653686
+      ],
+      [
+       -75.17353850159915,
+       39.967983069468225
+      ],
+      [
+       -75.17351745506188,
+       39.967998517083416
+      ],
+      [
+       -75.17345675949134,
+       39.96794956010698
+      ],
+      [
+       -75.17345935228464,
+       39.967947660056865
+      ],
+      [
+       -75.17343778304141,
+       39.96793026189621
+      ],
+      [
+       -75.17337435095976,
+       39.9679768200362
+      ],
+      [
+       -75.17340153280833,
+       39.9680235785093
+      ],
+      [
+       -75.1733529746238,
+       39.9680396992489
+      ],
+      [
+       -75.17331218429614,
+       39.968053240918636
+      ],
+      [
+       -75.17330442377634,
+       39.968046981215224
+      ],
+      [
+       -75.17329364424685,
+       39.968038286739066
+      ],
+      [
+       -75.17322147306287,
+       39.96809125838204
+      ],
+      [
+       -75.17319442376704,
+       39.96806944110877
+      ],
+      [
+       -75.17317719607767,
+       39.96805554437481
+      ],
+      [
+       -75.1730379111538,
+       39.96815777775292
+      ],
+      [
+       -75.17299156613417,
+       39.96817042672341
+      ],
+      [
+       -75.1736742963549,
+       39.967686921328045
+      ],
+      [
+       -75.17367433663141,
+       39.967686889853596
+      ],
+      [
+       -75.17367437273465,
+       39.96768685548424
+      ],
+      [
+       -75.17367440429554,
+       39.96768681854119
+      ],
+      [
+       -75.17367669831738,
+       39.967683454457614
+      ],
+      [
+       -75.17368096606211,
+       39.96768689680593
+      ],
+      [
+       -75.17372372241738,
+       39.96772138321156
+      ],
+      [
+       -75.17370199669267,
+       39.96773733108737
+      ],
+      [
+       -75.1737201253817,
+       39.967751952478764
+      ],
+      [
+       -75.17372037088035,
+       39.96775215083565
+      ],
+      [
+       -75.17374215324006,
+       39.96776972067516
+      ],
+      [
+       -75.17371731035088,
+       39.96778795595545
+      ],
+      [
+       -75.17371770208653,
+       39.96778827178669
+      ],
+      [
+       -75.173740110187,
+       39.96780634577952
+      ],
+      [
+       -75.1737531564717,
+       39.967796769021795
+      ],
+      [
+       -75.17377024780625,
+       39.96781055533646
+      ],
+      [
+       -75.17374332412415,
+       39.96783031821594
+      ],
+      [
+       -75.17375934629827,
+       39.96784324079241
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "cells and yards 35",
+    "height_m": 4.6,
+    "start_year": 1829.81,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 1,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "HABS PA-1729, data pages (first prisoner received 22 October 1829; construction 1823-36)",
+      "url": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa1200/pa1207/data/pa1207data.pdf"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     }
+    ],
+    "material": "stone_dark",
+    "material_source": "https://scalar.usc.edu/works/pandemonium/media/ESP%20HSR%20v1.pdf",
+    "material_note": "Eastern State Penitentiary Historic Structure Report, vol. I, p. 309: 'the earlier blocks, built of rough, dark gray stone'; HABS PA-1729 p. 13: Wissahickon schist and Media stone",
+    "footprint_method": "City of Philadelphia building footprint less the parts beside it (tools/make_landmark_roofs.py)",
+    "roof_material": "slate",
+    "roof_material_source": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer",
+    "roof_material_note": "2025 aerial photo: a dark grey pitched roof; its covering is not known",
+    "height_source": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+    "notes": "The low cells and walled yards beside the corridors, at the median of the roof grid's cells there."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.1733966134831,
+       39.96819079733457
+      ],
+      [
+       -75.17339889095946,
+       39.96819554513282
+      ],
+      [
+       -75.17310361073397,
+       39.96828269784939
+      ],
+      [
+       -75.17306556077844,
+       39.96828139794253
+      ],
+      [
+       -75.17306551548222,
+       39.9682811646712
+      ],
+      [
+       -75.1733966134831,
+       39.96819079733457
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "cells and yards 36",
+    "height_m": 4.6,
+    "start_year": 1829.81,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 1,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "HABS PA-1729, data pages (first prisoner received 22 October 1829; construction 1823-36)",
+      "url": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa1200/pa1207/data/pa1207data.pdf"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     }
+    ],
+    "material": "stone_dark",
+    "material_source": "https://scalar.usc.edu/works/pandemonium/media/ESP%20HSR%20v1.pdf",
+    "material_note": "Eastern State Penitentiary Historic Structure Report, vol. I, p. 309: 'the earlier blocks, built of rough, dark gray stone'; HABS PA-1729 p. 13: Wissahickon schist and Media stone",
+    "footprint_method": "City of Philadelphia building footprint less the parts beside it (tools/make_landmark_roofs.py)",
+    "roof_material": "slate",
+    "roof_material_source": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer",
+    "roof_material_note": "2025 aerial photo: a dark grey pitched roof; its covering is not known",
+    "height_source": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+    "notes": "The low cells and walled yards beside the corridors, at the median of the roof grid's cells there."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.17368380140557,
+       39.96901244789175
+      ],
+      [
+       -75.17362437456174,
+       39.96905606640607
+      ],
+      [
+       -75.17310975180538,
+       39.96862508576701
+      ],
+      [
+       -75.17311463866244,
+       39.96862156560264
+      ],
+      [
+       -75.17330496750918,
+       39.96877508150825
+      ],
+      [
+       -75.17334909258494,
+       39.96874269616068
+      ],
+      [
+       -75.17351589370149,
+       39.96887723458466
+      ],
+      [
+       -75.17354272871626,
+       39.96885753731619
+      ],
+      [
+       -75.17359426598101,
+       39.968899105878634
+      ],
+      [
+       -75.17356757072429,
+       39.968918699988286
+      ],
+      [
+       -75.17368380140557,
+       39.96901244789175
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "cells and yards 37",
+    "height_m": 4.6,
+    "start_year": 1829.81,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 1,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "HABS PA-1729, data pages (first prisoner received 22 October 1829; construction 1823-36)",
+      "url": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa1200/pa1207/data/pa1207data.pdf"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     }
+    ],
+    "material": "stone_dark",
+    "material_source": "https://scalar.usc.edu/works/pandemonium/media/ESP%20HSR%20v1.pdf",
+    "material_note": "Eastern State Penitentiary Historic Structure Report, vol. I, p. 309: 'the earlier blocks, built of rough, dark gray stone'; HABS PA-1729 p. 13: Wissahickon schist and Media stone",
+    "footprint_method": "City of Philadelphia building footprint less the parts beside it (tools/make_landmark_roofs.py)",
+    "roof_material": "slate",
+    "roof_material_source": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer",
+    "roof_material_note": "2025 aerial photo: a dark grey pitched roof; its covering is not known",
+    "height_source": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+    "notes": "The low cells and walled yards beside the corridors, at the median of the roof grid's cells there."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.17356393246202,
+       39.96759249804271
+      ],
+      [
+       -75.17322209454333,
+       39.967834584164954
+      ],
+      [
+       -75.17318153856829,
+       39.9678018723978
+      ],
+      [
+       -75.17351765128778,
+       39.96755516781353
+      ],
+      [
+       -75.17356393246202,
+       39.96759249804271
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "cells and yards 38",
+    "height_m": 4.6,
+    "start_year": 1829.81,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 1,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "HABS PA-1729, data pages (first prisoner received 22 October 1829; construction 1823-36)",
+      "url": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa1200/pa1207/data/pa1207data.pdf"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     }
+    ],
+    "material": "stone_dark",
+    "material_source": "https://scalar.usc.edu/works/pandemonium/media/ESP%20HSR%20v1.pdf",
+    "material_note": "Eastern State Penitentiary Historic Structure Report, vol. I, p. 309: 'the earlier blocks, built of rough, dark gray stone'; HABS PA-1729 p. 13: Wissahickon schist and Media stone",
+    "footprint_method": "City of Philadelphia building footprint less the parts beside it (tools/make_landmark_roofs.py)",
+    "roof_material": "slate",
+    "roof_material_source": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer",
+    "roof_material_note": "2025 aerial photo: a dark grey pitched roof; its covering is not known",
+    "height_source": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+    "notes": "The low cells and walled yards beside the corridors, at the median of the roof grid's cells there."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.17367379064306,
+       39.96811440688534
+      ],
+      [
+       -75.17366561900553,
+       39.968116818789134
+      ],
+      [
+       -75.17364645052595,
+       39.968075240296166
+      ],
+      [
+       -75.17364324890391,
+       39.96806829567244
+      ],
+      [
+       -75.17362177006535,
+       39.96802170565812
+      ],
+      [
+       -75.17362794613967,
+       39.96801995252269
+      ],
+      [
+       -75.17363640491611,
+       39.96803693548677
+      ],
+      [
+       -75.17364562567809,
+       39.968034365611864
+      ],
+      [
+       -75.17366356356963,
+       39.96807072510163
+      ],
+      [
+       -75.17365443030477,
+       39.96807313070955
+      ],
+      [
+       -75.17365409037822,
+       39.96807321993879
+      ],
+      [
+       -75.17365283418947,
+       39.96807355212899
+      ],
+      [
+       -75.17367379064306,
+       39.96811440688534
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "perimeter wall, north",
+    "height_m": 10.2,
+    "start_year": 1829.81,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 1,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "HABS PA-1729, data pages (first prisoner received 22 October 1829; construction 1823-36)",
+      "url": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa1200/pa1207/data/pa1207data.pdf"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     }
+    ],
+    "material": "stone_dark",
+    "material_source": "https://scalar.usc.edu/works/pandemonium/media/ESP%20HSR%20v1.pdf",
+    "material_note": "Eastern State Penitentiary Historic Structure Report, vol. I, p. 309: 'the earlier blocks, built of rough, dark gray stone'; HABS PA-1729 p. 13: Wissahickon schist and Media stone",
+    "footprint_method": "rectangle or ring read from the 2025 LiDAR roof grid (tools/make_landmark_roofs.py)",
+    "height_source": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+    "notes": "Its line and height are read from the roof grid, which sees it on most of its length; its thickness is a rule (# heuristic)."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.17378971,
+       39.96922507
+      ],
+      [
+       -75.17148293,
+       39.9691951
+      ],
+      [
+       -75.17148269,
+       39.96920591
+      ],
+      [
+       -75.17378947,
+       39.96923587
+      ],
+      [
+       -75.17378971,
+       39.96922507
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "perimeter wall, south, west of the gate",
+    "height_m": 10.2,
+    "start_year": 1829.81,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 1,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "HABS PA-1729, data pages (first prisoner received 22 October 1829; construction 1823-36)",
+      "url": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa1200/pa1207/data/pa1207data.pdf"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     }
+    ],
+    "material": "stone_dark",
+    "material_source": "https://scalar.usc.edu/works/pandemonium/media/ESP%20HSR%20v1.pdf",
+    "material_note": "Eastern State Penitentiary Historic Structure Report, vol. I, p. 309: 'the earlier blocks, built of rough, dark gray stone'; HABS PA-1729 p. 13: Wissahickon schist and Media stone",
+    "footprint_method": "rectangle or ring read from the 2025 LiDAR roof grid (tools/make_landmark_roofs.py)",
+    "height_source": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+    "notes": "Its line and height are read from the roof grid, which sees it on most of its length; its thickness is a rule (# heuristic)."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.17382832,
+       39.96746368
+      ],
+      [
+       -75.17306059,
+       39.96745371
+      ],
+      [
+       -75.17306035,
+       39.96746452
+      ],
+      [
+       -75.17382809,
+       39.96747449
+      ],
+      [
+       -75.17382832,
+       39.96746368
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "perimeter wall, south, east of the gate",
+    "height_m": 10.2,
+    "start_year": 1829.81,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 1,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "HABS PA-1729, data pages (first prisoner received 22 October 1829; construction 1823-36)",
+      "url": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa1200/pa1207/data/pa1207data.pdf"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     }
+    ],
+    "material": "stone_dark",
+    "material_source": "https://scalar.usc.edu/works/pandemonium/media/ESP%20HSR%20v1.pdf",
+    "material_note": "Eastern State Penitentiary Historic Structure Report, vol. I, p. 309: 'the earlier blocks, built of rough, dark gray stone'; HABS PA-1729 p. 13: Wissahickon schist and Media stone",
+    "footprint_method": "rectangle or ring read from the 2025 LiDAR roof grid (tools/make_landmark_roofs.py)",
+    "height_source": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+    "notes": "Its line and height are read from the roof grid, which sees it on most of its length; its thickness is a rule (# heuristic)."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.17231157,
+       39.96744399
+      ],
+      [
+       -75.1715216,
+       39.96743372
+      ],
+      [
+       -75.17152136,
+       39.96744453
+      ],
+      [
+       -75.17231134,
+       39.96745479
+      ],
+      [
+       -75.17231157,
+       39.96744399
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "perimeter wall, west",
+    "height_m": 10.2,
+    "start_year": 1829.81,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 1,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "HABS PA-1729, data pages (first prisoner received 22 October 1829; construction 1823-36)",
+      "url": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa1200/pa1207/data/pa1207data.pdf"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     }
+    ],
+    "material": "stone_dark",
+    "material_source": "https://scalar.usc.edu/works/pandemonium/media/ESP%20HSR%20v1.pdf",
+    "material_note": "Eastern State Penitentiary Historic Structure Report, vol. I, p. 309: 'the earlier blocks, built of rough, dark gray stone'; HABS PA-1729 p. 13: Wissahickon schist and Media stone",
+    "footprint_method": "rectangle or ring read from the 2025 LiDAR roof grid (tools/make_landmark_roofs.py)",
+    "height_source": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+    "notes": "Its line and height are read from the roof grid, which sees it on most of its length; its thickness is a rule (# heuristic)."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.17382809,
+       39.96747449
+      ],
+      [
+       -75.17381404,
+       39.96747431
+      ],
+      [
+       -75.17377566,
+       39.96922488
+      ],
+      [
+       -75.17378971,
+       39.96922507
+      ],
+      [
+       -75.17382809,
+       39.96747449
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "perimeter wall, east",
+    "height_m": 10.2,
+    "start_year": 1829.81,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 1,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "HABS PA-1729, data pages (first prisoner received 22 October 1829; construction 1823-36)",
+      "url": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa1200/pa1207/data/pa1207data.pdf"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     }
+    ],
+    "material": "stone_dark",
+    "material_source": "https://scalar.usc.edu/works/pandemonium/media/ESP%20HSR%20v1.pdf",
+    "material_note": "Eastern State Penitentiary Historic Structure Report, vol. I, p. 309: 'the earlier blocks, built of rough, dark gray stone'; HABS PA-1729 p. 13: Wissahickon schist and Media stone",
+    "footprint_method": "rectangle or ring read from the 2025 LiDAR roof grid (tools/make_landmark_roofs.py)",
+    "height_source": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+    "notes": "Its line and height are read from the roof grid, which sees it on most of its length; its thickness is a rule (# heuristic)."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.17153541,
+       39.96744471
+      ],
+      [
+       -75.17152136,
+       39.96744453
+      ],
+      [
+       -75.17148293,
+       39.9691951
+      ],
+      [
+       -75.17149697,
+       39.96919529
+      ],
+      [
+       -75.17153541,
+       39.96744471
+      ]
+     ]
+    ]
+   }
+  }
+ ]
+}

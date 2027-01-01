@@ -1,0 +1,169 @@
+{
+ "note": "Offenders of pipeline/road_checks.py on today's roads that validate allows. `--update-baseline` only lowers them. To raise one, edit its count here by hand and give a `reason`. `places` (longitude, latitude) are where the offenders stand: one anywhere else is an error whatever the count.",
+ "checks": {
+  "water": {
+   "count": 1
+  },
+  "grade": {
+   "count": 110,
+   "reason": "Raised by hand from 138 (28 December 2026): stretches of I-95 and the Vine Street Expressway that were hidden as tunnels are drawn open, on the bare earth, and are now measured."
+  },
+  "jump": {
+   "count": 43,
+   "reason": "Raised by hand from 59 (28 December 2026): three steps on I-95, at the ends of stretches that were hidden as tunnels and are drawn open (Port Richmond, and both ends of the park at Spruce Street).",
+   "places": [
+    [-75.28022, 39.97504],
+    [-75.22944, 40.02944],
+    [-75.2121, 39.88273],
+    [-75.20839, 39.98666],
+    [-75.20461, 40.01615],
+    [-75.20443, 39.88743],
+    [-75.19784, 39.94442],
+    [-75.19278, 39.97652],
+    [-75.19076, 39.9223],
+    [-75.1906, 39.92154],
+    [-75.18779, 39.95239],
+    [-75.1839, 39.95176],
+    [-75.18375, 39.95408],
+    [-75.18374, 39.95334],
+    [-75.17919, 39.9527],
+    [-75.17759, 39.95525],
+    [-75.17645, 39.95503],
+    [-75.17555, 39.89914],
+    [-75.17484, 39.95493],
+    [-75.17475, 39.95531],
+    [-75.16906, 40.03666],
+    [-75.1605, 40.00422],
+    [-75.15901, 40.03573],
+    [-75.15505, 40.02048],
+    [-75.15236, 39.95678],
+    [-75.14283, 39.94317],
+    [-75.14263, 39.94536],
+    [-75.141, 39.94999],
+    [-75.12996, 40.01422],
+    [-75.11715, 39.98452],
+    [-75.11603, 39.98299],
+    [-75.11199, 40.04143],
+    [-75.10696, 39.9796],
+    [-75.08645, 39.9907],
+    [-75.07745, 40.00404],
+    [-75.0772, 40.00294],
+    [-75.07657, 40.00368],
+    [-75.04259, 40.06358],
+    [-75.0366, 40.07226],
+    [-75.0239, 40.03346],
+    [-75.01391, 40.1285],
+    [-74.98687, 40.09916],
+    [-74.97139, 40.08706]
+   ]
+  },
+  "deck": {
+   "count": 3,
+   "reason": "Raised by hand from 34 (28 December 2026): a roadway of Roosevelt Boulevard at Saint Lukes Street that was hidden as a tunnel is drawn open, as the City's 2025 photo shows it, about 1 m from the roads beside it. Before: Raised by hand 2026-12-13 for the deck-width branch: an expressway viaduct held level between its high points (terrain.hold_viaducts) meets, at an interchange, a line that the data has level with its sagging height, so the two are drawn apart (the viaduct-hold artefact; 51 against 50 before, one more where a ramp runs into NB I-95 at 39.968, -75.130). Lower with --update-baseline when the hold learns those junctions. Lowered 29 December 2026 by the check's own false alarms only: a landmark bridge's cables and truss members are no decks (config.ROAD_CHECK_DECK_MIN_W_M)."
+  },
+  "crossing": {
+   "count": 38,
+   "reason": "Raised by hand from 41 (28 December 2026): two more pairs at places already counted; none at a new place.",
+   "places": [
+    [-75.23953, 40.064],
+    [-75.20243, 40.01115],
+    [-75.20235, 40.01109],
+    [-75.19654, 39.94335],
+    [-75.18776, 39.94756],
+    [-75.18746, 39.94735],
+    [-75.18445, 39.96406],
+    [-75.18387, 39.95179],
+    [-75.1836, 39.95406],
+    [-75.17551, 39.89914],
+    [-75.17551, 39.90007],
+    [-75.17539, 39.90006],
+    [-75.17532, 39.90011],
+    [-75.17529, 39.90025],
+    [-75.17487, 39.95479],
+    [-75.1641, 39.95824],
+    [-75.15233, 39.9569],
+    [-75.14946, 39.90866],
+    [-75.14919, 39.90861],
+    [-75.14222, 39.94515],
+    [-75.14206, 39.94813],
+    [-75.1418, 39.9481],
+    [-75.14176, 39.94991],
+    [-75.14158, 39.94807],
+    [-75.14157, 39.94989],
+    [-75.14151, 39.94988],
+    [-75.14135, 39.94986],
+    [-75.1412, 39.94984],
+    [-75.12404, 39.97239],
+    [-75.12127, 39.97148],
+    [-75.10896, 39.97902],
+    [-75.10783, 39.97936],
+    [-75.10716, 39.97954],
+    [-75.08561, 39.99942],
+    [-75.06786, 40.03597],
+    [-75.06439, 40.0101],
+    [-75.06435, 40.00999],
+    [-74.97161, 40.08724]
+   ]
+  },
+  "deck_edge": {
+   "count": 0,
+   "reason": "Delaware Expressway Ramp A over South Broad Street: 4.2 m over the centreline and 3.5 m over one edge of the carriageway, where the ramp comes down to the ground just past the street. Listed under crossing (no room at all) before.",
+   "places": []
+  },
+  "tunnel": {
+   "count": 4,
+   "reason": "Lowered 2026-12-14 by the check's own false alarms only: 56 to 51, five underpasses the City's 2025 photo shows (config.ROAD_CHECK_TUNNELS_SEEN)."
+  },
+  "column_road": {
+   "count": 17,
+   "reason": "Raised by hand 2026-12-14: decks now clear the lines they cross (crossing 81 to 44, deck_edge new at 0: ramps lifted over the expressways they crossed at grade, as Schuylkill Expressway Ramp C over WB I-76 at Walnut Street), and the app's piers under those decks are placed without regard to the carriageway beneath (app/render/road_structures.ts, app/src/scene/elevated.ts). Measured on master's own scene the check counts 252. Lower when piers keep out of carriageways. Lowered 2026-12-14 by the check's own false alarms only: 304 to 279, columns of rail lines gone by 2026, which the page does not draw. Raised by hand from 64 to 65 on 2026-12-17: the Betsy Ross Bridge's westbound lanes (road 21070), hidden until now, pass under a support of ramp 26654, which is drawn about 3.6 m over the fill where the 2025 photo shows it at grade. Lower when that ramp's descent is fixed. Lowered from 65 to 63 on 2026-12-18: ramp 26654 (Ramp I) now follows its measured heights down onto the fill (data/manual/hand_roads.yaml), so the support over road 21070 is gone; the other one is the master count's slack (64). Lowered 29 December 2026 by the check's own false alarms only: a sloping stair's railings are no columns (config.ROAD_CHECK_COLUMN_THIN_M)."
+  },
+  "column_deck": {
+   "count": 64,
+   "reason": "Lowered 2026-12-14 by the check's own false alarms only: 542 to 479, columns and decks of rail lines gone by 2026, which the page does not draw. 455 on 2026-12-15 (479 before the junction fixes): the High Line now crosses over South, Walnut, and Spring Garden Streets' bridges, and about ten of its piers pass through their sidewalks. 268 on 2026-12-17: a support keeps out of a raised street's sidewalks and the landmark and street-bridge boxes (elevated.ts clashTest); the High Line's 12 through the three bridges are gone, with 151 street bents through landmark decks. Lowered 29 December 2026 by the check's own false alarms only: a sloping stair's railings are no columns (config.ROAD_CHECK_COLUMN_THIN_M)."
+  },
+  "overlap": {
+   "count": 168,
+   "reason": "Raised by hand 2026-12-17: Schuylkill Avenue West's two legs north of Chestnut Street (City seg_ids 423478 and 423479) fork from one painted pavement, about 26 m kerb to kerb, and are each drawn 12.1 m wide, so they overlap by up to 5 m for about 33 m. Neither line nor its height changed; the check missed the pair while the Schuylkill Expressway's samples lay beneath them and filled its nearest-neighbour search, and finds it now that the expressway is redrawn on its measured lines (data/manual/hand_roads.yaml). Raised by hand from 170 to 171 on 2026-12-18: the airport ramp off the bridge (road 40162) and its neighbour (road 136) now lie level on one widened deck for about 40 m, where 40162 was drawn about 6 m lower, on the ground under it; the check counts two centrelines on one pavement as an overlap. Raised by hand from 171 to 172 on 2026-12-18: the bundle leaves out rail lines gone before 2026 (pipeline/trim.py), among them four tracks of 1862 to 1955 under the Schuylkill Expressway at 39.911, -75.158; without them the expressway's drawn heights there change and WB and EB I-76 lie 2.0 m over each other for 34 m. Lower when the expressway's carriageways there are held apart. Raised by hand from 172 to 173 on 2026-12-23: I-95's two directions at the Girard Point Bridge's south-west approach (39.88721, -75.20486) are drawn side by side at one height, now that both climb to the bridge's recorded clearance; they overlapped in plan before too, a few metres apart in height. The bridge itself carries them one over the other. Lower when the approach is drawn on two levels."
+  },
+  "building_water": {
+   "count": 59,
+   "reason": "Counted once per building since 2026-12-29, where it was once per drawn part; the scene before the combined update of that day counts 58 this way (60 by parts), and the update 59 (63 by parts), the one more a part of a real pier cut at its roof levels. Most are landmark parts that stand over the river as they should: the cruiser Olympia, the submarine Becuna, and the Moshulu, afloat at Penn's Landing, and the Fairmount Water Works' river walls and terrace. Lower when the check leaves out landmark parts that belong on the water."
+  },
+  "building_road": {
+   "count": 149,
+   "reason": "Counted once per building since 2026-12-29 (road_checks.per_building), where it was once per drawn part; the scene before the combined update of that day counts 381 this way (401 by parts), and the update 369 (408 by parts). Among the 369 are buildings that do stand over a street on a base (base_m), which the check does not read. Known faults: a traced building across East Service Drive (-75.1944,39.9485), Meeting House Lane's old line through a new building (-75.2268,39.9700), Pipers Glen Way's line drawn northwest of the street (-75.1897,40.0575), and the Margaret-Orthodox station over Arrott Street (-75.0840,40.0167). Lower when those are mended and when the check reads base_m."
+  },
+  "turn": {
+   "count": 191,
+   "reason": "Raised by hand 2026-12-14: three streets carried on along their OSM bridge past the city limit (network.bridges_past_limits: State Road over the Poquessing, 84th Street and Marshall Road over Cobbs Creek) bend where the City's line meets the bridge's. Lower when the carry-on blends into the bridge's line. Lowered 2026-12-14 by the check's own false alarms only: 234 to 191, loop ramps as tight as the City's own line (config.ROAD_CHECK_LOOP_MPH). Raised by hand 2026-12-29, 188 to 190: two bends of the City's own line, on streets moved clear of the houses beside them, each looked at in a picture. Greenway Avenue's (200852) was 14.5 m from the line's end, where bends are not measured, and is now 15 m; University Mews' corner (423190, 423191) is as square as the City's, with its two pieces 3.9 m past each other, less than the road's width. Raised by hand from 190 to 191 (29 December 2026): the Betsy Ross Bridge's northern line, where the City's line ends at the county line and is carried on along the deck (pipeline/river_decks.py), steps 1.1 m to the side over 15 m: a radius of 194 m where 196 m is needed."
+  },
+  "open_trench": {
+   "count": 14
+  },
+  "bare_deck": {
+   "count": 16
+  },
+  "no_deck": {
+   "count": 4
+  },
+  "loose_end": {
+   "count": 10
+  },
+  "end_step": {
+   "count": 44
+  },
+  "drawn_step": {
+   "count": 2
+  },
+  "off_deck": {
+   "count": 0
+  },
+  "wall_bend": {
+   "count": 0
+  },
+  "wall_road": {
+   "count": 0
+  }
+ }
+}

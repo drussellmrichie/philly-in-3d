@@ -1,0 +1,3471 @@
+{
+ "type": "FeatureCollection",
+ "name": "city-hall-tower",
+ "landmark": "City Hall tower",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "tower, masonry rising",
+    "start_year": 1882.0,
+    "end_year": 1887.0,
+    "height_m": 70.0,
+    "height_source": "heuristic: midway between the wings (39.0 m) and the finished masonry (102.7 m)",
+    "footprint_method": "OSM way 333316163, the tower's square base (measured side 24.6 m; HABS gives 90 ft = 27.4 m)",
+    "position_error_m": 2,
+    "confidence": 0,
+    "status": "needs_url",
+    "sources": [
+     {
+      "title": "Philadelphia YIMBY, 'Looking at the Construction of Philadelphia City Hall's Clock Tower' (2021; secondary, uncited)",
+      "url": "https://phillyyimby.com/2021/08/looking-at-the-construction-of-philadelphia-city-halls-clock-tower.html"
+     },
+     {
+      "title": "OpenStreetMap way 333316163 (City Hall tower base, building:part), ODbL",
+      "url": "https://www.openstreetmap.org/way/333316163"
+     }
+    ],
+    "notes": "YIMBY: tower begun after the municipal floors topped out (1882); stone work finished 1887",
+    "material": "stone_light",
+    "material_source": "https://www.asce.org/about-civil-engineering/history-and-heritage/historic-landmarks/philadelphia-city-hall",
+    "material_note": "The walls are brick, faced with white marble, and rise to ... 337 feet"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.163699,
+       39.952639
+      ],
+      [
+       -75.1636702,
+       39.952774
+      ],
+      [
+       -75.1636538,
+       39.9528499
+      ],
+      [
+       -75.1636397,
+       39.9528482
+      ],
+      [
+       -75.1633761,
+       39.9528155
+      ],
+      [
+       -75.1633594,
+       39.9528134
+      ],
+      [
+       -75.1633764,
+       39.9527391
+      ],
+      [
+       -75.1634055,
+       39.9526021
+      ],
+      [
+       -75.1634598,
+       39.9526089
+      ],
+      [
+       -75.1636416,
+       39.9526318
+      ],
+      [
+       -75.163699,
+       39.952639
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "tower, masonry",
+    "start_year": 1887.0,
+    "end_year": 9999.0,
+    "height_m": 102.7,
+    "height_source": "ASCE: walls rise 337 ft above the ground",
+    "footprint_method": "OSM way 333316163, the tower's square base (measured side 24.6 m; HABS gives 90 ft = 27.4 m)",
+    "position_error_m": 2,
+    "confidence": 1,
+    "status": "needs_url",
+    "sources": [
+     {
+      "title": "ASCE, Historic Civil Engineering Landmark: Philadelphia City Hall (masonry walls 337 ft)",
+      "url": "https://www.asce.org/about-civil-engineering/history-and-heritage/historic-landmarks/philadelphia-city-hall"
+     },
+     {
+      "title": "Philadelphia YIMBY, 'Looking at the Construction of Philadelphia City Hall's Clock Tower' (2021; secondary, uncited)",
+      "url": "https://phillyyimby.com/2021/08/looking-at-the-construction-of-philadelphia-city-halls-clock-tower.html"
+     },
+     {
+      "title": "OpenStreetMap way 333316163 (City Hall tower base, building:part), ODbL",
+      "url": "https://www.openstreetmap.org/way/333316163"
+     },
+     {
+      "title": "HABS PA-1530, data pages (ground broken 10 April 1871; occupancy begun January 1877; statue head placed 28 November 1894; wings 128 ft; tower 548 ft, base 90 ft square, octagon 50 ft at the dome; iron above 361 ft (pp. 3, 12, 14))",
+      "url": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa1000/pa1054/data/pa1054data.pdf"
+     }
+    ],
+    "notes": "completion year 1887 from YIMBY (secondary). HABS puts the start of the iron section at 361 ft",
+    "material": "stone_light",
+    "material_source": "https://www.asce.org/about-civil-engineering/history-and-heritage/historic-landmarks/philadelphia-city-hall",
+    "material_note": "The walls are brick, faced with white marble, and rise to ... 337 feet"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.163699,
+       39.952639
+      ],
+      [
+       -75.1636702,
+       39.952774
+      ],
+      [
+       -75.1636538,
+       39.9528499
+      ],
+      [
+       -75.1636397,
+       39.9528482
+      ],
+      [
+       -75.1633761,
+       39.9528155
+      ],
+      [
+       -75.1633594,
+       39.9528134
+      ],
+      [
+       -75.1633764,
+       39.9527391
+      ],
+      [
+       -75.1634055,
+       39.9526021
+      ],
+      [
+       -75.1634598,
+       39.9526089
+      ],
+      [
+       -75.1636416,
+       39.9526318
+      ],
+      [
+       -75.163699,
+       39.952639
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "tower, iron frame rising",
+    "start_year": 1890.0,
+    "end_year": 1894.0,
+    "height_m": 130.0,
+    "height_source": "heuristic: midway between the masonry top (102.7 m) and the iron top below the statue (155.8 m)",
+    "footprint_method": "Octagon 50 ft across (HABS PA-1530 p. 14) centred on the tower square",
+    "position_error_m": 3,
+    "confidence": 0,
+    "status": "needs_url",
+    "sources": [
+     {
+      "title": "Philadelphia YIMBY, 'Looking at the Construction of Philadelphia City Hall's Clock Tower' (2021; secondary, uncited)",
+      "url": "https://phillyyimby.com/2021/08/looking-at-the-construction-of-philadelphia-city-halls-clock-tower.html"
+     },
+     {
+      "title": "HABS PA-1530, data pages (ground broken 10 April 1871; occupancy begun January 1877; statue head placed 28 November 1894; wings 128 ft; tower 548 ft, base 90 ft square, octagon 50 ft at the dome; iron above 361 ft (pp. 3, 12, 14))",
+      "url": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa1000/pa1054/data/pa1054data.pdf"
+     }
+    ],
+    "notes": "YIMBY: framing erected on top from 1890; peak reached 1894"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.1634404,
+       39.9527547
+      ],
+      [
+       -75.1634928,
+       39.9527949
+      ],
+      [
+       -75.1635667,
+       39.9527948
+      ],
+      [
+       -75.1636189,
+       39.9527545
+      ],
+      [
+       -75.1636187,
+       39.9526976
+      ],
+      [
+       -75.1635664,
+       39.9526575
+      ],
+      [
+       -75.1634925,
+       39.9526576
+      ],
+      [
+       -75.1634403,
+       39.9526979
+      ],
+      [
+       -75.1634404,
+       39.9527547
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "tower, iron frame",
+    "start_year": 1894.0,
+    "end_year": 1894.91,
+    "height_m": 155.8,
+    "height_source": "HABS PA-1530 pp. 12, 14: tower 548 ft less the 37 ft statue",
+    "footprint_method": "Octagon 50 ft across (HABS PA-1530 p. 14) centred on the tower square",
+    "position_error_m": 3,
+    "confidence": 1,
+    "status": "needs_url",
+    "sources": [
+     {
+      "title": "HABS PA-1530, data pages (ground broken 10 April 1871; occupancy begun January 1877; statue head placed 28 November 1894; wings 128 ft; tower 548 ft, base 90 ft square, octagon 50 ft at the dome; iron above 361 ft (pp. 3, 12, 14))",
+      "url": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa1000/pa1054/data/pa1054data.pdf"
+     },
+     {
+      "title": "Philadelphia YIMBY, 'Looking at the Construction of Philadelphia City Hall's Clock Tower' (2021; secondary, uncited)",
+      "url": "https://phillyyimby.com/2021/08/looking-at-the-construction-of-philadelphia-city-halls-clock-tower.html"
+     }
+    ],
+    "notes": "statue hoisted in sections during 1894",
+    "material": "stone_light",
+    "material_source": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa1000/pa1054/data/pa1054data.pdf",
+    "material_note": "constructed of iron and painted grey to resemble stone"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.1634404,
+       39.9527547
+      ],
+      [
+       -75.1634928,
+       39.9527949
+      ],
+      [
+       -75.1635667,
+       39.9527948
+      ],
+      [
+       -75.1636189,
+       39.9527545
+      ],
+      [
+       -75.1636187,
+       39.9526976
+      ],
+      [
+       -75.1635664,
+       39.9526575
+      ],
+      [
+       -75.1634925,
+       39.9526576
+      ],
+      [
+       -75.1634403,
+       39.9526979
+      ],
+      [
+       -75.1634404,
+       39.9527547
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "tower, masonry attic",
+    "start_year": 1894.91,
+    "end_year": 9999.0,
+    "height_m": 106.1,
+    "height_source": "HABS PA-1530-43 (section through the tower, 1888): 348 ft above the pavement, the sheet scaled to HABS's 548 ft; LiDAR: 1769 points between 102.7 and 106.1 m, highest 106.6 m",
+    "footprint_method": "a square 70 ft across, read from HABS PA-1530-43, on the tower's axis in the 2025 LiDAR (13 bands; OSM way 333316163 gives the shaft's orientation); LiDAR: 90th percentile of the band's points 11.2 m from the axis",
+    "position_error_m": 1.5,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "HABS PA-1530-43: photocopy of 'section through tower and plan of tower floors', from Plans of New Public Buildings, Philadelphia (Philadelphia, 1888); public domain",
+      "url": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa1000/pa1054/photos/136829pu.tif"
+     },
+     {
+      "title": "HABS PA-1530, data pages (ground broken 10 April 1871; occupancy begun January 1877; statue head placed 28 November 1894; centre pavilions 90 ft wide and 202 ft 10 1/2 in high; wings 128 ft; corner towers 51 ft square and 161 ft; tower 548 ft, base 90 ft square, octagon 50 ft at the dome; iron above 361 ft; statue 37 ft (pp. 3, 12-14))",
+      "url": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa1000/pa1054/data/pa1054data.pdf"
+     },
+     {
+      "title": "OpenStreetMap way 333316163, ODbL",
+      "url": "https://www.openstreetmap.org/way/333316163"
+     },
+     {
+      "title": "City of Philadelphia LiDAR, April 2025 (PASDA dataset 7158)",
+      "url": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7158"
+     },
+     {
+      "title": "Wikimedia Commons, 'City Hall Tower 0001.jpg' (2021, CC BY-SA 4.0): the clock stage's chamfered corners, the dome's ribs and dormers, the iron painted light grey, the bronze statue",
+      "url": "https://commons.wikimedia.org/wiki/File:City_Hall_Tower_0001.jpg"
+     }
+    ],
+    "material": "stone_light",
+    "material_source": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa1000/pa1054/data/pa1054data.pdf",
+    "material_note": "Constructed of brick and faced with white marble"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.1636676,
+       39.9526385
+      ],
+      [
+       -75.1636273,
+       39.9528281
+      ],
+      [
+       -75.1633809,
+       39.9527971
+      ],
+      [
+       -75.1634212,
+       39.9526075
+      ],
+      [
+       -75.1636676,
+       39.9526385
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "tower, clock stage",
+    "start_year": 1894.91,
+    "end_year": 9999.0,
+    "height_m": 123.1,
+    "height_source": "HABS PA-1530-43 (section through the tower, 1888): 404 ft above the pavement, the sheet scaled to HABS's 548 ft; LiDAR: 5471 points between 106.1 and 123.1 m, highest 123.6 m",
+    "footprint_method": "a square with its corners cut (40% of its half-width; photographs) 64 ft across, read from HABS PA-1530-43, on the tower's axis in the 2025 LiDAR (13 bands; OSM way 333316163 gives the shaft's orientation); LiDAR: 90th percentile of the band's points 10.7 m from the axis",
+    "position_error_m": 1.5,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "HABS PA-1530-43: photocopy of 'section through tower and plan of tower floors', from Plans of New Public Buildings, Philadelphia (Philadelphia, 1888); public domain",
+      "url": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa1000/pa1054/photos/136829pu.tif"
+     },
+     {
+      "title": "HABS PA-1530, data pages (ground broken 10 April 1871; occupancy begun January 1877; statue head placed 28 November 1894; centre pavilions 90 ft wide and 202 ft 10 1/2 in high; wings 128 ft; corner towers 51 ft square and 161 ft; tower 548 ft, base 90 ft square, octagon 50 ft at the dome; iron above 361 ft; statue 37 ft (pp. 3, 12-14))",
+      "url": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa1000/pa1054/data/pa1054data.pdf"
+     },
+     {
+      "title": "OpenStreetMap way 333316163, ODbL",
+      "url": "https://www.openstreetmap.org/way/333316163"
+     },
+     {
+      "title": "City of Philadelphia LiDAR, April 2025 (PASDA dataset 7158)",
+      "url": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7158"
+     },
+     {
+      "title": "Wikimedia Commons, 'City Hall Tower 0001.jpg' (2021, CC BY-SA 4.0): the clock stage's chamfered corners, the dome's ribs and dormers, the iron painted light grey, the bronze statue",
+      "url": "https://commons.wikimedia.org/wiki/File:City_Hall_Tower_0001.jpg"
+     }
+    ],
+    "material": "stone_light",
+    "material_source": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa1000/pa1054/data/pa1054data.pdf",
+    "material_note": "constructed of iron and painted grey to resemble stone"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.1636102,
+       39.9526396
+      ],
+      [
+       -75.1636479,
+       39.95268
+      ],
+      [
+       -75.1636258,
+       39.952784
+      ],
+      [
+       -75.1635734,
+       39.952813
+      ],
+      [
+       -75.1634382,
+       39.952796
+      ],
+      [
+       -75.1634005,
+       39.9527556
+      ],
+      [
+       -75.1634227,
+       39.9526516
+      ],
+      [
+       -75.1634751,
+       39.9526226
+      ],
+      [
+       -75.1636102,
+       39.9526396
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "tower, dome, step 1",
+    "start_year": 1894.91,
+    "end_year": 9999.0,
+    "height_m": 128.0,
+    "height_source": "HABS PA-1530-43 (section through the tower, 1888): 420 ft above the pavement, the sheet scaled to HABS's 548 ft; LiDAR: 1293 points between 123.1 and 128.0 m, highest 128.4 m",
+    "footprint_method": "an octagon 55 ft across, read from HABS PA-1530-43, on the tower's axis in the 2025 LiDAR (13 bands; OSM way 333316163 gives the shaft's orientation); LiDAR: 90th percentile of the band's points 10.2 m from the axis",
+    "position_error_m": 1.5,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "HABS PA-1530-43: photocopy of 'section through tower and plan of tower floors', from Plans of New Public Buildings, Philadelphia (Philadelphia, 1888); public domain",
+      "url": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa1000/pa1054/photos/136829pu.tif"
+     },
+     {
+      "title": "HABS PA-1530, data pages (ground broken 10 April 1871; occupancy begun January 1877; statue head placed 28 November 1894; centre pavilions 90 ft wide and 202 ft 10 1/2 in high; wings 128 ft; corner towers 51 ft square and 161 ft; tower 548 ft, base 90 ft square, octagon 50 ft at the dome; iron above 361 ft; statue 37 ft (pp. 3, 12-14))",
+      "url": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa1000/pa1054/data/pa1054data.pdf"
+     },
+     {
+      "title": "OpenStreetMap way 333316163, ODbL",
+      "url": "https://www.openstreetmap.org/way/333316163"
+     },
+     {
+      "title": "City of Philadelphia LiDAR, April 2025 (PASDA dataset 7158)",
+      "url": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7158"
+     },
+     {
+      "title": "Wikimedia Commons, 'City Hall Tower 0001.jpg' (2021, CC BY-SA 4.0): the clock stage's chamfered corners, the dome's ribs and dormers, the iron painted light grey, the bronze statue",
+      "url": "https://commons.wikimedia.org/wiki/File:City_Hall_Tower_0001.jpg"
+     }
+    ],
+    "material": "stone_light",
+    "material_source": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa1000/pa1054/data/pa1054data.pdf",
+    "material_note": "constructed of iron and painted grey to resemble stone"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.1636276,
+       39.9526991
+      ],
+      [
+       -75.1635802,
+       39.9526483
+      ],
+      [
+       -75.1635,
+       39.9526383
+      ],
+      [
+       -75.163434,
+       39.9526748
+      ],
+      [
+       -75.1634209,
+       39.9527365
+      ],
+      [
+       -75.1634683,
+       39.9527873
+      ],
+      [
+       -75.1635485,
+       39.9527973
+      ],
+      [
+       -75.1636145,
+       39.9527608
+      ],
+      [
+       -75.1636276,
+       39.9526991
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "tower, dome, step 2",
+    "start_year": 1894.91,
+    "end_year": 9999.0,
+    "height_m": 131.1,
+    "height_source": "HABS PA-1530-43 (section through the tower, 1888): 430 ft above the pavement, the sheet scaled to HABS's 548 ft; LiDAR: 4 points between 128.0 and 131.1 m, highest 131.0 m",
+    "footprint_method": "an octagon 53 ft across, read from HABS PA-1530-43, on the tower's axis in the 2025 LiDAR (13 bands; OSM way 333316163 gives the shaft's orientation)",
+    "position_error_m": 1.5,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "HABS PA-1530-43: photocopy of 'section through tower and plan of tower floors', from Plans of New Public Buildings, Philadelphia (Philadelphia, 1888); public domain",
+      "url": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa1000/pa1054/photos/136829pu.tif"
+     },
+     {
+      "title": "HABS PA-1530, data pages (ground broken 10 April 1871; occupancy begun January 1877; statue head placed 28 November 1894; centre pavilions 90 ft wide and 202 ft 10 1/2 in high; wings 128 ft; corner towers 51 ft square and 161 ft; tower 548 ft, base 90 ft square, octagon 50 ft at the dome; iron above 361 ft; statue 37 ft (pp. 3, 12-14))",
+      "url": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa1000/pa1054/data/pa1054data.pdf"
+     },
+     {
+      "title": "OpenStreetMap way 333316163, ODbL",
+      "url": "https://www.openstreetmap.org/way/333316163"
+     },
+     {
+      "title": "City of Philadelphia LiDAR, April 2025 (PASDA dataset 7158)",
+      "url": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7158"
+     },
+     {
+      "title": "Wikimedia Commons, 'City Hall Tower 0001.jpg' (2021, CC BY-SA 4.0): the clock stage's chamfered corners, the dome's ribs and dormers, the iron painted light grey, the bronze statue",
+      "url": "https://commons.wikimedia.org/wiki/File:City_Hall_Tower_0001.jpg"
+     }
+    ],
+    "material": "stone_light",
+    "material_source": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa1000/pa1054/data/pa1054data.pdf",
+    "material_note": "constructed of iron and painted grey to resemble stone"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.1636231,
+       39.9526999
+      ],
+      [
+       -75.1635777,
+       39.9526514
+      ],
+      [
+       -75.163501,
+       39.9526417
+      ],
+      [
+       -75.1634379,
+       39.9526766
+      ],
+      [
+       -75.1634254,
+       39.9527357
+      ],
+      [
+       -75.1634708,
+       39.9527842
+      ],
+      [
+       -75.1635475,
+       39.9527939
+      ],
+      [
+       -75.1636106,
+       39.952759
+      ],
+      [
+       -75.1636231,
+       39.9526999
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "tower, dome, step 3",
+    "start_year": 1894.91,
+    "end_year": 9999.0,
+    "height_m": 134.1,
+    "height_source": "HABS PA-1530-43 (section through the tower, 1888): 440 ft above the pavement, the sheet scaled to HABS's 548 ft; LiDAR: 0 points between 131.1 and 134.1 m (the survey sees no level surface here)",
+    "footprint_method": "an octagon 49 ft across, read from HABS PA-1530-43, on the tower's axis in the 2025 LiDAR (13 bands; OSM way 333316163 gives the shaft's orientation)",
+    "position_error_m": 1.5,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "HABS PA-1530-43: photocopy of 'section through tower and plan of tower floors', from Plans of New Public Buildings, Philadelphia (Philadelphia, 1888); public domain",
+      "url": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa1000/pa1054/photos/136829pu.tif"
+     },
+     {
+      "title": "HABS PA-1530, data pages (ground broken 10 April 1871; occupancy begun January 1877; statue head placed 28 November 1894; centre pavilions 90 ft wide and 202 ft 10 1/2 in high; wings 128 ft; corner towers 51 ft square and 161 ft; tower 548 ft, base 90 ft square, octagon 50 ft at the dome; iron above 361 ft; statue 37 ft (pp. 3, 12-14))",
+      "url": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa1000/pa1054/data/pa1054data.pdf"
+     },
+     {
+      "title": "OpenStreetMap way 333316163, ODbL",
+      "url": "https://www.openstreetmap.org/way/333316163"
+     },
+     {
+      "title": "City of Philadelphia LiDAR, April 2025 (PASDA dataset 7158)",
+      "url": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7158"
+     },
+     {
+      "title": "Wikimedia Commons, 'City Hall Tower 0001.jpg' (2021, CC BY-SA 4.0): the clock stage's chamfered corners, the dome's ribs and dormers, the iron painted light grey, the bronze statue",
+      "url": "https://commons.wikimedia.org/wiki/File:City_Hall_Tower_0001.jpg"
+     }
+    ],
+    "material": "stone_light",
+    "material_source": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa1000/pa1054/data/pa1054data.pdf",
+    "material_note": "constructed of iron and painted grey to resemble stone"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.1636156,
+       39.9527013
+      ],
+      [
+       -75.1635737,
+       39.9526564
+      ],
+      [
+       -75.1635028,
+       39.9526475
+      ],
+      [
+       -75.1634445,
+       39.9526798
+      ],
+      [
+       -75.1634329,
+       39.9527343
+      ],
+      [
+       -75.1634748,
+       39.9527792
+      ],
+      [
+       -75.1635457,
+       39.9527881
+      ],
+      [
+       -75.163604,
+       39.9527558
+      ],
+      [
+       -75.1636156,
+       39.9527013
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "tower, dome, step 4",
+    "start_year": 1894.91,
+    "end_year": 9999.0,
+    "height_m": 137.2,
+    "height_source": "HABS PA-1530-43 (section through the tower, 1888): 450 ft above the pavement, the sheet scaled to HABS's 548 ft; LiDAR: 58 points between 134.1 and 137.2 m, highest 137.7 m",
+    "footprint_method": "an octagon 45 ft across, read from HABS PA-1530-43, on the tower's axis in the 2025 LiDAR (13 bands; OSM way 333316163 gives the shaft's orientation); LiDAR: 90th percentile of the band's points 7.0 m from the axis",
+    "position_error_m": 1.5,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "HABS PA-1530-43: photocopy of 'section through tower and plan of tower floors', from Plans of New Public Buildings, Philadelphia (Philadelphia, 1888); public domain",
+      "url": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa1000/pa1054/photos/136829pu.tif"
+     },
+     {
+      "title": "HABS PA-1530, data pages (ground broken 10 April 1871; occupancy begun January 1877; statue head placed 28 November 1894; centre pavilions 90 ft wide and 202 ft 10 1/2 in high; wings 128 ft; corner towers 51 ft square and 161 ft; tower 548 ft, base 90 ft square, octagon 50 ft at the dome; iron above 361 ft; statue 37 ft (pp. 3, 12-14))",
+      "url": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa1000/pa1054/data/pa1054data.pdf"
+     },
+     {
+      "title": "OpenStreetMap way 333316163, ODbL",
+      "url": "https://www.openstreetmap.org/way/333316163"
+     },
+     {
+      "title": "City of Philadelphia LiDAR, April 2025 (PASDA dataset 7158)",
+      "url": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7158"
+     },
+     {
+      "title": "Wikimedia Commons, 'City Hall Tower 0001.jpg' (2021, CC BY-SA 4.0): the clock stage's chamfered corners, the dome's ribs and dormers, the iron painted light grey, the bronze statue",
+      "url": "https://commons.wikimedia.org/wiki/File:City_Hall_Tower_0001.jpg"
+     }
+    ],
+    "material": "stone_light",
+    "material_source": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa1000/pa1054/data/pa1054data.pdf",
+    "material_note": "constructed of iron and painted grey to resemble stone"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.1636081,
+       39.9527027
+      ],
+      [
+       -75.1635696,
+       39.9526615
+      ],
+      [
+       -75.1635046,
+       39.9526533
+      ],
+      [
+       -75.1634511,
+       39.9526829
+      ],
+      [
+       -75.1634404,
+       39.9527329
+      ],
+      [
+       -75.1634789,
+       39.9527741
+      ],
+      [
+       -75.1635439,
+       39.9527823
+      ],
+      [
+       -75.1635974,
+       39.9527527
+      ],
+      [
+       -75.1636081,
+       39.9527027
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "tower, dome, step 5",
+    "start_year": 1894.91,
+    "end_year": 9999.0,
+    "height_m": 140.2,
+    "height_source": "HABS PA-1530-43 (section through the tower, 1888): 460 ft above the pavement, the sheet scaled to HABS's 548 ft; LiDAR: 88 points between 137.2 and 140.2 m, highest 140.7 m",
+    "footprint_method": "an octagon 39 ft across, read from HABS PA-1530-43, on the tower's axis in the 2025 LiDAR (13 bands; OSM way 333316163 gives the shaft's orientation); LiDAR: 90th percentile of the band's points 6.3 m from the axis",
+    "position_error_m": 1.5,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "HABS PA-1530-43: photocopy of 'section through tower and plan of tower floors', from Plans of New Public Buildings, Philadelphia (Philadelphia, 1888); public domain",
+      "url": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa1000/pa1054/photos/136829pu.tif"
+     },
+     {
+      "title": "HABS PA-1530, data pages (ground broken 10 April 1871; occupancy begun January 1877; statue head placed 28 November 1894; centre pavilions 90 ft wide and 202 ft 10 1/2 in high; wings 128 ft; corner towers 51 ft square and 161 ft; tower 548 ft, base 90 ft square, octagon 50 ft at the dome; iron above 361 ft; statue 37 ft (pp. 3, 12-14))",
+      "url": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa1000/pa1054/data/pa1054data.pdf"
+     },
+     {
+      "title": "OpenStreetMap way 333316163, ODbL",
+      "url": "https://www.openstreetmap.org/way/333316163"
+     },
+     {
+      "title": "City of Philadelphia LiDAR, April 2025 (PASDA dataset 7158)",
+      "url": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7158"
+     },
+     {
+      "title": "Wikimedia Commons, 'City Hall Tower 0001.jpg' (2021, CC BY-SA 4.0): the clock stage's chamfered corners, the dome's ribs and dormers, the iron painted light grey, the bronze statue",
+      "url": "https://commons.wikimedia.org/wiki/File:City_Hall_Tower_0001.jpg"
+     }
+    ],
+    "material": "stone_light",
+    "material_source": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa1000/pa1054/data/pa1054data.pdf",
+    "material_note": "constructed of iron and painted grey to resemble stone"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.1635975,
+       39.9527046
+      ],
+      [
+       -75.1635639,
+       39.9526685
+      ],
+      [
+       -75.163507,
+       39.9526614
+      ],
+      [
+       -75.1634603,
+       39.9526873
+      ],
+      [
+       -75.163451,
+       39.952731
+      ],
+      [
+       -75.1634846,
+       39.952767
+      ],
+      [
+       -75.1635415,
+       39.9527742
+      ],
+      [
+       -75.1635882,
+       39.9527483
+      ],
+      [
+       -75.1635975,
+       39.9527046
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "tower, dome, step 6",
+    "start_year": 1894.91,
+    "end_year": 9999.0,
+    "height_m": 143.3,
+    "height_source": "HABS PA-1530-43 (section through the tower, 1888): 470 ft above the pavement, the sheet scaled to HABS's 548 ft; LiDAR: 185 points between 140.2 and 143.3 m, highest 141.9 m",
+    "footprint_method": "an octagon 30 ft across, read from HABS PA-1530-43, on the tower's axis in the 2025 LiDAR (13 bands; OSM way 333316163 gives the shaft's orientation); LiDAR: 90th percentile of the band's points 6.1 m from the axis",
+    "position_error_m": 1.5,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "HABS PA-1530-43: photocopy of 'section through tower and plan of tower floors', from Plans of New Public Buildings, Philadelphia (Philadelphia, 1888); public domain",
+      "url": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa1000/pa1054/photos/136829pu.tif"
+     },
+     {
+      "title": "HABS PA-1530, data pages (ground broken 10 April 1871; occupancy begun January 1877; statue head placed 28 November 1894; centre pavilions 90 ft wide and 202 ft 10 1/2 in high; wings 128 ft; corner towers 51 ft square and 161 ft; tower 548 ft, base 90 ft square, octagon 50 ft at the dome; iron above 361 ft; statue 37 ft (pp. 3, 12-14))",
+      "url": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa1000/pa1054/data/pa1054data.pdf"
+     },
+     {
+      "title": "OpenStreetMap way 333316163, ODbL",
+      "url": "https://www.openstreetmap.org/way/333316163"
+     },
+     {
+      "title": "City of Philadelphia LiDAR, April 2025 (PASDA dataset 7158)",
+      "url": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7158"
+     },
+     {
+      "title": "Wikimedia Commons, 'City Hall Tower 0001.jpg' (2021, CC BY-SA 4.0): the clock stage's chamfered corners, the dome's ribs and dormers, the iron painted light grey, the bronze statue",
+      "url": "https://commons.wikimedia.org/wiki/File:City_Hall_Tower_0001.jpg"
+     }
+    ],
+    "material": "stone_light",
+    "material_source": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa1000/pa1054/data/pa1054data.pdf",
+    "material_note": "constructed of iron and painted grey to resemble stone"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.1635806,
+       39.9527076
+      ],
+      [
+       -75.1635547,
+       39.9526799
+      ],
+      [
+       -75.163511,
+       39.9526744
+      ],
+      [
+       -75.163475,
+       39.9526943
+      ],
+      [
+       -75.1634679,
+       39.952728
+      ],
+      [
+       -75.1634937,
+       39.9527557
+      ],
+      [
+       -75.1635375,
+       39.9527612
+      ],
+      [
+       -75.1635735,
+       39.9527413
+      ],
+      [
+       -75.1635806,
+       39.9527076
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "tower, dome's dormers",
+    "start_year": 1894.91,
+    "end_year": 9999.0,
+    "height_m": 149.4,
+    "height_source": "HABS PA-1530-43 (section through the tower, 1888): 490 ft above the pavement, the sheet scaled to HABS's 548 ft; LiDAR: 989 points between 143.3 and 149.4 m, highest 149.8 m",
+    "footprint_method": "an octagon 28 ft across, read from HABS PA-1530-43, on the tower's axis in the 2025 LiDAR (13 bands; OSM way 333316163 gives the shaft's orientation); LiDAR: 90th percentile of the band's points 4.3 m from the axis",
+    "position_error_m": 1.5,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "HABS PA-1530-43: photocopy of 'section through tower and plan of tower floors', from Plans of New Public Buildings, Philadelphia (Philadelphia, 1888); public domain",
+      "url": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa1000/pa1054/photos/136829pu.tif"
+     },
+     {
+      "title": "HABS PA-1530, data pages (ground broken 10 April 1871; occupancy begun January 1877; statue head placed 28 November 1894; centre pavilions 90 ft wide and 202 ft 10 1/2 in high; wings 128 ft; corner towers 51 ft square and 161 ft; tower 548 ft, base 90 ft square, octagon 50 ft at the dome; iron above 361 ft; statue 37 ft (pp. 3, 12-14))",
+      "url": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa1000/pa1054/data/pa1054data.pdf"
+     },
+     {
+      "title": "OpenStreetMap way 333316163, ODbL",
+      "url": "https://www.openstreetmap.org/way/333316163"
+     },
+     {
+      "title": "City of Philadelphia LiDAR, April 2025 (PASDA dataset 7158)",
+      "url": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7158"
+     },
+     {
+      "title": "Wikimedia Commons, 'City Hall Tower 0001.jpg' (2021, CC BY-SA 4.0): the clock stage's chamfered corners, the dome's ribs and dormers, the iron painted light grey, the bronze statue",
+      "url": "https://commons.wikimedia.org/wiki/File:City_Hall_Tower_0001.jpg"
+     }
+    ],
+    "material": "stone_light",
+    "material_source": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa1000/pa1054/data/pa1054data.pdf",
+    "material_note": "constructed of iron and painted grey to resemble stone"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.1635769,
+       39.9527083
+      ],
+      [
+       -75.1635527,
+       39.9526824
+      ],
+      [
+       -75.1635119,
+       39.9526773
+      ],
+      [
+       -75.1634783,
+       39.9526959
+      ],
+      [
+       -75.1634716,
+       39.9527273
+      ],
+      [
+       -75.1634958,
+       39.9527532
+      ],
+      [
+       -75.1635366,
+       39.9527583
+      ],
+      [
+       -75.1635702,
+       39.9527397
+      ],
+      [
+       -75.1635769,
+       39.9527083
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "tower, lantern and its balcony",
+    "start_year": 1894.91,
+    "end_year": 9999.0,
+    "height_m": 152.4,
+    "height_source": "HABS PA-1530-43 (section through the tower, 1888): 500 ft above the pavement, the sheet scaled to HABS's 548 ft; LiDAR: 292 points between 149.4 and 152.4 m, highest 152.9 m",
+    "footprint_method": "an octagon 17 ft across, read from HABS PA-1530-43, on the tower's axis in the 2025 LiDAR (13 bands; OSM way 333316163 gives the shaft's orientation); LiDAR: 90th percentile of the band's points 3.0 m from the axis",
+    "position_error_m": 1.5,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "HABS PA-1530-43: photocopy of 'section through tower and plan of tower floors', from Plans of New Public Buildings, Philadelphia (Philadelphia, 1888); public domain",
+      "url": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa1000/pa1054/photos/136829pu.tif"
+     },
+     {
+      "title": "HABS PA-1530, data pages (ground broken 10 April 1871; occupancy begun January 1877; statue head placed 28 November 1894; centre pavilions 90 ft wide and 202 ft 10 1/2 in high; wings 128 ft; corner towers 51 ft square and 161 ft; tower 548 ft, base 90 ft square, octagon 50 ft at the dome; iron above 361 ft; statue 37 ft (pp. 3, 12-14))",
+      "url": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa1000/pa1054/data/pa1054data.pdf"
+     },
+     {
+      "title": "OpenStreetMap way 333316163, ODbL",
+      "url": "https://www.openstreetmap.org/way/333316163"
+     },
+     {
+      "title": "City of Philadelphia LiDAR, April 2025 (PASDA dataset 7158)",
+      "url": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7158"
+     },
+     {
+      "title": "Wikimedia Commons, 'City Hall Tower 0001.jpg' (2021, CC BY-SA 4.0): the clock stage's chamfered corners, the dome's ribs and dormers, the iron painted light grey, the bronze statue",
+      "url": "https://commons.wikimedia.org/wiki/File:City_Hall_Tower_0001.jpg"
+     }
+    ],
+    "material": "stone_light",
+    "material_source": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa1000/pa1054/data/pa1054data.pdf",
+    "material_note": "constructed of iron and painted grey to resemble stone"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.1635562,
+       39.952712
+      ],
+      [
+       -75.1635415,
+       39.9526963
+      ],
+      [
+       -75.1635167,
+       39.9526932
+      ],
+      [
+       -75.1634963,
+       39.9527045
+      ],
+      [
+       -75.1634923,
+       39.9527236
+      ],
+      [
+       -75.163507,
+       39.9527393
+      ],
+      [
+       -75.1635317,
+       39.9527424
+      ],
+      [
+       -75.1635521,
+       39.9527311
+      ],
+      [
+       -75.1635562,
+       39.952712
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "tower, cupola under the statue",
+    "start_year": 1894.91,
+    "end_year": 9999.0,
+    "height_m": 155.8,
+    "height_source": "HABS PA-1530-43 (section through the tower, 1888): 511 ft above the pavement, the sheet scaled to HABS's 548 ft; LiDAR: 117 points between 152.4 and 155.8 m, highest 154.2 m",
+    "footprint_method": "an octagon 10 ft across, read from HABS PA-1530-43, on the tower's axis in the 2025 LiDAR (13 bands; OSM way 333316163 gives the shaft's orientation); LiDAR: 90th percentile of the band's points 1.8 m from the axis",
+    "position_error_m": 1.5,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "HABS PA-1530-43: photocopy of 'section through tower and plan of tower floors', from Plans of New Public Buildings, Philadelphia (Philadelphia, 1888); public domain",
+      "url": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa1000/pa1054/photos/136829pu.tif"
+     },
+     {
+      "title": "HABS PA-1530, data pages (ground broken 10 April 1871; occupancy begun January 1877; statue head placed 28 November 1894; centre pavilions 90 ft wide and 202 ft 10 1/2 in high; wings 128 ft; corner towers 51 ft square and 161 ft; tower 548 ft, base 90 ft square, octagon 50 ft at the dome; iron above 361 ft; statue 37 ft (pp. 3, 12-14))",
+      "url": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa1000/pa1054/data/pa1054data.pdf"
+     },
+     {
+      "title": "OpenStreetMap way 333316163, ODbL",
+      "url": "https://www.openstreetmap.org/way/333316163"
+     },
+     {
+      "title": "City of Philadelphia LiDAR, April 2025 (PASDA dataset 7158)",
+      "url": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7158"
+     },
+     {
+      "title": "Wikimedia Commons, 'City Hall Tower 0001.jpg' (2021, CC BY-SA 4.0): the clock stage's chamfered corners, the dome's ribs and dormers, the iron painted light grey, the bronze statue",
+      "url": "https://commons.wikimedia.org/wiki/File:City_Hall_Tower_0001.jpg"
+     }
+    ],
+    "material": "stone_light",
+    "material_source": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa1000/pa1054/data/pa1054data.pdf",
+    "material_note": "constructed of iron and painted grey to resemble stone"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.163543,
+       39.9527144
+      ],
+      [
+       -75.1635344,
+       39.9527052
+      ],
+      [
+       -75.1635198,
+       39.9527033
+      ],
+      [
+       -75.1635078,
+       39.95271
+      ],
+      [
+       -75.1635055,
+       39.9527212
+      ],
+      [
+       -75.1635141,
+       39.9527304
+      ],
+      [
+       -75.1635287,
+       39.9527323
+      ],
+      [
+       -75.1635407,
+       39.9527256
+      ],
+      [
+       -75.163543,
+       39.9527144
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "statue, left shoe",
+    "form": "bridge_block",
+    "level": 0,
+    "start_year": 1894.91,
+    "end_year": 9999.0,
+    "height_m": 156.15,
+    "bottom": {
+     "ref": "carrier",
+     "c": 13.209,
+     "h": 155.75
+    },
+    "top": {
+     "ref": "carrier",
+     "c": 13.209,
+     "h": 156.15
+    },
+    "height_source": "the figure's proportions read from photographs (config.CITY_HALL_STATUE_BOXES, heuristic), scaled to the statue's 37 ft (HABS) on the cupola's top (511 ft, HABS PA-1530-43)",
+    "footprint_method": "the figure's proportions read from photographs (config.CITY_HALL_STATUE_BOXES, heuristic), scaled to the statue's 37 ft (HABS) on the cupola's top (511 ft, HABS PA-1530-43); facing northeast (Wikipedia, 'William Penn (Calder)': 'The statue is facing northeast towards Penn Treaty Park')",
+    "position_error_m": 0.5,
+    "confidence": 1,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "HABS PA-1530-43: photocopy of 'section through tower and plan of tower floors', from Plans of New Public Buildings, Philadelphia (Philadelphia, 1888); public domain",
+      "url": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa1000/pa1054/photos/136829pu.tif"
+     },
+     {
+      "title": "HABS PA-1530, data pages (ground broken 10 April 1871; occupancy begun January 1877; statue head placed 28 November 1894; centre pavilions 90 ft wide and 202 ft 10 1/2 in high; wings 128 ft; corner towers 51 ft square and 161 ft; tower 548 ft, base 90 ft square, octagon 50 ft at the dome; iron above 361 ft; statue 37 ft (pp. 3, 12-14))",
+      "url": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa1000/pa1054/data/pa1054data.pdf"
+     },
+     {
+      "title": "City of Philadelphia LiDAR, April 2025 (PASDA dataset 7158)",
+      "url": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7158"
+     },
+     {
+      "title": "Wikipedia, 'William Penn (Calder)': 'The statue is facing northeast towards Penn Treaty Park'",
+      "url": "https://en.wikipedia.org/wiki/William_Penn_(Calder)"
+     },
+     {
+      "title": "Wikimedia Commons, 'Williampennfront.jpg' (CC BY 2.0): the statue from the front, the right arm held out, the charter at the left hip",
+      "url": "https://commons.wikimedia.org/wiki/File:Williampennfront.jpg"
+     },
+     {
+      "title": "Wikimedia Commons, 'Williampennleftside.jpg' (CC BY-SA 2.0): the statue from its left side",
+      "url": "https://commons.wikimedia.org/wiki/File:Williampennleftside.jpg"
+     },
+     {
+      "title": "HABS PA-1530-29 (Jack Boucher, 1963): the tower's top and the statue from behind, the stump at the back of the legs; public domain",
+      "url": "https://www.loc.gov/item/pa1054/"
+     }
+    ],
+    "bridge_material": "bronze",
+    "material_note": "huge bronze statue of William Penn, also by Calder, crowns the tower (p. 1)",
+    "material": "metal_dark",
+    "material_source": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa1000/pa1054/data/pa1054data.pdf"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.1635337,
+       39.9527211
+      ],
+      [
+       -75.1635296,
+       39.9527177
+      ],
+      [
+       -75.1635273,
+       39.9527177
+      ],
+      [
+       -75.1635172,
+       39.952725
+      ],
+      [
+       -75.1635171,
+       39.9527268
+      ],
+      [
+       -75.1635212,
+       39.9527301
+      ],
+      [
+       -75.1635235,
+       39.9527302
+      ],
+      [
+       -75.1635336,
+       39.9527228
+      ],
+      [
+       -75.1635337,
+       39.9527211
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "statue, right shoe",
+    "form": "bridge_block",
+    "level": 0,
+    "start_year": 1894.91,
+    "end_year": 9999.0,
+    "height_m": 156.15,
+    "bottom": {
+     "ref": "carrier",
+     "c": 13.209,
+     "h": 155.75
+    },
+    "top": {
+     "ref": "carrier",
+     "c": 13.209,
+     "h": 156.15
+    },
+    "height_source": "the figure's proportions read from photographs (config.CITY_HALL_STATUE_BOXES, heuristic), scaled to the statue's 37 ft (HABS) on the cupola's top (511 ft, HABS PA-1530-43)",
+    "footprint_method": "the figure's proportions read from photographs (config.CITY_HALL_STATUE_BOXES, heuristic), scaled to the statue's 37 ft (HABS) on the cupola's top (511 ft, HABS PA-1530-43); facing northeast (Wikipedia, 'William Penn (Calder)': 'The statue is facing northeast towards Penn Treaty Park')",
+    "position_error_m": 0.5,
+    "confidence": 1,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "HABS PA-1530-43: photocopy of 'section through tower and plan of tower floors', from Plans of New Public Buildings, Philadelphia (Philadelphia, 1888); public domain",
+      "url": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa1000/pa1054/photos/136829pu.tif"
+     },
+     {
+      "title": "HABS PA-1530, data pages (ground broken 10 April 1871; occupancy begun January 1877; statue head placed 28 November 1894; centre pavilions 90 ft wide and 202 ft 10 1/2 in high; wings 128 ft; corner towers 51 ft square and 161 ft; tower 548 ft, base 90 ft square, octagon 50 ft at the dome; iron above 361 ft; statue 37 ft (pp. 3, 12-14))",
+      "url": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa1000/pa1054/data/pa1054data.pdf"
+     },
+     {
+      "title": "City of Philadelphia LiDAR, April 2025 (PASDA dataset 7158)",
+      "url": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7158"
+     },
+     {
+      "title": "Wikipedia, 'William Penn (Calder)': 'The statue is facing northeast towards Penn Treaty Park'",
+      "url": "https://en.wikipedia.org/wiki/William_Penn_(Calder)"
+     },
+     {
+      "title": "Wikimedia Commons, 'Williampennfront.jpg' (CC BY 2.0): the statue from the front, the right arm held out, the charter at the left hip",
+      "url": "https://commons.wikimedia.org/wiki/File:Williampennfront.jpg"
+     },
+     {
+      "title": "Wikimedia Commons, 'Williampennleftside.jpg' (CC BY-SA 2.0): the statue from its left side",
+      "url": "https://commons.wikimedia.org/wiki/File:Williampennleftside.jpg"
+     },
+     {
+      "title": "HABS PA-1530-29 (Jack Boucher, 1963): the tower's top and the statue from behind, the stump at the back of the legs; public domain",
+      "url": "https://www.loc.gov/item/pa1054/"
+     }
+    ],
+    "bridge_material": "bronze",
+    "material_note": "huge bronze statue of William Penn, also by Calder, crowns the tower (p. 1)",
+    "material": "metal_dark",
+    "material_source": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa1000/pa1054/data/pa1054data.pdf"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.1635247,
+       39.9527137
+      ],
+      [
+       -75.1635205,
+       39.9527103
+      ],
+      [
+       -75.1635183,
+       39.9527103
+      ],
+      [
+       -75.1635081,
+       39.9527176
+      ],
+      [
+       -75.1635081,
+       39.9527194
+      ],
+      [
+       -75.1635122,
+       39.9527228
+      ],
+      [
+       -75.1635145,
+       39.9527228
+      ],
+      [
+       -75.1635246,
+       39.9527155
+      ],
+      [
+       -75.1635247,
+       39.9527137
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "statue, left leg",
+    "form": "bridge_block",
+    "level": 0,
+    "start_year": 1894.91,
+    "end_year": 9999.0,
+    "height_m": 158.91,
+    "bottom": {
+     "ref": "carrier",
+     "c": 13.209,
+     "h": 156.15
+    },
+    "top": {
+     "ref": "carrier",
+     "c": 13.209,
+     "h": 158.91
+    },
+    "height_source": "the figure's proportions read from photographs (config.CITY_HALL_STATUE_BOXES, heuristic), scaled to the statue's 37 ft (HABS) on the cupola's top (511 ft, HABS PA-1530-43)",
+    "footprint_method": "the figure's proportions read from photographs (config.CITY_HALL_STATUE_BOXES, heuristic), scaled to the statue's 37 ft (HABS) on the cupola's top (511 ft, HABS PA-1530-43); facing northeast (Wikipedia, 'William Penn (Calder)': 'The statue is facing northeast towards Penn Treaty Park')",
+    "position_error_m": 0.5,
+    "confidence": 1,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "HABS PA-1530-43: photocopy of 'section through tower and plan of tower floors', from Plans of New Public Buildings, Philadelphia (Philadelphia, 1888); public domain",
+      "url": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa1000/pa1054/photos/136829pu.tif"
+     },
+     {
+      "title": "HABS PA-1530, data pages (ground broken 10 April 1871; occupancy begun January 1877; statue head placed 28 November 1894; centre pavilions 90 ft wide and 202 ft 10 1/2 in high; wings 128 ft; corner towers 51 ft square and 161 ft; tower 548 ft, base 90 ft square, octagon 50 ft at the dome; iron above 361 ft; statue 37 ft (pp. 3, 12-14))",
+      "url": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa1000/pa1054/data/pa1054data.pdf"
+     },
+     {
+      "title": "City of Philadelphia LiDAR, April 2025 (PASDA dataset 7158)",
+      "url": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7158"
+     },
+     {
+      "title": "Wikipedia, 'William Penn (Calder)': 'The statue is facing northeast towards Penn Treaty Park'",
+      "url": "https://en.wikipedia.org/wiki/William_Penn_(Calder)"
+     },
+     {
+      "title": "Wikimedia Commons, 'Williampennfront.jpg' (CC BY 2.0): the statue from the front, the right arm held out, the charter at the left hip",
+      "url": "https://commons.wikimedia.org/wiki/File:Williampennfront.jpg"
+     },
+     {
+      "title": "Wikimedia Commons, 'Williampennleftside.jpg' (CC BY-SA 2.0): the statue from its left side",
+      "url": "https://commons.wikimedia.org/wiki/File:Williampennleftside.jpg"
+     },
+     {
+      "title": "HABS PA-1530-29 (Jack Boucher, 1963): the tower's top and the statue from behind, the stump at the back of the legs; public domain",
+      "url": "https://www.loc.gov/item/pa1054/"
+     }
+    ],
+    "bridge_material": "bronze",
+    "material_note": "huge bronze statue of William Penn, also by Calder, crowns the tower (p. 1)",
+    "material": "metal_dark",
+    "material_source": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa1000/pa1054/data/pa1054data.pdf"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.1635326,
+       39.9527209
+      ],
+      [
+       -75.1635293,
+       39.9527182
+      ],
+      [
+       -75.1635275,
+       39.9527182
+      ],
+      [
+       -75.1635241,
+       39.9527207
+      ],
+      [
+       -75.163524,
+       39.9527221
+      ],
+      [
+       -75.1635273,
+       39.9527247
+      ],
+      [
+       -75.1635291,
+       39.9527248
+      ],
+      [
+       -75.1635325,
+       39.9527223
+      ],
+      [
+       -75.1635326,
+       39.9527209
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "statue, right leg",
+    "form": "bridge_block",
+    "level": 0,
+    "start_year": 1894.91,
+    "end_year": 9999.0,
+    "height_m": 158.91,
+    "bottom": {
+     "ref": "carrier",
+     "c": 13.209,
+     "h": 156.15
+    },
+    "top": {
+     "ref": "carrier",
+     "c": 13.209,
+     "h": 158.91
+    },
+    "height_source": "the figure's proportions read from photographs (config.CITY_HALL_STATUE_BOXES, heuristic), scaled to the statue's 37 ft (HABS) on the cupola's top (511 ft, HABS PA-1530-43)",
+    "footprint_method": "the figure's proportions read from photographs (config.CITY_HALL_STATUE_BOXES, heuristic), scaled to the statue's 37 ft (HABS) on the cupola's top (511 ft, HABS PA-1530-43); facing northeast (Wikipedia, 'William Penn (Calder)': 'The statue is facing northeast towards Penn Treaty Park')",
+    "position_error_m": 0.5,
+    "confidence": 1,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "HABS PA-1530-43: photocopy of 'section through tower and plan of tower floors', from Plans of New Public Buildings, Philadelphia (Philadelphia, 1888); public domain",
+      "url": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa1000/pa1054/photos/136829pu.tif"
+     },
+     {
+      "title": "HABS PA-1530, data pages (ground broken 10 April 1871; occupancy begun January 1877; statue head placed 28 November 1894; centre pavilions 90 ft wide and 202 ft 10 1/2 in high; wings 128 ft; corner towers 51 ft square and 161 ft; tower 548 ft, base 90 ft square, octagon 50 ft at the dome; iron above 361 ft; statue 37 ft (pp. 3, 12-14))",
+      "url": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa1000/pa1054/data/pa1054data.pdf"
+     },
+     {
+      "title": "City of Philadelphia LiDAR, April 2025 (PASDA dataset 7158)",
+      "url": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7158"
+     },
+     {
+      "title": "Wikipedia, 'William Penn (Calder)': 'The statue is facing northeast towards Penn Treaty Park'",
+      "url": "https://en.wikipedia.org/wiki/William_Penn_(Calder)"
+     },
+     {
+      "title": "Wikimedia Commons, 'Williampennfront.jpg' (CC BY 2.0): the statue from the front, the right arm held out, the charter at the left hip",
+      "url": "https://commons.wikimedia.org/wiki/File:Williampennfront.jpg"
+     },
+     {
+      "title": "Wikimedia Commons, 'Williampennleftside.jpg' (CC BY-SA 2.0): the statue from its left side",
+      "url": "https://commons.wikimedia.org/wiki/File:Williampennleftside.jpg"
+     },
+     {
+      "title": "HABS PA-1530-29 (Jack Boucher, 1963): the tower's top and the statue from behind, the stump at the back of the legs; public domain",
+      "url": "https://www.loc.gov/item/pa1054/"
+     }
+    ],
+    "bridge_material": "bronze",
+    "material_note": "huge bronze statue of William Penn, also by Calder, crowns the tower (p. 1)",
+    "material": "metal_dark",
+    "material_source": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa1000/pa1054/data/pa1054data.pdf"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.163524,
+       39.9527139
+      ],
+      [
+       -75.1635207,
+       39.9527112
+      ],
+      [
+       -75.1635189,
+       39.9527112
+      ],
+      [
+       -75.1635155,
+       39.9527137
+      ],
+      [
+       -75.1635154,
+       39.9527151
+      ],
+      [
+       -75.1635187,
+       39.9527177
+      ],
+      [
+       -75.1635205,
+       39.9527177
+      ],
+      [
+       -75.1635239,
+       39.9527153
+      ],
+      [
+       -75.163524,
+       39.9527139
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "statue, stump behind the legs",
+    "form": "bridge_block",
+    "level": 0,
+    "start_year": 1894.91,
+    "end_year": 9999.0,
+    "height_m": 159.14,
+    "bottom": {
+     "ref": "carrier",
+     "c": 13.209,
+     "h": 155.75
+    },
+    "top": {
+     "ref": "carrier",
+     "c": 13.209,
+     "h": 159.14
+    },
+    "height_source": "the figure's proportions read from photographs (config.CITY_HALL_STATUE_BOXES, heuristic), scaled to the statue's 37 ft (HABS) on the cupola's top (511 ft, HABS PA-1530-43)",
+    "footprint_method": "the figure's proportions read from photographs (config.CITY_HALL_STATUE_BOXES, heuristic), scaled to the statue's 37 ft (HABS) on the cupola's top (511 ft, HABS PA-1530-43); facing northeast (Wikipedia, 'William Penn (Calder)': 'The statue is facing northeast towards Penn Treaty Park')",
+    "position_error_m": 0.5,
+    "confidence": 1,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "HABS PA-1530-43: photocopy of 'section through tower and plan of tower floors', from Plans of New Public Buildings, Philadelphia (Philadelphia, 1888); public domain",
+      "url": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa1000/pa1054/photos/136829pu.tif"
+     },
+     {
+      "title": "HABS PA-1530, data pages (ground broken 10 April 1871; occupancy begun January 1877; statue head placed 28 November 1894; centre pavilions 90 ft wide and 202 ft 10 1/2 in high; wings 128 ft; corner towers 51 ft square and 161 ft; tower 548 ft, base 90 ft square, octagon 50 ft at the dome; iron above 361 ft; statue 37 ft (pp. 3, 12-14))",
+      "url": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa1000/pa1054/data/pa1054data.pdf"
+     },
+     {
+      "title": "City of Philadelphia LiDAR, April 2025 (PASDA dataset 7158)",
+      "url": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7158"
+     },
+     {
+      "title": "Wikipedia, 'William Penn (Calder)': 'The statue is facing northeast towards Penn Treaty Park'",
+      "url": "https://en.wikipedia.org/wiki/William_Penn_(Calder)"
+     },
+     {
+      "title": "Wikimedia Commons, 'Williampennfront.jpg' (CC BY 2.0): the statue from the front, the right arm held out, the charter at the left hip",
+      "url": "https://commons.wikimedia.org/wiki/File:Williampennfront.jpg"
+     },
+     {
+      "title": "Wikimedia Commons, 'Williampennleftside.jpg' (CC BY-SA 2.0): the statue from its left side",
+      "url": "https://commons.wikimedia.org/wiki/File:Williampennleftside.jpg"
+     },
+     {
+      "title": "HABS PA-1530-29 (Jack Boucher, 1963): the tower's top and the statue from behind, the stump at the back of the legs; public domain",
+      "url": "https://www.loc.gov/item/pa1054/"
+     }
+    ],
+    "bridge_material": "bronze",
+    "material_note": "huge bronze statue of William Penn, also by Calder, crowns the tower (p. 1)",
+    "material": "metal_dark",
+    "material_source": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa1000/pa1054/data/pa1054data.pdf"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.1635393,
+       39.9527138
+      ],
+      [
+       -75.1635303,
+       39.9527065
+      ],
+      [
+       -75.1635274,
+       39.9527064
+      ],
+      [
+       -75.1635218,
+       39.9527105
+      ],
+      [
+       -75.1635217,
+       39.9527128
+      ],
+      [
+       -75.1635306,
+       39.95272
+      ],
+      [
+       -75.1635336,
+       39.9527201
+      ],
+      [
+       -75.1635392,
+       39.952716
+      ],
+      [
+       -75.1635393,
+       39.9527138
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "statue, coat's hem",
+    "form": "bridge_block",
+    "level": 0,
+    "start_year": 1894.91,
+    "end_year": 9999.0,
+    "height_m": 159.93,
+    "bottom": {
+     "ref": "carrier",
+     "c": 13.209,
+     "h": 158.8
+    },
+    "top": {
+     "ref": "carrier",
+     "c": 13.209,
+     "h": 159.93
+    },
+    "height_source": "the figure's proportions read from photographs (config.CITY_HALL_STATUE_BOXES, heuristic), scaled to the statue's 37 ft (HABS) on the cupola's top (511 ft, HABS PA-1530-43)",
+    "footprint_method": "the figure's proportions read from photographs (config.CITY_HALL_STATUE_BOXES, heuristic), scaled to the statue's 37 ft (HABS) on the cupola's top (511 ft, HABS PA-1530-43); facing northeast (Wikipedia, 'William Penn (Calder)': 'The statue is facing northeast towards Penn Treaty Park')",
+    "position_error_m": 0.5,
+    "confidence": 1,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "HABS PA-1530-43: photocopy of 'section through tower and plan of tower floors', from Plans of New Public Buildings, Philadelphia (Philadelphia, 1888); public domain",
+      "url": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa1000/pa1054/photos/136829pu.tif"
+     },
+     {
+      "title": "HABS PA-1530, data pages (ground broken 10 April 1871; occupancy begun January 1877; statue head placed 28 November 1894; centre pavilions 90 ft wide and 202 ft 10 1/2 in high; wings 128 ft; corner towers 51 ft square and 161 ft; tower 548 ft, base 90 ft square, octagon 50 ft at the dome; iron above 361 ft; statue 37 ft (pp. 3, 12-14))",
+      "url": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa1000/pa1054/data/pa1054data.pdf"
+     },
+     {
+      "title": "City of Philadelphia LiDAR, April 2025 (PASDA dataset 7158)",
+      "url": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7158"
+     },
+     {
+      "title": "Wikipedia, 'William Penn (Calder)': 'The statue is facing northeast towards Penn Treaty Park'",
+      "url": "https://en.wikipedia.org/wiki/William_Penn_(Calder)"
+     },
+     {
+      "title": "Wikimedia Commons, 'Williampennfront.jpg' (CC BY 2.0): the statue from the front, the right arm held out, the charter at the left hip",
+      "url": "https://commons.wikimedia.org/wiki/File:Williampennfront.jpg"
+     },
+     {
+      "title": "Wikimedia Commons, 'Williampennleftside.jpg' (CC BY-SA 2.0): the statue from its left side",
+      "url": "https://commons.wikimedia.org/wiki/File:Williampennleftside.jpg"
+     },
+     {
+      "title": "HABS PA-1530-29 (Jack Boucher, 1963): the tower's top and the statue from behind, the stump at the back of the legs; public domain",
+      "url": "https://www.loc.gov/item/pa1054/"
+     }
+    ],
+    "bridge_material": "bronze",
+    "material_note": "huge bronze statue of William Penn, also by Calder, crowns the tower (p. 1)",
+    "material": "metal_dark",
+    "material_source": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa1000/pa1054/data/pa1054data.pdf"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.1635461,
+       39.9527164
+      ],
+      [
+       -75.1635274,
+       39.9527011
+      ],
+      [
+       -75.1635196,
+       39.952701
+      ],
+      [
+       -75.1635046,
+       39.9527118
+      ],
+      [
+       -75.1635044,
+       39.9527179
+      ],
+      [
+       -75.163523,
+       39.9527331
+      ],
+      [
+       -75.1635308,
+       39.9527333
+      ],
+      [
+       -75.1635458,
+       39.9527224
+      ],
+      [
+       -75.1635461,
+       39.9527164
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "statue, coat's skirt",
+    "form": "bridge_block",
+    "level": 0,
+    "start_year": 1894.91,
+    "end_year": 9999.0,
+    "height_m": 161.96,
+    "bottom": {
+     "ref": "carrier",
+     "c": 13.209,
+     "h": 159.93
+    },
+    "top": {
+     "ref": "carrier",
+     "c": 13.209,
+     "h": 161.96
+    },
+    "height_source": "the figure's proportions read from photographs (config.CITY_HALL_STATUE_BOXES, heuristic), scaled to the statue's 37 ft (HABS) on the cupola's top (511 ft, HABS PA-1530-43)",
+    "footprint_method": "the figure's proportions read from photographs (config.CITY_HALL_STATUE_BOXES, heuristic), scaled to the statue's 37 ft (HABS) on the cupola's top (511 ft, HABS PA-1530-43); facing northeast (Wikipedia, 'William Penn (Calder)': 'The statue is facing northeast towards Penn Treaty Park')",
+    "position_error_m": 0.5,
+    "confidence": 1,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "HABS PA-1530-43: photocopy of 'section through tower and plan of tower floors', from Plans of New Public Buildings, Philadelphia (Philadelphia, 1888); public domain",
+      "url": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa1000/pa1054/photos/136829pu.tif"
+     },
+     {
+      "title": "HABS PA-1530, data pages (ground broken 10 April 1871; occupancy begun January 1877; statue head placed 28 November 1894; centre pavilions 90 ft wide and 202 ft 10 1/2 in high; wings 128 ft; corner towers 51 ft square and 161 ft; tower 548 ft, base 90 ft square, octagon 50 ft at the dome; iron above 361 ft; statue 37 ft (pp. 3, 12-14))",
+      "url": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa1000/pa1054/data/pa1054data.pdf"
+     },
+     {
+      "title": "City of Philadelphia LiDAR, April 2025 (PASDA dataset 7158)",
+      "url": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7158"
+     },
+     {
+      "title": "Wikipedia, 'William Penn (Calder)': 'The statue is facing northeast towards Penn Treaty Park'",
+      "url": "https://en.wikipedia.org/wiki/William_Penn_(Calder)"
+     },
+     {
+      "title": "Wikimedia Commons, 'Williampennfront.jpg' (CC BY 2.0): the statue from the front, the right arm held out, the charter at the left hip",
+      "url": "https://commons.wikimedia.org/wiki/File:Williampennfront.jpg"
+     },
+     {
+      "title": "Wikimedia Commons, 'Williampennleftside.jpg' (CC BY-SA 2.0): the statue from its left side",
+      "url": "https://commons.wikimedia.org/wiki/File:Williampennleftside.jpg"
+     },
+     {
+      "title": "HABS PA-1530-29 (Jack Boucher, 1963): the tower's top and the statue from behind, the stump at the back of the legs; public domain",
+      "url": "https://www.loc.gov/item/pa1054/"
+     }
+    ],
+    "bridge_material": "bronze",
+    "material_note": "huge bronze statue of William Penn, also by Calder, crowns the tower (p. 1)",
+    "material": "metal_dark",
+    "material_source": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa1000/pa1054/data/pa1054data.pdf"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.1635445,
+       39.9527166
+      ],
+      [
+       -75.163527,
+       39.9527023
+      ],
+      [
+       -75.1635198,
+       39.9527021
+      ],
+      [
+       -75.1635061,
+       39.9527121
+      ],
+      [
+       -75.1635059,
+       39.9527176
+      ],
+      [
+       -75.1635234,
+       39.9527319
+      ],
+      [
+       -75.1635306,
+       39.9527321
+      ],
+      [
+       -75.1635443,
+       39.9527221
+      ],
+      [
+       -75.1635445,
+       39.9527166
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "statue, waist",
+    "form": "bridge_block",
+    "level": 0,
+    "start_year": 1894.91,
+    "end_year": 9999.0,
+    "height_m": 163.65,
+    "bottom": {
+     "ref": "carrier",
+     "c": 13.209,
+     "h": 161.96
+    },
+    "top": {
+     "ref": "carrier",
+     "c": 13.209,
+     "h": 163.65
+    },
+    "height_source": "the figure's proportions read from photographs (config.CITY_HALL_STATUE_BOXES, heuristic), scaled to the statue's 37 ft (HABS) on the cupola's top (511 ft, HABS PA-1530-43)",
+    "footprint_method": "the figure's proportions read from photographs (config.CITY_HALL_STATUE_BOXES, heuristic), scaled to the statue's 37 ft (HABS) on the cupola's top (511 ft, HABS PA-1530-43); facing northeast (Wikipedia, 'William Penn (Calder)': 'The statue is facing northeast towards Penn Treaty Park')",
+    "position_error_m": 0.5,
+    "confidence": 1,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "HABS PA-1530-43: photocopy of 'section through tower and plan of tower floors', from Plans of New Public Buildings, Philadelphia (Philadelphia, 1888); public domain",
+      "url": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa1000/pa1054/photos/136829pu.tif"
+     },
+     {
+      "title": "HABS PA-1530, data pages (ground broken 10 April 1871; occupancy begun January 1877; statue head placed 28 November 1894; centre pavilions 90 ft wide and 202 ft 10 1/2 in high; wings 128 ft; corner towers 51 ft square and 161 ft; tower 548 ft, base 90 ft square, octagon 50 ft at the dome; iron above 361 ft; statue 37 ft (pp. 3, 12-14))",
+      "url": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa1000/pa1054/data/pa1054data.pdf"
+     },
+     {
+      "title": "City of Philadelphia LiDAR, April 2025 (PASDA dataset 7158)",
+      "url": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7158"
+     },
+     {
+      "title": "Wikipedia, 'William Penn (Calder)': 'The statue is facing northeast towards Penn Treaty Park'",
+      "url": "https://en.wikipedia.org/wiki/William_Penn_(Calder)"
+     },
+     {
+      "title": "Wikimedia Commons, 'Williampennfront.jpg' (CC BY 2.0): the statue from the front, the right arm held out, the charter at the left hip",
+      "url": "https://commons.wikimedia.org/wiki/File:Williampennfront.jpg"
+     },
+     {
+      "title": "Wikimedia Commons, 'Williampennleftside.jpg' (CC BY-SA 2.0): the statue from its left side",
+      "url": "https://commons.wikimedia.org/wiki/File:Williampennleftside.jpg"
+     },
+     {
+      "title": "HABS PA-1530-29 (Jack Boucher, 1963): the tower's top and the statue from behind, the stump at the back of the legs; public domain",
+      "url": "https://www.loc.gov/item/pa1054/"
+     }
+    ],
+    "bridge_material": "bronze",
+    "material_note": "huge bronze statue of William Penn, also by Calder, crowns the tower (p. 1)",
+    "material": "metal_dark",
+    "material_source": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa1000/pa1054/data/pa1054data.pdf"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.1635425,
+       39.9527164
+      ],
+      [
+       -75.1635271,
+       39.9527039
+      ],
+      [
+       -75.1635206,
+       39.9527037
+      ],
+      [
+       -75.1635081,
+       39.9527128
+      ],
+      [
+       -75.1635079,
+       39.9527178
+      ],
+      [
+       -75.1635233,
+       39.9527304
+      ],
+      [
+       -75.1635298,
+       39.9527305
+      ],
+      [
+       -75.1635423,
+       39.9527214
+      ],
+      [
+       -75.1635425,
+       39.9527164
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "statue, chest",
+    "form": "bridge_block",
+    "level": 0,
+    "start_year": 1894.91,
+    "end_year": 9999.0,
+    "height_m": 164.44,
+    "bottom": {
+     "ref": "carrier",
+     "c": 13.209,
+     "h": 163.65
+    },
+    "top": {
+     "ref": "carrier",
+     "c": 13.209,
+     "h": 164.44
+    },
+    "height_source": "the figure's proportions read from photographs (config.CITY_HALL_STATUE_BOXES, heuristic), scaled to the statue's 37 ft (HABS) on the cupola's top (511 ft, HABS PA-1530-43)",
+    "footprint_method": "the figure's proportions read from photographs (config.CITY_HALL_STATUE_BOXES, heuristic), scaled to the statue's 37 ft (HABS) on the cupola's top (511 ft, HABS PA-1530-43); facing northeast (Wikipedia, 'William Penn (Calder)': 'The statue is facing northeast towards Penn Treaty Park')",
+    "position_error_m": 0.5,
+    "confidence": 1,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "HABS PA-1530-43: photocopy of 'section through tower and plan of tower floors', from Plans of New Public Buildings, Philadelphia (Philadelphia, 1888); public domain",
+      "url": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa1000/pa1054/photos/136829pu.tif"
+     },
+     {
+      "title": "HABS PA-1530, data pages (ground broken 10 April 1871; occupancy begun January 1877; statue head placed 28 November 1894; centre pavilions 90 ft wide and 202 ft 10 1/2 in high; wings 128 ft; corner towers 51 ft square and 161 ft; tower 548 ft, base 90 ft square, octagon 50 ft at the dome; iron above 361 ft; statue 37 ft (pp. 3, 12-14))",
+      "url": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa1000/pa1054/data/pa1054data.pdf"
+     },
+     {
+      "title": "City of Philadelphia LiDAR, April 2025 (PASDA dataset 7158)",
+      "url": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7158"
+     },
+     {
+      "title": "Wikipedia, 'William Penn (Calder)': 'The statue is facing northeast towards Penn Treaty Park'",
+      "url": "https://en.wikipedia.org/wiki/William_Penn_(Calder)"
+     },
+     {
+      "title": "Wikimedia Commons, 'Williampennfront.jpg' (CC BY 2.0): the statue from the front, the right arm held out, the charter at the left hip",
+      "url": "https://commons.wikimedia.org/wiki/File:Williampennfront.jpg"
+     },
+     {
+      "title": "Wikimedia Commons, 'Williampennleftside.jpg' (CC BY-SA 2.0): the statue from its left side",
+      "url": "https://commons.wikimedia.org/wiki/File:Williampennleftside.jpg"
+     },
+     {
+      "title": "HABS PA-1530-29 (Jack Boucher, 1963): the tower's top and the statue from behind, the stump at the back of the legs; public domain",
+      "url": "https://www.loc.gov/item/pa1054/"
+     }
+    ],
+    "bridge_material": "bronze",
+    "material_note": "huge bronze statue of William Penn, also by Calder, crowns the tower (p. 1)",
+    "material": "metal_dark",
+    "material_source": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa1000/pa1054/data/pa1054data.pdf"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.1635417,
+       39.9527172
+      ],
+      [
+       -75.163526,
+       39.9527044
+      ],
+      [
+       -75.1635198,
+       39.9527043
+      ],
+      [
+       -75.1635079,
+       39.9527129
+      ],
+      [
+       -75.1635077,
+       39.9527177
+      ],
+      [
+       -75.1635235,
+       39.9527305
+      ],
+      [
+       -75.1635297,
+       39.9527306
+      ],
+      [
+       -75.1635415,
+       39.952722
+      ],
+      [
+       -75.1635417,
+       39.9527172
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "statue, shoulders",
+    "form": "bridge_block",
+    "level": 0,
+    "start_year": 1894.91,
+    "end_year": 9999.0,
+    "height_m": 165.0,
+    "bottom": {
+     "ref": "carrier",
+     "c": 13.209,
+     "h": 164.44
+    },
+    "top": {
+     "ref": "carrier",
+     "c": 13.209,
+     "h": 165.0
+    },
+    "height_source": "the figure's proportions read from photographs (config.CITY_HALL_STATUE_BOXES, heuristic), scaled to the statue's 37 ft (HABS) on the cupola's top (511 ft, HABS PA-1530-43)",
+    "footprint_method": "the figure's proportions read from photographs (config.CITY_HALL_STATUE_BOXES, heuristic), scaled to the statue's 37 ft (HABS) on the cupola's top (511 ft, HABS PA-1530-43); facing northeast (Wikipedia, 'William Penn (Calder)': 'The statue is facing northeast towards Penn Treaty Park')",
+    "position_error_m": 0.5,
+    "confidence": 1,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "HABS PA-1530-43: photocopy of 'section through tower and plan of tower floors', from Plans of New Public Buildings, Philadelphia (Philadelphia, 1888); public domain",
+      "url": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa1000/pa1054/photos/136829pu.tif"
+     },
+     {
+      "title": "HABS PA-1530, data pages (ground broken 10 April 1871; occupancy begun January 1877; statue head placed 28 November 1894; centre pavilions 90 ft wide and 202 ft 10 1/2 in high; wings 128 ft; corner towers 51 ft square and 161 ft; tower 548 ft, base 90 ft square, octagon 50 ft at the dome; iron above 361 ft; statue 37 ft (pp. 3, 12-14))",
+      "url": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa1000/pa1054/data/pa1054data.pdf"
+     },
+     {
+      "title": "City of Philadelphia LiDAR, April 2025 (PASDA dataset 7158)",
+      "url": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7158"
+     },
+     {
+      "title": "Wikipedia, 'William Penn (Calder)': 'The statue is facing northeast towards Penn Treaty Park'",
+      "url": "https://en.wikipedia.org/wiki/William_Penn_(Calder)"
+     },
+     {
+      "title": "Wikimedia Commons, 'Williampennfront.jpg' (CC BY 2.0): the statue from the front, the right arm held out, the charter at the left hip",
+      "url": "https://commons.wikimedia.org/wiki/File:Williampennfront.jpg"
+     },
+     {
+      "title": "Wikimedia Commons, 'Williampennleftside.jpg' (CC BY-SA 2.0): the statue from its left side",
+      "url": "https://commons.wikimedia.org/wiki/File:Williampennleftside.jpg"
+     },
+     {
+      "title": "HABS PA-1530-29 (Jack Boucher, 1963): the tower's top and the statue from behind, the stump at the back of the legs; public domain",
+      "url": "https://www.loc.gov/item/pa1054/"
+     }
+    ],
+    "bridge_material": "bronze",
+    "material_note": "huge bronze statue of William Penn, also by Calder, crowns the tower (p. 1)",
+    "material": "metal_dark",
+    "material_source": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa1000/pa1054/data/pa1054data.pdf"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.1635386,
+       39.9527177
+      ],
+      [
+       -75.1635252,
+       39.9527068
+      ],
+      [
+       -75.1635203,
+       39.9527067
+      ],
+      [
+       -75.163511,
+       39.9527135
+      ],
+      [
+       -75.1635108,
+       39.9527172
+      ],
+      [
+       -75.1635242,
+       39.9527281
+      ],
+      [
+       -75.1635291,
+       39.9527282
+      ],
+      [
+       -75.1635385,
+       39.9527214
+      ],
+      [
+       -75.1635386,
+       39.9527177
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "statue, hair and neck",
+    "form": "bridge_block",
+    "level": 0,
+    "start_year": 1894.91,
+    "end_year": 9999.0,
+    "height_m": 165.45,
+    "bottom": {
+     "ref": "carrier",
+     "c": 13.209,
+     "h": 165.0
+    },
+    "top": {
+     "ref": "carrier",
+     "c": 13.209,
+     "h": 165.45
+    },
+    "height_source": "the figure's proportions read from photographs (config.CITY_HALL_STATUE_BOXES, heuristic), scaled to the statue's 37 ft (HABS) on the cupola's top (511 ft, HABS PA-1530-43)",
+    "footprint_method": "the figure's proportions read from photographs (config.CITY_HALL_STATUE_BOXES, heuristic), scaled to the statue's 37 ft (HABS) on the cupola's top (511 ft, HABS PA-1530-43); facing northeast (Wikipedia, 'William Penn (Calder)': 'The statue is facing northeast towards Penn Treaty Park')",
+    "position_error_m": 0.5,
+    "confidence": 1,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "HABS PA-1530-43: photocopy of 'section through tower and plan of tower floors', from Plans of New Public Buildings, Philadelphia (Philadelphia, 1888); public domain",
+      "url": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa1000/pa1054/photos/136829pu.tif"
+     },
+     {
+      "title": "HABS PA-1530, data pages (ground broken 10 April 1871; occupancy begun January 1877; statue head placed 28 November 1894; centre pavilions 90 ft wide and 202 ft 10 1/2 in high; wings 128 ft; corner towers 51 ft square and 161 ft; tower 548 ft, base 90 ft square, octagon 50 ft at the dome; iron above 361 ft; statue 37 ft (pp. 3, 12-14))",
+      "url": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa1000/pa1054/data/pa1054data.pdf"
+     },
+     {
+      "title": "City of Philadelphia LiDAR, April 2025 (PASDA dataset 7158)",
+      "url": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7158"
+     },
+     {
+      "title": "Wikipedia, 'William Penn (Calder)': 'The statue is facing northeast towards Penn Treaty Park'",
+      "url": "https://en.wikipedia.org/wiki/William_Penn_(Calder)"
+     },
+     {
+      "title": "Wikimedia Commons, 'Williampennfront.jpg' (CC BY 2.0): the statue from the front, the right arm held out, the charter at the left hip",
+      "url": "https://commons.wikimedia.org/wiki/File:Williampennfront.jpg"
+     },
+     {
+      "title": "Wikimedia Commons, 'Williampennleftside.jpg' (CC BY-SA 2.0): the statue from its left side",
+      "url": "https://commons.wikimedia.org/wiki/File:Williampennleftside.jpg"
+     },
+     {
+      "title": "HABS PA-1530-29 (Jack Boucher, 1963): the tower's top and the statue from behind, the stump at the back of the legs; public domain",
+      "url": "https://www.loc.gov/item/pa1054/"
+     }
+    ],
+    "bridge_material": "bronze",
+    "material_note": "huge bronze statue of William Penn, also by Calder, crowns the tower (p. 1)",
+    "material": "metal_dark",
+    "material_source": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa1000/pa1054/data/pa1054data.pdf"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.163535,
+       39.9527162
+      ],
+      [
+       -75.1635269,
+       39.9527096
+      ],
+      [
+       -75.1635231,
+       39.9527095
+      ],
+      [
+       -75.163516,
+       39.9527147
+      ],
+      [
+       -75.1635159,
+       39.9527176
+      ],
+      [
+       -75.163524,
+       39.9527243
+      ],
+      [
+       -75.1635277,
+       39.9527243
+      ],
+      [
+       -75.1635349,
+       39.9527191
+      ],
+      [
+       -75.163535,
+       39.9527162
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "statue, head",
+    "form": "bridge_block",
+    "level": 0,
+    "start_year": 1894.91,
+    "end_year": 9999.0,
+    "height_m": 166.18,
+    "bottom": {
+     "ref": "carrier",
+     "c": 13.209,
+     "h": 165.45
+    },
+    "top": {
+     "ref": "carrier",
+     "c": 13.209,
+     "h": 166.18
+    },
+    "height_source": "the figure's proportions read from photographs (config.CITY_HALL_STATUE_BOXES, heuristic), scaled to the statue's 37 ft (HABS) on the cupola's top (511 ft, HABS PA-1530-43)",
+    "footprint_method": "the figure's proportions read from photographs (config.CITY_HALL_STATUE_BOXES, heuristic), scaled to the statue's 37 ft (HABS) on the cupola's top (511 ft, HABS PA-1530-43); facing northeast (Wikipedia, 'William Penn (Calder)': 'The statue is facing northeast towards Penn Treaty Park')",
+    "position_error_m": 0.5,
+    "confidence": 1,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "HABS PA-1530-43: photocopy of 'section through tower and plan of tower floors', from Plans of New Public Buildings, Philadelphia (Philadelphia, 1888); public domain",
+      "url": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa1000/pa1054/photos/136829pu.tif"
+     },
+     {
+      "title": "HABS PA-1530, data pages (ground broken 10 April 1871; occupancy begun January 1877; statue head placed 28 November 1894; centre pavilions 90 ft wide and 202 ft 10 1/2 in high; wings 128 ft; corner towers 51 ft square and 161 ft; tower 548 ft, base 90 ft square, octagon 50 ft at the dome; iron above 361 ft; statue 37 ft (pp. 3, 12-14))",
+      "url": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa1000/pa1054/data/pa1054data.pdf"
+     },
+     {
+      "title": "City of Philadelphia LiDAR, April 2025 (PASDA dataset 7158)",
+      "url": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7158"
+     },
+     {
+      "title": "Wikipedia, 'William Penn (Calder)': 'The statue is facing northeast towards Penn Treaty Park'",
+      "url": "https://en.wikipedia.org/wiki/William_Penn_(Calder)"
+     },
+     {
+      "title": "Wikimedia Commons, 'Williampennfront.jpg' (CC BY 2.0): the statue from the front, the right arm held out, the charter at the left hip",
+      "url": "https://commons.wikimedia.org/wiki/File:Williampennfront.jpg"
+     },
+     {
+      "title": "Wikimedia Commons, 'Williampennleftside.jpg' (CC BY-SA 2.0): the statue from its left side",
+      "url": "https://commons.wikimedia.org/wiki/File:Williampennleftside.jpg"
+     },
+     {
+      "title": "HABS PA-1530-29 (Jack Boucher, 1963): the tower's top and the statue from behind, the stump at the back of the legs; public domain",
+      "url": "https://www.loc.gov/item/pa1054/"
+     }
+    ],
+    "bridge_material": "bronze",
+    "material_note": "huge bronze statue of William Penn, also by Calder, crowns the tower (p. 1)",
+    "material": "metal_dark",
+    "material_source": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa1000/pa1054/data/pa1054data.pdf"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.1635328,
+       39.9527166
+      ],
+      [
+       -75.1635263,
+       39.9527113
+      ],
+      [
+       -75.1635227,
+       39.9527112
+      ],
+      [
+       -75.1635154,
+       39.9527166
+      ],
+      [
+       -75.1635152,
+       39.9527193
+      ],
+      [
+       -75.1635217,
+       39.9527246
+      ],
+      [
+       -75.1635253,
+       39.9527247
+      ],
+      [
+       -75.1635327,
+       39.9527194
+      ],
+      [
+       -75.1635328,
+       39.9527166
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "statue, hat's brim",
+    "form": "bridge_block",
+    "level": 0,
+    "start_year": 1894.91,
+    "end_year": 9999.0,
+    "height_m": 166.41,
+    "bottom": {
+     "ref": "carrier",
+     "c": 13.209,
+     "h": 166.18
+    },
+    "top": {
+     "ref": "carrier",
+     "c": 13.209,
+     "h": 166.41
+    },
+    "height_source": "the figure's proportions read from photographs (config.CITY_HALL_STATUE_BOXES, heuristic), scaled to the statue's 37 ft (HABS) on the cupola's top (511 ft, HABS PA-1530-43)",
+    "footprint_method": "the figure's proportions read from photographs (config.CITY_HALL_STATUE_BOXES, heuristic), scaled to the statue's 37 ft (HABS) on the cupola's top (511 ft, HABS PA-1530-43); facing northeast (Wikipedia, 'William Penn (Calder)': 'The statue is facing northeast towards Penn Treaty Park')",
+    "position_error_m": 0.5,
+    "confidence": 1,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "HABS PA-1530-43: photocopy of 'section through tower and plan of tower floors', from Plans of New Public Buildings, Philadelphia (Philadelphia, 1888); public domain",
+      "url": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa1000/pa1054/photos/136829pu.tif"
+     },
+     {
+      "title": "HABS PA-1530, data pages (ground broken 10 April 1871; occupancy begun January 1877; statue head placed 28 November 1894; centre pavilions 90 ft wide and 202 ft 10 1/2 in high; wings 128 ft; corner towers 51 ft square and 161 ft; tower 548 ft, base 90 ft square, octagon 50 ft at the dome; iron above 361 ft; statue 37 ft (pp. 3, 12-14))",
+      "url": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa1000/pa1054/data/pa1054data.pdf"
+     },
+     {
+      "title": "City of Philadelphia LiDAR, April 2025 (PASDA dataset 7158)",
+      "url": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7158"
+     },
+     {
+      "title": "Wikipedia, 'William Penn (Calder)': 'The statue is facing northeast towards Penn Treaty Park'",
+      "url": "https://en.wikipedia.org/wiki/William_Penn_(Calder)"
+     },
+     {
+      "title": "Wikimedia Commons, 'Williampennfront.jpg' (CC BY 2.0): the statue from the front, the right arm held out, the charter at the left hip",
+      "url": "https://commons.wikimedia.org/wiki/File:Williampennfront.jpg"
+     },
+     {
+      "title": "Wikimedia Commons, 'Williampennleftside.jpg' (CC BY-SA 2.0): the statue from its left side",
+      "url": "https://commons.wikimedia.org/wiki/File:Williampennleftside.jpg"
+     },
+     {
+      "title": "HABS PA-1530-29 (Jack Boucher, 1963): the tower's top and the statue from behind, the stump at the back of the legs; public domain",
+      "url": "https://www.loc.gov/item/pa1054/"
+     }
+    ],
+    "bridge_material": "bronze",
+    "material_note": "huge bronze statue of William Penn, also by Calder, crowns the tower (p. 1)",
+    "material": "metal_dark",
+    "material_source": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa1000/pa1054/data/pa1054data.pdf"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.1635181,
+       39.9527283
+      ],
+      [
+       -75.1635296,
+       39.9527286
+      ],
+      [
+       -75.1635379,
+       39.9527225
+      ],
+      [
+       -75.1635383,
+       39.9527137
+      ],
+      [
+       -75.1635304,
+       39.9527073
+      ],
+      [
+       -75.1635189,
+       39.952707
+      ],
+      [
+       -75.1635106,
+       39.9527131
+      ],
+      [
+       -75.1635102,
+       39.9527219
+      ],
+      [
+       -75.1635181,
+       39.9527283
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "statue, hat's crown",
+    "form": "bridge_block",
+    "level": 0,
+    "start_year": 1894.91,
+    "end_year": 9999.0,
+    "height_m": 167.03,
+    "bottom": {
+     "ref": "carrier",
+     "c": 13.209,
+     "h": 166.41
+    },
+    "top": {
+     "ref": "carrier",
+     "c": 13.209,
+     "h": 167.03
+    },
+    "height_source": "the figure's proportions read from photographs (config.CITY_HALL_STATUE_BOXES, heuristic), scaled to the statue's 37 ft (HABS) on the cupola's top (511 ft, HABS PA-1530-43)",
+    "footprint_method": "the figure's proportions read from photographs (config.CITY_HALL_STATUE_BOXES, heuristic), scaled to the statue's 37 ft (HABS) on the cupola's top (511 ft, HABS PA-1530-43); facing northeast (Wikipedia, 'William Penn (Calder)': 'The statue is facing northeast towards Penn Treaty Park')",
+    "position_error_m": 0.5,
+    "confidence": 1,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "HABS PA-1530-43: photocopy of 'section through tower and plan of tower floors', from Plans of New Public Buildings, Philadelphia (Philadelphia, 1888); public domain",
+      "url": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa1000/pa1054/photos/136829pu.tif"
+     },
+     {
+      "title": "HABS PA-1530, data pages (ground broken 10 April 1871; occupancy begun January 1877; statue head placed 28 November 1894; centre pavilions 90 ft wide and 202 ft 10 1/2 in high; wings 128 ft; corner towers 51 ft square and 161 ft; tower 548 ft, base 90 ft square, octagon 50 ft at the dome; iron above 361 ft; statue 37 ft (pp. 3, 12-14))",
+      "url": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa1000/pa1054/data/pa1054data.pdf"
+     },
+     {
+      "title": "City of Philadelphia LiDAR, April 2025 (PASDA dataset 7158)",
+      "url": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7158"
+     },
+     {
+      "title": "Wikipedia, 'William Penn (Calder)': 'The statue is facing northeast towards Penn Treaty Park'",
+      "url": "https://en.wikipedia.org/wiki/William_Penn_(Calder)"
+     },
+     {
+      "title": "Wikimedia Commons, 'Williampennfront.jpg' (CC BY 2.0): the statue from the front, the right arm held out, the charter at the left hip",
+      "url": "https://commons.wikimedia.org/wiki/File:Williampennfront.jpg"
+     },
+     {
+      "title": "Wikimedia Commons, 'Williampennleftside.jpg' (CC BY-SA 2.0): the statue from its left side",
+      "url": "https://commons.wikimedia.org/wiki/File:Williampennleftside.jpg"
+     },
+     {
+      "title": "HABS PA-1530-29 (Jack Boucher, 1963): the tower's top and the statue from behind, the stump at the back of the legs; public domain",
+      "url": "https://www.loc.gov/item/pa1054/"
+     }
+    ],
+    "bridge_material": "bronze",
+    "material_note": "huge bronze statue of William Penn, also by Calder, crowns the tower (p. 1)",
+    "material": "metal_dark",
+    "material_source": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa1000/pa1054/data/pa1054data.pdf"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.1635204,
+       39.9527243
+      ],
+      [
+       -75.1635275,
+       39.9527245
+      ],
+      [
+       -75.1635327,
+       39.9527207
+      ],
+      [
+       -75.1635329,
+       39.9527153
+      ],
+      [
+       -75.163528,
+       39.9527113
+      ],
+      [
+       -75.1635209,
+       39.9527111
+      ],
+      [
+       -75.1635158,
+       39.9527149
+      ],
+      [
+       -75.1635156,
+       39.9527203
+      ],
+      [
+       -75.1635204,
+       39.9527243
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "statue, left upper arm",
+    "form": "bridge_block",
+    "level": 0,
+    "start_year": 1894.91,
+    "end_year": 9999.0,
+    "height_m": 164.55,
+    "bottom": {
+     "ref": "carrier",
+     "c": 13.209,
+     "h": 161.96
+    },
+    "top": {
+     "ref": "carrier",
+     "c": 13.209,
+     "h": 164.55
+    },
+    "height_source": "the figure's proportions read from photographs (config.CITY_HALL_STATUE_BOXES, heuristic), scaled to the statue's 37 ft (HABS) on the cupola's top (511 ft, HABS PA-1530-43)",
+    "footprint_method": "the figure's proportions read from photographs (config.CITY_HALL_STATUE_BOXES, heuristic), scaled to the statue's 37 ft (HABS) on the cupola's top (511 ft, HABS PA-1530-43); facing northeast (Wikipedia, 'William Penn (Calder)': 'The statue is facing northeast towards Penn Treaty Park')",
+    "position_error_m": 0.5,
+    "confidence": 1,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "HABS PA-1530-43: photocopy of 'section through tower and plan of tower floors', from Plans of New Public Buildings, Philadelphia (Philadelphia, 1888); public domain",
+      "url": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa1000/pa1054/photos/136829pu.tif"
+     },
+     {
+      "title": "HABS PA-1530, data pages (ground broken 10 April 1871; occupancy begun January 1877; statue head placed 28 November 1894; centre pavilions 90 ft wide and 202 ft 10 1/2 in high; wings 128 ft; corner towers 51 ft square and 161 ft; tower 548 ft, base 90 ft square, octagon 50 ft at the dome; iron above 361 ft; statue 37 ft (pp. 3, 12-14))",
+      "url": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa1000/pa1054/data/pa1054data.pdf"
+     },
+     {
+      "title": "City of Philadelphia LiDAR, April 2025 (PASDA dataset 7158)",
+      "url": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7158"
+     },
+     {
+      "title": "Wikipedia, 'William Penn (Calder)': 'The statue is facing northeast towards Penn Treaty Park'",
+      "url": "https://en.wikipedia.org/wiki/William_Penn_(Calder)"
+     },
+     {
+      "title": "Wikimedia Commons, 'Williampennfront.jpg' (CC BY 2.0): the statue from the front, the right arm held out, the charter at the left hip",
+      "url": "https://commons.wikimedia.org/wiki/File:Williampennfront.jpg"
+     },
+     {
+      "title": "Wikimedia Commons, 'Williampennleftside.jpg' (CC BY-SA 2.0): the statue from its left side",
+      "url": "https://commons.wikimedia.org/wiki/File:Williampennleftside.jpg"
+     },
+     {
+      "title": "HABS PA-1530-29 (Jack Boucher, 1963): the tower's top and the statue from behind, the stump at the back of the legs; public domain",
+      "url": "https://www.loc.gov/item/pa1054/"
+     }
+    ],
+    "bridge_material": "bronze",
+    "material_note": "huge bronze statue of William Penn, also by Calder, crowns the tower (p. 1)",
+    "material": "metal_dark",
+    "material_source": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa1000/pa1054/data/pa1054data.pdf"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.1635415,
+       39.9527259
+      ],
+      [
+       -75.1635391,
+       39.952724
+      ],
+      [
+       -75.1635378,
+       39.952724
+      ],
+      [
+       -75.1635315,
+       39.9527286
+      ],
+      [
+       -75.1635315,
+       39.9527296
+      ],
+      [
+       -75.1635338,
+       39.9527315
+      ],
+      [
+       -75.1635351,
+       39.9527316
+      ],
+      [
+       -75.1635414,
+       39.952727
+      ],
+      [
+       -75.1635415,
+       39.9527259
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "statue, left forearm",
+    "form": "bridge_block",
+    "level": 0,
+    "start_year": 1894.91,
+    "end_year": 9999.0,
+    "height_m": 161.96,
+    "bottom": {
+     "ref": "carrier",
+     "c": 13.209,
+     "h": 160.26
+    },
+    "top": {
+     "ref": "carrier",
+     "c": 13.209,
+     "h": 161.96
+    },
+    "height_source": "the figure's proportions read from photographs (config.CITY_HALL_STATUE_BOXES, heuristic), scaled to the statue's 37 ft (HABS) on the cupola's top (511 ft, HABS PA-1530-43)",
+    "footprint_method": "the figure's proportions read from photographs (config.CITY_HALL_STATUE_BOXES, heuristic), scaled to the statue's 37 ft (HABS) on the cupola's top (511 ft, HABS PA-1530-43); facing northeast (Wikipedia, 'William Penn (Calder)': 'The statue is facing northeast towards Penn Treaty Park')",
+    "position_error_m": 0.5,
+    "confidence": 1,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "HABS PA-1530-43: photocopy of 'section through tower and plan of tower floors', from Plans of New Public Buildings, Philadelphia (Philadelphia, 1888); public domain",
+      "url": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa1000/pa1054/photos/136829pu.tif"
+     },
+     {
+      "title": "HABS PA-1530, data pages (ground broken 10 April 1871; occupancy begun January 1877; statue head placed 28 November 1894; centre pavilions 90 ft wide and 202 ft 10 1/2 in high; wings 128 ft; corner towers 51 ft square and 161 ft; tower 548 ft, base 90 ft square, octagon 50 ft at the dome; iron above 361 ft; statue 37 ft (pp. 3, 12-14))",
+      "url": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa1000/pa1054/data/pa1054data.pdf"
+     },
+     {
+      "title": "City of Philadelphia LiDAR, April 2025 (PASDA dataset 7158)",
+      "url": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7158"
+     },
+     {
+      "title": "Wikipedia, 'William Penn (Calder)': 'The statue is facing northeast towards Penn Treaty Park'",
+      "url": "https://en.wikipedia.org/wiki/William_Penn_(Calder)"
+     },
+     {
+      "title": "Wikimedia Commons, 'Williampennfront.jpg' (CC BY 2.0): the statue from the front, the right arm held out, the charter at the left hip",
+      "url": "https://commons.wikimedia.org/wiki/File:Williampennfront.jpg"
+     },
+     {
+      "title": "Wikimedia Commons, 'Williampennleftside.jpg' (CC BY-SA 2.0): the statue from its left side",
+      "url": "https://commons.wikimedia.org/wiki/File:Williampennleftside.jpg"
+     },
+     {
+      "title": "HABS PA-1530-29 (Jack Boucher, 1963): the tower's top and the statue from behind, the stump at the back of the legs; public domain",
+      "url": "https://www.loc.gov/item/pa1054/"
+     }
+    ],
+    "bridge_material": "bronze",
+    "material_note": "huge bronze statue of William Penn, also by Calder, crowns the tower (p. 1)",
+    "material": "metal_dark",
+    "material_source": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa1000/pa1054/data/pa1054data.pdf"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.1635442,
+       39.9527252
+      ],
+      [
+       -75.1635412,
+       39.9527228
+      ],
+      [
+       -75.1635396,
+       39.9527227
+      ],
+      [
+       -75.1635336,
+       39.9527271
+      ],
+      [
+       -75.1635335,
+       39.9527283
+      ],
+      [
+       -75.1635365,
+       39.9527307
+      ],
+      [
+       -75.1635381,
+       39.9527308
+      ],
+      [
+       -75.1635441,
+       39.9527264
+      ],
+      [
+       -75.1635442,
+       39.9527252
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "statue, right shoulder",
+    "form": "bridge_block",
+    "level": 0,
+    "start_year": 1894.91,
+    "end_year": 9999.0,
+    "height_m": 164.66,
+    "bottom": {
+     "ref": "carrier",
+     "c": 13.209,
+     "h": 163.65
+    },
+    "top": {
+     "ref": "carrier",
+     "c": 13.209,
+     "h": 164.66
+    },
+    "height_source": "the figure's proportions read from photographs (config.CITY_HALL_STATUE_BOXES, heuristic), scaled to the statue's 37 ft (HABS) on the cupola's top (511 ft, HABS PA-1530-43)",
+    "footprint_method": "the figure's proportions read from photographs (config.CITY_HALL_STATUE_BOXES, heuristic), scaled to the statue's 37 ft (HABS) on the cupola's top (511 ft, HABS PA-1530-43); facing northeast (Wikipedia, 'William Penn (Calder)': 'The statue is facing northeast towards Penn Treaty Park')",
+    "position_error_m": 0.5,
+    "confidence": 1,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "HABS PA-1530-43: photocopy of 'section through tower and plan of tower floors', from Plans of New Public Buildings, Philadelphia (Philadelphia, 1888); public domain",
+      "url": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa1000/pa1054/photos/136829pu.tif"
+     },
+     {
+      "title": "HABS PA-1530, data pages (ground broken 10 April 1871; occupancy begun January 1877; statue head placed 28 November 1894; centre pavilions 90 ft wide and 202 ft 10 1/2 in high; wings 128 ft; corner towers 51 ft square and 161 ft; tower 548 ft, base 90 ft square, octagon 50 ft at the dome; iron above 361 ft; statue 37 ft (pp. 3, 12-14))",
+      "url": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa1000/pa1054/data/pa1054data.pdf"
+     },
+     {
+      "title": "City of Philadelphia LiDAR, April 2025 (PASDA dataset 7158)",
+      "url": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7158"
+     },
+     {
+      "title": "Wikipedia, 'William Penn (Calder)': 'The statue is facing northeast towards Penn Treaty Park'",
+      "url": "https://en.wikipedia.org/wiki/William_Penn_(Calder)"
+     },
+     {
+      "title": "Wikimedia Commons, 'Williampennfront.jpg' (CC BY 2.0): the statue from the front, the right arm held out, the charter at the left hip",
+      "url": "https://commons.wikimedia.org/wiki/File:Williampennfront.jpg"
+     },
+     {
+      "title": "Wikimedia Commons, 'Williampennleftside.jpg' (CC BY-SA 2.0): the statue from its left side",
+      "url": "https://commons.wikimedia.org/wiki/File:Williampennleftside.jpg"
+     },
+     {
+      "title": "HABS PA-1530-29 (Jack Boucher, 1963): the tower's top and the statue from behind, the stump at the back of the legs; public domain",
+      "url": "https://www.loc.gov/item/pa1054/"
+     }
+    ],
+    "bridge_material": "bronze",
+    "material_note": "huge bronze statue of William Penn, also by Calder, crowns the tower (p. 1)",
+    "material": "metal_dark",
+    "material_source": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa1000/pa1054/data/pa1054data.pdf"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.163517,
+       39.952706
+      ],
+      [
+       -75.1635147,
+       39.9527041
+      ],
+      [
+       -75.1635134,
+       39.952704
+      ],
+      [
+       -75.163507,
+       39.9527086
+      ],
+      [
+       -75.163507,
+       39.9527097
+      ],
+      [
+       -75.1635094,
+       39.9527116
+      ],
+      [
+       -75.1635107,
+       39.9527116
+      ],
+      [
+       -75.163517,
+       39.952707
+      ],
+      [
+       -75.163517,
+       39.952706
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "statue, right arm 1",
+    "form": "bridge_block",
+    "level": 0,
+    "start_year": 1894.91,
+    "end_year": 9999.0,
+    "height_m": 164.49,
+    "bottom": {
+     "ref": "carrier",
+     "c": 13.209,
+     "h": 163.39
+    },
+    "top": {
+     "ref": "carrier",
+     "c": 13.209,
+     "h": 164.49
+    },
+    "height_source": "its far end at the 2025 LiDAR's farthest point from the axis on that side (tools/make_city_hall.py statue_reach); its thickness by rule (config.CITY_HALL_STATUE_ARM_W, CITY_HALL_STATUE_CHARTER)",
+    "footprint_method": "its far end at the 2025 LiDAR's farthest point from the axis on that side (tools/make_city_hall.py statue_reach); its thickness by rule (config.CITY_HALL_STATUE_ARM_W, CITY_HALL_STATUE_CHARTER); facing northeast (Wikipedia, 'William Penn (Calder)': 'The statue is facing northeast towards Penn Treaty Park')",
+    "position_error_m": 0.5,
+    "confidence": 1,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "HABS PA-1530-43: photocopy of 'section through tower and plan of tower floors', from Plans of New Public Buildings, Philadelphia (Philadelphia, 1888); public domain",
+      "url": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa1000/pa1054/photos/136829pu.tif"
+     },
+     {
+      "title": "HABS PA-1530, data pages (ground broken 10 April 1871; occupancy begun January 1877; statue head placed 28 November 1894; centre pavilions 90 ft wide and 202 ft 10 1/2 in high; wings 128 ft; corner towers 51 ft square and 161 ft; tower 548 ft, base 90 ft square, octagon 50 ft at the dome; iron above 361 ft; statue 37 ft (pp. 3, 12-14))",
+      "url": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa1000/pa1054/data/pa1054data.pdf"
+     },
+     {
+      "title": "City of Philadelphia LiDAR, April 2025 (PASDA dataset 7158)",
+      "url": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7158"
+     },
+     {
+      "title": "Wikipedia, 'William Penn (Calder)': 'The statue is facing northeast towards Penn Treaty Park'",
+      "url": "https://en.wikipedia.org/wiki/William_Penn_(Calder)"
+     },
+     {
+      "title": "Wikimedia Commons, 'Williampennfront.jpg' (CC BY 2.0): the statue from the front, the right arm held out, the charter at the left hip",
+      "url": "https://commons.wikimedia.org/wiki/File:Williampennfront.jpg"
+     },
+     {
+      "title": "Wikimedia Commons, 'Williampennleftside.jpg' (CC BY-SA 2.0): the statue from its left side",
+      "url": "https://commons.wikimedia.org/wiki/File:Williampennleftside.jpg"
+     },
+     {
+      "title": "HABS PA-1530-29 (Jack Boucher, 1963): the tower's top and the statue from behind, the stump at the back of the legs; public domain",
+      "url": "https://www.loc.gov/item/pa1054/"
+     }
+    ],
+    "bridge_material": "bronze",
+    "material_note": "huge bronze statue of William Penn, also by Calder, crowns the tower (p. 1)",
+    "material": "metal_dark",
+    "material_source": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa1000/pa1054/data/pa1054data.pdf"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.1635137,
+       39.9527053
+      ],
+      [
+       -75.1635054,
+       39.9527053
+      ],
+      [
+       -75.1635054,
+       39.9527104
+      ],
+      [
+       -75.1635137,
+       39.9527104
+      ],
+      [
+       -75.1635137,
+       39.9527053
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "statue, right arm 2",
+    "form": "bridge_block",
+    "level": 0,
+    "start_year": 1894.91,
+    "end_year": 9999.0,
+    "height_m": 163.96,
+    "bottom": {
+     "ref": "carrier",
+     "c": 13.209,
+     "h": 162.86
+    },
+    "top": {
+     "ref": "carrier",
+     "c": 13.209,
+     "h": 163.96
+    },
+    "height_source": "its far end at the 2025 LiDAR's farthest point from the axis on that side (tools/make_city_hall.py statue_reach); its thickness by rule (config.CITY_HALL_STATUE_ARM_W, CITY_HALL_STATUE_CHARTER)",
+    "footprint_method": "its far end at the 2025 LiDAR's farthest point from the axis on that side (tools/make_city_hall.py statue_reach); its thickness by rule (config.CITY_HALL_STATUE_ARM_W, CITY_HALL_STATUE_CHARTER); facing northeast (Wikipedia, 'William Penn (Calder)': 'The statue is facing northeast towards Penn Treaty Park')",
+    "position_error_m": 0.5,
+    "confidence": 1,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "HABS PA-1530-43: photocopy of 'section through tower and plan of tower floors', from Plans of New Public Buildings, Philadelphia (Philadelphia, 1888); public domain",
+      "url": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa1000/pa1054/photos/136829pu.tif"
+     },
+     {
+      "title": "HABS PA-1530, data pages (ground broken 10 April 1871; occupancy begun January 1877; statue head placed 28 November 1894; centre pavilions 90 ft wide and 202 ft 10 1/2 in high; wings 128 ft; corner towers 51 ft square and 161 ft; tower 548 ft, base 90 ft square, octagon 50 ft at the dome; iron above 361 ft; statue 37 ft (pp. 3, 12-14))",
+      "url": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa1000/pa1054/data/pa1054data.pdf"
+     },
+     {
+      "title": "City of Philadelphia LiDAR, April 2025 (PASDA dataset 7158)",
+      "url": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7158"
+     },
+     {
+      "title": "Wikipedia, 'William Penn (Calder)': 'The statue is facing northeast towards Penn Treaty Park'",
+      "url": "https://en.wikipedia.org/wiki/William_Penn_(Calder)"
+     },
+     {
+      "title": "Wikimedia Commons, 'Williampennfront.jpg' (CC BY 2.0): the statue from the front, the right arm held out, the charter at the left hip",
+      "url": "https://commons.wikimedia.org/wiki/File:Williampennfront.jpg"
+     },
+     {
+      "title": "Wikimedia Commons, 'Williampennleftside.jpg' (CC BY-SA 2.0): the statue from its left side",
+      "url": "https://commons.wikimedia.org/wiki/File:Williampennleftside.jpg"
+     },
+     {
+      "title": "HABS PA-1530-29 (Jack Boucher, 1963): the tower's top and the statue from behind, the stump at the back of the legs; public domain",
+      "url": "https://www.loc.gov/item/pa1054/"
+     }
+    ],
+    "bridge_material": "bronze",
+    "material_note": "huge bronze statue of William Penn, also by Calder, crowns the tower (p. 1)",
+    "material": "metal_dark",
+    "material_source": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa1000/pa1054/data/pa1054data.pdf"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.1635087,
+       39.9527053
+      ],
+      [
+       -75.1635004,
+       39.9527053
+      ],
+      [
+       -75.1635004,
+       39.9527104
+      ],
+      [
+       -75.1635087,
+       39.9527104
+      ],
+      [
+       -75.1635087,
+       39.9527053
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "statue, right arm 3",
+    "form": "bridge_block",
+    "level": 0,
+    "start_year": 1894.91,
+    "end_year": 9999.0,
+    "height_m": 163.42,
+    "bottom": {
+     "ref": "carrier",
+     "c": 13.209,
+     "h": 162.32
+    },
+    "top": {
+     "ref": "carrier",
+     "c": 13.209,
+     "h": 163.42
+    },
+    "height_source": "its far end at the 2025 LiDAR's farthest point from the axis on that side (tools/make_city_hall.py statue_reach); its thickness by rule (config.CITY_HALL_STATUE_ARM_W, CITY_HALL_STATUE_CHARTER)",
+    "footprint_method": "its far end at the 2025 LiDAR's farthest point from the axis on that side (tools/make_city_hall.py statue_reach); its thickness by rule (config.CITY_HALL_STATUE_ARM_W, CITY_HALL_STATUE_CHARTER); facing northeast (Wikipedia, 'William Penn (Calder)': 'The statue is facing northeast towards Penn Treaty Park')",
+    "position_error_m": 0.5,
+    "confidence": 1,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "HABS PA-1530-43: photocopy of 'section through tower and plan of tower floors', from Plans of New Public Buildings, Philadelphia (Philadelphia, 1888); public domain",
+      "url": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa1000/pa1054/photos/136829pu.tif"
+     },
+     {
+      "title": "HABS PA-1530, data pages (ground broken 10 April 1871; occupancy begun January 1877; statue head placed 28 November 1894; centre pavilions 90 ft wide and 202 ft 10 1/2 in high; wings 128 ft; corner towers 51 ft square and 161 ft; tower 548 ft, base 90 ft square, octagon 50 ft at the dome; iron above 361 ft; statue 37 ft (pp. 3, 12-14))",
+      "url": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa1000/pa1054/data/pa1054data.pdf"
+     },
+     {
+      "title": "City of Philadelphia LiDAR, April 2025 (PASDA dataset 7158)",
+      "url": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7158"
+     },
+     {
+      "title": "Wikipedia, 'William Penn (Calder)': 'The statue is facing northeast towards Penn Treaty Park'",
+      "url": "https://en.wikipedia.org/wiki/William_Penn_(Calder)"
+     },
+     {
+      "title": "Wikimedia Commons, 'Williampennfront.jpg' (CC BY 2.0): the statue from the front, the right arm held out, the charter at the left hip",
+      "url": "https://commons.wikimedia.org/wiki/File:Williampennfront.jpg"
+     },
+     {
+      "title": "Wikimedia Commons, 'Williampennleftside.jpg' (CC BY-SA 2.0): the statue from its left side",
+      "url": "https://commons.wikimedia.org/wiki/File:Williampennleftside.jpg"
+     },
+     {
+      "title": "HABS PA-1530-29 (Jack Boucher, 1963): the tower's top and the statue from behind, the stump at the back of the legs; public domain",
+      "url": "https://www.loc.gov/item/pa1054/"
+     }
+    ],
+    "bridge_material": "bronze",
+    "material_note": "huge bronze statue of William Penn, also by Calder, crowns the tower (p. 1)",
+    "material": "metal_dark",
+    "material_source": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa1000/pa1054/data/pa1054data.pdf"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.1635037,
+       39.9527053
+      ],
+      [
+       -75.1634955,
+       39.9527053
+      ],
+      [
+       -75.1634955,
+       39.9527104
+      ],
+      [
+       -75.1635037,
+       39.9527104
+      ],
+      [
+       -75.1635037,
+       39.9527053
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "statue, right arm 4",
+    "form": "bridge_block",
+    "level": 0,
+    "start_year": 1894.91,
+    "end_year": 9999.0,
+    "height_m": 162.89,
+    "bottom": {
+     "ref": "carrier",
+     "c": 13.209,
+     "h": 161.79
+    },
+    "top": {
+     "ref": "carrier",
+     "c": 13.209,
+     "h": 162.89
+    },
+    "height_source": "its far end at the 2025 LiDAR's farthest point from the axis on that side (tools/make_city_hall.py statue_reach); its thickness by rule (config.CITY_HALL_STATUE_ARM_W, CITY_HALL_STATUE_CHARTER)",
+    "footprint_method": "its far end at the 2025 LiDAR's farthest point from the axis on that side (tools/make_city_hall.py statue_reach); its thickness by rule (config.CITY_HALL_STATUE_ARM_W, CITY_HALL_STATUE_CHARTER); facing northeast (Wikipedia, 'William Penn (Calder)': 'The statue is facing northeast towards Penn Treaty Park')",
+    "position_error_m": 0.5,
+    "confidence": 1,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "HABS PA-1530-43: photocopy of 'section through tower and plan of tower floors', from Plans of New Public Buildings, Philadelphia (Philadelphia, 1888); public domain",
+      "url": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa1000/pa1054/photos/136829pu.tif"
+     },
+     {
+      "title": "HABS PA-1530, data pages (ground broken 10 April 1871; occupancy begun January 1877; statue head placed 28 November 1894; centre pavilions 90 ft wide and 202 ft 10 1/2 in high; wings 128 ft; corner towers 51 ft square and 161 ft; tower 548 ft, base 90 ft square, octagon 50 ft at the dome; iron above 361 ft; statue 37 ft (pp. 3, 12-14))",
+      "url": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa1000/pa1054/data/pa1054data.pdf"
+     },
+     {
+      "title": "City of Philadelphia LiDAR, April 2025 (PASDA dataset 7158)",
+      "url": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7158"
+     },
+     {
+      "title": "Wikipedia, 'William Penn (Calder)': 'The statue is facing northeast towards Penn Treaty Park'",
+      "url": "https://en.wikipedia.org/wiki/William_Penn_(Calder)"
+     },
+     {
+      "title": "Wikimedia Commons, 'Williampennfront.jpg' (CC BY 2.0): the statue from the front, the right arm held out, the charter at the left hip",
+      "url": "https://commons.wikimedia.org/wiki/File:Williampennfront.jpg"
+     },
+     {
+      "title": "Wikimedia Commons, 'Williampennleftside.jpg' (CC BY-SA 2.0): the statue from its left side",
+      "url": "https://commons.wikimedia.org/wiki/File:Williampennleftside.jpg"
+     },
+     {
+      "title": "HABS PA-1530-29 (Jack Boucher, 1963): the tower's top and the statue from behind, the stump at the back of the legs; public domain",
+      "url": "https://www.loc.gov/item/pa1054/"
+     }
+    ],
+    "bridge_material": "bronze",
+    "material_note": "huge bronze statue of William Penn, also by Calder, crowns the tower (p. 1)",
+    "material": "metal_dark",
+    "material_source": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa1000/pa1054/data/pa1054data.pdf"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.1634988,
+       39.9527053
+      ],
+      [
+       -75.1634905,
+       39.9527053
+      ],
+      [
+       -75.1634905,
+       39.9527104
+      ],
+      [
+       -75.1634988,
+       39.9527104
+      ],
+      [
+       -75.1634988,
+       39.9527053
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "statue, right arm 5",
+    "form": "bridge_block",
+    "level": 0,
+    "start_year": 1894.91,
+    "end_year": 9999.0,
+    "height_m": 162.35,
+    "bottom": {
+     "ref": "carrier",
+     "c": 13.209,
+     "h": 161.25
+    },
+    "top": {
+     "ref": "carrier",
+     "c": 13.209,
+     "h": 162.35
+    },
+    "height_source": "its far end at the 2025 LiDAR's farthest point from the axis on that side (tools/make_city_hall.py statue_reach); its thickness by rule (config.CITY_HALL_STATUE_ARM_W, CITY_HALL_STATUE_CHARTER)",
+    "footprint_method": "its far end at the 2025 LiDAR's farthest point from the axis on that side (tools/make_city_hall.py statue_reach); its thickness by rule (config.CITY_HALL_STATUE_ARM_W, CITY_HALL_STATUE_CHARTER); facing northeast (Wikipedia, 'William Penn (Calder)': 'The statue is facing northeast towards Penn Treaty Park')",
+    "position_error_m": 0.5,
+    "confidence": 1,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "HABS PA-1530-43: photocopy of 'section through tower and plan of tower floors', from Plans of New Public Buildings, Philadelphia (Philadelphia, 1888); public domain",
+      "url": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa1000/pa1054/photos/136829pu.tif"
+     },
+     {
+      "title": "HABS PA-1530, data pages (ground broken 10 April 1871; occupancy begun January 1877; statue head placed 28 November 1894; centre pavilions 90 ft wide and 202 ft 10 1/2 in high; wings 128 ft; corner towers 51 ft square and 161 ft; tower 548 ft, base 90 ft square, octagon 50 ft at the dome; iron above 361 ft; statue 37 ft (pp. 3, 12-14))",
+      "url": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa1000/pa1054/data/pa1054data.pdf"
+     },
+     {
+      "title": "City of Philadelphia LiDAR, April 2025 (PASDA dataset 7158)",
+      "url": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7158"
+     },
+     {
+      "title": "Wikipedia, 'William Penn (Calder)': 'The statue is facing northeast towards Penn Treaty Park'",
+      "url": "https://en.wikipedia.org/wiki/William_Penn_(Calder)"
+     },
+     {
+      "title": "Wikimedia Commons, 'Williampennfront.jpg' (CC BY 2.0): the statue from the front, the right arm held out, the charter at the left hip",
+      "url": "https://commons.wikimedia.org/wiki/File:Williampennfront.jpg"
+     },
+     {
+      "title": "Wikimedia Commons, 'Williampennleftside.jpg' (CC BY-SA 2.0): the statue from its left side",
+      "url": "https://commons.wikimedia.org/wiki/File:Williampennleftside.jpg"
+     },
+     {
+      "title": "HABS PA-1530-29 (Jack Boucher, 1963): the tower's top and the statue from behind, the stump at the back of the legs; public domain",
+      "url": "https://www.loc.gov/item/pa1054/"
+     }
+    ],
+    "bridge_material": "bronze",
+    "material_note": "huge bronze statue of William Penn, also by Calder, crowns the tower (p. 1)",
+    "material": "metal_dark",
+    "material_source": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa1000/pa1054/data/pa1054data.pdf"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.1634938,
+       39.9527053
+      ],
+      [
+       -75.1634839,
+       39.9527053
+      ],
+      [
+       -75.1634839,
+       39.9527104
+      ],
+      [
+       -75.1634938,
+       39.9527104
+      ],
+      [
+       -75.1634938,
+       39.9527053
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "statue, charter",
+    "form": "bridge_block",
+    "level": 0,
+    "start_year": 1894.91,
+    "end_year": 9999.0,
+    "height_m": 160.71,
+    "bottom": {
+     "ref": "carrier",
+     "c": 13.209,
+     "h": 159.81
+    },
+    "top": {
+     "ref": "carrier",
+     "c": 13.209,
+     "h": 160.71
+    },
+    "height_source": "its far end at the 2025 LiDAR's farthest point from the axis on that side (tools/make_city_hall.py statue_reach); its thickness by rule (config.CITY_HALL_STATUE_ARM_W, CITY_HALL_STATUE_CHARTER)",
+    "footprint_method": "its far end at the 2025 LiDAR's farthest point from the axis on that side (tools/make_city_hall.py statue_reach); its thickness by rule (config.CITY_HALL_STATUE_ARM_W, CITY_HALL_STATUE_CHARTER); facing northeast (Wikipedia, 'William Penn (Calder)': 'The statue is facing northeast towards Penn Treaty Park')",
+    "position_error_m": 0.5,
+    "confidence": 1,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "HABS PA-1530-43: photocopy of 'section through tower and plan of tower floors', from Plans of New Public Buildings, Philadelphia (Philadelphia, 1888); public domain",
+      "url": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa1000/pa1054/photos/136829pu.tif"
+     },
+     {
+      "title": "HABS PA-1530, data pages (ground broken 10 April 1871; occupancy begun January 1877; statue head placed 28 November 1894; centre pavilions 90 ft wide and 202 ft 10 1/2 in high; wings 128 ft; corner towers 51 ft square and 161 ft; tower 548 ft, base 90 ft square, octagon 50 ft at the dome; iron above 361 ft; statue 37 ft (pp. 3, 12-14))",
+      "url": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa1000/pa1054/data/pa1054data.pdf"
+     },
+     {
+      "title": "City of Philadelphia LiDAR, April 2025 (PASDA dataset 7158)",
+      "url": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7158"
+     },
+     {
+      "title": "Wikipedia, 'William Penn (Calder)': 'The statue is facing northeast towards Penn Treaty Park'",
+      "url": "https://en.wikipedia.org/wiki/William_Penn_(Calder)"
+     },
+     {
+      "title": "Wikimedia Commons, 'Williampennfront.jpg' (CC BY 2.0): the statue from the front, the right arm held out, the charter at the left hip",
+      "url": "https://commons.wikimedia.org/wiki/File:Williampennfront.jpg"
+     },
+     {
+      "title": "Wikimedia Commons, 'Williampennleftside.jpg' (CC BY-SA 2.0): the statue from its left side",
+      "url": "https://commons.wikimedia.org/wiki/File:Williampennleftside.jpg"
+     },
+     {
+      "title": "HABS PA-1530-29 (Jack Boucher, 1963): the tower's top and the statue from behind, the stump at the back of the legs; public domain",
+      "url": "https://www.loc.gov/item/pa1054/"
+     }
+    ],
+    "bridge_material": "bronze",
+    "material_note": "huge bronze statue of William Penn, also by Calder, crowns the tower (p. 1)",
+    "material": "metal_dark",
+    "material_source": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa1000/pa1054/data/pa1054data.pdf"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.1635392,
+       39.9527293
+      ],
+      [
+       -75.1635557,
+       39.9527213
+      ],
+      [
+       -75.1635525,
+       39.9527175
+      ],
+      [
+       -75.163536,
+       39.9527254
+      ],
+      [
+       -75.1635392,
+       39.9527293
+      ]
+     ]
+    ]
+   }
+  }
+ ]
+}

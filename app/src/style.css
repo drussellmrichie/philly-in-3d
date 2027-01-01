@@ -1,0 +1,301 @@
+:root {
+  --serif: Georgia, "Times New Roman", serif;
+  --sans: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  --ink: #f4f1ea;
+  --shadow: 0 1px 3px rgba(0,0,0,.6), 0 0 12px rgba(0,0,0,.35);
+  --hud-scale: 1;   /* HUD type and spacing (DESIGN.md 11) */
+}
+body.render { --hud-scale: 1.6; }
+html, body { margin: 0; height: 100%; background: #b4b99c; overflow: hidden; font-family: var(--sans); color: var(--ink); }
+#map { position: absolute; inset: 0; }
+#hud { position: absolute; inset: 0; pointer-events: none; }
+#hud > * { pointer-events: none; }
+.hud-tl { position: absolute; left: calc(28px * var(--hud-scale)); top: calc(22px * var(--hud-scale)); text-shadow: var(--shadow); }
+.hud-city { font-family: var(--serif); font-size: calc(26px * var(--hud-scale)); letter-spacing: .02em; }
+.hud-era { font-size: calc(15px * var(--hud-scale)); margin-top: calc(2px * var(--hud-scale)); opacity: .95; }
+.hud-sub { font-size: calc(13px * var(--hud-scale)); opacity: .8; }
+.hud-exag { font-size: calc(11px * var(--hud-scale)); margin-top: calc(2px * var(--hud-scale)); }
+.hud-exag > span { opacity: .65; }
+.hud-osm { color: inherit; opacity: .85; pointer-events: auto; white-space: nowrap; }
+.hud-exag > span:not(:empty) + .hud-osm { margin-left: 1em; }
+.hud-year { position: absolute; left: 50%; top: calc(14px * var(--hud-scale)); transform: translateX(-50%); font-family: var(--serif); font-size: calc(58px * var(--hud-scale)); font-style: italic; text-shadow: var(--shadow); line-height: 1; }
+.hud-tr { position: absolute; right: calc(28px * var(--hud-scale)); top: calc(22px * var(--hud-scale)); text-align: right; text-shadow: var(--shadow); }
+/* The credits card, opened from the page's "sources" link (DESIGN.md 11). Sized in vh so 540p previews match 1080p. */
+.hud-credits { position: absolute; inset: 0; visibility: hidden; opacity: 0; background: rgba(10, 14, 18, .94);
+  padding: 6vh 6vw 5vh; box-sizing: border-box; display: flex; flex-direction: column; }
+.cr-title { font-family: var(--serif); font-size: 4.4vh; letter-spacing: .04em; margin-bottom: 3vh; }
+/* four columns of fixed height: a longer list spills to the right, where the smoke check (creditsFit) catches it */
+.cr-groups { column-count: 4; column-gap: 2.6vw; column-fill: auto; flex: 1; min-height: 0; overflow: hidden; }
+/* a group may continue in the next column (whole groups left gaps at column feet and pushed the last ones off the card);
+   a heading stays with its first line, and a line is never split */
+.cr-group { margin-bottom: 1.6vh; }
+.cr-item { break-inside: avoid; }
+.cr-head { break-after: avoid; break-inside: avoid; font-size: 1.15vh; letter-spacing: .14em; text-transform: uppercase; opacity: .7; margin-bottom: .5vh; }
+.cr-item { font-size: 1.18vh; line-height: 1.22; margin-bottom: .2vh; }
+.cr-foot { font-size: 1.3vh; opacity: .7; margin-top: 1vh; }
+.cr-by { opacity: 1; }
+.cr-method { color: inherit; pointer-events: auto; }
+.hud-status { position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%); font-size: 14px; background: rgba(0,0,0,.6); padding: 8px 14px; border-radius: 4px; }
+.hud-controls { position: absolute; left: 0; right: 0; bottom: 0; display: flex; gap: 14px; align-items: center; padding: 9px 16px;
+  background: rgba(10, 14, 18, .88); border-top: 1px solid rgba(236, 232, 220, .16); font-size: 13px; pointer-events: auto !important; }
+.hud-controls * { pointer-events: auto; }
+/* the bar's buttons, boxes, and slider, in the ink and paper of the welcome card and the tour (DESIGN.md 11): a button
+   is a paper outline on ink, and fills with paper while what it opens is on */
+.hud-controls button, .hud-controls select, .wl-close { font: 600 13px var(--sans); color: var(--ink); background: rgba(255, 255, 255, .12);
+  border: 1px solid rgba(255, 255, 255, .35); border-radius: 5px; min-height: 32px; cursor: pointer; }
+.hud-controls button { padding: 5px 14px; }
+.hud-controls button:hover, .hud-controls select:hover { background: rgba(255, 255, 255, .22); }
+.hud-controls button:disabled { opacity: .4; cursor: default; }
+.hud-controls select { padding: 3px 8px; margin-left: 4px; }
+.hud-controls option { color: #14181c; background: #ece8dc; }
+.hud-controls input[type=checkbox] { -webkit-appearance: none; appearance: none; width: 16px; height: 16px; margin: 0 7px 0 0;
+  vertical-align: -3px; box-sizing: border-box; border: 1px solid rgba(236, 232, 220, .6); border-radius: 3px; cursor: pointer;
+  background: rgba(255, 255, 255, .1) center / 12px 12px no-repeat; }
+.hud-controls input[type=checkbox]:checked { border-color: #ece8dc; background-color: #ece8dc;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 12 12'%3E%3Cpath d='M2 6.4l2.7 2.6L10 3.4' fill='none' stroke='%2314181c' stroke-width='2'/%3E%3C/svg%3E"); }
+.hud-controls label { cursor: pointer; }
+/* a round paper thumb on a thin line */
+.hud-controls input[type=range] { flex: 1; min-width: 0; height: 24px; margin: 0; background: none; -webkit-appearance: none; appearance: none; cursor: pointer; }
+.hud-controls input[type=range]::-webkit-slider-runnable-track { height: 4px; border-radius: 2px; background: rgba(255, 255, 255, .4); }
+.hud-controls input[type=range]::-webkit-slider-thumb { -webkit-appearance: none; width: 16px; height: 16px; margin-top: -6px; border: 0; border-radius: 50%; background: #ece8dc; }
+.hud-controls input[type=range]::-moz-range-track { height: 4px; border-radius: 2px; background: rgba(255, 255, 255, .4); }
+.hud-controls input[type=range]::-moz-range-thumb { width: 16px; height: 16px; border: 0; border-radius: 50%; background: #ece8dc; }
+.hud-controls a { color: var(--ink); opacity: .8; text-underline-offset: 3px; }
+.hud-controls a:hover { opacity: 1; }
+.hud-controls :is(button, select, input, a):focus-visible, .wl-close:focus-visible,
+#hud :is(.hud-help, .hud-report-btn, .hud-osm, .as-box input, .hud-tour button, .hud-tour a):focus-visible { outline: 2px solid #ece8dc; outline-offset: 2px; }
+/* render mode: no time-based transitions, so every frame is a pure function of the clock */
+body.render *, body.render *::before, body.render *::after { transition: none !important; animation: none !important; }
+/* the browser cannot draw the map (hud/no_graphics.ts) */
+#hud > :is(.hud-problem, .hud-slow) { position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%); max-width: 520px; font-size: 15px; line-height: 1.45;
+  background: rgba(10, 14, 18, .86); padding: 18px 22px; border-radius: 6px; pointer-events: auto; }
+.hud-problem-head { font-size: 18px; margin-bottom: 8px; }
+.hud-slow { z-index: 6; }
+:is(.hud-problem, .hud-slow) a { color: inherit; }
+.hud-problem-again { font: 600 15px var(--sans); margin: 14px 0 12px; padding: 9px 22px; border: 0; border-radius: 5px; background: #ece8dc; color: #14181c; cursor: pointer; }
+:is(.hud-problem, .hud-slow) :is(a, button):focus-visible { outline: 2px solid #ece8dc; outline-offset: 2px; }
+/* no map behind the message: the page's name stays, and what works the map goes */
+#hud.no-scene > :not(.hud-top, .hud-problem), #hud.no-scene :is(.hud-tr, .hud-help, .hud-report-btn) { display: none !important; }
+/* the "?" beside the city name: brings back the welcome card (hud/welcome.ts); the page only */
+.hud-help { pointer-events: auto; font: 600 13px var(--sans); color: var(--ink); background: rgba(10, 14, 18, .55);
+  border: 1px solid rgba(255,255,255,.45); border-radius: 50%; width: 22px; height: 22px; padding: 0; margin-left: 10px;
+  vertical-align: 5px; cursor: pointer; text-shadow: none; }
+.hud-help:hover { background: rgba(10, 14, 18, .8); }
+/* the "Feedback" button after the "?", and its box under the title block (hud/report.ts); the page only */
+.hud-report-btn { pointer-events: auto; position: relative; margin-left: 8px; height: 22px; padding: 0 9px; vertical-align: 5px; font: 600 12px/20px var(--sans);
+  letter-spacing: 0; color: var(--ink); background: rgba(10, 14, 18, .55); border: 1px solid rgba(255,255,255,.45); border-radius: 11px; cursor: pointer; text-shadow: none; }
+.hud-report-btn:hover { background: rgba(10, 14, 18, .8); }
+#hud > .hud-report { display: none; position: absolute; left: calc(28px * var(--hud-scale)); top: var(--rp-top, 118px); width: min(400px, calc(100vw - 40px));
+  max-height: calc(100% - var(--rp-top, 118px) - 60px); overflow-y: auto; box-sizing: border-box; background: rgba(10, 14, 18, .94); border-radius: 8px;
+  padding: 10px 14px 14px; pointer-events: auto; font-size: 13px; line-height: 1.4; z-index: 5; box-shadow: 0 4px 24px rgba(0,0,0,.45); }
+#hud > .hud-report.open { display: block; }
+/* with the feedback box open, a building's card and the tour's card stand beside it, so both can be read (on a phone, below:
+   the box ends above them); where the window has no room for them and the locator map, the map waits */
+#hud { --beside: calc(28px + min(400px, 100vw - 40px) + 12px); }
+body:not(.phone) #hud:has(.hud-report.open) > .bc-card { left: var(--beside); top: var(--rp-top, 118px); width: min(380px, calc(100vw - var(--beside) - 12px)); }
+body:not(.phone) #hud:has(.hud-report.open) > .hud-tour { left: var(--beside); width: min(380px, calc(100vw - var(--beside) - 12px)); }
+@media (max-width: 1080px) { body:not(.phone) #hud:has(.hud-report.open):is(.bc-open, .tour-open) .wf-col { visibility: hidden; } }
+.rp-head { display: flex; align-items: center; justify-content: space-between; font: 18px var(--serif); margin-bottom: 8px; }
+.hud-report button { font: 13px var(--sans); color: var(--ink); background: rgba(255,255,255,.1); border: 1px solid rgba(255,255,255,.35);
+  border-radius: 5px; padding: 6px 10px; cursor: pointer; }
+.hud-report button:hover { background: rgba(255,255,255,.2); }
+.hud-report button:disabled { opacity: .5; cursor: default; }
+.hud-report .rp-cancel { font-size: 18px; line-height: 1; padding: 4px 9px; margin-right: -4px; background: none; border: 0; }
+.rp-kinds { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 8px; }
+.hud-report .rp-kinds button[aria-pressed=true], .hud-report .rp-send { background: #ece8dc; border-color: #ece8dc; color: #14181c; }
+.hud-report .rp-kinds button[aria-pressed=true]:hover, .hud-report .rp-send:hover { background: #fff; }
+.hud-report textarea { display: block; width: 100%; box-sizing: border-box; resize: vertical; min-height: 84px; font: 14px/1.4 var(--sans); padding: 8px 10px;
+  border-radius: 5px; border: 1px solid rgba(255,255,255,.35); background: rgba(255,255,255,.08); color: var(--ink); }
+.hud-report textarea::placeholder { color: var(--ink); opacity: .65; }
+.rp-what p { margin: 8px 0; font-size: 12px; opacity: .85; }
+.rp-what a { color: inherit; }
+.rp-row { display: flex; flex-wrap: wrap; gap: 8px; }
+.hud-report .rp-send { font-weight: 600; min-width: 90px; }
+.hud-report [hidden] { display: none; }
+.rp-status:not(:empty) { margin-top: 8px; }
+.rp-status .rp-gmail { display: block; width: fit-content; margin-top: 8px; padding: 6px 10px; border-radius: 5px; background: #ece8dc; color: #14181c;
+  font-weight: 600; text-decoration: none; }
+.rp-status .rp-gmail:hover { background: #fff; }
+.hud-report.done form { display: none; }
+.hud-report.done .rp-status { margin: 0; font-size: 15px; }
+/* the welcome card (hud/welcome.ts): what the page is and how to move, over the map's middle until dismissed; no
+   backdrop, so the map behind it still takes a drag */
+#hud > .hud-welcome { display: none; position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%);
+  width: min(520px, 86vw); max-height: 80vh; overflow-y: auto; box-sizing: border-box; background: rgba(10, 14, 18, .88);
+  padding: 20px 26px 18px; border-radius: 8px; font-size: 15px; line-height: 1.45; pointer-events: auto; z-index: 5;
+  box-shadow: 0 4px 24px rgba(0,0,0,.45); }
+#hud > .hud-welcome.open { display: block; }
+.hud-welcome p { margin: 0 0 10px; }
+.hud-welcome ul { margin: 0 0 10px; padding-left: 20px; }
+.hud-welcome li { margin-bottom: 4px; }
+.wl-title { font-family: var(--serif); font-size: 24px; margin-bottom: 10px; }
+.wl-small { font-size: 13px; opacity: .8; }
+.wl-close { font-size: 14px; padding: 6px 18px; margin-top: 4px; background: #ece8dc; border-color: #ece8dc; color: #14181c; }
+.wl-close:hover { background: #fff; }
+/* in reach however short the window: the text scrolls behind it */
+.wl-foot { position: sticky; bottom: -18px; margin: 0 -26px -18px; padding: 6px 26px 18px; background: #12171b; border-radius: 0 0 8px 8px; }
+.hud-controls label, .hud-controls a { white-space: nowrap; }
+/* a narrow window on a computer: one row, without the link to Google Earth */
+@media (max-width: 900px) { body:not(.phone) .hud-controls { gap: 10px; } body:not(.phone) #lnk-earth { display: none; } }
+/* the wrapper round the title, the year, and the readouts, and the one round the bar's secondary controls, are there
+   for the phone layout only */
+.hud-top, .hud-more { display: contents; }
+.hud-more-btn, .wl-phone { display: none; }
+
+/* A phone (hud/phone.ts sets the classes; DESIGN.md 11.4). Upright: the city's name and the year on one row, then the
+   line under the name, and the search; the compass on the dock. On its side
+   (phone-side): the name at the left, the search at the right. */
+body.phone .wl-phone { display: inline; }
+body.phone li.wl-phone { display: list-item; }
+body.phone .wl-desk { display: none; }
+body.phone .hud-top { display: flex; flex-direction: column; position: absolute; left: 12px; right: 12px; top: 6px; pointer-events: none; }
+body.phone .hud-tl, body.phone .hud-tr { position: static; }
+body.phone .hud-city { font-size: 21px; line-height: 44px; white-space: nowrap; }
+body.phone .hud-year { left: auto; right: 0; top: 0; transform: none; font-size: 38px; line-height: 44px; }
+/* drawn at 26 px, with 44 px to tap */
+body.phone .hud-help { position: relative; width: 26px; height: 26px; margin: 0 0 0 14px; vertical-align: 3px; }
+body.phone .hud-report-btn { height: 28px; padding: 0 8px; margin-left: 12px; border-radius: 14px; vertical-align: 3px; }
+body.phone .hud-report-btn::after { content: ''; position: absolute; inset: -9px -4px; }
+body.phone .hud-help::after { content: ''; position: absolute; inset: -10px; border-radius: 50%; }
+/* the lines under the name run on as one */
+body.phone .hud-era, body.phone .hud-sub, body.phone .hud-exag { display: inline; font-size: 12px; line-height: 1.35; opacity: .95; margin: 0; }
+body.phone .hud-exag > span { opacity: 1; }
+body.phone .hud-sub:not(:empty)::before, body.phone .hud-exag::before { content: ' \b7  '; }
+body.phone .hud-exag > span:not(:empty) + .hud-osm { margin: 0; }
+body.phone .hud-exag > span:not(:empty)::after { content: '\a0\b7  '; }
+body.phone .as-box { width: 100%; margin: 6px 0; }
+/* 16 px: below that a phone's browser zooms the page into the box when it is tapped */
+body.phone .as-box input { height: 44px; font-size: 16px; }
+body.phone .as-list { max-height: 46vh; overflow-y: auto; }
+body.phone .as-list li { padding: 12px 10px; font-size: 15px; }
+
+/* the dock */
+body.phone .hud-controls { flex-wrap: wrap; gap: 4px 10px; padding: 8px 12px; font-size: 14px; z-index: 6; }
+body.phone #btn-play, body.phone #btn-share, body.phone #btn-tour, body.phone .hud-more-btn { display: block; min-width: 62px; height: 44px; padding: 0 8px; }
+/* a 28 px thumb in a 44 px strip that a finger's drag moves without scrolling the page */
+body.phone #slider { height: 44px; touch-action: none; }
+body.phone #slider::-webkit-slider-thumb { width: 28px; height: 28px; margin-top: -12px; }
+body.phone #slider::-moz-range-thumb { width: 28px; height: 28px; }
+
+/* the sheet that "more" opens, on the dock */
+body.phone .hud-more { display: none; }
+body.phone .more-open .hud-more { display: grid; grid-template-columns: 1fr 1fr; gap: 0 14px; position: absolute; left: 0; right: 0; bottom: 100%;
+  box-sizing: border-box; max-height: calc(100vh - 170px); max-height: calc(100dvh - 170px); overflow-y: auto; overscroll-behavior: contain;
+  padding: 8px 16px; background: rgba(10, 14, 18, .96); border-radius: 10px 10px 0 0; box-shadow: 0 -4px 20px rgba(0, 0, 0, .4); }
+body.phone .hud-more > label, body.phone .hud-more > a { display: flex; align-items: center; gap: 8px; min-height: 44px; white-space: normal; }
+body.phone .hud-more input[type=checkbox] { width: 20px; height: 20px; margin: 0; flex: none; }
+body.phone .hud-more select { font-size: 16px; height: 36px; flex: 1; }
+/* behind the sheet, nothing that would show round its edges */
+body.phone #hud.more-open .wf-col { visibility: hidden; }
+
+/* wayfinding: the column's own place is set by hud/phone.ts */
+body.phone .wf-col { right: 8px; }
+body.phone .wf-max { min-width: 44px; height: 44px; }
+body.phone .wf-min { width: 44px; height: 44px; top: 0; right: 0; background: none; font-size: 22px; color: #1c1a17; }
+/* its place on a desktop, for when a window grows out of the phone layout, which sets its own (hud/phone.ts) */
+#detail-note { bottom: 60px; }
+/* it waits while a card it would cover is open: in a narrower window it stood on the tour's "Next" */
+#hud:has(.hud-welcome.open, .hud-report.open) ~ #detail-note { visibility: hidden; }
+@media (max-width: 1199px) { #hud.tour-open ~ #detail-note { visibility: hidden; } }
+/* the note that detail was turned down, placed by hand in scene/autodetail.ts: on the dock, not over it */
+body.phone #detail-note { left: 8px !important; right: 8px; max-width: none !important; z-index: 3 !important; }
+body.phone #detail-note button { min-height: 44px; padding: 0 12px; }
+
+/* the help card and the report box */
+body.phone #hud > .hud-welcome { padding: 16px 18px 14px; width: min(560px, calc(100vw - 24px)); max-height: calc(100vh - 24px); max-height: calc(100dvh - 24px); background: rgba(10, 14, 18, .95); z-index: 7; }
+body.phone .wl-title { font-size: 21px; }
+body.phone .wl-foot { bottom: -14px; margin: 0 -18px -14px; padding: 4px 18px 14px; }
+body.phone .wl-close { min-height: 44px; min-width: 110px; font-size: 16px; }
+/* over the rest, the dock too, and at the top, clear of the keyboard */
+body.phone #hud > .hud-report { left: 8px; right: 8px; top: 52px; width: auto; max-width: 560px; max-height: calc(100vh - 60px); max-height: calc(100dvh - 60px); background: rgba(10, 14, 18, .97); z-index: 8; }
+body.phone .hud-report textarea { font-size: 16px; }
+body.phone .hud-report button { min-width: 44px; min-height: 44px; }
+body.phone .hud-report .rp-send { min-width: 120px; }
+body.phone .rp-what p { font-size: 13px; }
+body.phone-side #hud > .hud-report { top: 6px; max-height: calc(100vh - 12px); max-height: calc(100dvh - 12px); }
+body.phone-side .hud-report textarea { min-height: 62px; height: 62px; }
+/* a building's card, or the tour's, open with the feedback box: upright, the box ends above it (--low, hud/phone.ts) and
+   scrolls; on its side, the box stands to its right */
+body.phone:not(.phone-side) #hud:has(.hud-report.open) > .bc-card { max-height: 34vh; }
+body.phone:not(.phone-side) #hud:is(.bc-open, .tour-open) > .hud-report { max-height: calc(var(--low, 100vh) - 60px); }
+body.phone:not(.phone-side) #hud:is(.bc-open, .tour-open) .hud-report textarea { min-height: 62px; height: 62px; }
+body.phone-side #hud.bc-open > .hud-report { left: calc(min(340px, 42vw) + 16px); }
+body.phone-side #hud.tour-open:not(.bc-open) > .hud-report { left: calc(min(360px, 46vw) + 16px); }
+
+/* the sources: one column that scrolls, at a size to read (on a desktop, four columns that fit the frame) */
+body.phone .hud-credits { padding: 16px 16px 120px; display: block; overflow-y: auto; }
+body.phone .hud-credits::before { content: 'Tap to close'; display: block; font-size: 13px; opacity: .8; text-decoration: underline; min-height: 28px; }
+body.phone .cr-title { font-size: 22px; margin-bottom: 12px; }
+body.phone .cr-groups { column-count: auto; overflow: visible; }
+body.phone .cr-group { margin-bottom: 14px; }
+body.phone .cr-head { font-size: 12px; margin-bottom: 4px; }
+body.phone .cr-item, body.phone .cr-foot { font-size: 13px; line-height: 1.35; margin-bottom: 4px; }
+
+/* on its side */
+body.phone-side .hud-top { display: contents; }
+body.phone-side .hud-tl { position: absolute; left: 12px; top: 2px; width: min(340px, 42vw); }
+body.phone-side .hud-tl .hud-city { line-height: 46px; }
+body.phone-side .hud-year { left: 50%; right: auto; top: 2px; transform: translateX(-50%); font-size: 34px; line-height: 46px; }
+body.phone-side .hud-tr { position: absolute; right: 8px; top: 2px; width: min(320px, 40vw); }
+body.phone-side .hud-controls { flex-wrap: nowrap; padding: 5px 12px; }
+body.phone-side .more-open .hud-more { left: auto; width: min(460px, 100vw); max-height: calc(100vh - 62px); max-height: calc(100dvh - 62px); border-radius: 10px 0 0 0; }
+body.phone-side .wf-col { flex-direction: row-reverse; align-items: flex-end; }
+body.phone-side #detail-note { right: auto; width: min(340px, 42vw); box-sizing: border-box; }
+body.phone-side .hud-credits { padding-bottom: 70px; }
+body.phone-side #hud > .hud-welcome { width: min(700px, calc(100vw - 24px)); font-size: 14px; line-height: 1.35; padding-top: 10px; }
+body.phone-side .hud-welcome p { margin-bottom: 6px; }
+/* the locator map, smaller, so it stands clear of the numbers above it */
+body.phone .wf-locator { zoom: .8; }
+body.phone-side .wf-locator { zoom: .6; }
+body.phone .wf-min { zoom: 1.25; }
+body.phone-side .wf-min { zoom: 1.67; }
+
+body.phone:not(.phone-side) #hud.bc-open .wf-locator { display: none; }
+/* no room above what the column stands on: the compass and the locator wait until there is */
+body.phone .wf-col.no-room, body.phone .map-over .hud-tr > :not(.as-box) { visibility: hidden !important; }
+
+/* today's city only (edition.ts): no years to move through, so the slider and the speed are away, and the switches and
+   links keep to the right */
+#hud.today #slider, #hud.today .hud-more label:has(#speed) { display: none; }
+#hud.today #btn-play { min-width: 104px; }
+#btn-share { margin-right: auto; min-width: 62px; }
+/* the page opens under a pale sky: a soft shade behind the words in the top corners (across the top on a phone), so the
+   small print reads against it */
+#hud.today::before { content: ''; position: absolute; left: 0; right: 0; top: 0; height: 230px; pointer-events: none;
+  background: radial-gradient(ellipse 480px 220px at 0 0, rgba(10, 14, 18, .68) 25%, rgba(10, 14, 18, 0) 100%) no-repeat,
+    radial-gradient(ellipse 460px 220px at 100% 0, rgba(10, 14, 18, .62) 25%, rgba(10, 14, 18, 0) 100%) no-repeat; }
+body.phone #hud.today::before { height: 250px; background: linear-gradient(180deg, rgba(10, 14, 18, .62), rgba(10, 14, 18, .45) 60%, rgba(10, 14, 18, 0)); }
+#hud.today .hud-sub, #hud.today .hud-osm, #hud.today .hud-exag > span { opacity: .95; }
+#btn-tour[aria-pressed=true], #btn-tour[aria-pressed=true]:hover { background: #ece8dc; border-color: #ece8dc; color: #14181c; }
+/* the tour's card (hud/tour.ts), at the left above the controls bar; on an upright phone across the screen's foot */
+#hud > .hud-tour { position: absolute; left: calc(28px * var(--hud-scale)); bottom: 64px; width: min(380px, calc(100vw - 40px)); box-sizing: border-box;
+  max-height: calc(100% - 260px); overflow-y: auto; padding: 14px 18px 12px; background: rgba(10, 14, 18, .9); border-radius: 8px;
+  color: #f4f1ea; text-shadow: none; pointer-events: auto; z-index: 4; box-shadow: 0 4px 24px rgba(0,0,0,.45); outline: none; }
+#hud > .hud-tour[hidden] { display: none; }
+#hud.bc-open .hud-tour { visibility: hidden; }   /* a building's card over the tour: the story is back when it closes */
+.wf-compass:disabled { opacity: .5; cursor: default; }
+.hud-tour .tc-place { padding-right: 26px; }
+.hud-tour .tc-text { display: block; overflow: visible; }
+.tr-foot { display: flex; align-items: center; justify-content: space-between; gap: 12px; position: sticky; bottom: -12px;
+  margin: 6px -18px -12px; padding: 6px 18px 12px; background: #12171b; border-radius: 0 0 8px 8px; }
+.tr-count { font-size: 12px; opacity: .7; }
+.hud-tour button { font: 600 13px var(--sans); min-width: 76px; padding: 7px 14px; border-radius: 5px; cursor: pointer; color: var(--ink);
+  background: rgba(255,255,255,.12); border: 1px solid rgba(255,255,255,.35); }
+.hud-tour button:hover { background: rgba(255,255,255,.22); }
+.hud-tour button:disabled { opacity: .35; cursor: default; }
+.hud-tour .tr-next { background: #ece8dc; border-color: #ece8dc; color: #14181c; }
+.hud-tour .tr-next:hover { background: #fff; }
+.hud-tour .tr-close { position: absolute; right: 8px; top: 8px; min-width: 0; padding: 2px 8px; font-size: 18px; line-height: 1.2; background: none; border: 0; }
+body.phone #hud > .hud-tour { left: 8px; right: 8px; width: auto; bottom: 68px; max-height: 42vh; padding: 12px 14px 10px; }
+body.phone .tr-foot { bottom: -10px; margin: 6px -14px -10px; padding: 6px 14px 10px; }
+body.phone .hud-tour button { min-height: 44px; }
+body.phone .hud-tour .tr-close { min-width: 44px; right: 0; top: 0; }
+body.phone .hud-tour .tc-place { padding-right: 40px; }
+body.phone-side #hud > .hud-tour { right: auto; width: min(360px, 46vw); bottom: 60px; max-height: calc(100vh - 116px); }
+body.phone:not(.phone-side) #hud.tour-open .wf-col, body.phone #hud.more-open .hud-tour { visibility: hidden; }
+/* the narrowest phones: the year clear of the buttons by the name, and the dock on one row */
+@media (max-width: 359px) {
+  body.phone:not(.phone-side) #hud.today .hud-year { font-size: 22px; }
+  body.phone #hud.today .hud-controls { gap: 4px 6px; padding: 8px; }
+  body.phone #hud.today :is(#btn-play, #btn-share, #btn-tour, .hud-more-btn) { min-width: 50px; padding: 0 7px; }
+}

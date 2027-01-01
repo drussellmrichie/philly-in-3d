@@ -1,0 +1,16 @@
+node_modules/
+app/dist/
+app/public/scene/
+app/public/flyover/
+app/.map_files/
+feedback/
+.wrangler/
+.dev.vars
+.env
+__pycache__/
+*.pyc
+.venv/
+data/raw/
+data/scene/
+data/sample/
+reports/

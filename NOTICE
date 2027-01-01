@@ -1,0 +1,10 @@
+Open Philly
+Copyright 2026 Russell Richie
+
+The code is licensed under the Apache License, Version 2.0 (see LICENSE).
+
+The map files and other data are not covered by that license. The project's own part of them is under the Open Database
+License 1.0 (see LICENSE-DATA); data from other sources keeps its own terms. See DATA_NOTICE.md.
+The place stories, the text of the site's pages, and the project's pictures and videos are licensed under the Creative Commons
+Attribution 4.0 International License (see LICENSE-MEDIA), except anything in them that belongs to someone else.
+The page's scripts include other people's packages, each under its own license. See app/public/third_party_notices.txt.

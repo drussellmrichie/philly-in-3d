@@ -1,0 +1,6071 @@
+{
+ "type": "FeatureCollection",
+ "_note": "Written by tools/make_bridge_landmarks.py parts (do not edit by hand); figures and sources in data/manual/landmarks/bridges.yaml; positions from the City's 2025 LiDAR",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "deck",
+    "form": "bridge_deck",
+    "start_year": 1918.0,
+    "end_year": 9999.0,
+    "level": 0,
+    "height_m": 26.7,
+    "height_source": "the ledge at the deck's edges (City LiDAR 2025, 1 m grids); its depth scaled from the thesis's elevation",
+    "footprint_method": "the trail's OpenStreetMap line; the width between the edges the survey sees over the arches",
+    "position_error_m": 2.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "Bradley Maule, 'Starting The Second Life Of A Manayunk Icon', Hidden City Philadelphia, 16 July 2014",
+      "url": "https://hiddencityphila.org/2014/07/starting-the-second-life-of-manayunk-icon/",
+      "note": "deck_width: 30 ft; gives the bridge as 30 ft wide"
+     },
+     {
+      "title": "HAER PA-551, Pennsylvania Railroad, Manayunk Bridge, data pages (Spivey, April 2000; Library of Congress)",
+      "url": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa3700/pa3761/data/pa3761data.pdf",
+      "note": "arch_spans: [105, 105, 120, 150, 150, 150, 120, 90, 90] ft; p. 2; 'three at 150'-0\" over the river'"
+     },
+     {
+      "title": "Whitman, Requardt & Associates (the trail's engineers), 'Manayunk Bridge and Ivy Ridge Trail' (read 2026-12-23)",
+      "url": "https://wrallp.com/our-work/manayunk-bridge-and-ivy-ridge-trail",
+      "note": "height: 80 ft; 'a landmark masonry arch structure towering 80 feet over the river'"
+     },
+     {
+      "title": "Philadelphia Inquirer, on the Manayunk Bridge's traffic pattern, 27 August 2026",
+      "url": "https://www.inquirer.com/news/pennsylvania/manayunk-bridge-traffic-bikes-pedestrians-20260827.html",
+      "note": "height: 80 ft; 'Towering 80 feet above the Schuylkill'"
+     },
+     {
+      "title": "City of Philadelphia LiDAR, April 2025 (PASDA), as 1 m grids of its high-vegetation and building points (tools/make_tree_heights.py)",
+      "url": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7158",
+      "note": "the deck's edges and the frames on its piers, from the survey's 1 m grids"
+     }
+    ],
+    "width_m": 10.5,
+    "depth_m": 0.9,
+    "deck_z": [
+     28.34,
+     28.34,
+     28.36,
+     28.38,
+     28.4,
+     28.43,
+     28.45,
+     28.47,
+     28.5,
+     28.52,
+     28.54,
+     28.56,
+     28.59,
+     28.61,
+     28.63,
+     28.66,
+     28.68,
+     28.7,
+     28.72,
+     28.75,
+     28.77,
+     28.8,
+     28.82,
+     28.85,
+     28.88,
+     28.91,
+     28.93,
+     28.96,
+     28.99,
+     29.02,
+     29.04,
+     29.08,
+     29.12,
+     29.16,
+     29.2,
+     29.24,
+     29.28,
+     29.32,
+     29.36,
+     29.4,
+     29.43,
+     29.45,
+     29.47,
+     29.48,
+     29.5,
+     29.51,
+     29.53,
+     29.55,
+     29.56,
+     29.58,
+     29.59,
+     29.62,
+     29.65,
+     29.68,
+     29.71,
+     29.74,
+     29.77,
+     29.8,
+     29.83,
+     29.86,
+     29.89,
+     29.9,
+     29.92,
+     29.94,
+     29.95,
+     29.97,
+     29.99,
+     30.0,
+     30.02,
+     30.03,
+     30.05,
+     30.09,
+     30.14,
+     30.18,
+     30.23,
+     30.28,
+     30.32,
+     30.37,
+     30.41,
+     30.46,
+     30.5,
+     30.55,
+     30.59,
+     30.64,
+     30.68,
+     30.72,
+     30.77,
+     30.81,
+     30.85,
+     30.9,
+     30.94,
+     30.99,
+     31.04,
+     31.09,
+     31.14,
+     31.19,
+     31.24,
+     31.29,
+     31.34,
+     31.39,
+     31.44,
+     31.48,
+     31.52,
+     31.56,
+     31.59,
+     31.63,
+     31.67,
+     31.71,
+     31.74,
+     31.78,
+     31.82,
+     31.85,
+     31.89,
+     31.92,
+     31.96,
+     31.99,
+     32.03,
+     32.06,
+     32.1,
+     32.13,
+     32.17,
+     32.2,
+     32.23,
+     32.27,
+     32.3,
+     32.33,
+     32.36,
+     32.4,
+     32.43,
+     32.46,
+     32.49,
+     32.54,
+     32.59,
+     32.65,
+     32.7,
+     32.76,
+     32.81,
+     32.87,
+     32.93,
+     32.98,
+     33.04,
+     33.14,
+     33.31,
+     33.48,
+     33.65,
+     33.81,
+     33.98,
+     33.98
+    ],
+    "water_z": 3.3,
+    "walk_width_m": 9.14,
+    "suppress": true,
+    "suppress_m": 8.25,
+    "bridge_material": "concrete",
+    "material_note": "HAER: reinforced concrete arches"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -75.2276445,
+      40.0278793
+     ],
+     [
+      -75.2275697,
+      40.02781
+     ],
+     [
+      -75.2275399,
+      40.0277824
+     ],
+     [
+      -75.2275118,
+      40.0277539
+     ],
+     [
+      -75.2274842,
+      40.027725
+     ],
+     [
+      -75.2274566,
+      40.0276962
+     ],
+     [
+      -75.2274289,
+      40.0276674
+     ],
+     [
+      -75.2274021,
+      40.0276381
+     ],
+     [
+      -75.2273766,
+      40.0276081
+     ],
+     [
+      -75.2273512,
+      40.0275781
+     ],
+     [
+      -75.2273257,
+      40.0275481
+     ],
+     [
+      -75.2273019,
+      40.0275173
+     ],
+     [
+      -75.2272781,
+      40.0274865
+     ],
+     [
+      -75.2272542,
+      40.0274557
+     ],
+     [
+      -75.2272307,
+      40.0274248
+     ],
+     [
+      -75.2272082,
+      40.0273935
+     ],
+     [
+      -75.2271857,
+      40.0273621
+     ],
+     [
+      -75.2271631,
+      40.0273307
+     ],
+     [
+      -75.2271423,
+      40.0272987
+     ],
+     [
+      -75.2271221,
+      40.0272664
+     ],
+     [
+      -75.2271019,
+      40.0272341
+     ],
+     [
+      -75.2270817,
+      40.0272019
+     ],
+     [
+      -75.2270634,
+      40.0271689
+     ],
+     [
+      -75.227046,
+      40.0271357
+     ],
+     [
+      -75.2270285,
+      40.0271025
+     ],
+     [
+      -75.227011,
+      40.0270693
+     ],
+     [
+      -75.2269949,
+      40.0270357
+     ],
+     [
+      -75.2269801,
+      40.0270017
+     ],
+     [
+      -75.2269653,
+      40.0269678
+     ],
+     [
+      -75.2269506,
+      40.0269338
+     ],
+     [
+      -75.2269359,
+      40.0268998
+     ],
+     [
+      -75.2269231,
+      40.0268653
+     ],
+     [
+      -75.2269104,
+      40.0268309
+     ],
+     [
+      -75.2268977,
+      40.0267964
+     ],
+     [
+      -75.226885,
+      40.026762
+     ],
+     [
+      -75.2268744,
+      40.0267271
+     ],
+     [
+      -75.2268642,
+      40.0266921
+     ],
+     [
+      -75.2268539,
+      40.0266572
+     ],
+     [
+      -75.2268437,
+      40.0266222
+     ],
+     [
+      -75.2268355,
+      40.026587
+     ],
+     [
+      -75.2268273,
+      40.0265517
+     ],
+     [
+      -75.2268191,
+      40.0265165
+     ],
+     [
+      -75.2268109,
+      40.0264812
+     ],
+     [
+      -75.2268027,
+      40.0264459
+     ],
+     [
+      -75.2267962,
+      40.0264105
+     ],
+     [
+      -75.2267899,
+      40.026375
+     ],
+     [
+      -75.2267835,
+      40.0263395
+     ],
+     [
+      -75.2267771,
+      40.026304
+     ],
+     [
+      -75.2267708,
+      40.0262685
+     ],
+     [
+      -75.2267644,
+      40.026233
+     ],
+     [
+      -75.2267581,
+      40.0261975
+     ],
+     [
+      -75.2267517,
+      40.026162
+     ],
+     [
+      -75.2267453,
+      40.0261266
+     ],
+     [
+      -75.226739,
+      40.0260911
+     ],
+     [
+      -75.2267326,
+      40.0260556
+     ],
+     [
+      -75.2267263,
+      40.0260201
+     ],
+     [
+      -75.2267199,
+      40.0259846
+     ],
+     [
+      -75.2267135,
+      40.0259491
+     ],
+     [
+      -75.2267072,
+      40.0259136
+     ],
+     [
+      -75.2267008,
+      40.0258782
+     ],
+     [
+      -75.2266945,
+      40.0258427
+     ],
+     [
+      -75.2266881,
+      40.0258072
+     ],
+     [
+      -75.2266819,
+      40.0257717
+     ],
+     [
+      -75.2266757,
+      40.0257362
+     ],
+     [
+      -75.2266695,
+      40.0257007
+     ],
+     [
+      -75.2266633,
+      40.0256652
+     ],
+     [
+      -75.2266571,
+      40.0256297
+     ],
+     [
+      -75.226651,
+      40.0255942
+     ],
+     [
+      -75.2266448,
+      40.0255587
+     ],
+     [
+      -75.2266386,
+      40.0255232
+     ],
+     [
+      -75.2266324,
+      40.0254876
+     ],
+     [
+      -75.2266262,
+      40.0254521
+     ],
+     [
+      -75.22662,
+      40.0254166
+     ],
+     [
+      -75.2266138,
+      40.0253811
+     ],
+     [
+      -75.2266076,
+      40.0253456
+     ],
+     [
+      -75.2266014,
+      40.0253101
+     ],
+     [
+      -75.2265949,
+      40.0252747
+     ],
+     [
+      -75.2265884,
+      40.0252392
+     ],
+     [
+      -75.2265819,
+      40.0252037
+     ],
+     [
+      -75.2265754,
+      40.0251683
+     ],
+     [
+      -75.2265688,
+      40.0251328
+     ],
+     [
+      -75.2265623,
+      40.0250973
+     ],
+     [
+      -75.2265558,
+      40.0250618
+     ],
+     [
+      -75.2265493,
+      40.0250264
+     ],
+     [
+      -75.2265428,
+      40.0249909
+     ],
+     [
+      -75.2265363,
+      40.0249554
+     ],
+     [
+      -75.2265298,
+      40.02492
+     ],
+     [
+      -75.2265233,
+      40.0248845
+     ],
+     [
+      -75.2265168,
+      40.024849
+     ],
+     [
+      -75.2265103,
+      40.0248135
+     ],
+     [
+      -75.2265038,
+      40.0247781
+     ],
+     [
+      -75.2264971,
+      40.0247426
+     ],
+     [
+      -75.2264897,
+      40.0247073
+     ],
+     [
+      -75.2264822,
+      40.0246719
+     ],
+     [
+      -75.2264747,
+      40.0246365
+     ],
+     [
+      -75.2264672,
+      40.0246012
+     ],
+     [
+      -75.2264579,
+      40.0245661
+     ],
+     [
+      -75.2264482,
+      40.0245311
+     ],
+     [
+      -75.2264386,
+      40.024496
+     ],
+     [
+      -75.2264289,
+      40.024461
+     ],
+     [
+      -75.2264184,
+      40.0244261
+     ],
+     [
+      -75.2264067,
+      40.0243914
+     ],
+     [
+      -75.226395,
+      40.0243567
+     ],
+     [
+      -75.2263833,
+      40.0243221
+     ],
+     [
+      -75.2263705,
+      40.0242876
+     ],
+     [
+      -75.2263558,
+      40.0242537
+     ],
+     [
+      -75.226341,
+      40.0242197
+     ],
+     [
+      -75.2263262,
+      40.0241857
+     ],
+     [
+      -75.2263099,
+      40.0241521
+     ],
+     [
+      -75.2262935,
+      40.0241186
+     ],
+     [
+      -75.2262771,
+      40.0240851
+     ],
+     [
+      -75.22626,
+      40.0240518
+     ],
+     [
+      -75.2262417,
+      40.0240188
+     ],
+     [
+      -75.2262234,
+      40.0239859
+     ],
+     [
+      -75.2262051,
+      40.0239529
+     ],
+     [
+      -75.2261857,
+      40.0239204
+     ],
+     [
+      -75.2261661,
+      40.0238879
+     ],
+     [
+      -75.2261441,
+      40.0238563
+     ],
+     [
+      -75.2261219,
+      40.0238248
+     ],
+     [
+      -75.2260996,
+      40.0237934
+     ],
+     [
+      -75.2260768,
+      40.0237621
+     ],
+     [
+      -75.2260533,
+      40.0237312
+     ],
+     [
+      -75.2260298,
+      40.0237003
+     ],
+     [
+      -75.2260063,
+      40.0236693
+     ],
+     [
+      -75.2259814,
+      40.0236391
+     ],
+     [
+      -75.2259558,
+      40.0236092
+     ],
+     [
+      -75.2259301,
+      40.0235793
+     ],
+     [
+      -75.2259045,
+      40.0235493
+     ],
+     [
+      -75.225877,
+      40.0235205
+     ],
+     [
+      -75.2258492,
+      40.0234917
+     ],
+     [
+      -75.2258214,
+      40.0234629
+     ],
+     [
+      -75.2257933,
+      40.0234344
+     ],
+     [
+      -75.2257646,
+      40.0234061
+     ],
+     [
+      -75.2257359,
+      40.0233779
+     ],
+     [
+      -75.2257073,
+      40.0233497
+     ],
+     [
+      -75.2256766,
+      40.0233227
+     ],
+     [
+      -75.2256448,
+      40.0232966
+     ],
+     [
+      -75.2256129,
+      40.0232704
+     ],
+     [
+      -75.2255811,
+      40.0232443
+     ],
+     [
+      -75.2255492,
+      40.0232182
+     ],
+     [
+      -75.2255167,
+      40.0231925
+     ],
+     [
+      -75.2254842,
+      40.0231668
+     ],
+     [
+      -75.2254517,
+      40.0231412
+     ],
+     [
+      -75.225419,
+      40.0231156
+     ],
+     [
+      -75.225386,
+      40.0230903
+     ],
+     [
+      -75.2253531,
+      40.023065
+     ],
+     [
+      -75.2253201,
+      40.0230397
+     ],
+     [
+      -75.2252372,
+      40.0229761
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "nine arches",
+    "form": "bridge_open_arcade",
+    "start_year": 1918.0,
+    "end_year": 9999.0,
+    "level": 0,
+    "height_m": 26.7,
+    "height_source": "hung from the deck; the rise, the barrel's back and crown, and the openings over it scaled from the elevation of a 150 ft span (Mazzeo 1992, fig. 1.2.1), the same shape at the other spans' size (heuristic)",
+    "footprint_method": "the sourced clear spans, fitted to the steel frames the survey sees over the eight piers between them",
+    "position_error_m": 2.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "HAER PA-551, Pennsylvania Railroad, Manayunk Bridge, data pages (Spivey, April 2000; Library of Congress)",
+      "url": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa3700/pa3761/data/pa3761data.pdf",
+      "note": "arch_spans: [105, 105, 120, 150, 150, 150, 120, 90, 90] ft; p. 2; 'three at 150'-0\" over the river'"
+     },
+     {
+      "title": "Peter A. Mazzeo, 'A Strength Evaluation of an Undergrade Concrete Arch Bridge' (MS thesis, Lehigh University, 1992)",
+      "url": "https://preserve.lehigh.edu/_flysystem/fedora/2023-11/preservebp-3100587.pdf",
+      "note": "barrel_width: 360 in; p. 71; p. 71: the arch model's cross-section is refined up to 360 in; p. 130: the models have to be of a thickness close to the bridge's own"
+     },
+     {
+      "title": "Peter A. Mazzeo, 'A Strength Evaluation of an Undergrade Concrete Arch Bridge' (MS thesis, Lehigh University, 1992)",
+      "url": "https://preserve.lehigh.edu/_flysystem/fedora/2023-11/preservebp-3100587.pdf",
+      "note": "arch_rise: 51.9 ft; p. 8; fig. 1.2.1, elevation of one span: the main arch, spandrel arches and walls, deck, and piers (derived: 427 px, springing to soffit at the crown, on the elevation of fig. 1.2.1, where the 150 ft clear span is 1,233 px (8.22 px a foot))"
+     },
+     {
+      "title": "City of Philadelphia LiDAR, April 2025 (PASDA), as 1 m grids of its high-vegetation and building points (tools/make_tree_heights.py)",
+      "url": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7158",
+      "note": "the deck's edges and the frames on its piers, from the survey's 1 m grids"
+     }
+    ],
+    "start_m": 12.0,
+    "spans": [
+     32.0,
+     32.0,
+     36.58,
+     45.72,
+     45.72,
+     45.72,
+     36.58,
+     27.43,
+     27.43
+    ],
+    "piers": [
+     0.0,
+     3.91,
+     3.91,
+     6.1,
+     6.1,
+     6.1,
+     6.1,
+     3.91,
+     3.91,
+     0.0
+    ],
+    "foot_m": [
+     0.0,
+     10.14,
+     10.14,
+     10.14,
+     15.0,
+     15.0,
+     15.0,
+     10.14,
+     10.14,
+     0.0
+    ],
+    "rise_m": [
+     11.07,
+     11.07,
+     12.66,
+     15.82,
+     15.82,
+     15.82,
+     12.66,
+     9.49,
+     9.49
+    ],
+    "crown_m": [
+     4.28,
+     4.28,
+     4.47,
+     4.85,
+     4.85,
+     4.85,
+     4.47,
+     4.09,
+     4.09
+    ],
+    "back_drop_m": [
+     6.74,
+     6.74,
+     7.71,
+     9.63,
+     9.63,
+     9.63,
+     7.71,
+     5.78,
+     5.78
+    ],
+    "width_m": 9.14,
+    "deck_depth_m": 0.9,
+    "shaft_in_m": 0.75,
+    "shaft_w_m": 10.14,
+    "wall_m": 1.01,
+    "bay_m": 4.75,
+    "head_m": 1.04,
+    "back_crown_m": 2.96,
+    "skew_deg": 25.0,
+    "bridge_material": "concrete",
+    "material_note": "HAER: reinforced concrete arches"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -75.2271566,
+      40.0273215
+     ],
+     [
+      -75.2271364,
+      40.0272893
+     ],
+     [
+      -75.2271163,
+      40.027257
+     ],
+     [
+      -75.2270961,
+      40.0272248
+     ],
+     [
+      -75.2270759,
+      40.0271926
+     ],
+     [
+      -75.2270584,
+      40.0271594
+     ],
+     [
+      -75.227041,
+      40.0271262
+     ],
+     [
+      -75.2270236,
+      40.0270931
+     ],
+     [
+      -75.2270061,
+      40.0270599
+     ],
+     [
+      -75.2269907,
+      40.0270262
+     ],
+     [
+      -75.226976,
+      40.0269922
+     ],
+     [
+      -75.2269612,
+      40.0269583
+     ],
+     [
+      -75.2269465,
+      40.0269244
+     ],
+     [
+      -75.2269324,
+      40.0268903
+     ],
+     [
+      -75.2269197,
+      40.0268559
+     ],
+     [
+      -75.2269069,
+      40.0268215
+     ],
+     [
+      -75.2268942,
+      40.0267871
+     ],
+     [
+      -75.226882,
+      40.0267526
+     ],
+     [
+      -75.2268717,
+      40.0267177
+     ],
+     [
+      -75.2268614,
+      40.0266828
+     ],
+     [
+      -75.2268511,
+      40.0266479
+     ],
+     [
+      -75.2268415,
+      40.0266129
+     ],
+     [
+      -75.2268333,
+      40.0265777
+     ],
+     [
+      -75.2268251,
+      40.0265425
+     ],
+     [
+      -75.2268169,
+      40.0265073
+     ],
+     [
+      -75.2268087,
+      40.0264721
+     ],
+     [
+      -75.2268009,
+      40.0264368
+     ],
+     [
+      -75.2267946,
+      40.0264014
+     ],
+     [
+      -75.2267882,
+      40.026366
+     ],
+     [
+      -75.2267819,
+      40.0263305
+     ],
+     [
+      -75.2267755,
+      40.0262951
+     ],
+     [
+      -75.2267692,
+      40.0262597
+     ],
+     [
+      -75.2267628,
+      40.0262242
+     ],
+     [
+      -75.2267565,
+      40.0261888
+     ],
+     [
+      -75.2267501,
+      40.0261534
+     ],
+     [
+      -75.2267438,
+      40.0261179
+     ],
+     [
+      -75.2267374,
+      40.0260825
+     ],
+     [
+      -75.2267311,
+      40.026047
+     ],
+     [
+      -75.2267247,
+      40.0260116
+     ],
+     [
+      -75.2267184,
+      40.0259762
+     ],
+     [
+      -75.226712,
+      40.0259407
+     ],
+     [
+      -75.2267057,
+      40.0259053
+     ],
+     [
+      -75.2266993,
+      40.0258699
+     ],
+     [
+      -75.226693,
+      40.0258344
+     ],
+     [
+      -75.2266867,
+      40.025799
+     ],
+     [
+      -75.2266805,
+      40.0257635
+     ],
+     [
+      -75.2266743,
+      40.0257281
+     ],
+     [
+      -75.2266681,
+      40.0256926
+     ],
+     [
+      -75.2266619,
+      40.0256572
+     ],
+     [
+      -75.2266558,
+      40.0256217
+     ],
+     [
+      -75.2266496,
+      40.0255863
+     ],
+     [
+      -75.2266434,
+      40.0255508
+     ],
+     [
+      -75.2266372,
+      40.0255154
+     ],
+     [
+      -75.226631,
+      40.0254799
+     ],
+     [
+      -75.2266249,
+      40.0254445
+     ],
+     [
+      -75.2266187,
+      40.025409
+     ],
+     [
+      -75.2266125,
+      40.0253736
+     ],
+     [
+      -75.2266063,
+      40.0253381
+     ],
+     [
+      -75.2266,
+      40.0253027
+     ],
+     [
+      -75.2265935,
+      40.0252672
+     ],
+     [
+      -75.226587,
+      40.0252318
+     ],
+     [
+      -75.2265805,
+      40.0251964
+     ],
+     [
+      -75.226574,
+      40.025161
+     ],
+     [
+      -75.2265675,
+      40.0251256
+     ],
+     [
+      -75.226561,
+      40.0250901
+     ],
+     [
+      -75.2265545,
+      40.0250547
+     ],
+     [
+      -75.226548,
+      40.0250193
+     ],
+     [
+      -75.2265415,
+      40.0249839
+     ],
+     [
+      -75.226535,
+      40.0249485
+     ],
+     [
+      -75.2265285,
+      40.024913
+     ],
+     [
+      -75.226522,
+      40.0248776
+     ],
+     [
+      -75.2265155,
+      40.0248422
+     ],
+     [
+      -75.226509,
+      40.0248068
+     ],
+     [
+      -75.2265025,
+      40.0247714
+     ],
+     [
+      -75.2264957,
+      40.024736
+     ],
+     [
+      -75.2264883,
+      40.0247007
+     ],
+     [
+      -75.2264808,
+      40.0246654
+     ],
+     [
+      -75.2264733,
+      40.0246301
+     ],
+     [
+      -75.2264658,
+      40.0245948
+     ],
+     [
+      -75.2264561,
+      40.0245598
+     ],
+     [
+      -75.2264465,
+      40.0245248
+     ],
+     [
+      -75.2264369,
+      40.0244898
+     ],
+     [
+      -75.2264272,
+      40.0244548
+     ],
+     [
+      -75.2264163,
+      40.02442
+     ],
+     [
+      -75.2264046,
+      40.0243854
+     ],
+     [
+      -75.2263929,
+      40.0243508
+     ],
+     [
+      -75.2263813,
+      40.0243161
+     ],
+     [
+      -75.226368,
+      40.0242819
+     ],
+     [
+      -75.2263533,
+      40.0242479
+     ],
+     [
+      -75.2263385,
+      40.024214
+     ],
+     [
+      -75.2263236,
+      40.0241801
+     ],
+     [
+      -75.2263073,
+      40.0241467
+     ],
+     [
+      -75.2262909,
+      40.0241132
+     ],
+     [
+      -75.2262745,
+      40.0240797
+     ],
+     [
+      -75.2262571,
+      40.0240465
+     ],
+     [
+      -75.2262388,
+      40.0240136
+     ],
+     [
+      -75.2262206,
+      40.0239807
+     ],
+     [
+      -75.2262023,
+      40.0239478
+     ],
+     [
+      -75.2261827,
+      40.0239154
+     ],
+     [
+      -75.226163,
+      40.023883
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "north end pier, shaft at the arch",
+    "form": "bridge_block",
+    "start_year": 1918.0,
+    "end_year": 9999.0,
+    "level": 0,
+    "height_m": 26.7,
+    "height_source": "hung from the deck",
+    "footprint_method": "length scaled from the thesis's general elevation (fig. 1.1.2), from the last arch's springing; the split by eye (heuristic)",
+    "position_error_m": 2.0,
+    "confidence": 1,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "Peter A. Mazzeo, 'A Strength Evaluation of an Undergrade Concrete Arch Bridge' (MS thesis, Lehigh University, 1992)",
+      "url": "https://preserve.lehigh.edu/_flysystem/fedora/2023-11/preservebp-3100587.pdf",
+      "note": "end_pier: 14.7 m; p. 6; fig. 1.1.2, general bridge plan and elevation with each span and pier labelled (derived: 77 px on the general elevation of fig. 1.1.2, where a river arch and its pier are 272 px and 51.8 m)"
+     },
+     {
+      "title": "HAER PA-551, Pennsylvania Railroad, Manayunk Bridge, data pages (Spivey, April 2000; Library of Congress)",
+      "url": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa3700/pa3761/data/pa3761data.pdf",
+      "note": "approaches: 2 half-through girders north, 5 deck girders south; p. 2; 'two half-through girders on the north approach'"
+     },
+     {
+      "title": "Peter A. Mazzeo, 'A Strength Evaluation of an Undergrade Concrete Arch Bridge' (MS thesis, Lehigh University, 1992)",
+      "url": "https://preserve.lehigh.edu/_flysystem/fedora/2023-11/preservebp-3100587.pdf",
+      "note": "approaches: 2 half-through girders north, 5 deck girders south; p. 4; 'consists of sixteen spans of various construction'"
+     },
+     {
+      "title": "City of Philadelphia LiDAR, April 2025 (PASDA), as 1 m grids of its high-vegetation and building points (tools/make_tree_heights.py)",
+      "url": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7158",
+      "note": "the deck's edges and the frames on its piers, from the survey's 1 m grids"
+     }
+    ],
+    "bottom": {
+     "ref": "ground",
+     "h": 0.0
+    },
+    "top": {
+     "ref": "deck",
+     "h": -0.45
+    },
+    "bridge_material": "concrete",
+    "material_note": "HAER: reinforced concrete arches"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.2271716,
+       40.0272401
+      ],
+      [
+       -75.2271612,
+       40.0272235
+      ],
+      [
+       -75.2270301,
+       40.0272247
+      ],
+      [
+       -75.2270645,
+       40.0272797
+      ],
+      [
+       -75.2271716,
+       40.0272401
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "north end pier, lintel",
+    "form": "bridge_block",
+    "start_year": 1918.0,
+    "end_year": 9999.0,
+    "level": 0,
+    "height_m": 26.7,
+    "height_source": "hung from the deck",
+    "footprint_method": "length scaled from the thesis's general elevation (fig. 1.1.2), from the last arch's springing; the split by eye (heuristic)",
+    "position_error_m": 2.0,
+    "confidence": 1,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "Peter A. Mazzeo, 'A Strength Evaluation of an Undergrade Concrete Arch Bridge' (MS thesis, Lehigh University, 1992)",
+      "url": "https://preserve.lehigh.edu/_flysystem/fedora/2023-11/preservebp-3100587.pdf",
+      "note": "end_pier: 14.7 m; p. 6; fig. 1.1.2, general bridge plan and elevation with each span and pier labelled (derived: 77 px on the general elevation of fig. 1.1.2, where a river arch and its pier are 272 px and 51.8 m)"
+     },
+     {
+      "title": "HAER PA-551, Pennsylvania Railroad, Manayunk Bridge, data pages (Spivey, April 2000; Library of Congress)",
+      "url": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa3700/pa3761/data/pa3761data.pdf",
+      "note": "approaches: 2 half-through girders north, 5 deck girders south; p. 2; 'two half-through girders on the north approach'"
+     },
+     {
+      "title": "Peter A. Mazzeo, 'A Strength Evaluation of an Undergrade Concrete Arch Bridge' (MS thesis, Lehigh University, 1992)",
+      "url": "https://preserve.lehigh.edu/_flysystem/fedora/2023-11/preservebp-3100587.pdf",
+      "note": "approaches: 2 half-through girders north, 5 deck girders south; p. 4; 'consists of sixteen spans of various construction'"
+     },
+     {
+      "title": "City of Philadelphia LiDAR, April 2025 (PASDA), as 1 m grids of its high-vegetation and building points (tools/make_tree_heights.py)",
+      "url": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7158",
+      "note": "the deck's edges and the frames on its piers, from the survey's 1 m grids"
+     }
+    ],
+    "bottom": {
+     "ref": "deck",
+     "h": -3.5
+    },
+    "top": {
+     "ref": "deck",
+     "h": -0.45
+    },
+    "bridge_material": "concrete",
+    "material_note": "HAER: reinforced concrete arches"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.2272,
+       40.0272854
+      ],
+      [
+       -75.2271716,
+       40.0272401
+      ],
+      [
+       -75.2270645,
+       40.0272797
+      ],
+      [
+       -75.2270929,
+       40.027325
+      ],
+      [
+       -75.2272,
+       40.0272854
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "north end pier, outer shaft",
+    "form": "bridge_block",
+    "start_year": 1918.0,
+    "end_year": 9999.0,
+    "level": 0,
+    "height_m": 26.7,
+    "height_source": "hung from the deck",
+    "footprint_method": "length scaled from the thesis's general elevation (fig. 1.1.2), from the last arch's springing; the split by eye (heuristic)",
+    "position_error_m": 2.0,
+    "confidence": 1,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "Peter A. Mazzeo, 'A Strength Evaluation of an Undergrade Concrete Arch Bridge' (MS thesis, Lehigh University, 1992)",
+      "url": "https://preserve.lehigh.edu/_flysystem/fedora/2023-11/preservebp-3100587.pdf",
+      "note": "end_pier: 14.7 m; p. 6; fig. 1.1.2, general bridge plan and elevation with each span and pier labelled (derived: 77 px on the general elevation of fig. 1.1.2, where a river arch and its pier are 272 px and 51.8 m)"
+     },
+     {
+      "title": "HAER PA-551, Pennsylvania Railroad, Manayunk Bridge, data pages (Spivey, April 2000; Library of Congress)",
+      "url": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa3700/pa3761/data/pa3761data.pdf",
+      "note": "approaches: 2 half-through girders north, 5 deck girders south; p. 2; 'two half-through girders on the north approach'"
+     },
+     {
+      "title": "Peter A. Mazzeo, 'A Strength Evaluation of an Undergrade Concrete Arch Bridge' (MS thesis, Lehigh University, 1992)",
+      "url": "https://preserve.lehigh.edu/_flysystem/fedora/2023-11/preservebp-3100587.pdf",
+      "note": "approaches: 2 half-through girders north, 5 deck girders south; p. 4; 'consists of sixteen spans of various construction'"
+     },
+     {
+      "title": "City of Philadelphia LiDAR, April 2025 (PASDA), as 1 m grids of its high-vegetation and building points (tools/make_tree_heights.py)",
+      "url": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7158",
+      "note": "the deck's edges and the frames on its piers, from the survey's 1 m grids"
+     }
+    ],
+    "bottom": {
+     "ref": "ground",
+     "h": 0.0
+    },
+    "top": {
+     "ref": "deck",
+     "h": -0.45
+    },
+    "bridge_material": "concrete",
+    "material_note": "HAER: reinforced concrete arches"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.2272238,
+       40.0273207
+      ],
+      [
+       -75.2272,
+       40.0272854
+      ],
+      [
+       -75.2270929,
+       40.027325
+      ],
+      [
+       -75.2271198,
+       40.0273649
+      ],
+      [
+       -75.2272238,
+       40.0273207
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "south end pier, shaft at the arch",
+    "form": "bridge_block",
+    "start_year": 1918.0,
+    "end_year": 9999.0,
+    "level": 0,
+    "height_m": 26.7,
+    "height_source": "hung from the deck",
+    "footprint_method": "length scaled from the thesis's general elevation (fig. 1.1.2), from the last arch's springing; the split by eye (heuristic)",
+    "position_error_m": 2.0,
+    "confidence": 1,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "Peter A. Mazzeo, 'A Strength Evaluation of an Undergrade Concrete Arch Bridge' (MS thesis, Lehigh University, 1992)",
+      "url": "https://preserve.lehigh.edu/_flysystem/fedora/2023-11/preservebp-3100587.pdf",
+      "note": "end_pier: 14.7 m; p. 6; fig. 1.1.2, general bridge plan and elevation with each span and pier labelled (derived: 77 px on the general elevation of fig. 1.1.2, where a river arch and its pier are 272 px and 51.8 m)"
+     },
+     {
+      "title": "HAER PA-551, Pennsylvania Railroad, Manayunk Bridge, data pages (Spivey, April 2000; Library of Congress)",
+      "url": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa3700/pa3761/data/pa3761data.pdf",
+      "note": "approaches: 2 half-through girders north, 5 deck girders south; p. 2; 'two half-through girders on the north approach'"
+     },
+     {
+      "title": "Peter A. Mazzeo, 'A Strength Evaluation of an Undergrade Concrete Arch Bridge' (MS thesis, Lehigh University, 1992)",
+      "url": "https://preserve.lehigh.edu/_flysystem/fedora/2023-11/preservebp-3100587.pdf",
+      "note": "approaches: 2 half-through girders north, 5 deck girders south; p. 4; 'consists of sixteen spans of various construction'"
+     },
+     {
+      "title": "City of Philadelphia LiDAR, April 2025 (PASDA), as 1 m grids of its high-vegetation and building points (tools/make_tree_heights.py)",
+      "url": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7158",
+      "note": "the deck's edges and the frames on its piers, from the survey's 1 m grids"
+     }
+    ],
+    "bottom": {
+     "ref": "ground",
+     "h": 0.0
+    },
+    "top": {
+     "ref": "deck",
+     "h": -0.45
+    },
+    "bridge_material": "concrete",
+    "material_note": "HAER: reinforced concrete arches"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.2262865,
+       40.0239831
+      ],
+      [
+       -75.2262546,
+       40.0239259
+      ],
+      [
+       -75.2261466,
+       40.023964
+      ],
+      [
+       -75.2261554,
+       40.0239798
+      ],
+      [
+       -75.2262865,
+       40.0239831
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "south end pier, lintel",
+    "form": "bridge_block",
+    "start_year": 1918.0,
+    "end_year": 9999.0,
+    "level": 0,
+    "height_m": 26.7,
+    "height_source": "hung from the deck",
+    "footprint_method": "length scaled from the thesis's general elevation (fig. 1.1.2), from the last arch's springing; the split by eye (heuristic)",
+    "position_error_m": 2.0,
+    "confidence": 1,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "Peter A. Mazzeo, 'A Strength Evaluation of an Undergrade Concrete Arch Bridge' (MS thesis, Lehigh University, 1992)",
+      "url": "https://preserve.lehigh.edu/_flysystem/fedora/2023-11/preservebp-3100587.pdf",
+      "note": "end_pier: 14.7 m; p. 6; fig. 1.1.2, general bridge plan and elevation with each span and pier labelled (derived: 77 px on the general elevation of fig. 1.1.2, where a river arch and its pier are 272 px and 51.8 m)"
+     },
+     {
+      "title": "HAER PA-551, Pennsylvania Railroad, Manayunk Bridge, data pages (Spivey, April 2000; Library of Congress)",
+      "url": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa3700/pa3761/data/pa3761data.pdf",
+      "note": "approaches: 2 half-through girders north, 5 deck girders south; p. 2; 'two half-through girders on the north approach'"
+     },
+     {
+      "title": "Peter A. Mazzeo, 'A Strength Evaluation of an Undergrade Concrete Arch Bridge' (MS thesis, Lehigh University, 1992)",
+      "url": "https://preserve.lehigh.edu/_flysystem/fedora/2023-11/preservebp-3100587.pdf",
+      "note": "approaches: 2 half-through girders north, 5 deck girders south; p. 4; 'consists of sixteen spans of various construction'"
+     },
+     {
+      "title": "City of Philadelphia LiDAR, April 2025 (PASDA), as 1 m grids of its high-vegetation and building points (tools/make_tree_heights.py)",
+      "url": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7158",
+      "note": "the deck's edges and the frames on its piers, from the survey's 1 m grids"
+     }
+    ],
+    "bottom": {
+     "ref": "deck",
+     "h": -3.5
+    },
+    "top": {
+     "ref": "deck",
+     "h": -0.45
+    },
+    "bridge_material": "concrete",
+    "material_note": "HAER: reinforced concrete arches"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.2262546,
+       40.0239259
+      ],
+      [
+       -75.2262269,
+       40.0238801
+      ],
+      [
+       -75.2261191,
+       40.0239185
+      ],
+      [
+       -75.2261466,
+       40.023964
+      ],
+      [
+       -75.2262546,
+       40.0239259
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "south end pier, outer shaft",
+    "form": "bridge_block",
+    "start_year": 1918.0,
+    "end_year": 9999.0,
+    "level": 0,
+    "height_m": 26.7,
+    "height_source": "hung from the deck",
+    "footprint_method": "length scaled from the thesis's general elevation (fig. 1.1.2), from the last arch's springing; the split by eye (heuristic)",
+    "position_error_m": 2.0,
+    "confidence": 1,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "Peter A. Mazzeo, 'A Strength Evaluation of an Undergrade Concrete Arch Bridge' (MS thesis, Lehigh University, 1992)",
+      "url": "https://preserve.lehigh.edu/_flysystem/fedora/2023-11/preservebp-3100587.pdf",
+      "note": "end_pier: 14.7 m; p. 6; fig. 1.1.2, general bridge plan and elevation with each span and pier labelled (derived: 77 px on the general elevation of fig. 1.1.2, where a river arch and its pier are 272 px and 51.8 m)"
+     },
+     {
+      "title": "HAER PA-551, Pennsylvania Railroad, Manayunk Bridge, data pages (Spivey, April 2000; Library of Congress)",
+      "url": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa3700/pa3761/data/pa3761data.pdf",
+      "note": "approaches: 2 half-through girders north, 5 deck girders south; p. 2; 'two half-through girders on the north approach'"
+     },
+     {
+      "title": "Peter A. Mazzeo, 'A Strength Evaluation of an Undergrade Concrete Arch Bridge' (MS thesis, Lehigh University, 1992)",
+      "url": "https://preserve.lehigh.edu/_flysystem/fedora/2023-11/preservebp-3100587.pdf",
+      "note": "approaches: 2 half-through girders north, 5 deck girders south; p. 4; 'consists of sixteen spans of various construction'"
+     },
+     {
+      "title": "City of Philadelphia LiDAR, April 2025 (PASDA), as 1 m grids of its high-vegetation and building points (tools/make_tree_heights.py)",
+      "url": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7158",
+      "note": "the deck's edges and the frames on its piers, from the survey's 1 m grids"
+     }
+    ],
+    "bottom": {
+     "ref": "ground",
+     "h": 0.0
+    },
+    "top": {
+     "ref": "deck",
+     "h": -0.45
+    },
+    "bridge_material": "concrete",
+    "material_note": "HAER: reinforced concrete arches"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.2262269,
+       40.0238801
+      ],
+      [
+       -75.2262001,
+       40.0238398
+      ],
+      [
+       -75.2260957,
+       40.0238834
+      ],
+      [
+       -75.2261191,
+       40.0239185
+      ],
+      [
+       -75.2262269,
+       40.0238801
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "balcony over pier 9",
+    "form": "bridge_block",
+    "start_year": 1918.0,
+    "end_year": 9999.0,
+    "level": 1,
+    "height_m": 26.7,
+    "height_source": "hung from the deck",
+    "footprint_method": "HAER: balconies above the piers; their size is a heuristic (config.MANAYUNK_BRIDGE)",
+    "position_error_m": 2.0,
+    "confidence": 0,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "HAER PA-551, Pennsylvania Railroad, Manayunk Bridge, data pages (Spivey, April 2000; Library of Congress)",
+      "url": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa3700/pa3761/data/pa3761data.pdf",
+      "note": "balconies: safety niches over the piers; p. 2; 'balconies above the piers are safety niches'"
+     },
+     {
+      "title": "City of Philadelphia LiDAR, April 2025 (PASDA), as 1 m grids of its high-vegetation and building points (tools/make_tree_heights.py)",
+      "url": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7158",
+      "note": "the deck's edges and the frames on its piers, from the survey's 1 m grids"
+     }
+    ],
+    "bottom": {
+     "ref": "deck",
+     "h": -0.9
+    },
+    "top": {
+     "ref": "deck",
+     "h": -0.15
+    },
+    "bridge_material": "concrete",
+    "material_note": "HAER: reinforced concrete arches"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.2270363,
+       40.0269562
+      ],
+      [
+       -75.2270273,
+       40.0269356
+      ],
+      [
+       -75.2268692,
+       40.0269214
+      ],
+      [
+       -75.2268783,
+       40.0269423
+      ],
+      [
+       -75.2270363,
+       40.0269562
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "balcony over pier 8",
+    "form": "bridge_block",
+    "start_year": 1918.0,
+    "end_year": 9999.0,
+    "level": 1,
+    "height_m": 26.7,
+    "height_source": "hung from the deck",
+    "footprint_method": "HAER: balconies above the piers; their size is a heuristic (config.MANAYUNK_BRIDGE)",
+    "position_error_m": 2.0,
+    "confidence": 0,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "HAER PA-551, Pennsylvania Railroad, Manayunk Bridge, data pages (Spivey, April 2000; Library of Congress)",
+      "url": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa3700/pa3761/data/pa3761data.pdf",
+      "note": "balconies: safety niches over the piers; p. 2; 'balconies above the piers are safety niches'"
+     },
+     {
+      "title": "City of Philadelphia LiDAR, April 2025 (PASDA), as 1 m grids of its high-vegetation and building points (tools/make_tree_heights.py)",
+      "url": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7158",
+      "note": "the deck's edges and the frames on its piers, from the survey's 1 m grids"
+     }
+    ],
+    "bottom": {
+     "ref": "deck",
+     "h": -0.9
+    },
+    "top": {
+     "ref": "deck",
+     "h": -0.15
+    },
+    "bridge_material": "concrete",
+    "material_note": "HAER: reinforced concrete arches"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.2269256,
+       40.0266501
+      ],
+      [
+       -75.2269194,
+       40.026629
+      ],
+      [
+       -75.2267653,
+       40.0266003
+      ],
+      [
+       -75.2267703,
+       40.0266216
+      ],
+      [
+       -75.2269256,
+       40.0266501
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "balcony over pier 7",
+    "form": "bridge_block",
+    "start_year": 1918.0,
+    "end_year": 9999.0,
+    "level": 1,
+    "height_m": 26.7,
+    "height_source": "hung from the deck",
+    "footprint_method": "HAER: balconies above the piers; their size is a heuristic (config.MANAYUNK_BRIDGE)",
+    "position_error_m": 2.0,
+    "confidence": 0,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "HAER PA-551, Pennsylvania Railroad, Manayunk Bridge, data pages (Spivey, April 2000; Library of Congress)",
+      "url": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa3700/pa3761/data/pa3761data.pdf",
+      "note": "balconies: safety niches over the piers; p. 2; 'balconies above the piers are safety niches'"
+     },
+     {
+      "title": "City of Philadelphia LiDAR, April 2025 (PASDA), as 1 m grids of its high-vegetation and building points (tools/make_tree_heights.py)",
+      "url": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7158",
+      "note": "the deck's edges and the frames on its piers, from the survey's 1 m grids"
+     }
+    ],
+    "bottom": {
+     "ref": "deck",
+     "h": -0.9
+    },
+    "top": {
+     "ref": "deck",
+     "h": -0.15
+    },
+    "bridge_material": "concrete",
+    "material_note": "HAER: reinforced concrete arches"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.2268483,
+       40.0262953
+      ],
+      [
+       -75.226841,
+       40.0262543
+      ],
+      [
+       -75.226689,
+       40.0262182
+      ],
+      [
+       -75.2266964,
+       40.0262593
+      ],
+      [
+       -75.2268483,
+       40.0262953
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "balcony over pier 6",
+    "form": "bridge_block",
+    "start_year": 1918.0,
+    "end_year": 9999.0,
+    "level": 1,
+    "height_m": 26.7,
+    "height_source": "hung from the deck",
+    "footprint_method": "HAER: balconies above the piers; their size is a heuristic (config.MANAYUNK_BRIDGE)",
+    "position_error_m": 2.0,
+    "confidence": 0,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "HAER PA-551, Pennsylvania Railroad, Manayunk Bridge, data pages (Spivey, April 2000; Library of Congress)",
+      "url": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa3700/pa3761/data/pa3761data.pdf",
+      "note": "balconies: safety niches over the piers; p. 2; 'balconies above the piers are safety niches'"
+     },
+     {
+      "title": "City of Philadelphia LiDAR, April 2025 (PASDA), as 1 m grids of its high-vegetation and building points (tools/make_tree_heights.py)",
+      "url": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7158",
+      "note": "the deck's edges and the frames on its piers, from the survey's 1 m grids"
+     }
+    ],
+    "bottom": {
+     "ref": "deck",
+     "h": -0.9
+    },
+    "top": {
+     "ref": "deck",
+     "h": -0.15
+    },
+    "bridge_material": "concrete",
+    "material_note": "HAER: reinforced concrete arches"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.2267655,
+       40.025833
+      ],
+      [
+       -75.2267582,
+       40.0257922
+      ],
+      [
+       -75.2266064,
+       40.0257557
+      ],
+      [
+       -75.2266136,
+       40.0257967
+      ],
+      [
+       -75.2267655,
+       40.025833
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "balcony over pier 5",
+    "form": "bridge_block",
+    "start_year": 1918.0,
+    "end_year": 9999.0,
+    "level": 1,
+    "height_m": 26.7,
+    "height_source": "hung from the deck",
+    "footprint_method": "HAER: balconies above the piers; their size is a heuristic (config.MANAYUNK_BRIDGE)",
+    "position_error_m": 2.0,
+    "confidence": 0,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "HAER PA-551, Pennsylvania Railroad, Manayunk Bridge, data pages (Spivey, April 2000; Library of Congress)",
+      "url": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa3700/pa3761/data/pa3761data.pdf",
+      "note": "balconies: safety niches over the piers; p. 2; 'balconies above the piers are safety niches'"
+     },
+     {
+      "title": "City of Philadelphia LiDAR, April 2025 (PASDA), as 1 m grids of its high-vegetation and building points (tools/make_tree_heights.py)",
+      "url": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7158",
+      "note": "the deck's edges and the frames on its piers, from the survey's 1 m grids"
+     }
+    ],
+    "bottom": {
+     "ref": "deck",
+     "h": -0.9
+    },
+    "top": {
+     "ref": "deck",
+     "h": -0.15
+    },
+    "bridge_material": "concrete",
+    "material_note": "HAER: reinforced concrete arches"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.2266847,
+       40.0253707
+      ],
+      [
+       -75.2266775,
+       40.0253296
+      ],
+      [
+       -75.2265256,
+       40.0252935
+      ],
+      [
+       -75.2265329,
+       40.0253342
+      ],
+      [
+       -75.2266847,
+       40.0253707
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "balcony over pier 4",
+    "form": "bridge_block",
+    "start_year": 1918.0,
+    "end_year": 9999.0,
+    "level": 1,
+    "height_m": 26.7,
+    "height_source": "hung from the deck",
+    "footprint_method": "HAER: balconies above the piers; their size is a heuristic (config.MANAYUNK_BRIDGE)",
+    "position_error_m": 2.0,
+    "confidence": 0,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "HAER PA-551, Pennsylvania Railroad, Manayunk Bridge, data pages (Spivey, April 2000; Library of Congress)",
+      "url": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa3700/pa3761/data/pa3761data.pdf",
+      "note": "balconies: safety niches over the piers; p. 2; 'balconies above the piers are safety niches'"
+     },
+     {
+      "title": "City of Philadelphia LiDAR, April 2025 (PASDA), as 1 m grids of its high-vegetation and building points (tools/make_tree_heights.py)",
+      "url": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7158",
+      "note": "the deck's edges and the frames on its piers, from the survey's 1 m grids"
+     }
+    ],
+    "bottom": {
+     "ref": "deck",
+     "h": -0.9
+    },
+    "top": {
+     "ref": "deck",
+     "h": -0.15
+    },
+    "bridge_material": "concrete",
+    "material_note": "HAER: reinforced concrete arches"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.2266004,
+       40.0249081
+      ],
+      [
+       -75.2265929,
+       40.0248671
+      ],
+      [
+       -75.2264408,
+       40.0248314
+      ],
+      [
+       -75.2264483,
+       40.0248724
+      ],
+      [
+       -75.2266004,
+       40.0249081
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "balcony over pier 3",
+    "form": "bridge_block",
+    "start_year": 1918.0,
+    "end_year": 9999.0,
+    "level": 1,
+    "height_m": 26.7,
+    "height_source": "hung from the deck",
+    "footprint_method": "HAER: balconies above the piers; their size is a heuristic (config.MANAYUNK_BRIDGE)",
+    "position_error_m": 2.0,
+    "confidence": 0,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "HAER PA-551, Pennsylvania Railroad, Manayunk Bridge, data pages (Spivey, April 2000; Library of Congress)",
+      "url": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa3700/pa3761/data/pa3761data.pdf",
+      "note": "balconies: safety niches over the piers; p. 2; 'balconies above the piers are safety niches'"
+     },
+     {
+      "title": "City of Philadelphia LiDAR, April 2025 (PASDA), as 1 m grids of its high-vegetation and building points (tools/make_tree_heights.py)",
+      "url": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7158",
+      "note": "the deck's edges and the frames on its piers, from the survey's 1 m grids"
+     }
+    ],
+    "bottom": {
+     "ref": "deck",
+     "h": -0.9
+    },
+    "top": {
+     "ref": "deck",
+     "h": -0.15
+    },
+    "bridge_material": "concrete",
+    "material_note": "HAER: reinforced concrete arches"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.2265202,
+       40.024525
+      ],
+      [
+       -75.2265144,
+       40.0245038
+      ],
+      [
+       -75.2263595,
+       40.0244762
+      ],
+      [
+       -75.2263653,
+       40.0244974
+      ],
+      [
+       -75.2265202,
+       40.024525
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "balcony over pier 2",
+    "form": "bridge_block",
+    "start_year": 1918.0,
+    "end_year": 9999.0,
+    "level": 1,
+    "height_m": 26.7,
+    "height_source": "hung from the deck",
+    "footprint_method": "HAER: balconies above the piers; their size is a heuristic (config.MANAYUNK_BRIDGE)",
+    "position_error_m": 2.0,
+    "confidence": 0,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "HAER PA-551, Pennsylvania Railroad, Manayunk Bridge, data pages (Spivey, April 2000; Library of Congress)",
+      "url": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa3700/pa3761/data/pa3761data.pdf",
+      "note": "balconies: safety niches over the piers; p. 2; 'balconies above the piers are safety niches'"
+     },
+     {
+      "title": "City of Philadelphia LiDAR, April 2025 (PASDA), as 1 m grids of its high-vegetation and building points (tools/make_tree_heights.py)",
+      "url": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7158",
+      "note": "the deck's edges and the frames on its piers, from the survey's 1 m grids"
+     }
+    ],
+    "bottom": {
+     "ref": "deck",
+     "h": -0.9
+    },
+    "top": {
+     "ref": "deck",
+     "h": -0.15
+    },
+    "bridge_material": "concrete",
+    "material_note": "HAER: reinforced concrete arches"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.2264282,
+       40.0242455
+      ],
+      [
+       -75.2264193,
+       40.0242249
+      ],
+      [
+       -75.2262613,
+       40.024211
+      ],
+      [
+       -75.2262702,
+       40.0242316
+      ],
+      [
+       -75.2264282,
+       40.0242455
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "north half-through girder, right",
+    "form": "bridge_deck",
+    "start_year": 1918.0,
+    "end_year": 9999.0,
+    "level": 1,
+    "height_m": 26.7,
+    "height_source": "under the measured deck; the girder's depth is a heuristic (config.MANAYUNK_BRIDGE)",
+    "footprint_method": "HAER: two half-through girder spans north of the arches, five deck girder spans south of them",
+    "position_error_m": 2.0,
+    "confidence": 0,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "HAER PA-551, Pennsylvania Railroad, Manayunk Bridge, data pages (Spivey, April 2000; Library of Congress)",
+      "url": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa3700/pa3761/data/pa3761data.pdf",
+      "note": "approaches: 2 half-through girders north, 5 deck girders south; p. 2; 'two half-through girders on the north approach'"
+     },
+     {
+      "title": "Peter A. Mazzeo, 'A Strength Evaluation of an Undergrade Concrete Arch Bridge' (MS thesis, Lehigh University, 1992)",
+      "url": "https://preserve.lehigh.edu/_flysystem/fedora/2023-11/preservebp-3100587.pdf",
+      "note": "approaches: 2 half-through girders north, 5 deck girders south; p. 4; 'consists of sixteen spans of various construction'"
+     },
+     {
+      "title": "City of Philadelphia LiDAR, April 2025 (PASDA), as 1 m grids of its high-vegetation and building points (tools/make_tree_heights.py)",
+      "url": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7158",
+      "note": "the deck's edges and the frames on its piers, from the survey's 1 m grids"
+     }
+    ],
+    "width_m": 0.6,
+    "depth_m": 1.6,
+    "offset_m": -4.87,
+    "rise_m": 1.4,
+    "bridge_material": "steel",
+    "material_note": "HAER: riveted steel girders"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -75.2275115,
+      40.0277536
+     ],
+     [
+      -75.2274847,
+      40.0277255
+     ],
+     [
+      -75.2274578,
+      40.0276975
+     ],
+     [
+      -75.227431,
+      40.0276695
+     ],
+     [
+      -75.2274047,
+      40.0276411
+     ],
+     [
+      -75.22738,
+      40.027612
+     ],
+     [
+      -75.2273552,
+      40.0275828
+     ],
+     [
+      -75.2273304,
+      40.0275537
+     ],
+     [
+      -75.227307,
+      40.0275239
+     ],
+     [
+      -75.2272839,
+      40.027494
+     ],
+     [
+      -75.2272607,
+      40.0274641
+     ],
+     [
+      -75.2272376,
+      40.0274342
+     ],
+     [
+      -75.2272156,
+      40.0274038
+     ],
+     [
+      -75.2271937,
+      40.0273733
+     ],
+     [
+      -75.2271718,
+      40.0273428
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "north half-through girder, left",
+    "form": "bridge_deck",
+    "start_year": 1918.0,
+    "end_year": 9999.0,
+    "level": 1,
+    "height_m": 26.7,
+    "height_source": "under the measured deck; the girder's depth is a heuristic (config.MANAYUNK_BRIDGE)",
+    "footprint_method": "HAER: two half-through girder spans north of the arches, five deck girder spans south of them",
+    "position_error_m": 2.0,
+    "confidence": 0,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "HAER PA-551, Pennsylvania Railroad, Manayunk Bridge, data pages (Spivey, April 2000; Library of Congress)",
+      "url": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa3700/pa3761/data/pa3761data.pdf",
+      "note": "approaches: 2 half-through girders north, 5 deck girders south; p. 2; 'two half-through girders on the north approach'"
+     },
+     {
+      "title": "Peter A. Mazzeo, 'A Strength Evaluation of an Undergrade Concrete Arch Bridge' (MS thesis, Lehigh University, 1992)",
+      "url": "https://preserve.lehigh.edu/_flysystem/fedora/2023-11/preservebp-3100587.pdf",
+      "note": "approaches: 2 half-through girders north, 5 deck girders south; p. 4; 'consists of sixteen spans of various construction'"
+     },
+     {
+      "title": "City of Philadelphia LiDAR, April 2025 (PASDA), as 1 m grids of its high-vegetation and building points (tools/make_tree_heights.py)",
+      "url": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7158",
+      "note": "the deck's edges and the frames on its piers, from the survey's 1 m grids"
+     }
+    ],
+    "width_m": 0.6,
+    "depth_m": 1.6,
+    "offset_m": 4.87,
+    "rise_m": 1.4,
+    "bridge_material": "steel",
+    "material_note": "HAER: riveted steel girders"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -75.2275115,
+      40.0277536
+     ],
+     [
+      -75.2274847,
+      40.0277255
+     ],
+     [
+      -75.2274578,
+      40.0276975
+     ],
+     [
+      -75.227431,
+      40.0276695
+     ],
+     [
+      -75.2274047,
+      40.0276411
+     ],
+     [
+      -75.22738,
+      40.027612
+     ],
+     [
+      -75.2273552,
+      40.0275828
+     ],
+     [
+      -75.2273304,
+      40.0275537
+     ],
+     [
+      -75.227307,
+      40.0275239
+     ],
+     [
+      -75.2272839,
+      40.027494
+     ],
+     [
+      -75.2272607,
+      40.0274641
+     ],
+     [
+      -75.2272376,
+      40.0274342
+     ],
+     [
+      -75.2272156,
+      40.0274038
+     ],
+     [
+      -75.2271937,
+      40.0273733
+     ],
+     [
+      -75.2271718,
+      40.0273428
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "south deck girder, right",
+    "form": "bridge_deck",
+    "start_year": 1918.0,
+    "end_year": 9999.0,
+    "level": 1,
+    "height_m": 26.7,
+    "height_source": "under the measured deck; the girder's depth is a heuristic (config.MANAYUNK_BRIDGE)",
+    "footprint_method": "HAER: two half-through girder spans north of the arches, five deck girder spans south of them",
+    "position_error_m": 2.0,
+    "confidence": 0,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "HAER PA-551, Pennsylvania Railroad, Manayunk Bridge, data pages (Spivey, April 2000; Library of Congress)",
+      "url": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa3700/pa3761/data/pa3761data.pdf",
+      "note": "approaches: 2 half-through girders north, 5 deck girders south; p. 2; 'two half-through girders on the north approach'"
+     },
+     {
+      "title": "Peter A. Mazzeo, 'A Strength Evaluation of an Undergrade Concrete Arch Bridge' (MS thesis, Lehigh University, 1992)",
+      "url": "https://preserve.lehigh.edu/_flysystem/fedora/2023-11/preservebp-3100587.pdf",
+      "note": "approaches: 2 half-through girders north, 5 deck girders south; p. 4; 'consists of sixteen spans of various construction'"
+     },
+     {
+      "title": "City of Philadelphia LiDAR, April 2025 (PASDA), as 1 m grids of its high-vegetation and building points (tools/make_tree_heights.py)",
+      "url": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7158",
+      "note": "the deck's edges and the frames on its piers, from the survey's 1 m grids"
+     }
+    ],
+    "width_m": 0.6,
+    "depth_m": 2.2,
+    "offset_m": -3.0,
+    "bridge_material": "steel",
+    "material_note": "HAER: riveted steel girders"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -75.2261479,
+      40.0238616
+     ],
+     [
+      -75.2261259,
+      40.0238306
+     ],
+     [
+      -75.226104,
+      40.0237995
+     ],
+     [
+      -75.2260818,
+      40.0237686
+     ],
+     [
+      -75.2260586,
+      40.0237381
+     ],
+     [
+      -75.2260354,
+      40.0237076
+     ],
+     [
+      -75.2260122,
+      40.0236771
+     ],
+     [
+      -75.2259882,
+      40.023647
+     ],
+     [
+      -75.2259629,
+      40.0236175
+     ],
+     [
+      -75.2259376,
+      40.023588
+     ],
+     [
+      -75.2259124,
+      40.0235585
+     ],
+     [
+      -75.2258858,
+      40.0235297
+     ],
+     [
+      -75.2258585,
+      40.0235013
+     ],
+     [
+      -75.2258311,
+      40.0234729
+     ],
+     [
+      -75.2258036,
+      40.0234446
+     ],
+     [
+      -75.2257754,
+      40.0234167
+     ],
+     [
+      -75.2257471,
+      40.0233889
+     ],
+     [
+      -75.2257188,
+      40.023361
+     ],
+     [
+      -75.2256899,
+      40.0233336
+     ],
+     [
+      -75.2256585,
+      40.0233078
+     ],
+     [
+      -75.225627,
+      40.023282
+     ],
+     [
+      -75.2255956,
+      40.0232563
+     ],
+     [
+      -75.2255642,
+      40.0232305
+     ],
+     [
+      -75.2255325,
+      40.0232049
+     ],
+     [
+      -75.2255004,
+      40.0231796
+     ],
+     [
+      -75.2254683,
+      40.0231543
+     ],
+     [
+      -75.2254362,
+      40.023129
+     ],
+     [
+      -75.2254038,
+      40.023104
+     ],
+     [
+      -75.2253713,
+      40.023079
+     ],
+     [
+      -75.2253388,
+      40.0230541
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "south deck girder, left",
+    "form": "bridge_deck",
+    "start_year": 1918.0,
+    "end_year": 9999.0,
+    "level": 1,
+    "height_m": 26.7,
+    "height_source": "under the measured deck; the girder's depth is a heuristic (config.MANAYUNK_BRIDGE)",
+    "footprint_method": "HAER: two half-through girder spans north of the arches, five deck girder spans south of them",
+    "position_error_m": 2.0,
+    "confidence": 0,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "HAER PA-551, Pennsylvania Railroad, Manayunk Bridge, data pages (Spivey, April 2000; Library of Congress)",
+      "url": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa3700/pa3761/data/pa3761data.pdf",
+      "note": "approaches: 2 half-through girders north, 5 deck girders south; p. 2; 'two half-through girders on the north approach'"
+     },
+     {
+      "title": "Peter A. Mazzeo, 'A Strength Evaluation of an Undergrade Concrete Arch Bridge' (MS thesis, Lehigh University, 1992)",
+      "url": "https://preserve.lehigh.edu/_flysystem/fedora/2023-11/preservebp-3100587.pdf",
+      "note": "approaches: 2 half-through girders north, 5 deck girders south; p. 4; 'consists of sixteen spans of various construction'"
+     },
+     {
+      "title": "City of Philadelphia LiDAR, April 2025 (PASDA), as 1 m grids of its high-vegetation and building points (tools/make_tree_heights.py)",
+      "url": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7158",
+      "note": "the deck's edges and the frames on its piers, from the survey's 1 m grids"
+     }
+    ],
+    "width_m": 0.6,
+    "depth_m": 2.2,
+    "offset_m": 3.0,
+    "bridge_material": "steel",
+    "material_note": "HAER: riveted steel girders"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -75.2261479,
+      40.0238616
+     ],
+     [
+      -75.2261259,
+      40.0238306
+     ],
+     [
+      -75.226104,
+      40.0237995
+     ],
+     [
+      -75.2260818,
+      40.0237686
+     ],
+     [
+      -75.2260586,
+      40.0237381
+     ],
+     [
+      -75.2260354,
+      40.0237076
+     ],
+     [
+      -75.2260122,
+      40.0236771
+     ],
+     [
+      -75.2259882,
+      40.023647
+     ],
+     [
+      -75.2259629,
+      40.0236175
+     ],
+     [
+      -75.2259376,
+      40.023588
+     ],
+     [
+      -75.2259124,
+      40.0235585
+     ],
+     [
+      -75.2258858,
+      40.0235297
+     ],
+     [
+      -75.2258585,
+      40.0235013
+     ],
+     [
+      -75.2258311,
+      40.0234729
+     ],
+     [
+      -75.2258036,
+      40.0234446
+     ],
+     [
+      -75.2257754,
+      40.0234167
+     ],
+     [
+      -75.2257471,
+      40.0233889
+     ],
+     [
+      -75.2257188,
+      40.023361
+     ],
+     [
+      -75.2256899,
+      40.0233336
+     ],
+     [
+      -75.2256585,
+      40.0233078
+     ],
+     [
+      -75.225627,
+      40.023282
+     ],
+     [
+      -75.2255956,
+      40.0232563
+     ],
+     [
+      -75.2255642,
+      40.0232305
+     ],
+     [
+      -75.2255325,
+      40.0232049
+     ],
+     [
+      -75.2255004,
+      40.0231796
+     ],
+     [
+      -75.2254683,
+      40.0231543
+     ],
+     [
+      -75.2254362,
+      40.023129
+     ],
+     [
+      -75.2254038,
+      40.023104
+     ],
+     [
+      -75.2253713,
+      40.023079
+     ],
+     [
+      -75.2253388,
+      40.0230541
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "pier 11",
+    "form": "bridge_block",
+    "start_year": 1918.0,
+    "end_year": 9999.0,
+    "level": 1,
+    "height_m": 26.7,
+    "height_source": "hung from the deck",
+    "footprint_method": "station scaled from the thesis's general elevation (fig. 1.1.2); thickness by rule",
+    "position_error_m": 2.0,
+    "confidence": 0,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "HAER PA-551, Pennsylvania Railroad, Manayunk Bridge, data pages (Spivey, April 2000; Library of Congress)",
+      "url": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa3700/pa3761/data/pa3761data.pdf",
+      "note": "approaches: 2 half-through girders north, 5 deck girders south; p. 2; 'two half-through girders on the north approach'"
+     },
+     {
+      "title": "Peter A. Mazzeo, 'A Strength Evaluation of an Undergrade Concrete Arch Bridge' (MS thesis, Lehigh University, 1992)",
+      "url": "https://preserve.lehigh.edu/_flysystem/fedora/2023-11/preservebp-3100587.pdf",
+      "note": "approaches: 2 half-through girders north, 5 deck girders south; p. 4; 'consists of sixteen spans of various construction'"
+     },
+     {
+      "title": "Peter A. Mazzeo, 'A Strength Evaluation of an Undergrade Concrete Arch Bridge' (MS thesis, Lehigh University, 1992)",
+      "url": "https://preserve.lehigh.edu/_flysystem/fedora/2023-11/preservebp-3100587.pdf",
+      "note": "pier_11: 20.0 m; p. 6; fig. 1.1.2 (derived: 105 px north of the concrete's end on fig. 1.1.2 (0.19 m a px))"
+     },
+     {
+      "title": "City of Philadelphia LiDAR, April 2025 (PASDA), as 1 m grids of its high-vegetation and building points (tools/make_tree_heights.py)",
+      "url": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7158",
+      "note": "the deck's edges and the frames on its piers, from the survey's 1 m grids"
+     }
+    ],
+    "bottom": {
+     "ref": "ground",
+     "h": 0.0
+    },
+    "top": {
+     "ref": "deck",
+     "h": -1.6
+    },
+    "bridge_material": "concrete",
+    "material_note": "HAER: reinforced concrete arches"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.227345,
+       40.0274836
+      ],
+      [
+       -75.227333,
+       40.0274681
+      ],
+      [
+       -75.2272309,
+       40.0275149
+      ],
+      [
+       -75.2272428,
+       40.0275303
+      ],
+      [
+       -75.227345,
+       40.0274836
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "pier 0",
+    "form": "bridge_block",
+    "start_year": 1918.0,
+    "end_year": 9999.0,
+    "level": 1,
+    "height_m": 26.7,
+    "height_source": "hung from the deck",
+    "footprint_method": "station scaled from the thesis's general elevation (fig. 1.1.2); thickness by rule",
+    "position_error_m": 2.0,
+    "confidence": 0,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "HAER PA-551, Pennsylvania Railroad, Manayunk Bridge, data pages (Spivey, April 2000; Library of Congress)",
+      "url": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa3700/pa3761/data/pa3761data.pdf",
+      "note": "approaches: 2 half-through girders north, 5 deck girders south; p. 2; 'two half-through girders on the north approach'"
+     },
+     {
+      "title": "Peter A. Mazzeo, 'A Strength Evaluation of an Undergrade Concrete Arch Bridge' (MS thesis, Lehigh University, 1992)",
+      "url": "https://preserve.lehigh.edu/_flysystem/fedora/2023-11/preservebp-3100587.pdf",
+      "note": "approaches: 2 half-through girders north, 5 deck girders south; p. 4; 'consists of sixteen spans of various construction'"
+     },
+     {
+      "title": "Peter A. Mazzeo, 'A Strength Evaluation of an Undergrade Concrete Arch Bridge' (MS thesis, Lehigh University, 1992)",
+      "url": "https://preserve.lehigh.edu/_flysystem/fedora/2023-11/preservebp-3100587.pdf",
+      "note": "pier_0: 27.4 m; p. 6; fig. 1.1.2 (derived: 142 px south of bent 1 on fig. 1.1.2, where bents 3 and 1 are 226 px and, by the frames over them, 43 m apart)"
+     },
+     {
+      "title": "City of Philadelphia LiDAR, April 2025 (PASDA), as 1 m grids of its high-vegetation and building points (tools/make_tree_heights.py)",
+      "url": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7158",
+      "note": "the deck's edges and the frames on its piers, from the survey's 1 m grids"
+     }
+    ],
+    "bottom": {
+     "ref": "ground",
+     "h": 0.0
+    },
+    "top": {
+     "ref": "deck",
+     "h": -2.2
+    },
+    "bridge_material": "concrete",
+    "material_note": "HAER: reinforced concrete arches"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.2256279,
+       40.0232159
+      ],
+      [
+       -75.2256119,
+       40.0232028
+      ],
+      [
+       -75.2255252,
+       40.0232652
+      ],
+      [
+       -75.2255412,
+       40.0232784
+      ],
+      [
+       -75.2256279,
+       40.0232159
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "bent 3, right leg",
+    "form": "bridge_block",
+    "start_year": 1918.0,
+    "end_year": 9999.0,
+    "level": 1,
+    "height_m": 26.7,
+    "height_source": "hung from the deck",
+    "footprint_method": "where the survey sees the frame over it; the legs' size by rule",
+    "position_error_m": 2.0,
+    "confidence": 1,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "HAER PA-551, Pennsylvania Railroad, Manayunk Bridge, data pages (Spivey, April 2000; Library of Congress)",
+      "url": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa3700/pa3761/data/pa3761data.pdf",
+      "note": "approaches: 2 half-through girders north, 5 deck girders south; p. 2; 'two half-through girders on the north approach'"
+     },
+     {
+      "title": "Peter A. Mazzeo, 'A Strength Evaluation of an Undergrade Concrete Arch Bridge' (MS thesis, Lehigh University, 1992)",
+      "url": "https://preserve.lehigh.edu/_flysystem/fedora/2023-11/preservebp-3100587.pdf",
+      "note": "approaches: 2 half-through girders north, 5 deck girders south; p. 4; 'consists of sixteen spans of various construction'"
+     },
+     {
+      "title": "City of Philadelphia LiDAR, April 2025 (PASDA), as 1 m grids of its high-vegetation and building points (tools/make_tree_heights.py)",
+      "url": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7158",
+      "note": "the deck's edges and the frames on its piers, from the survey's 1 m grids"
+     }
+    ],
+    "bottom": {
+     "ref": "ground",
+     "h": 0.0
+    },
+    "top": {
+     "ref": "deck",
+     "h": -2.2
+    },
+    "bridge_material": "steel",
+    "material_note": "HAER: riveted steel girders"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.2261141,
+       40.0237487
+      ],
+      [
+       -75.2261046,
+       40.0237362
+      ],
+      [
+       -75.2260945,
+       40.0237408
+      ],
+      [
+       -75.226104,
+       40.0237532
+      ],
+      [
+       -75.2261141,
+       40.0237487
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "bent 3, left leg",
+    "form": "bridge_block",
+    "start_year": 1918.0,
+    "end_year": 9999.0,
+    "level": 1,
+    "height_m": 26.7,
+    "height_source": "hung from the deck",
+    "footprint_method": "where the survey sees the frame over it; the legs' size by rule",
+    "position_error_m": 2.0,
+    "confidence": 1,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "HAER PA-551, Pennsylvania Railroad, Manayunk Bridge, data pages (Spivey, April 2000; Library of Congress)",
+      "url": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa3700/pa3761/data/pa3761data.pdf",
+      "note": "approaches: 2 half-through girders north, 5 deck girders south; p. 2; 'two half-through girders on the north approach'"
+     },
+     {
+      "title": "Peter A. Mazzeo, 'A Strength Evaluation of an Undergrade Concrete Arch Bridge' (MS thesis, Lehigh University, 1992)",
+      "url": "https://preserve.lehigh.edu/_flysystem/fedora/2023-11/preservebp-3100587.pdf",
+      "note": "approaches: 2 half-through girders north, 5 deck girders south; p. 4; 'consists of sixteen spans of various construction'"
+     },
+     {
+      "title": "City of Philadelphia LiDAR, April 2025 (PASDA), as 1 m grids of its high-vegetation and building points (tools/make_tree_heights.py)",
+      "url": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7158",
+      "note": "the deck's edges and the frames on its piers, from the survey's 1 m grids"
+     }
+    ],
+    "bottom": {
+     "ref": "ground",
+     "h": 0.0
+    },
+    "top": {
+     "ref": "deck",
+     "h": -2.2
+    },
+    "bridge_material": "steel",
+    "material_note": "HAER: riveted steel girders"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.2260534,
+       40.0237759
+      ],
+      [
+       -75.2260439,
+       40.0237635
+      ],
+      [
+       -75.2260338,
+       40.023768
+      ],
+      [
+       -75.2260433,
+       40.0237805
+      ],
+      [
+       -75.2260534,
+       40.0237759
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "bent 1, right leg",
+    "form": "bridge_block",
+    "start_year": 1918.0,
+    "end_year": 9999.0,
+    "level": 1,
+    "height_m": 26.7,
+    "height_source": "hung from the deck",
+    "footprint_method": "where the survey sees the frame over it; the legs' size by rule",
+    "position_error_m": 2.0,
+    "confidence": 1,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "HAER PA-551, Pennsylvania Railroad, Manayunk Bridge, data pages (Spivey, April 2000; Library of Congress)",
+      "url": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa3700/pa3761/data/pa3761data.pdf",
+      "note": "approaches: 2 half-through girders north, 5 deck girders south; p. 2; 'two half-through girders on the north approach'"
+     },
+     {
+      "title": "Peter A. Mazzeo, 'A Strength Evaluation of an Undergrade Concrete Arch Bridge' (MS thesis, Lehigh University, 1992)",
+      "url": "https://preserve.lehigh.edu/_flysystem/fedora/2023-11/preservebp-3100587.pdf",
+      "note": "approaches: 2 half-through girders north, 5 deck girders south; p. 4; 'consists of sixteen spans of various construction'"
+     },
+     {
+      "title": "City of Philadelphia LiDAR, April 2025 (PASDA), as 1 m grids of its high-vegetation and building points (tools/make_tree_heights.py)",
+      "url": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7158",
+      "note": "the deck's edges and the frames on its piers, from the survey's 1 m grids"
+     }
+    ],
+    "bottom": {
+     "ref": "ground",
+     "h": 0.0
+    },
+    "top": {
+     "ref": "deck",
+     "h": -2.2
+    },
+    "bridge_material": "steel",
+    "material_note": "HAER: riveted steel girders"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.2258241,
+       40.0234135
+      ],
+      [
+       -75.2258126,
+       40.0234022
+      ],
+      [
+       -75.2258034,
+       40.0234077
+      ],
+      [
+       -75.2258149,
+       40.0234191
+      ],
+      [
+       -75.2258241,
+       40.0234135
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "bent 1, left leg",
+    "form": "bridge_block",
+    "start_year": 1918.0,
+    "end_year": 9999.0,
+    "level": 1,
+    "height_m": 26.7,
+    "height_source": "hung from the deck",
+    "footprint_method": "where the survey sees the frame over it; the legs' size by rule",
+    "position_error_m": 2.0,
+    "confidence": 1,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "HAER PA-551, Pennsylvania Railroad, Manayunk Bridge, data pages (Spivey, April 2000; Library of Congress)",
+      "url": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa3700/pa3761/data/pa3761data.pdf",
+      "note": "approaches: 2 half-through girders north, 5 deck girders south; p. 2; 'two half-through girders on the north approach'"
+     },
+     {
+      "title": "Peter A. Mazzeo, 'A Strength Evaluation of an Undergrade Concrete Arch Bridge' (MS thesis, Lehigh University, 1992)",
+      "url": "https://preserve.lehigh.edu/_flysystem/fedora/2023-11/preservebp-3100587.pdf",
+      "note": "approaches: 2 half-through girders north, 5 deck girders south; p. 4; 'consists of sixteen spans of various construction'"
+     },
+     {
+      "title": "City of Philadelphia LiDAR, April 2025 (PASDA), as 1 m grids of its high-vegetation and building points (tools/make_tree_heights.py)",
+      "url": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7158",
+      "note": "the deck's edges and the frames on its piers, from the survey's 1 m grids"
+     }
+    ],
+    "bottom": {
+     "ref": "ground",
+     "h": 0.0
+    },
+    "top": {
+     "ref": "deck",
+     "h": -2.2
+    },
+    "bridge_material": "steel",
+    "material_note": "HAER: riveted steel girders"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.2257687,
+       40.0234468
+      ],
+      [
+       -75.2257572,
+       40.0234354
+      ],
+      [
+       -75.225748,
+       40.023441
+      ],
+      [
+       -75.2257595,
+       40.0234523
+      ],
+      [
+       -75.2257687,
+       40.0234468
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "north abutment",
+    "form": "bridge_block",
+    "start_year": 1918.0,
+    "end_year": 9999.0,
+    "level": 1,
+    "height_m": 26.7,
+    "height_source": "hung from the deck",
+    "footprint_method": "the bank the survey's ground gives (heuristic)",
+    "position_error_m": 2.0,
+    "confidence": 0,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "HAER PA-551, Pennsylvania Railroad, Manayunk Bridge, data pages (Spivey, April 2000; Library of Congress)",
+      "url": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa3700/pa3761/data/pa3761data.pdf",
+      "note": "approaches: 2 half-through girders north, 5 deck girders south; p. 2; 'two half-through girders on the north approach'"
+     },
+     {
+      "title": "Peter A. Mazzeo, 'A Strength Evaluation of an Undergrade Concrete Arch Bridge' (MS thesis, Lehigh University, 1992)",
+      "url": "https://preserve.lehigh.edu/_flysystem/fedora/2023-11/preservebp-3100587.pdf",
+      "note": "approaches: 2 half-through girders north, 5 deck girders south; p. 4; 'consists of sixteen spans of various construction'"
+     },
+     {
+      "title": "City of Philadelphia LiDAR, April 2025 (PASDA), as 1 m grids of its high-vegetation and building points (tools/make_tree_heights.py)",
+      "url": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7158",
+      "note": "the deck's edges and the frames on its piers, from the survey's 1 m grids"
+     }
+    ],
+    "bottom": {
+     "ref": "ground",
+     "h": 0.0
+    },
+    "top": {
+     "ref": "deck",
+     "h": -0.45
+    },
+    "bridge_material": "concrete",
+    "material_note": "HAER: reinforced concrete arches"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.2276154,
+       40.0277808
+      ],
+      [
+       -75.2275593,
+       40.0277265
+      ],
+      [
+       -75.2274637,
+       40.0277806
+      ],
+      [
+       -75.227524,
+       40.0278392
+      ],
+      [
+       -75.2276154,
+       40.0277808
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "south abutment",
+    "form": "bridge_block",
+    "start_year": 1918.0,
+    "end_year": 9999.0,
+    "level": 1,
+    "height_m": 26.7,
+    "height_source": "hung from the deck",
+    "footprint_method": "scaled from the thesis's general elevation; it meets the bank the survey's ground gives",
+    "position_error_m": 2.0,
+    "confidence": 0,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "HAER PA-551, Pennsylvania Railroad, Manayunk Bridge, data pages (Spivey, April 2000; Library of Congress)",
+      "url": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa3700/pa3761/data/pa3761data.pdf",
+      "note": "approaches: 2 half-through girders north, 5 deck girders south; p. 2; 'two half-through girders on the north approach'"
+     },
+     {
+      "title": "Peter A. Mazzeo, 'A Strength Evaluation of an Undergrade Concrete Arch Bridge' (MS thesis, Lehigh University, 1992)",
+      "url": "https://preserve.lehigh.edu/_flysystem/fedora/2023-11/preservebp-3100587.pdf",
+      "note": "approaches: 2 half-through girders north, 5 deck girders south; p. 4; 'consists of sixteen spans of various construction'"
+     },
+     {
+      "title": "Peter A. Mazzeo, 'A Strength Evaluation of an Undergrade Concrete Arch Bridge' (MS thesis, Lehigh University, 1992)",
+      "url": "https://preserve.lehigh.edu/_flysystem/fedora/2023-11/preservebp-3100587.pdf",
+      "note": "south_abutment: 56.4 m; p. 6; fig. 1.1.2 (derived: 292 px south of bent 1 on fig. 1.1.2, as pier_0)"
+     },
+     {
+      "title": "City of Philadelphia LiDAR, April 2025 (PASDA), as 1 m grids of its high-vegetation and building points (tools/make_tree_heights.py)",
+      "url": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7158",
+      "note": "the deck's edges and the frames on its piers, from the survey's 1 m grids"
+     }
+    ],
+    "bottom": {
+     "ref": "ground",
+     "h": 0.0
+    },
+    "top": {
+     "ref": "deck",
+     "h": -0.45
+    },
+    "bridge_material": "concrete",
+    "material_note": "HAER: reinforced concrete arches"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.2253808,
+       40.0230217
+      ],
+      [
+       -75.2253621,
+       40.0230074
+      ],
+      [
+       -75.2252781,
+       40.023072
+      ],
+      [
+       -75.2252968,
+       40.0230864
+      ],
+      [
+       -75.2253808,
+       40.0230217
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "frame at 72 m, right post",
+    "form": "bridge_block",
+    "start_year": 1918.0,
+    "end_year": 9999.0,
+    "level": 1,
+    "height_m": 26.7,
+    "height_source": "hung from the deck",
+    "footprint_method": "the survey sees the beam across the deck; the members' size by rule",
+    "position_error_m": 2.0,
+    "confidence": 1,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "WHYY, 'Manayunk Bridge reopens as a trail and a symbol of a changing economy' (2015)",
+      "url": "https://whyy.org/articles/manayunk-bridge-reopens-as-a-trail-and-a-symbol-of-a-changing-economy",
+      "note": "power_lines: carried on the bridge; 'still carries live power lines'"
+     },
+     {
+      "title": "City of Philadelphia LiDAR, April 2025 (PASDA), as 1 m grids of its high-vegetation and building points (tools/make_tree_heights.py)",
+      "url": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7158",
+      "note": "the deck's edges and the frames on its piers, from the survey's 1 m grids"
+     }
+    ],
+    "bottom": {
+     "ref": "deck",
+     "h": -0.9
+    },
+    "top": {
+     "ref": "deck",
+     "h": 10.65
+    },
+    "bridge_material": "steel",
+    "material_note": "no source read states it; steel by rule"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.2271816,
+       40.0272405
+      ],
+      [
+       -75.2271794,
+       40.0272369
+      ],
+      [
+       -75.2271746,
+       40.0272386
+      ],
+      [
+       -75.2271769,
+       40.0272423
+      ],
+      [
+       -75.2271816,
+       40.0272405
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "frame at 72 m, left post",
+    "form": "bridge_block",
+    "start_year": 1918.0,
+    "end_year": 9999.0,
+    "level": 1,
+    "height_m": 26.7,
+    "height_source": "hung from the deck",
+    "footprint_method": "the survey sees the beam across the deck; the members' size by rule",
+    "position_error_m": 2.0,
+    "confidence": 1,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "WHYY, 'Manayunk Bridge reopens as a trail and a symbol of a changing economy' (2015)",
+      "url": "https://whyy.org/articles/manayunk-bridge-reopens-as-a-trail-and-a-symbol-of-a-changing-economy",
+      "note": "power_lines: carried on the bridge; 'still carries live power lines'"
+     },
+     {
+      "title": "City of Philadelphia LiDAR, April 2025 (PASDA), as 1 m grids of its high-vegetation and building points (tools/make_tree_heights.py)",
+      "url": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7158",
+      "note": "the deck's edges and the frames on its piers, from the survey's 1 m grids"
+     }
+    ],
+    "bottom": {
+     "ref": "deck",
+     "h": -0.9
+    },
+    "top": {
+     "ref": "deck",
+     "h": 10.65
+    },
+    "bridge_material": "steel",
+    "material_note": "no source read states it; steel by rule"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.2270634,
+       40.0272843
+      ],
+      [
+       -75.2270611,
+       40.0272806
+      ],
+      [
+       -75.2270564,
+       40.0272824
+      ],
+      [
+       -75.2270587,
+       40.027286
+      ],
+      [
+       -75.2270634,
+       40.0272843
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "frame at 72 m, beam at 11 m",
+    "form": "bridge_block",
+    "start_year": 1918.0,
+    "end_year": 9999.0,
+    "level": 1,
+    "height_m": 26.7,
+    "height_source": "hung from the deck",
+    "footprint_method": "the survey sees the beam across the deck; the members' size by rule",
+    "position_error_m": 2.0,
+    "confidence": 1,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "WHYY, 'Manayunk Bridge reopens as a trail and a symbol of a changing economy' (2015)",
+      "url": "https://whyy.org/articles/manayunk-bridge-reopens-as-a-trail-and-a-symbol-of-a-changing-economy",
+      "note": "power_lines: carried on the bridge; 'still carries live power lines'"
+     },
+     {
+      "title": "City of Philadelphia LiDAR, April 2025 (PASDA), as 1 m grids of its high-vegetation and building points (tools/make_tree_heights.py)",
+      "url": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7158",
+      "note": "the deck's edges and the frames on its piers, from the survey's 1 m grids"
+     }
+    ],
+    "bottom": {
+     "ref": "deck",
+     "h": 10.05
+    },
+    "top": {
+     "ref": "deck",
+     "h": 10.65
+    },
+    "bridge_material": "steel",
+    "material_note": "no source read states it; steel by rule"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.2271793,
+       40.0272414
+      ],
+      [
+       -75.227177,
+       40.0272377
+      ],
+      [
+       -75.2270588,
+       40.0272815
+      ],
+      [
+       -75.227061,
+       40.0272851
+      ],
+      [
+       -75.2271793,
+       40.0272414
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "frame at 111 m, right post",
+    "form": "bridge_block",
+    "start_year": 1918.0,
+    "end_year": 9999.0,
+    "level": 1,
+    "height_m": 26.7,
+    "height_source": "hung from the deck",
+    "footprint_method": "the survey sees the beam across the deck; the members' size by rule",
+    "position_error_m": 2.0,
+    "confidence": 1,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "WHYY, 'Manayunk Bridge reopens as a trail and a symbol of a changing economy' (2015)",
+      "url": "https://whyy.org/articles/manayunk-bridge-reopens-as-a-trail-and-a-symbol-of-a-changing-economy",
+      "note": "power_lines: carried on the bridge; 'still carries live power lines'"
+     },
+     {
+      "title": "City of Philadelphia LiDAR, April 2025 (PASDA), as 1 m grids of its high-vegetation and building points (tools/make_tree_heights.py)",
+      "url": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7158",
+      "note": "the deck's edges and the frames on its piers, from the survey's 1 m grids"
+     }
+    ],
+    "bottom": {
+     "ref": "deck",
+     "h": -0.9
+    },
+    "top": {
+     "ref": "deck",
+     "h": 9.31
+    },
+    "bridge_material": "steel",
+    "material_note": "no source read states it; steel by rule"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.2270285,
+       40.0269476
+      ],
+      [
+       -75.2270269,
+       40.0269438
+      ],
+      [
+       -75.2270219,
+       40.0269451
+      ],
+      [
+       -75.2270235,
+       40.0269489
+      ],
+      [
+       -75.2270285,
+       40.0269476
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "frame at 111 m, left post",
+    "form": "bridge_block",
+    "start_year": 1918.0,
+    "end_year": 9999.0,
+    "level": 1,
+    "height_m": 26.7,
+    "height_source": "hung from the deck",
+    "footprint_method": "the survey sees the beam across the deck; the members' size by rule",
+    "position_error_m": 2.0,
+    "confidence": 1,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "WHYY, 'Manayunk Bridge reopens as a trail and a symbol of a changing economy' (2015)",
+      "url": "https://whyy.org/articles/manayunk-bridge-reopens-as-a-trail-and-a-symbol-of-a-changing-economy",
+      "note": "power_lines: carried on the bridge; 'still carries live power lines'"
+     },
+     {
+      "title": "City of Philadelphia LiDAR, April 2025 (PASDA), as 1 m grids of its high-vegetation and building points (tools/make_tree_heights.py)",
+      "url": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7158",
+      "note": "the deck's edges and the frames on its piers, from the survey's 1 m grids"
+     }
+    ],
+    "bottom": {
+     "ref": "deck",
+     "h": -0.9
+    },
+    "top": {
+     "ref": "deck",
+     "h": 9.31
+    },
+    "bridge_material": "steel",
+    "material_note": "no source read states it; steel by rule"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.2268847,
+       40.026935
+      ],
+      [
+       -75.226883,
+       40.0269312
+      ],
+      [
+       -75.226878,
+       40.0269324
+      ],
+      [
+       -75.2268797,
+       40.0269363
+      ],
+      [
+       -75.2268847,
+       40.026935
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "frame at 111 m, beam at 9 m",
+    "form": "bridge_block",
+    "start_year": 1918.0,
+    "end_year": 9999.0,
+    "level": 1,
+    "height_m": 26.7,
+    "height_source": "hung from the deck",
+    "footprint_method": "the survey sees the beam across the deck; the members' size by rule",
+    "position_error_m": 2.0,
+    "confidence": 1,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "WHYY, 'Manayunk Bridge reopens as a trail and a symbol of a changing economy' (2015)",
+      "url": "https://whyy.org/articles/manayunk-bridge-reopens-as-a-trail-and-a-symbol-of-a-changing-economy",
+      "note": "power_lines: carried on the bridge; 'still carries live power lines'"
+     },
+     {
+      "title": "City of Philadelphia LiDAR, April 2025 (PASDA), as 1 m grids of its high-vegetation and building points (tools/make_tree_heights.py)",
+      "url": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7158",
+      "note": "the deck's edges and the frames on its piers, from the survey's 1 m grids"
+     }
+    ],
+    "bottom": {
+     "ref": "deck",
+     "h": 8.71
+    },
+    "top": {
+     "ref": "deck",
+     "h": 9.31
+    },
+    "bridge_material": "steel",
+    "material_note": "no source read states it; steel by rule"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.227026,
+       40.0269483
+      ],
+      [
+       -75.2270244,
+       40.0269444
+      ],
+      [
+       -75.2268805,
+       40.0269318
+      ],
+      [
+       -75.2268822,
+       40.0269356
+      ],
+      [
+       -75.227026,
+       40.0269483
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "frame at 147 m, right post",
+    "form": "bridge_block",
+    "start_year": 1918.0,
+    "end_year": 9999.0,
+    "level": 1,
+    "height_m": 26.7,
+    "height_source": "hung from the deck",
+    "footprint_method": "the survey sees the beam across the deck; the members' size by rule",
+    "position_error_m": 2.0,
+    "confidence": 1,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "WHYY, 'Manayunk Bridge reopens as a trail and a symbol of a changing economy' (2015)",
+      "url": "https://whyy.org/articles/manayunk-bridge-reopens-as-a-trail-and-a-symbol-of-a-changing-economy",
+      "note": "power_lines: carried on the bridge; 'still carries live power lines'"
+     },
+     {
+      "title": "City of Philadelphia LiDAR, April 2025 (PASDA), as 1 m grids of its high-vegetation and building points (tools/make_tree_heights.py)",
+      "url": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7158",
+      "note": "the deck's edges and the frames on its piers, from the survey's 1 m grids"
+     }
+    ],
+    "bottom": {
+     "ref": "deck",
+     "h": -0.9
+    },
+    "top": {
+     "ref": "deck",
+     "h": 29.82
+    },
+    "bridge_material": "steel",
+    "material_note": "no source read states it; steel by rule"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.2269184,
+       40.0266387
+      ],
+      [
+       -75.2269172,
+       40.0266348
+      ],
+      [
+       -75.2269121,
+       40.0266357
+      ],
+      [
+       -75.2269132,
+       40.0266396
+      ],
+      [
+       -75.2269184,
+       40.0266387
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "frame at 147 m, left post",
+    "form": "bridge_block",
+    "start_year": 1918.0,
+    "end_year": 9999.0,
+    "level": 1,
+    "height_m": 26.7,
+    "height_source": "hung from the deck",
+    "footprint_method": "the survey sees the beam across the deck; the members' size by rule",
+    "position_error_m": 2.0,
+    "confidence": 1,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "WHYY, 'Manayunk Bridge reopens as a trail and a symbol of a changing economy' (2015)",
+      "url": "https://whyy.org/articles/manayunk-bridge-reopens-as-a-trail-and-a-symbol-of-a-changing-economy",
+      "note": "power_lines: carried on the bridge; 'still carries live power lines'"
+     },
+     {
+      "title": "City of Philadelphia LiDAR, April 2025 (PASDA), as 1 m grids of its high-vegetation and building points (tools/make_tree_heights.py)",
+      "url": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7158",
+      "note": "the deck's edges and the frames on its piers, from the survey's 1 m grids"
+     }
+    ],
+    "bottom": {
+     "ref": "deck",
+     "h": -0.9
+    },
+    "top": {
+     "ref": "deck",
+     "h": 29.82
+    },
+    "bridge_material": "steel",
+    "material_note": "no source read states it; steel by rule"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.2267775,
+       40.0266128
+      ],
+      [
+       -75.2267766,
+       40.0266088
+      ],
+      [
+       -75.2267714,
+       40.0266095
+      ],
+      [
+       -75.2267723,
+       40.0266135
+      ],
+      [
+       -75.2267775,
+       40.0266128
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "frame at 147 m, beam at 7 m",
+    "form": "bridge_block",
+    "start_year": 1918.0,
+    "end_year": 9999.0,
+    "level": 1,
+    "height_m": 26.7,
+    "height_source": "hung from the deck",
+    "footprint_method": "the survey sees the beam across the deck; the members' size by rule",
+    "position_error_m": 2.0,
+    "confidence": 1,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "WHYY, 'Manayunk Bridge reopens as a trail and a symbol of a changing economy' (2015)",
+      "url": "https://whyy.org/articles/manayunk-bridge-reopens-as-a-trail-and-a-symbol-of-a-changing-economy",
+      "note": "power_lines: carried on the bridge; 'still carries live power lines'"
+     },
+     {
+      "title": "City of Philadelphia LiDAR, April 2025 (PASDA), as 1 m grids of its high-vegetation and building points (tools/make_tree_heights.py)",
+      "url": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7158",
+      "note": "the deck's edges and the frames on its piers, from the survey's 1 m grids"
+     }
+    ],
+    "bottom": {
+     "ref": "deck",
+     "h": 6.77
+    },
+    "top": {
+     "ref": "deck",
+     "h": 7.37
+    },
+    "bridge_material": "steel",
+    "material_note": "no source read states it; steel by rule"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.2269158,
+       40.0266392
+      ],
+      [
+       -75.2269147,
+       40.0266352
+      ],
+      [
+       -75.226774,
+       40.0266092
+      ],
+      [
+       -75.2267749,
+       40.0266132
+      ],
+      [
+       -75.2269158,
+       40.0266392
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "frame at 147 m, beam at 28 m",
+    "form": "bridge_block",
+    "start_year": 1918.0,
+    "end_year": 9999.0,
+    "level": 1,
+    "height_m": 26.7,
+    "height_source": "hung from the deck",
+    "footprint_method": "the survey sees the beam across the deck; the members' size by rule",
+    "position_error_m": 2.0,
+    "confidence": 1,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "WHYY, 'Manayunk Bridge reopens as a trail and a symbol of a changing economy' (2015)",
+      "url": "https://whyy.org/articles/manayunk-bridge-reopens-as-a-trail-and-a-symbol-of-a-changing-economy",
+      "note": "power_lines: carried on the bridge; 'still carries live power lines'"
+     },
+     {
+      "title": "City of Philadelphia LiDAR, April 2025 (PASDA), as 1 m grids of its high-vegetation and building points (tools/make_tree_heights.py)",
+      "url": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7158",
+      "note": "the deck's edges and the frames on its piers, from the survey's 1 m grids"
+     }
+    ],
+    "bottom": {
+     "ref": "deck",
+     "h": 27.22
+    },
+    "top": {
+     "ref": "deck",
+     "h": 27.82
+    },
+    "bridge_material": "steel",
+    "material_note": "no source read states it; steel by rule"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.2269158,
+       40.0266392
+      ],
+      [
+       -75.2269147,
+       40.0266352
+      ],
+      [
+       -75.226774,
+       40.0266092
+      ],
+      [
+       -75.2267749,
+       40.0266132
+      ],
+      [
+       -75.2269158,
+       40.0266392
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "frame at 188 m, right post",
+    "form": "bridge_block",
+    "start_year": 1918.0,
+    "end_year": 9999.0,
+    "level": 1,
+    "height_m": 26.7,
+    "height_source": "hung from the deck",
+    "footprint_method": "the survey sees the beam across the deck; the members' size by rule",
+    "position_error_m": 2.0,
+    "confidence": 1,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "WHYY, 'Manayunk Bridge reopens as a trail and a symbol of a changing economy' (2015)",
+      "url": "https://whyy.org/articles/manayunk-bridge-reopens-as-a-trail-and-a-symbol-of-a-changing-economy",
+      "note": "power_lines: carried on the bridge; 'still carries live power lines'"
+     },
+     {
+      "title": "City of Philadelphia LiDAR, April 2025 (PASDA), as 1 m grids of its high-vegetation and building points (tools/make_tree_heights.py)",
+      "url": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7158",
+      "note": "the deck's edges and the frames on its piers, from the survey's 1 m grids"
+     }
+    ],
+    "bottom": {
+     "ref": "deck",
+     "h": -0.9
+    },
+    "top": {
+     "ref": "deck",
+     "h": 9.64
+    },
+    "bridge_material": "steel",
+    "material_note": "no source read states it; steel by rule"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.2268409,
+       40.0262753
+      ],
+      [
+       -75.2268402,
+       40.0262713
+      ],
+      [
+       -75.2268349,
+       40.0262718
+      ],
+      [
+       -75.2268357,
+       40.0262758
+      ],
+      [
+       -75.2268409,
+       40.0262753
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "frame at 188 m, left post",
+    "form": "bridge_block",
+    "start_year": 1918.0,
+    "end_year": 9999.0,
+    "level": 1,
+    "height_m": 26.7,
+    "height_source": "hung from the deck",
+    "footprint_method": "the survey sees the beam across the deck; the members' size by rule",
+    "position_error_m": 2.0,
+    "confidence": 1,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "WHYY, 'Manayunk Bridge reopens as a trail and a symbol of a changing economy' (2015)",
+      "url": "https://whyy.org/articles/manayunk-bridge-reopens-as-a-trail-and-a-symbol-of-a-changing-economy",
+      "note": "power_lines: carried on the bridge; 'still carries live power lines'"
+     },
+     {
+      "title": "City of Philadelphia LiDAR, April 2025 (PASDA), as 1 m grids of its high-vegetation and building points (tools/make_tree_heights.py)",
+      "url": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7158",
+      "note": "the deck's edges and the frames on its piers, from the survey's 1 m grids"
+     }
+    ],
+    "bottom": {
+     "ref": "deck",
+     "h": -0.9
+    },
+    "top": {
+     "ref": "deck",
+     "h": 9.64
+    },
+    "bridge_material": "steel",
+    "material_note": "no source read states it; steel by rule"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.2267025,
+       40.0262424
+      ],
+      [
+       -75.2267018,
+       40.0262384
+      ],
+      [
+       -75.2266966,
+       40.026239
+      ],
+      [
+       -75.2266973,
+       40.026243
+      ],
+      [
+       -75.2267025,
+       40.0262424
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "frame at 188 m, beam at 10 m",
+    "form": "bridge_block",
+    "start_year": 1918.0,
+    "end_year": 9999.0,
+    "level": 1,
+    "height_m": 26.7,
+    "height_source": "hung from the deck",
+    "footprint_method": "the survey sees the beam across the deck; the members' size by rule",
+    "position_error_m": 2.0,
+    "confidence": 1,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "WHYY, 'Manayunk Bridge reopens as a trail and a symbol of a changing economy' (2015)",
+      "url": "https://whyy.org/articles/manayunk-bridge-reopens-as-a-trail-and-a-symbol-of-a-changing-economy",
+      "note": "power_lines: carried on the bridge; 'still carries live power lines'"
+     },
+     {
+      "title": "City of Philadelphia LiDAR, April 2025 (PASDA), as 1 m grids of its high-vegetation and building points (tools/make_tree_heights.py)",
+      "url": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7158",
+      "note": "the deck's edges and the frames on its piers, from the survey's 1 m grids"
+     }
+    ],
+    "bottom": {
+     "ref": "deck",
+     "h": 9.04
+    },
+    "top": {
+     "ref": "deck",
+     "h": 9.64
+    },
+    "bridge_material": "steel",
+    "material_note": "no source read states it; steel by rule"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.2268383,
+       40.0262755
+      ],
+      [
+       -75.2268375,
+       40.0262715
+      ],
+      [
+       -75.2266992,
+       40.0262387
+      ],
+      [
+       -75.2266999,
+       40.0262427
+      ],
+      [
+       -75.2268383,
+       40.0262755
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "frame at 240 m, right post",
+    "form": "bridge_block",
+    "start_year": 1918.0,
+    "end_year": 9999.0,
+    "level": 1,
+    "height_m": 26.7,
+    "height_source": "hung from the deck",
+    "footprint_method": "the survey sees the beam across the deck; the members' size by rule",
+    "position_error_m": 2.0,
+    "confidence": 1,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "WHYY, 'Manayunk Bridge reopens as a trail and a symbol of a changing economy' (2015)",
+      "url": "https://whyy.org/articles/manayunk-bridge-reopens-as-a-trail-and-a-symbol-of-a-changing-economy",
+      "note": "power_lines: carried on the bridge; 'still carries live power lines'"
+     },
+     {
+      "title": "City of Philadelphia LiDAR, April 2025 (PASDA), as 1 m grids of its high-vegetation and building points (tools/make_tree_heights.py)",
+      "url": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7158",
+      "note": "the deck's edges and the frames on its piers, from the survey's 1 m grids"
+     }
+    ],
+    "bottom": {
+     "ref": "deck",
+     "h": -0.9
+    },
+    "top": {
+     "ref": "deck",
+     "h": 23.84
+    },
+    "bridge_material": "steel",
+    "material_note": "no source read states it; steel by rule"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.2267578,
+       40.0258116
+      ],
+      [
+       -75.2267571,
+       40.0258076
+      ],
+      [
+       -75.2267518,
+       40.0258081
+      ],
+      [
+       -75.2267526,
+       40.0258122
+      ],
+      [
+       -75.2267578,
+       40.0258116
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "frame at 240 m, left post",
+    "form": "bridge_block",
+    "start_year": 1918.0,
+    "end_year": 9999.0,
+    "level": 1,
+    "height_m": 26.7,
+    "height_source": "hung from the deck",
+    "footprint_method": "the survey sees the beam across the deck; the members' size by rule",
+    "position_error_m": 2.0,
+    "confidence": 1,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "WHYY, 'Manayunk Bridge reopens as a trail and a symbol of a changing economy' (2015)",
+      "url": "https://whyy.org/articles/manayunk-bridge-reopens-as-a-trail-and-a-symbol-of-a-changing-economy",
+      "note": "power_lines: carried on the bridge; 'still carries live power lines'"
+     },
+     {
+      "title": "City of Philadelphia LiDAR, April 2025 (PASDA), as 1 m grids of its high-vegetation and building points (tools/make_tree_heights.py)",
+      "url": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7158",
+      "note": "the deck's edges and the frames on its piers, from the survey's 1 m grids"
+     }
+    ],
+    "bottom": {
+     "ref": "deck",
+     "h": -0.9
+    },
+    "top": {
+     "ref": "deck",
+     "h": 23.84
+    },
+    "bridge_material": "steel",
+    "material_note": "no source read states it; steel by rule"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.2266196,
+       40.0257786
+      ],
+      [
+       -75.2266189,
+       40.0257746
+      ],
+      [
+       -75.2266137,
+       40.0257751
+      ],
+      [
+       -75.2266144,
+       40.0257791
+      ],
+      [
+       -75.2266196,
+       40.0257786
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "frame at 240 m, beam at 8 m",
+    "form": "bridge_block",
+    "start_year": 1918.0,
+    "end_year": 9999.0,
+    "level": 1,
+    "height_m": 26.7,
+    "height_source": "hung from the deck",
+    "footprint_method": "the survey sees the beam across the deck; the members' size by rule",
+    "position_error_m": 2.0,
+    "confidence": 1,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "WHYY, 'Manayunk Bridge reopens as a trail and a symbol of a changing economy' (2015)",
+      "url": "https://whyy.org/articles/manayunk-bridge-reopens-as-a-trail-and-a-symbol-of-a-changing-economy",
+      "note": "power_lines: carried on the bridge; 'still carries live power lines'"
+     },
+     {
+      "title": "City of Philadelphia LiDAR, April 2025 (PASDA), as 1 m grids of its high-vegetation and building points (tools/make_tree_heights.py)",
+      "url": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7158",
+      "note": "the deck's edges and the frames on its piers, from the survey's 1 m grids"
+     }
+    ],
+    "bottom": {
+     "ref": "deck",
+     "h": 7.79
+    },
+    "top": {
+     "ref": "deck",
+     "h": 8.39
+    },
+    "bridge_material": "steel",
+    "material_note": "no source read states it; steel by rule"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.2267552,
+       40.0258119
+      ],
+      [
+       -75.2267545,
+       40.0258079
+      ],
+      [
+       -75.2266163,
+       40.0257748
+      ],
+      [
+       -75.226617,
+       40.0257789
+      ],
+      [
+       -75.2267552,
+       40.0258119
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "frame at 240 m, beam at 22 m",
+    "form": "bridge_block",
+    "start_year": 1918.0,
+    "end_year": 9999.0,
+    "level": 1,
+    "height_m": 26.7,
+    "height_source": "hung from the deck",
+    "footprint_method": "the survey sees the beam across the deck; the members' size by rule",
+    "position_error_m": 2.0,
+    "confidence": 1,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "WHYY, 'Manayunk Bridge reopens as a trail and a symbol of a changing economy' (2015)",
+      "url": "https://whyy.org/articles/manayunk-bridge-reopens-as-a-trail-and-a-symbol-of-a-changing-economy",
+      "note": "power_lines: carried on the bridge; 'still carries live power lines'"
+     },
+     {
+      "title": "City of Philadelphia LiDAR, April 2025 (PASDA), as 1 m grids of its high-vegetation and building points (tools/make_tree_heights.py)",
+      "url": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7158",
+      "note": "the deck's edges and the frames on its piers, from the survey's 1 m grids"
+     }
+    ],
+    "bottom": {
+     "ref": "deck",
+     "h": 21.24
+    },
+    "top": {
+     "ref": "deck",
+     "h": 21.84
+    },
+    "bridge_material": "steel",
+    "material_note": "no source read states it; steel by rule"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.2267552,
+       40.0258119
+      ],
+      [
+       -75.2267545,
+       40.0258079
+      ],
+      [
+       -75.2266163,
+       40.0257748
+      ],
+      [
+       -75.226617,
+       40.0257789
+      ],
+      [
+       -75.2267552,
+       40.0258119
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "frame at 292 m, right post",
+    "form": "bridge_block",
+    "start_year": 1918.0,
+    "end_year": 9999.0,
+    "level": 1,
+    "height_m": 26.7,
+    "height_source": "hung from the deck",
+    "footprint_method": "the survey sees the beam across the deck; the members' size by rule",
+    "position_error_m": 2.0,
+    "confidence": 1,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "WHYY, 'Manayunk Bridge reopens as a trail and a symbol of a changing economy' (2015)",
+      "url": "https://whyy.org/articles/manayunk-bridge-reopens-as-a-trail-and-a-symbol-of-a-changing-economy",
+      "note": "power_lines: carried on the bridge; 'still carries live power lines'"
+     },
+     {
+      "title": "City of Philadelphia LiDAR, April 2025 (PASDA), as 1 m grids of its high-vegetation and building points (tools/make_tree_heights.py)",
+      "url": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7158",
+      "note": "the deck's edges and the frames on its piers, from the survey's 1 m grids"
+     }
+    ],
+    "bottom": {
+     "ref": "deck",
+     "h": -0.9
+    },
+    "top": {
+     "ref": "deck",
+     "h": 22.17
+    },
+    "bridge_material": "steel",
+    "material_note": "no source read states it; steel by rule"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.2266775,
+       40.0253514
+      ],
+      [
+       -75.2266768,
+       40.0253474
+      ],
+      [
+       -75.2266716,
+       40.0253479
+      ],
+      [
+       -75.2266723,
+       40.0253519
+      ],
+      [
+       -75.2266775,
+       40.0253514
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "frame at 292 m, left post",
+    "form": "bridge_block",
+    "start_year": 1918.0,
+    "end_year": 9999.0,
+    "level": 1,
+    "height_m": 26.7,
+    "height_source": "hung from the deck",
+    "footprint_method": "the survey sees the beam across the deck; the members' size by rule",
+    "position_error_m": 2.0,
+    "confidence": 1,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "WHYY, 'Manayunk Bridge reopens as a trail and a symbol of a changing economy' (2015)",
+      "url": "https://whyy.org/articles/manayunk-bridge-reopens-as-a-trail-and-a-symbol-of-a-changing-economy",
+      "note": "power_lines: carried on the bridge; 'still carries live power lines'"
+     },
+     {
+      "title": "City of Philadelphia LiDAR, April 2025 (PASDA), as 1 m grids of its high-vegetation and building points (tools/make_tree_heights.py)",
+      "url": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7158",
+      "note": "the deck's edges and the frames on its piers, from the survey's 1 m grids"
+     }
+    ],
+    "bottom": {
+     "ref": "deck",
+     "h": -0.9
+    },
+    "top": {
+     "ref": "deck",
+     "h": 22.17
+    },
+    "bridge_material": "steel",
+    "material_note": "no source read states it; steel by rule"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.2265393,
+       40.0253185
+      ],
+      [
+       -75.2265386,
+       40.0253145
+      ],
+      [
+       -75.2265334,
+       40.0253151
+      ],
+      [
+       -75.2265341,
+       40.025319
+      ],
+      [
+       -75.2265393,
+       40.0253185
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "frame at 292 m, beam at 9 m",
+    "form": "bridge_block",
+    "start_year": 1918.0,
+    "end_year": 9999.0,
+    "level": 1,
+    "height_m": 26.7,
+    "height_source": "hung from the deck",
+    "footprint_method": "the survey sees the beam across the deck; the members' size by rule",
+    "position_error_m": 2.0,
+    "confidence": 1,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "WHYY, 'Manayunk Bridge reopens as a trail and a symbol of a changing economy' (2015)",
+      "url": "https://whyy.org/articles/manayunk-bridge-reopens-as-a-trail-and-a-symbol-of-a-changing-economy",
+      "note": "power_lines: carried on the bridge; 'still carries live power lines'"
+     },
+     {
+      "title": "City of Philadelphia LiDAR, April 2025 (PASDA), as 1 m grids of its high-vegetation and building points (tools/make_tree_heights.py)",
+      "url": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7158",
+      "note": "the deck's edges and the frames on its piers, from the survey's 1 m grids"
+     }
+    ],
+    "bottom": {
+     "ref": "deck",
+     "h": 7.95
+    },
+    "top": {
+     "ref": "deck",
+     "h": 8.55
+    },
+    "bridge_material": "steel",
+    "material_note": "no source read states it; steel by rule"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.2266749,
+       40.0253517
+      ],
+      [
+       -75.2266742,
+       40.0253477
+      ],
+      [
+       -75.226536,
+       40.0253148
+      ],
+      [
+       -75.2265367,
+       40.0253188
+      ],
+      [
+       -75.2266749,
+       40.0253517
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "frame at 292 m, beam at 20 m",
+    "form": "bridge_block",
+    "start_year": 1918.0,
+    "end_year": 9999.0,
+    "level": 1,
+    "height_m": 26.7,
+    "height_source": "hung from the deck",
+    "footprint_method": "the survey sees the beam across the deck; the members' size by rule",
+    "position_error_m": 2.0,
+    "confidence": 1,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "WHYY, 'Manayunk Bridge reopens as a trail and a symbol of a changing economy' (2015)",
+      "url": "https://whyy.org/articles/manayunk-bridge-reopens-as-a-trail-and-a-symbol-of-a-changing-economy",
+      "note": "power_lines: carried on the bridge; 'still carries live power lines'"
+     },
+     {
+      "title": "City of Philadelphia LiDAR, April 2025 (PASDA), as 1 m grids of its high-vegetation and building points (tools/make_tree_heights.py)",
+      "url": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7158",
+      "note": "the deck's edges and the frames on its piers, from the survey's 1 m grids"
+     }
+    ],
+    "bottom": {
+     "ref": "deck",
+     "h": 19.57
+    },
+    "top": {
+     "ref": "deck",
+     "h": 20.17
+    },
+    "bridge_material": "steel",
+    "material_note": "no source read states it; steel by rule"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.2266749,
+       40.0253517
+      ],
+      [
+       -75.2266742,
+       40.0253477
+      ],
+      [
+       -75.226536,
+       40.0253148
+      ],
+      [
+       -75.2265367,
+       40.0253188
+      ],
+      [
+       -75.2266749,
+       40.0253517
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "frame at 344 m, right post",
+    "form": "bridge_block",
+    "start_year": 1918.0,
+    "end_year": 9999.0,
+    "level": 1,
+    "height_m": 26.7,
+    "height_source": "hung from the deck",
+    "footprint_method": "the survey sees the beam across the deck; the members' size by rule",
+    "position_error_m": 2.0,
+    "confidence": 1,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "WHYY, 'Manayunk Bridge reopens as a trail and a symbol of a changing economy' (2015)",
+      "url": "https://whyy.org/articles/manayunk-bridge-reopens-as-a-trail-and-a-symbol-of-a-changing-economy",
+      "note": "power_lines: carried on the bridge; 'still carries live power lines'"
+     },
+     {
+      "title": "City of Philadelphia LiDAR, April 2025 (PASDA), as 1 m grids of its high-vegetation and building points (tools/make_tree_heights.py)",
+      "url": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7158",
+      "note": "the deck's edges and the frames on its piers, from the survey's 1 m grids"
+     }
+    ],
+    "bottom": {
+     "ref": "deck",
+     "h": -0.9
+    },
+    "top": {
+     "ref": "deck",
+     "h": 21.57
+    },
+    "bridge_material": "steel",
+    "material_note": "no source read states it; steel by rule"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.2265927,
+       40.0248873
+      ],
+      [
+       -75.226592,
+       40.0248833
+      ],
+      [
+       -75.2265868,
+       40.0248839
+      ],
+      [
+       -75.2265875,
+       40.0248879
+      ],
+      [
+       -75.2265927,
+       40.0248873
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "frame at 344 m, left post",
+    "form": "bridge_block",
+    "start_year": 1918.0,
+    "end_year": 9999.0,
+    "level": 1,
+    "height_m": 26.7,
+    "height_source": "hung from the deck",
+    "footprint_method": "the survey sees the beam across the deck; the members' size by rule",
+    "position_error_m": 2.0,
+    "confidence": 1,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "WHYY, 'Manayunk Bridge reopens as a trail and a symbol of a changing economy' (2015)",
+      "url": "https://whyy.org/articles/manayunk-bridge-reopens-as-a-trail-and-a-symbol-of-a-changing-economy",
+      "note": "power_lines: carried on the bridge; 'still carries live power lines'"
+     },
+     {
+      "title": "City of Philadelphia LiDAR, April 2025 (PASDA), as 1 m grids of its high-vegetation and building points (tools/make_tree_heights.py)",
+      "url": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7158",
+      "note": "the deck's edges and the frames on its piers, from the survey's 1 m grids"
+     }
+    ],
+    "bottom": {
+     "ref": "deck",
+     "h": -0.9
+    },
+    "top": {
+     "ref": "deck",
+     "h": 21.57
+    },
+    "bridge_material": "steel",
+    "material_note": "no source read states it; steel by rule"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.2264543,
+       40.0248548
+      ],
+      [
+       -75.2264535,
+       40.0248508
+      ],
+      [
+       -75.2264483,
+       40.0248514
+      ],
+      [
+       -75.226449,
+       40.0248554
+      ],
+      [
+       -75.2264543,
+       40.0248548
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "frame at 344 m, beam at 8 m",
+    "form": "bridge_block",
+    "start_year": 1918.0,
+    "end_year": 9999.0,
+    "level": 1,
+    "height_m": 26.7,
+    "height_source": "hung from the deck",
+    "footprint_method": "the survey sees the beam across the deck; the members' size by rule",
+    "position_error_m": 2.0,
+    "confidence": 1,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "WHYY, 'Manayunk Bridge reopens as a trail and a symbol of a changing economy' (2015)",
+      "url": "https://whyy.org/articles/manayunk-bridge-reopens-as-a-trail-and-a-symbol-of-a-changing-economy",
+      "note": "power_lines: carried on the bridge; 'still carries live power lines'"
+     },
+     {
+      "title": "City of Philadelphia LiDAR, April 2025 (PASDA), as 1 m grids of its high-vegetation and building points (tools/make_tree_heights.py)",
+      "url": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7158",
+      "note": "the deck's edges and the frames on its piers, from the survey's 1 m grids"
+     }
+    ],
+    "bottom": {
+     "ref": "deck",
+     "h": 7.87
+    },
+    "top": {
+     "ref": "deck",
+     "h": 8.47
+    },
+    "bridge_material": "steel",
+    "material_note": "no source read states it; steel by rule"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.2265901,
+       40.0248876
+      ],
+      [
+       -75.2265894,
+       40.0248836
+      ],
+      [
+       -75.2264509,
+       40.0248511
+      ],
+      [
+       -75.2264517,
+       40.0248551
+      ],
+      [
+       -75.2265901,
+       40.0248876
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "frame at 344 m, beam at 20 m",
+    "form": "bridge_block",
+    "start_year": 1918.0,
+    "end_year": 9999.0,
+    "level": 1,
+    "height_m": 26.7,
+    "height_source": "hung from the deck",
+    "footprint_method": "the survey sees the beam across the deck; the members' size by rule",
+    "position_error_m": 2.0,
+    "confidence": 1,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "WHYY, 'Manayunk Bridge reopens as a trail and a symbol of a changing economy' (2015)",
+      "url": "https://whyy.org/articles/manayunk-bridge-reopens-as-a-trail-and-a-symbol-of-a-changing-economy",
+      "note": "power_lines: carried on the bridge; 'still carries live power lines'"
+     },
+     {
+      "title": "City of Philadelphia LiDAR, April 2025 (PASDA), as 1 m grids of its high-vegetation and building points (tools/make_tree_heights.py)",
+      "url": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7158",
+      "note": "the deck's edges and the frames on its piers, from the survey's 1 m grids"
+     }
+    ],
+    "bottom": {
+     "ref": "deck",
+     "h": 18.97
+    },
+    "top": {
+     "ref": "deck",
+     "h": 19.57
+    },
+    "bridge_material": "steel",
+    "material_note": "no source read states it; steel by rule"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.2265901,
+       40.0248876
+      ],
+      [
+       -75.2265894,
+       40.0248836
+      ],
+      [
+       -75.2264509,
+       40.0248511
+      ],
+      [
+       -75.2264517,
+       40.0248551
+      ],
+      [
+       -75.2265901,
+       40.0248876
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "frame at 385 m, right post",
+    "form": "bridge_block",
+    "start_year": 1918.0,
+    "end_year": 9999.0,
+    "level": 1,
+    "height_m": 26.7,
+    "height_source": "hung from the deck",
+    "footprint_method": "the survey sees the beam across the deck; the members' size by rule",
+    "position_error_m": 2.0,
+    "confidence": 1,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "WHYY, 'Manayunk Bridge reopens as a trail and a symbol of a changing economy' (2015)",
+      "url": "https://whyy.org/articles/manayunk-bridge-reopens-as-a-trail-and-a-symbol-of-a-changing-economy",
+      "note": "power_lines: carried on the bridge; 'still carries live power lines'"
+     },
+     {
+      "title": "City of Philadelphia LiDAR, April 2025 (PASDA), as 1 m grids of its high-vegetation and building points (tools/make_tree_heights.py)",
+      "url": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7158",
+      "note": "the deck's edges and the frames on its piers, from the survey's 1 m grids"
+     }
+    ],
+    "bottom": {
+     "ref": "deck",
+     "h": -0.9
+    },
+    "top": {
+     "ref": "deck",
+     "h": 11.68
+    },
+    "bridge_material": "steel",
+    "material_note": "no source read states it; steel by rule"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.2265132,
+       40.0245136
+      ],
+      [
+       -75.2265121,
+       40.0245097
+      ],
+      [
+       -75.2265069,
+       40.0245105
+      ],
+      [
+       -75.226508,
+       40.0245145
+      ],
+      [
+       -75.2265132,
+       40.0245136
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "frame at 385 m, left post",
+    "form": "bridge_block",
+    "start_year": 1918.0,
+    "end_year": 9999.0,
+    "level": 1,
+    "height_m": 26.7,
+    "height_source": "hung from the deck",
+    "footprint_method": "the survey sees the beam across the deck; the members' size by rule",
+    "position_error_m": 2.0,
+    "confidence": 1,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "WHYY, 'Manayunk Bridge reopens as a trail and a symbol of a changing economy' (2015)",
+      "url": "https://whyy.org/articles/manayunk-bridge-reopens-as-a-trail-and-a-symbol-of-a-changing-economy",
+      "note": "power_lines: carried on the bridge; 'still carries live power lines'"
+     },
+     {
+      "title": "City of Philadelphia LiDAR, April 2025 (PASDA), as 1 m grids of its high-vegetation and building points (tools/make_tree_heights.py)",
+      "url": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7158",
+      "note": "the deck's edges and the frames on its piers, from the survey's 1 m grids"
+     }
+    ],
+    "bottom": {
+     "ref": "deck",
+     "h": -0.9
+    },
+    "top": {
+     "ref": "deck",
+     "h": 11.68
+    },
+    "bridge_material": "steel",
+    "material_note": "no source read states it; steel by rule"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.2263722,
+       40.0244885
+      ],
+      [
+       -75.2263711,
+       40.0244845
+      ],
+      [
+       -75.2263659,
+       40.0244854
+      ],
+      [
+       -75.226367,
+       40.0244893
+      ],
+      [
+       -75.2263722,
+       40.0244885
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "frame at 385 m, beam at 12 m",
+    "form": "bridge_block",
+    "start_year": 1918.0,
+    "end_year": 9999.0,
+    "level": 1,
+    "height_m": 26.7,
+    "height_source": "hung from the deck",
+    "footprint_method": "the survey sees the beam across the deck; the members' size by rule",
+    "position_error_m": 2.0,
+    "confidence": 1,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "WHYY, 'Manayunk Bridge reopens as a trail and a symbol of a changing economy' (2015)",
+      "url": "https://whyy.org/articles/manayunk-bridge-reopens-as-a-trail-and-a-symbol-of-a-changing-economy",
+      "note": "power_lines: carried on the bridge; 'still carries live power lines'"
+     },
+     {
+      "title": "City of Philadelphia LiDAR, April 2025 (PASDA), as 1 m grids of its high-vegetation and building points (tools/make_tree_heights.py)",
+      "url": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7158",
+      "note": "the deck's edges and the frames on its piers, from the survey's 1 m grids"
+     }
+    ],
+    "bottom": {
+     "ref": "deck",
+     "h": 11.08
+    },
+    "top": {
+     "ref": "deck",
+     "h": 11.68
+    },
+    "bridge_material": "steel",
+    "material_note": "no source read states it; steel by rule"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.2265106,
+       40.024514
+      ],
+      [
+       -75.2265095,
+       40.0245101
+      ],
+      [
+       -75.2263685,
+       40.024485
+      ],
+      [
+       -75.2263696,
+       40.0244889
+      ],
+      [
+       -75.2265106,
+       40.024514
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "frame at 416 m, right post",
+    "form": "bridge_block",
+    "start_year": 1918.0,
+    "end_year": 9999.0,
+    "level": 1,
+    "height_m": 26.7,
+    "height_source": "hung from the deck",
+    "footprint_method": "the survey sees the beam across the deck; the members' size by rule",
+    "position_error_m": 2.0,
+    "confidence": 1,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "WHYY, 'Manayunk Bridge reopens as a trail and a symbol of a changing economy' (2015)",
+      "url": "https://whyy.org/articles/manayunk-bridge-reopens-as-a-trail-and-a-symbol-of-a-changing-economy",
+      "note": "power_lines: carried on the bridge; 'still carries live power lines'"
+     },
+     {
+      "title": "City of Philadelphia LiDAR, April 2025 (PASDA), as 1 m grids of its high-vegetation and building points (tools/make_tree_heights.py)",
+      "url": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7158",
+      "note": "the deck's edges and the frames on its piers, from the survey's 1 m grids"
+     }
+    ],
+    "bottom": {
+     "ref": "deck",
+     "h": -0.9
+    },
+    "top": {
+     "ref": "deck",
+     "h": 18.85
+    },
+    "bridge_material": "steel",
+    "material_note": "no source read states it; steel by rule"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.2264205,
+       40.0242369
+      ],
+      [
+       -75.2264188,
+       40.0242331
+      ],
+      [
+       -75.2264138,
+       40.0242344
+      ],
+      [
+       -75.2264155,
+       40.0242382
+      ],
+      [
+       -75.2264205,
+       40.0242369
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "frame at 416 m, left post",
+    "form": "bridge_block",
+    "start_year": 1918.0,
+    "end_year": 9999.0,
+    "level": 1,
+    "height_m": 26.7,
+    "height_source": "hung from the deck",
+    "footprint_method": "the survey sees the beam across the deck; the members' size by rule",
+    "position_error_m": 2.0,
+    "confidence": 1,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "WHYY, 'Manayunk Bridge reopens as a trail and a symbol of a changing economy' (2015)",
+      "url": "https://whyy.org/articles/manayunk-bridge-reopens-as-a-trail-and-a-symbol-of-a-changing-economy",
+      "note": "power_lines: carried on the bridge; 'still carries live power lines'"
+     },
+     {
+      "title": "City of Philadelphia LiDAR, April 2025 (PASDA), as 1 m grids of its high-vegetation and building points (tools/make_tree_heights.py)",
+      "url": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7158",
+      "note": "the deck's edges and the frames on its piers, from the survey's 1 m grids"
+     }
+    ],
+    "bottom": {
+     "ref": "deck",
+     "h": -0.9
+    },
+    "top": {
+     "ref": "deck",
+     "h": 18.85
+    },
+    "bridge_material": "steel",
+    "material_note": "no source read states it; steel by rule"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.2262766,
+       40.0242243
+      ],
+      [
+       -75.2262749,
+       40.0242205
+      ],
+      [
+       -75.2262699,
+       40.0242217
+      ],
+      [
+       -75.2262716,
+       40.0242256
+      ],
+      [
+       -75.2262766,
+       40.0242243
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "frame at 416 m, beam at 9 m",
+    "form": "bridge_block",
+    "start_year": 1918.0,
+    "end_year": 9999.0,
+    "level": 1,
+    "height_m": 26.7,
+    "height_source": "hung from the deck",
+    "footprint_method": "the survey sees the beam across the deck; the members' size by rule",
+    "position_error_m": 2.0,
+    "confidence": 1,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "WHYY, 'Manayunk Bridge reopens as a trail and a symbol of a changing economy' (2015)",
+      "url": "https://whyy.org/articles/manayunk-bridge-reopens-as-a-trail-and-a-symbol-of-a-changing-economy",
+      "note": "power_lines: carried on the bridge; 'still carries live power lines'"
+     },
+     {
+      "title": "City of Philadelphia LiDAR, April 2025 (PASDA), as 1 m grids of its high-vegetation and building points (tools/make_tree_heights.py)",
+      "url": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7158",
+      "note": "the deck's edges and the frames on its piers, from the survey's 1 m grids"
+     }
+    ],
+    "bottom": {
+     "ref": "deck",
+     "h": 7.91
+    },
+    "top": {
+     "ref": "deck",
+     "h": 8.51
+    },
+    "bridge_material": "steel",
+    "material_note": "no source read states it; steel by rule"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.226418,
+       40.0242376
+      ],
+      [
+       -75.2264163,
+       40.0242337
+      ],
+      [
+       -75.2262724,
+       40.0242211
+      ],
+      [
+       -75.2262741,
+       40.0242249
+      ],
+      [
+       -75.226418,
+       40.0242376
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "frame at 416 m, beam at 17 m",
+    "form": "bridge_block",
+    "start_year": 1918.0,
+    "end_year": 9999.0,
+    "level": 1,
+    "height_m": 26.7,
+    "height_source": "hung from the deck",
+    "footprint_method": "the survey sees the beam across the deck; the members' size by rule",
+    "position_error_m": 2.0,
+    "confidence": 1,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "WHYY, 'Manayunk Bridge reopens as a trail and a symbol of a changing economy' (2015)",
+      "url": "https://whyy.org/articles/manayunk-bridge-reopens-as-a-trail-and-a-symbol-of-a-changing-economy",
+      "note": "power_lines: carried on the bridge; 'still carries live power lines'"
+     },
+     {
+      "title": "City of Philadelphia LiDAR, April 2025 (PASDA), as 1 m grids of its high-vegetation and building points (tools/make_tree_heights.py)",
+      "url": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7158",
+      "note": "the deck's edges and the frames on its piers, from the survey's 1 m grids"
+     }
+    ],
+    "bottom": {
+     "ref": "deck",
+     "h": 16.25
+    },
+    "top": {
+     "ref": "deck",
+     "h": 16.85
+    },
+    "bridge_material": "steel",
+    "material_note": "no source read states it; steel by rule"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.226418,
+       40.0242376
+      ],
+      [
+       -75.2264163,
+       40.0242337
+      ],
+      [
+       -75.2262724,
+       40.0242211
+      ],
+      [
+       -75.2262741,
+       40.0242249
+      ],
+      [
+       -75.226418,
+       40.0242376
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "frame at 448 m, right post",
+    "form": "bridge_block",
+    "start_year": 1918.0,
+    "end_year": 9999.0,
+    "level": 1,
+    "height_m": 26.7,
+    "height_source": "hung from the deck",
+    "footprint_method": "the survey sees the beam across the deck; the members' size by rule",
+    "position_error_m": 2.0,
+    "confidence": 1,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "WHYY, 'Manayunk Bridge reopens as a trail and a symbol of a changing economy' (2015)",
+      "url": "https://whyy.org/articles/manayunk-bridge-reopens-as-a-trail-and-a-symbol-of-a-changing-economy",
+      "note": "power_lines: carried on the bridge; 'still carries live power lines'"
+     },
+     {
+      "title": "City of Philadelphia LiDAR, April 2025 (PASDA), as 1 m grids of its high-vegetation and building points (tools/make_tree_heights.py)",
+      "url": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7158",
+      "note": "the deck's edges and the frames on its piers, from the survey's 1 m grids"
+     }
+    ],
+    "bottom": {
+     "ref": "deck",
+     "h": -0.9
+    },
+    "top": {
+     "ref": "deck",
+     "h": 8.38
+    },
+    "bridge_material": "steel",
+    "material_note": "no source read states it; steel by rule"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.2262739,
+       40.0239432
+      ],
+      [
+       -75.2262718,
+       40.0239394
+      ],
+      [
+       -75.226267,
+       40.023941
+      ],
+      [
+       -75.2262691,
+       40.0239448
+      ],
+      [
+       -75.2262739,
+       40.0239432
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "frame at 448 m, left post",
+    "form": "bridge_block",
+    "start_year": 1918.0,
+    "end_year": 9999.0,
+    "level": 1,
+    "height_m": 26.7,
+    "height_source": "hung from the deck",
+    "footprint_method": "the survey sees the beam across the deck; the members' size by rule",
+    "position_error_m": 2.0,
+    "confidence": 1,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "WHYY, 'Manayunk Bridge reopens as a trail and a symbol of a changing economy' (2015)",
+      "url": "https://whyy.org/articles/manayunk-bridge-reopens-as-a-trail-and-a-symbol-of-a-changing-economy",
+      "note": "power_lines: carried on the bridge; 'still carries live power lines'"
+     },
+     {
+      "title": "City of Philadelphia LiDAR, April 2025 (PASDA), as 1 m grids of its high-vegetation and building points (tools/make_tree_heights.py)",
+      "url": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7158",
+      "note": "the deck's edges and the frames on its piers, from the survey's 1 m grids"
+     }
+    ],
+    "bottom": {
+     "ref": "deck",
+     "h": -0.9
+    },
+    "top": {
+     "ref": "deck",
+     "h": 8.38
+    },
+    "bridge_material": "steel",
+    "material_note": "no source read states it; steel by rule"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.2261532,
+       40.0239828
+      ],
+      [
+       -75.2261512,
+       40.023979
+      ],
+      [
+       -75.2261463,
+       40.0239806
+      ],
+      [
+       -75.2261484,
+       40.0239844
+      ],
+      [
+       -75.2261532,
+       40.0239828
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "frame at 448 m, beam at 8 m",
+    "form": "bridge_block",
+    "start_year": 1918.0,
+    "end_year": 9999.0,
+    "level": 1,
+    "height_m": 26.7,
+    "height_source": "hung from the deck",
+    "footprint_method": "the survey sees the beam across the deck; the members' size by rule",
+    "position_error_m": 2.0,
+    "confidence": 1,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "WHYY, 'Manayunk Bridge reopens as a trail and a symbol of a changing economy' (2015)",
+      "url": "https://whyy.org/articles/manayunk-bridge-reopens-as-a-trail-and-a-symbol-of-a-changing-economy",
+      "note": "power_lines: carried on the bridge; 'still carries live power lines'"
+     },
+     {
+      "title": "City of Philadelphia LiDAR, April 2025 (PASDA), as 1 m grids of its high-vegetation and building points (tools/make_tree_heights.py)",
+      "url": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7158",
+      "note": "the deck's edges and the frames on its piers, from the survey's 1 m grids"
+     }
+    ],
+    "bottom": {
+     "ref": "deck",
+     "h": 7.78
+    },
+    "top": {
+     "ref": "deck",
+     "h": 8.38
+    },
+    "bridge_material": "steel",
+    "material_note": "no source read states it; steel by rule"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.2262715,
+       40.023944
+      ],
+      [
+       -75.2262694,
+       40.0239402
+      ],
+      [
+       -75.2261487,
+       40.0239798
+      ],
+      [
+       -75.2261508,
+       40.0239836
+      ],
+      [
+       -75.2262715,
+       40.023944
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "frame at 474 m, right post",
+    "form": "bridge_block",
+    "start_year": 1918.0,
+    "end_year": 9999.0,
+    "level": 1,
+    "height_m": 26.7,
+    "height_source": "hung from the deck",
+    "footprint_method": "the survey sees the beam across the deck; the members' size by rule",
+    "position_error_m": 2.0,
+    "confidence": 1,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "WHYY, 'Manayunk Bridge reopens as a trail and a symbol of a changing economy' (2015)",
+      "url": "https://whyy.org/articles/manayunk-bridge-reopens-as-a-trail-and-a-symbol-of-a-changing-economy",
+      "note": "power_lines: carried on the bridge; 'still carries live power lines'"
+     },
+     {
+      "title": "City of Philadelphia LiDAR, April 2025 (PASDA), as 1 m grids of its high-vegetation and building points (tools/make_tree_heights.py)",
+      "url": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7158",
+      "note": "the deck's edges and the frames on its piers, from the survey's 1 m grids"
+     }
+    ],
+    "bottom": {
+     "ref": "deck",
+     "h": -0.9
+    },
+    "top": {
+     "ref": "deck",
+     "h": 9.64
+    },
+    "bridge_material": "steel",
+    "material_note": "no source read states it; steel by rule"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.2261342,
+       40.0237337
+      ],
+      [
+       -75.2261316,
+       40.0237302
+      ],
+      [
+       -75.226127,
+       40.0237322
+      ],
+      [
+       -75.2261297,
+       40.0237357
+      ],
+      [
+       -75.2261342,
+       40.0237337
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "frame at 474 m, left post",
+    "form": "bridge_block",
+    "start_year": 1918.0,
+    "end_year": 9999.0,
+    "level": 1,
+    "height_m": 26.7,
+    "height_source": "hung from the deck",
+    "footprint_method": "the survey sees the beam across the deck; the members' size by rule",
+    "position_error_m": 2.0,
+    "confidence": 1,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "WHYY, 'Manayunk Bridge reopens as a trail and a symbol of a changing economy' (2015)",
+      "url": "https://whyy.org/articles/manayunk-bridge-reopens-as-a-trail-and-a-symbol-of-a-changing-economy",
+      "note": "power_lines: carried on the bridge; 'still carries live power lines'"
+     },
+     {
+      "title": "City of Philadelphia LiDAR, April 2025 (PASDA), as 1 m grids of its high-vegetation and building points (tools/make_tree_heights.py)",
+      "url": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7158",
+      "note": "the deck's edges and the frames on its piers, from the survey's 1 m grids"
+     }
+    ],
+    "bottom": {
+     "ref": "deck",
+     "h": -0.9
+    },
+    "top": {
+     "ref": "deck",
+     "h": 9.64
+    },
+    "bridge_material": "steel",
+    "material_note": "no source read states it; steel by rule"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.2260209,
+       40.0237845
+      ],
+      [
+       -75.2260183,
+       40.023781
+      ],
+      [
+       -75.2260137,
+       40.0237831
+      ],
+      [
+       -75.2260164,
+       40.0237866
+      ],
+      [
+       -75.2260209,
+       40.0237845
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "frame at 474 m, beam at 10 m",
+    "form": "bridge_block",
+    "start_year": 1918.0,
+    "end_year": 9999.0,
+    "level": 1,
+    "height_m": 26.7,
+    "height_source": "hung from the deck",
+    "footprint_method": "the survey sees the beam across the deck; the members' size by rule",
+    "position_error_m": 2.0,
+    "confidence": 1,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "WHYY, 'Manayunk Bridge reopens as a trail and a symbol of a changing economy' (2015)",
+      "url": "https://whyy.org/articles/manayunk-bridge-reopens-as-a-trail-and-a-symbol-of-a-changing-economy",
+      "note": "power_lines: carried on the bridge; 'still carries live power lines'"
+     },
+     {
+      "title": "City of Philadelphia LiDAR, April 2025 (PASDA), as 1 m grids of its high-vegetation and building points (tools/make_tree_heights.py)",
+      "url": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7158",
+      "note": "the deck's edges and the frames on its piers, from the survey's 1 m grids"
+     }
+    ],
+    "bottom": {
+     "ref": "deck",
+     "h": 9.04
+    },
+    "top": {
+     "ref": "deck",
+     "h": 9.64
+    },
+    "bridge_material": "steel",
+    "material_note": "no source read states it; steel by rule"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.2261319,
+       40.0237347
+      ],
+      [
+       -75.2261293,
+       40.0237312
+      ],
+      [
+       -75.226016,
+       40.023782
+      ],
+      [
+       -75.2260186,
+       40.0237855
+      ],
+      [
+       -75.2261319,
+       40.0237347
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "frame at 518 m, right post",
+    "form": "bridge_block",
+    "start_year": 1918.0,
+    "end_year": 9999.0,
+    "level": 1,
+    "height_m": 26.7,
+    "height_source": "hung from the deck",
+    "footprint_method": "the survey sees the beam across the deck; the members' size by rule",
+    "position_error_m": 2.0,
+    "confidence": 1,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "WHYY, 'Manayunk Bridge reopens as a trail and a symbol of a changing economy' (2015)",
+      "url": "https://whyy.org/articles/manayunk-bridge-reopens-as-a-trail-and-a-symbol-of-a-changing-economy",
+      "note": "power_lines: carried on the bridge; 'still carries live power lines'"
+     },
+     {
+      "title": "City of Philadelphia LiDAR, April 2025 (PASDA), as 1 m grids of its high-vegetation and building points (tools/make_tree_heights.py)",
+      "url": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7158",
+      "note": "the deck's edges and the frames on its piers, from the survey's 1 m grids"
+     }
+    ],
+    "bottom": {
+     "ref": "deck",
+     "h": -0.9
+    },
+    "top": {
+     "ref": "deck",
+     "h": 10.71
+    },
+    "bridge_material": "steel",
+    "material_note": "no source read states it; steel by rule"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.2258414,
+       40.0233965
+      ],
+      [
+       -75.2258382,
+       40.0233934
+      ],
+      [
+       -75.225834,
+       40.0233958
+      ],
+      [
+       -75.2258373,
+       40.023399
+      ],
+      [
+       -75.2258414,
+       40.0233965
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "frame at 518 m, left post",
+    "form": "bridge_block",
+    "start_year": 1918.0,
+    "end_year": 9999.0,
+    "level": 1,
+    "height_m": 26.7,
+    "height_source": "hung from the deck",
+    "footprint_method": "the survey sees the beam across the deck; the members' size by rule",
+    "position_error_m": 2.0,
+    "confidence": 1,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "WHYY, 'Manayunk Bridge reopens as a trail and a symbol of a changing economy' (2015)",
+      "url": "https://whyy.org/articles/manayunk-bridge-reopens-as-a-trail-and-a-symbol-of-a-changing-economy",
+      "note": "power_lines: carried on the bridge; 'still carries live power lines'"
+     },
+     {
+      "title": "City of Philadelphia LiDAR, April 2025 (PASDA), as 1 m grids of its high-vegetation and building points (tools/make_tree_heights.py)",
+      "url": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7158",
+      "note": "the deck's edges and the frames on its piers, from the survey's 1 m grids"
+     }
+    ],
+    "bottom": {
+     "ref": "deck",
+     "h": -0.9
+    },
+    "top": {
+     "ref": "deck",
+     "h": 10.71
+    },
+    "bridge_material": "steel",
+    "material_note": "no source read states it; steel by rule"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.225738,
+       40.0234586
+      ],
+      [
+       -75.2257348,
+       40.0234554
+      ],
+      [
+       -75.2257306,
+       40.0234579
+      ],
+      [
+       -75.2257339,
+       40.0234611
+      ],
+      [
+       -75.225738,
+       40.0234586
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "frame at 518 m, beam at 11 m",
+    "form": "bridge_block",
+    "start_year": 1918.0,
+    "end_year": 9999.0,
+    "level": 1,
+    "height_m": 26.7,
+    "height_source": "hung from the deck",
+    "footprint_method": "the survey sees the beam across the deck; the members' size by rule",
+    "position_error_m": 2.0,
+    "confidence": 1,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "WHYY, 'Manayunk Bridge reopens as a trail and a symbol of a changing economy' (2015)",
+      "url": "https://whyy.org/articles/manayunk-bridge-reopens-as-a-trail-and-a-symbol-of-a-changing-economy",
+      "note": "power_lines: carried on the bridge; 'still carries live power lines'"
+     },
+     {
+      "title": "City of Philadelphia LiDAR, April 2025 (PASDA), as 1 m grids of its high-vegetation and building points (tools/make_tree_heights.py)",
+      "url": "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7158",
+      "note": "the deck's edges and the frames on its piers, from the survey's 1 m grids"
+     }
+    ],
+    "bottom": {
+     "ref": "deck",
+     "h": 10.11
+    },
+    "top": {
+     "ref": "deck",
+     "h": 10.71
+    },
+    "bridge_material": "steel",
+    "material_note": "no source read states it; steel by rule"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.2258394,
+       40.0233978
+      ],
+      [
+       -75.2258361,
+       40.0233946
+      ],
+      [
+       -75.2257327,
+       40.0234567
+      ],
+      [
+       -75.225736,
+       40.0234599
+      ],
+      [
+       -75.2258394,
+       40.0233978
+      ]
+     ]
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,393 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "hull",
+    "height_m": 3.8,
+    "start_year": 1976.0,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "Independence Seaport Museum, Submarine Becuna (docked at Penn's Landing)",
+      "url": "https://www.phillyseaport.org/submarine-becuna/"
+     },
+     {
+      "title": "Wikipedia, USS Becuna: 307 ft 7 in by 27 ft 4 in, launched 1944, museum ship 21 June 1976",
+      "url": "https://en.wikipedia.org/wiki/USS_Becuna"
+     },
+     {
+      "title": "Wikimedia Commons, Becuna",
+      "url": "https://commons.wikimedia.org/wiki/File:Becuna_Sub_Philly.jpg"
+     },
+     {
+      "title": "City of Philadelphia, 2025 orthophotography",
+      "url": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer"
+     },
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     }
+    ],
+    "footprint_method": "outline on the City's 2025 aerial photo (tools/make_landmark_ships.py)",
+    "height_source": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+    "form": "loft",
+    "eave_m": 1.4,
+    "top": [
+     [
+      -75.14118717,
+      39.94396801,
+      3.8
+     ],
+     [
+      -75.14118093,
+      39.94393208,
+      3.8
+     ],
+     [
+      -75.14117311,
+      39.94386014,
+      3.8
+     ],
+     [
+      -75.14116489,
+      39.94375217,
+      3.8
+     ],
+     [
+      -75.14115686,
+      39.94360817,
+      3.8
+     ],
+     [
+      -75.14115376,
+      39.9434731,
+      3.8
+     ],
+     [
+      -75.14115524,
+      39.94335596,
+      3.8
+     ],
+     [
+      -75.14115872,
+      39.94324781,
+      3.8
+     ],
+     [
+      -75.14116505,
+      39.9431369,
+      3.8
+     ],
+     [
+      -75.14116973,
+      39.94313683,
+      3.8
+     ],
+     [
+      -75.14118211,
+      39.94324743,
+      3.8
+     ],
+     [
+      -75.1411915,
+      39.94335538,
+      3.8
+     ],
+     [
+      -75.14119938,
+      39.94347236,
+      3.8
+     ],
+     [
+      -75.14120365,
+      39.94360741,
+      3.8
+     ],
+     [
+      -75.1412035,
+      39.94375155,
+      3.8
+     ],
+     [
+      -75.14120118,
+      39.94385969,
+      3.8
+     ],
+     [
+      -75.1411973,
+      39.94393182,
+      3.8
+     ],
+     [
+      -75.14119302,
+      39.94396792,
+      3.8
+     ]
+    ],
+    "material": "metal_dark",
+    "material_source": "https://commons.wikimedia.org/wiki/File:Becuna_Sub_Philly.jpg",
+    "material_note": "The scene's nearest tone to the submarine's black and grey paint",
+    "roof_material": "metal_dark",
+    "roof_material_source": "https://commons.wikimedia.org/wiki/File:Becuna_Sub_Philly.jpg",
+    "roof_material_note": "As the hull",
+    "notes": "Its rounded sides are drawn as one slope from the widest line to the deck."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.14118425,
+       39.94396806
+      ],
+      [
+       -75.14117274,
+       39.94393221
+      ],
+      [
+       -75.14115907,
+       39.94386037
+      ],
+      [
+       -75.14114559,
+       39.94375249
+      ],
+      [
+       -75.14113346,
+       39.94360855
+      ],
+      [
+       -75.14113094,
+       39.94347347
+      ],
+      [
+       -75.1411371,
+       39.94335626
+      ],
+      [
+       -75.14114702,
+       39.943248
+      ],
+      [
+       -75.14116271,
+       39.94313694
+      ],
+      [
+       -75.14117207,
+       39.94313679
+      ],
+      [
+       -75.14119381,
+       39.94324724
+      ],
+      [
+       -75.14120963,
+       39.94335508
+      ],
+      [
+       -75.14122219,
+       39.94347199
+      ],
+      [
+       -75.14122705,
+       39.94360704
+      ],
+      [
+       -75.1412228,
+       39.94375124
+      ],
+      [
+       -75.14121522,
+       39.94385946
+      ],
+      [
+       -75.14120549,
+       39.94393168
+      ],
+      [
+       -75.14119595,
+       39.94396787
+      ],
+      [
+       -75.14118425,
+       39.94396806
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "fairwater",
+    "height_m": 9.0,
+    "start_year": 1976.0,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "Independence Seaport Museum, Submarine Becuna (docked at Penn's Landing)",
+      "url": "https://www.phillyseaport.org/submarine-becuna/"
+     },
+     {
+      "title": "Wikipedia, USS Becuna: 307 ft 7 in by 27 ft 4 in, launched 1944, museum ship 21 June 1976",
+      "url": "https://en.wikipedia.org/wiki/USS_Becuna"
+     },
+     {
+      "title": "Wikimedia Commons, Becuna",
+      "url": "https://commons.wikimedia.org/wiki/File:Becuna_Sub_Philly.jpg"
+     },
+     {
+      "title": "City of Philadelphia, 2025 orthophotography",
+      "url": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer"
+     },
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     }
+    ],
+    "footprint_method": "outline on the City's 2025 aerial photo (tools/make_landmark_ships.py)",
+    "height_source": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+    "base_m": 3.8,
+    "base_source": "2025 LiDAR, over the river beside the ship",
+    "material": "metal_dark",
+    "material_source": "https://commons.wikimedia.org/wiki/File:Becuna_Sub_Philly.jpg",
+    "material_note": "The scene's nearest tone to the submarine's black and grey paint",
+    "roof_material": "metal_dark",
+    "roof_material_source": "https://commons.wikimedia.org/wiki/File:Becuna_Sub_Philly.jpg",
+    "roof_material_note": "As the hull",
+    "notes": ""
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.14119608,
+       39.94354448
+      ],
+      [
+       -75.14119288,
+       39.94342742
+      ],
+      [
+       -75.14115779,
+       39.94342799
+      ],
+      [
+       -75.14116099,
+       39.94354505
+      ],
+      [
+       -75.14119608,
+       39.94354448
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "periscope shears",
+    "height_m": 13.5,
+    "start_year": 1976.0,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "Independence Seaport Museum, Submarine Becuna (docked at Penn's Landing)",
+      "url": "https://www.phillyseaport.org/submarine-becuna/"
+     },
+     {
+      "title": "Wikipedia, USS Becuna: 307 ft 7 in by 27 ft 4 in, launched 1944, museum ship 21 June 1976",
+      "url": "https://en.wikipedia.org/wiki/USS_Becuna"
+     },
+     {
+      "title": "Wikimedia Commons, Becuna",
+      "url": "https://commons.wikimedia.org/wiki/File:Becuna_Sub_Philly.jpg"
+     },
+     {
+      "title": "City of Philadelphia, 2025 orthophotography",
+      "url": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer"
+     },
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     }
+    ],
+    "footprint_method": "outline on the City's 2025 aerial photo (tools/make_landmark_ships.py)",
+    "height_source": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+    "base_m": 9.0,
+    "base_source": "2025 LiDAR, over the river beside the ship",
+    "material": "metal_dark",
+    "material_source": "https://commons.wikimedia.org/wiki/File:Becuna_Sub_Philly.jpg",
+    "material_note": "The scene's nearest tone to the submarine's black and grey paint",
+    "roof_material": "metal_dark",
+    "roof_material_source": "https://commons.wikimedia.org/wiki/File:Becuna_Sub_Philly.jpg",
+    "roof_material_note": "As the hull",
+    "notes": ""
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.14118783,
+       39.94349957
+      ],
+      [
+       -75.14118673,
+       39.94345905
+      ],
+      [
+       -75.14116567,
+       39.94345939
+      ],
+      [
+       -75.14116678,
+       39.94349991
+      ],
+      [
+       -75.14118783,
+       39.94349957
+      ]
+     ]
+    ]
+   }
+  }
+ ]
+}

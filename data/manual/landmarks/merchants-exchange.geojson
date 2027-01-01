@@ -1,0 +1,541 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "main block",
+    "height_m": 17.3,
+    "start_year": 1834.0,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "Lost New England, Merchants' Exchange Building",
+      "url": "https://lostnewengland.com/2021/06/merchants-exchange-building-philadelphia-pennsylvania/"
+     },
+     {
+      "title": "National Park Service, Merchants' Exchange Building",
+      "url": "https://www.nps.gov/places/000/merchants-exchange-building.htm"
+     }
+    ],
+    "material": "stone_light",
+    "material_source": "https://lostnewengland.com/2021/06/merchants-exchange-building-philadelphia-pennsylvania/",
+    "material_note": "It is built entirely of marble",
+    "form": "loft",
+    "eave_m": 14.4,
+    "top": [
+     [
+      -75.14580608,
+      39.94728759,
+      17.3
+     ],
+     [
+      -75.14610362,
+      39.94732695,
+      17.3
+     ],
+     [
+      -75.14612543,
+      39.94722932,
+      17.3
+     ],
+     [
+      -75.14582789,
+      39.94718995,
+      17.3
+     ]
+    ],
+    "roof_material": "membrane_grey",
+    "roof_material_source": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer",
+    "roof_material_note": "2025 aerial photo: ribbed pale grey roofs; the covering of 1834 was copper (lostnewengland.com), today's is not known",
+    "windows": {
+     "bay_m": 4.2,
+     "rows": 3,
+     "width_m": 1.3,
+     "height_m": 2.0,
+     "basis": "a rule for the building's age and height, not its own windows (# heuristic)"
+    },
+    "footprint_method": "rectangle or ring read from the 2025 LiDAR roof grid (tools/make_landmark_roofs.py)",
+    "height_source": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+    "notes": "The roof's edge and top are read from the roof grid."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.14578447,
+       39.94738434
+      ],
+      [
+       -75.14619964,
+       39.94743927
+      ],
+      [
+       -75.1462607,
+       39.94716588
+      ],
+      [
+       -75.14584554,
+       39.94711095
+      ],
+      [
+       -75.14578447,
+       39.94738434
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "rounded front",
+    "height_m": 17.5,
+    "start_year": 1834.0,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "Lost New England, Merchants' Exchange Building",
+      "url": "https://lostnewengland.com/2021/06/merchants-exchange-building-philadelphia-pennsylvania/"
+     },
+     {
+      "title": "National Park Service, Merchants' Exchange Building",
+      "url": "https://www.nps.gov/places/000/merchants-exchange-building.htm"
+     }
+    ],
+    "material": "stone_light",
+    "material_source": "https://lostnewengland.com/2021/06/merchants-exchange-building-philadelphia-pennsylvania/",
+    "material_note": "It is built entirely of marble",
+    "form": "loft",
+    "eave_m": 14.7,
+    "top": [
+     [
+      -75.14582385,
+      39.94721336,
+      17.5
+     ],
+     [
+      -75.14581169,
+      39.94721292,
+      17.5
+     ],
+     [
+      -75.14579984,
+      39.94721481,
+      17.5
+     ],
+     [
+      -75.14578912,
+      39.94721888,
+      17.5
+     ],
+     [
+      -75.14578026,
+      39.94722486,
+      17.5
+     ],
+     [
+      -75.14577385,
+      39.94723234,
+      17.5
+     ],
+     [
+      -75.14577034,
+      39.94724082,
+      17.5
+     ],
+     [
+      -75.14576997,
+      39.94724971,
+      17.5
+     ],
+     [
+      -75.14577276,
+      39.94725841,
+      17.5
+     ],
+     [
+      -75.14577852,
+      39.94726633,
+      17.5
+     ],
+     [
+      -75.14578686,
+      39.94727292,
+      17.5
+     ],
+     [
+      -75.14579721,
+      39.94727774,
+      17.5
+     ],
+     [
+      -75.14580886,
+      39.94728046,
+      17.5
+     ]
+    ],
+    "roof_material": "membrane_grey",
+    "roof_material_source": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer",
+    "roof_material_note": "2025 aerial photo: ribbed pale grey roofs; the covering of 1834 was copper (lostnewengland.com), today's is not known",
+    "windows": {
+     "bay_m": 2.6,
+     "rows": 3,
+     "width_m": 1.1,
+     "height_m": 2.0,
+     "basis": "a rule for the building's age and height, not its own windows (# heuristic)"
+    },
+    "footprint_method": "rectangle or ring read from the 2025 LiDAR roof grid (tools/make_landmark_roofs.py)",
+    "height_source": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+    "notes": "The roof's edge and top are read from the roof grid."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.14583777,
+       39.94715105
+      ],
+      [
+       -75.14580301,
+       39.94714981
+      ],
+      [
+       -75.14576917,
+       39.94715519
+      ],
+      [
+       -75.14573854,
+       39.94716682
+      ],
+      [
+       -75.14571321,
+       39.94718391
+      ],
+      [
+       -75.14569491,
+       39.94720529
+      ],
+      [
+       -75.14568489,
+       39.94722951
+      ],
+      [
+       -75.14568383,
+       39.94725492
+      ],
+      [
+       -75.1456918,
+       39.94727977
+      ],
+      [
+       -75.14570825,
+       39.94730239
+      ],
+      [
+       -75.14573208,
+       39.94732123
+      ],
+      [
+       -75.14576165,
+       39.947335
+      ],
+      [
+       -75.14579495,
+       39.94734277
+      ],
+      [
+       -75.14583777,
+       39.94715105
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "lantern, drum",
+    "height_m": 23.5,
+    "start_year": 1834.0,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "Lost New England, Merchants' Exchange Building",
+      "url": "https://lostnewengland.com/2021/06/merchants-exchange-building-philadelphia-pennsylvania/"
+     },
+     {
+      "title": "National Park Service, Merchants' Exchange Building",
+      "url": "https://www.nps.gov/places/000/merchants-exchange-building.htm"
+     }
+    ],
+    "material": "stone_light",
+    "material_source": "https://lostnewengland.com/2021/06/merchants-exchange-building-philadelphia-pennsylvania/",
+    "material_note": "It is built entirely of marble",
+    "base_m": 17.0,
+    "base_source": "the roof it stands on, from the roof grid",
+    "footprint_method": "rectangle or ring read from the 2025 LiDAR roof grid (tools/make_landmark_roofs.py)",
+    "height_source": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+    "notes": "The lantern tower; its foot and top are from the roof grid."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.14590626,
+       39.94724135
+      ],
+      [
+       -75.14589808,
+       39.9472243
+      ],
+      [
+       -75.14587992,
+       39.94721267
+      ],
+      [
+       -75.14585664,
+       39.94720959
+      ],
+      [
+       -75.14583448,
+       39.94721588
+      ],
+      [
+       -75.14581937,
+       39.94722986
+      ],
+      [
+       -75.14581537,
+       39.94724778
+      ],
+      [
+       -75.14582354,
+       39.94726484
+      ],
+      [
+       -75.1458417,
+       39.94727646
+      ],
+      [
+       -75.14586498,
+       39.94727954
+      ],
+      [
+       -75.14588715,
+       39.94727325
+      ],
+      [
+       -75.14590225,
+       39.94725927
+      ],
+      [
+       -75.14590626,
+       39.94724135
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "lantern",
+    "height_m": 31.0,
+    "start_year": 1834.0,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "Lost New England, Merchants' Exchange Building",
+      "url": "https://lostnewengland.com/2021/06/merchants-exchange-building-philadelphia-pennsylvania/"
+     },
+     {
+      "title": "National Park Service, Merchants' Exchange Building",
+      "url": "https://www.nps.gov/places/000/merchants-exchange-building.htm"
+     }
+    ],
+    "material": "stone_light",
+    "material_source": "https://lostnewengland.com/2021/06/merchants-exchange-building-philadelphia-pennsylvania/",
+    "material_note": "It is built entirely of marble",
+    "form": "loft",
+    "eave_m": 28.0,
+    "top": [
+     [
+      -75.1458678,
+      39.94724407,
+      31.0
+     ],
+     [
+      -75.14586655,
+      39.94724145,
+      31.0
+     ],
+     [
+      -75.14586375,
+      39.94723966,
+      31.0
+     ],
+     [
+      -75.14586017,
+      39.94723918,
+      31.0
+     ],
+     [
+      -75.14585676,
+      39.94724015,
+      31.0
+     ],
+     [
+      -75.14585444,
+      39.9472423,
+      31.0
+     ],
+     [
+      -75.14585382,
+      39.94724506,
+      31.0
+     ],
+     [
+      -75.14585508,
+      39.94724768,
+      31.0
+     ],
+     [
+      -75.14585787,
+      39.94724947,
+      31.0
+     ],
+     [
+      -75.14586145,
+      39.94724995,
+      31.0
+     ],
+     [
+      -75.14586486,
+      39.94724898,
+      31.0
+     ],
+     [
+      -75.14586719,
+      39.94724683,
+      31.0
+     ]
+    ],
+    "roof_material": "copper_green",
+    "roof_material_source": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer",
+    "roof_material_note": "2025 aerial photo: a small ribbed dome in the green of weathered copper",
+    "base_m": 17.0,
+    "base_source": "the roof it stands on, from the roof grid",
+    "footprint_method": "rectangle or ring read from the 2025 LiDAR roof grid (tools/make_landmark_roofs.py)",
+    "height_source": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+    "notes": "Its dome's height is from the roof grid; where it starts is a rule of proportion (# heuristic)."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.14589926,
+       39.94724185
+      ],
+      [
+       -75.14589235,
+       39.94722741
+      ],
+      [
+       -75.14587698,
+       39.94721758
+      ],
+      [
+       -75.14585728,
+       39.94721497
+      ],
+      [
+       -75.14583853,
+       39.94722029
+      ],
+      [
+       -75.14582574,
+       39.94723212
+      ],
+      [
+       -75.14582236,
+       39.94724728
+      ],
+      [
+       -75.14582927,
+       39.94726172
+      ],
+      [
+       -75.14584464,
+       39.94727156
+      ],
+      [
+       -75.14586434,
+       39.94727416
+      ],
+      [
+       -75.1458831,
+       39.94726884
+      ],
+      [
+       -75.14589588,
+       39.94725701
+      ],
+      [
+       -75.14589926,
+       39.94724185
+      ]
+     ]
+    ]
+   }
+  }
+ ]
+}

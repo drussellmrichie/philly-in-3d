@@ -1,0 +1,886 @@
+{
+ "type": "FeatureCollection",
+ "name": "christ-church",
+ "landmark": "Christ Church",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "building, nave",
+    "height_m": 17.3,
+    "start_year": 1744.0,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 1,
+    "status": "needs_url",
+    "sources": [
+     {
+      "title": "Christ Church Philadelphia, history",
+      "url": ""
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     }
+    ],
+    "material": "brick",
+    "material_source": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa1100/pa1152/supp/pa1152supp.pdf",
+    "material_note": "DESCRIPTION - RED BRICK - DARK HEADERS - GABLED ROOF",
+    "form": "gable",
+    "eave_m": 12.9,
+    "roof_material": "metal_grey_green",
+    "roof_material_source": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer",
+    "roof_material_note": "2025 aerial photo: pale grey-green metal roofs with standing seams; the metal is not known",
+    "footprint_method": "rectangle or ring read from the 2025 LiDAR roof grid (tools/make_landmark_roofs.py)",
+    "height_source": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+    "notes": "Eave and ridge are read from the roof grid."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.14366187,
+       39.95074226
+      ],
+      [
+       -75.14398009,
+       39.95078478
+      ],
+      [
+       -75.14400191,
+       39.95068806
+      ],
+      [
+       -75.14368369,
+       39.95064554
+      ],
+      [
+       -75.14366187,
+       39.95074226
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "building, chancel",
+    "height_m": 16.4,
+    "start_year": 1744.0,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 1,
+    "status": "needs_url",
+    "sources": [
+     {
+      "title": "Christ Church Philadelphia, history",
+      "url": ""
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     }
+    ],
+    "material": "brick",
+    "material_source": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa1100/pa1152/supp/pa1152supp.pdf",
+    "material_note": "DESCRIPTION - RED BRICK - DARK HEADERS - GABLED ROOF",
+    "form": "loft",
+    "eave_m": 15.9,
+    "top": [
+     [
+      -75.14366107,
+      39.95074581,
+      16.0
+     ],
+     [
+      -75.14367248,
+      39.95069523,
+      16.4
+     ],
+     [
+      -75.14368389,
+      39.95064465,
+      16.0
+     ],
+     [
+      -75.14366198,
+      39.95064173,
+      16.0
+     ],
+     [
+      -75.14365057,
+      39.95069231,
+      16.4
+     ],
+     [
+      -75.14363917,
+      39.95074289,
+      16.0
+     ]
+    ],
+    "top_faces": [
+     [
+      0,
+      1,
+      4
+     ],
+     [
+      0,
+      4,
+      5
+     ],
+     [
+      1,
+      2,
+      3
+     ],
+     [
+      1,
+      3,
+      4
+     ]
+    ],
+    "roof_material": "metal_grey_green",
+    "roof_material_source": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer",
+    "roof_material_note": "2025 aerial photo: pale grey-green metal roofs with standing seams; the metal is not known",
+    "footprint_method": "rectangle or ring read from the 2025 LiDAR roof grid (tools/make_landmark_roofs.py)",
+    "height_source": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+    "notes": "The roof's section is read from the roof grid."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.14366107,
+       39.95074581
+      ],
+      [
+       -75.14367248,
+       39.95069523
+      ],
+      [
+       -75.14368389,
+       39.95064465
+      ],
+      [
+       -75.14366198,
+       39.95064173
+      ],
+      [
+       -75.14365057,
+       39.95069231
+      ],
+      [
+       -75.14363917,
+       39.95074289
+      ],
+      [
+       -75.14366107,
+       39.95074581
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "building, south aisle",
+    "height_m": 11.6,
+    "start_year": 1744.0,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 1,
+    "status": "needs_url",
+    "sources": [
+     {
+      "title": "Christ Church Philadelphia, history",
+      "url": ""
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     }
+    ],
+    "material": "brick",
+    "material_source": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa1100/pa1152/supp/pa1152supp.pdf",
+    "material_note": "DESCRIPTION - RED BRICK - DARK HEADERS - GABLED ROOF",
+    "form": "loft",
+    "eave_m": 11.1,
+    "top": [
+     [
+      -75.14399038,
+      39.95068652,
+      11.6
+     ],
+     [
+      -75.14399698,
+      39.95065724,
+      11.2
+     ],
+     [
+      -75.1436903,
+      39.95061626,
+      11.2
+     ],
+     [
+      -75.14368369,
+      39.95064554,
+      11.6
+     ]
+    ],
+    "top_faces": [
+     [
+      0,
+      1,
+      2
+     ],
+     [
+      0,
+      2,
+      3
+     ]
+    ],
+    "roof_material": "metal_grey_green",
+    "roof_material_source": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer",
+    "roof_material_note": "2025 aerial photo: pale grey-green metal roofs with standing seams; the metal is not known",
+    "footprint_method": "rectangle or ring read from the 2025 LiDAR roof grid (tools/make_landmark_roofs.py)",
+    "height_source": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+    "notes": "The roof's section is read from the roof grid."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.14399038,
+       39.95068652
+      ],
+      [
+       -75.14399698,
+       39.95065724
+      ],
+      [
+       -75.1436903,
+       39.95061626
+      ],
+      [
+       -75.14368369,
+       39.95064554
+      ],
+      [
+       -75.14399038,
+       39.95068652
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "building, north aisle",
+    "height_m": 11.6,
+    "start_year": 1744.0,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 1,
+    "status": "needs_url",
+    "sources": [
+     {
+      "title": "Christ Church Philadelphia, history",
+      "url": ""
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     }
+    ],
+    "material": "brick",
+    "material_source": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa1100/pa1152/supp/pa1152supp.pdf",
+    "material_note": "DESCRIPTION - RED BRICK - DARK HEADERS - GABLED ROOF",
+    "form": "loft",
+    "eave_m": 11.1,
+    "top": [
+     [
+      -75.14395895,
+      39.95082583,
+      11.2
+     ],
+     [
+      -75.14396856,
+      39.95078324,
+      11.6
+     ],
+     [
+      -75.14366187,
+      39.95074226,
+      11.6
+     ],
+     [
+      -75.14365226,
+      39.95078486,
+      11.2
+     ]
+    ],
+    "top_faces": [
+     [
+      0,
+      1,
+      2
+     ],
+     [
+      0,
+      2,
+      3
+     ]
+    ],
+    "roof_material": "metal_grey_green",
+    "roof_material_source": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer",
+    "roof_material_note": "2025 aerial photo: pale grey-green metal roofs with standing seams; the metal is not known",
+    "footprint_method": "rectangle or ring read from the 2025 LiDAR roof grid (tools/make_landmark_roofs.py)",
+    "height_source": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+    "notes": "The roof's section is read from the roof grid."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.14395895,
+       39.95082583
+      ],
+      [
+       -75.14396856,
+       39.95078324
+      ],
+      [
+       -75.14366187,
+       39.95074226
+      ],
+      [
+       -75.14365226,
+       39.95078486
+      ],
+      [
+       -75.14395895,
+       39.95082583
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.14398243188558,
+       39.950780237359574
+      ],
+      [
+       -75.14408844597364,
+       39.950792255231356
+      ],
+      [
+       -75.1441040130382,
+       39.95071041168842
+      ],
+      [
+       -75.14399799895014,
+       39.950698393816644
+      ],
+      [
+       -75.14398243188558,
+       39.950780237359574
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "start_year": 1754.0,
+    "end_year": 9999.0,
+    "position_error_m": 2,
+    "status": "verified",
+    "part": "steeple: brick tower",
+    "height_m": 24.75,
+    "confidence": 2,
+    "height_source": "HABS PA-1071 sheet 7: 81.2 ft above the tower base (cumulative printed dimensions)",
+    "footprint_method": "centred on the church's axis at its west end (LiDAR footprint bin 1459049); plan printed: 30'-0\" north side, 29'-11\" west face (sheet 2)",
+    "sources": [
+     {
+      "title": "HABS PA-1071, Christ Church, measured drawings (1933), sheet 7",
+      "url": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa1100/pa1152/sheet/00007a.tif"
+     },
+     {
+      "title": "HABS PA-1071, index card: 'Steeple built 1751-54 ... Steeple rebuilt after fire 1908'",
+      "url": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa1100/pa1152/supp/pa1152supp.pdf"
+     },
+     {
+      "title": "Christ Church Philadelphia, 'America's Steeple'",
+      "url": "https://christchurchphila.org/steeple/"
+     }
+    ],
+    "notes": "The 1933 drawings record the steeple as rebuilt after the 1908 fire; it is drawn from 1754 on the assumption that the rebuilding followed the earlier form (not sourced). Heights above the tower base line, a chain of printed dimensions.",
+    "material": "brick",
+    "material_source": "https://christchurchphila.org/steeple/",
+    "material_note": "its supporting brick tower"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.14399438736558,
+       39.95077337116858
+      ],
+      [
+       -75.14407955201634,
+       39.950783025525574
+      ],
+      [
+       -75.1440920575582,
+       39.95071727787942
+      ],
+      [
+       -75.14400689290746,
+       39.95070762352242
+      ],
+      [
+       -75.14399438736558,
+       39.95077337116858
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "start_year": 1754.0,
+    "end_year": 9999.0,
+    "position_error_m": 2,
+    "status": "verified",
+    "part": "steeple: clock stage",
+    "height_m": 33.53,
+    "confidence": 2,
+    "height_source": "HABS PA-1071 sheet 8: 110.0 ft above the tower base (cumulative printed dimensions)",
+    "footprint_method": "centred on the church's axis at its west end (LiDAR footprint bin 1459049); plan printed: 12'-0 3/4\" centre to face (plan B)",
+    "sources": [
+     {
+      "title": "HABS PA-1071, Christ Church, measured drawings (1933), sheet 8",
+      "url": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa1100/pa1152/sheet/00008a.tif"
+     },
+     {
+      "title": "HABS PA-1071, index card: 'Steeple built 1751-54 ... Steeple rebuilt after fire 1908'",
+      "url": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa1100/pa1152/supp/pa1152supp.pdf"
+     },
+     {
+      "title": "Christ Church Philadelphia, 'America's Steeple'",
+      "url": "https://christchurchphila.org/steeple/"
+     }
+    ],
+    "notes": "The 1933 drawings record the steeple as rebuilt after the 1908 fire; it is drawn from 1754 on the assumption that the rebuilding followed the earlier form (not sourced). Heights above the tower base line, a chain of printed dimensions.",
+    "material": "painted_wood_white",
+    "material_source": "https://commons.wikimedia.org/wiki/File:Christ_Church_October_2025_a.jpg",
+    "material_note": "The stages, belfry, and spire are white on the photograph of October 2025; the steeple is wooden (https://christchurchphila.org/steeple/)"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.14408258422397,
+       39.95073766553221
+      ],
+      [
+       -75.14406404030007,
+       39.95071842157189
+      ],
+      [
+       -75.14403330156891,
+       39.95071493699605
+      ],
+      [
+       -75.14400837436231,
+       39.95072925302196
+      ],
+      [
+       -75.14400386069983,
+       39.95075298351579
+      ],
+      [
+       -75.14402240462371,
+       39.95077222747611
+      ],
+      [
+       -75.14405314335487,
+       39.95077571205194
+      ],
+      [
+       -75.14407807056148,
+       39.95076139602604
+      ],
+      [
+       -75.14408258422397,
+       39.95073766553221
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "start_year": 1754.0,
+    "end_year": 9999.0,
+    "position_error_m": 2,
+    "status": "verified",
+    "part": "steeple: belfry",
+    "height_m": 38.53,
+    "confidence": 1,
+    "height_source": "HABS PA-1071 sheet 8: 126.4 ft above the tower base (cumulative printed dimensions)",
+    "footprint_method": "centred on the church's axis at its west end (LiDAR footprint bin 1459049); plan estimate: 19'-9\" across inside (plan D), outer size not printed (# heuristic)",
+    "sources": [
+     {
+      "title": "HABS PA-1071, Christ Church, measured drawings (1933), sheet 8",
+      "url": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa1100/pa1152/sheet/00008a.tif"
+     },
+     {
+      "title": "HABS PA-1071, index card: 'Steeple built 1751-54 ... Steeple rebuilt after fire 1908'",
+      "url": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa1100/pa1152/supp/pa1152supp.pdf"
+     },
+     {
+      "title": "Christ Church Philadelphia, 'America's Steeple'",
+      "url": "https://christchurchphila.org/steeple/"
+     }
+    ],
+    "notes": "The 1933 drawings record the steeple as rebuilt after the 1908 fire; it is drawn from 1754 on the assumption that the rebuilding followed the earlier form (not sourced). Heights above the tower base line, a chain of printed dimensions.",
+    "material": "painted_wood_white",
+    "material_source": "https://commons.wikimedia.org/wiki/File:Christ_Church_October_2025_a.jpg",
+    "material_note": "The stages, belfry, and spire are white on the photograph of October 2025; the steeple is wooden (https://christchurchphila.org/steeple/)"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.14407321237584,
+       39.95073948910168
+      ],
+      [
+       -75.14405908367193,
+       39.95072482703668
+      ],
+      [
+       -75.1440356636863,
+       39.95072217212176
+      ],
+      [
+       -75.14401667152889,
+       39.950733079570064
+      ],
+      [
+       -75.14401323254793,
+       39.950751159946314
+      ],
+      [
+       -75.14402736125186,
+       39.95076582201132
+      ],
+      [
+       -75.1440507812375,
+       39.95076847692624
+      ],
+      [
+       -75.1440697733949,
+       39.950757569477936
+      ],
+      [
+       -75.14407321237584,
+       39.95073948910168
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "start_year": 1754.0,
+    "end_year": 9999.0,
+    "position_error_m": 2,
+    "status": "verified",
+    "part": "steeple: bell-shaped dome",
+    "height_m": 40.66,
+    "confidence": 1,
+    "height_source": "HABS PA-1071 sheet 8: 133.4 ft above the tower base (cumulative printed dimensions)",
+    "footprint_method": "centred on the church's axis at its west end (LiDAR footprint bin 1459049); plan estimate: not printed (# heuristic)",
+    "sources": [
+     {
+      "title": "HABS PA-1071, Christ Church, measured drawings (1933), sheet 8",
+      "url": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa1100/pa1152/sheet/00008a.tif"
+     },
+     {
+      "title": "HABS PA-1071, index card: 'Steeple built 1751-54 ... Steeple rebuilt after fire 1908'",
+      "url": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa1100/pa1152/supp/pa1152supp.pdf"
+     },
+     {
+      "title": "Christ Church Philadelphia, 'America's Steeple'",
+      "url": "https://christchurchphila.org/steeple/"
+     }
+    ],
+    "notes": "The 1933 drawings record the steeple as rebuilt after the 1908 fire; it is drawn from 1754 on the assumption that the rebuilding followed the earlier form (not sourced). Heights above the tower base line, a chain of printed dimensions.",
+    "material": "painted_wood_white",
+    "material_source": "https://commons.wikimedia.org/wiki/File:Christ_Church_October_2025_a.jpg",
+    "material_note": "The stages, belfry, and spire are white on the photograph of October 2025; the steeple is wooden (https://christchurchphila.org/steeple/)"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.14405821741887,
+       39.95074240681284
+      ],
+      [
+       -75.14405115306691,
+       39.95073507578034
+      ],
+      [
+       -75.14403944307409,
+       39.950733748322875
+      ],
+      [
+       -75.14402994699539,
+       39.95073920204703
+      ],
+      [
+       -75.14402822750492,
+       39.95074824223516
+      ],
+      [
+       -75.14403529185687,
+       39.95075557326766
+      ],
+      [
+       -75.1440470018497,
+       39.95075690072512
+      ],
+      [
+       -75.1440564979284,
+       39.95075144700097
+      ],
+      [
+       -75.14405821741887,
+       39.95074240681284
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "start_year": 1754.0,
+    "end_year": 9999.0,
+    "position_error_m": 2,
+    "status": "verified",
+    "part": "steeple: spire, lower",
+    "height_m": 46.79,
+    "confidence": 1,
+    "height_source": "HABS PA-1071 sheet 8: 153.5 ft above the tower base (cumulative printed dimensions)",
+    "footprint_method": "centred on the church's axis at its west end (LiDAR footprint bin 1459049); plan estimate: between the dome and plan E (# heuristic)",
+    "sources": [
+     {
+      "title": "HABS PA-1071, Christ Church, measured drawings (1933), sheet 8",
+      "url": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa1100/pa1152/sheet/00008a.tif"
+     },
+     {
+      "title": "HABS PA-1071, index card: 'Steeple built 1751-54 ... Steeple rebuilt after fire 1908'",
+      "url": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa1100/pa1152/supp/pa1152supp.pdf"
+     },
+     {
+      "title": "Christ Church Philadelphia, 'America's Steeple'",
+      "url": "https://christchurchphila.org/steeple/"
+     }
+    ],
+    "notes": "The 1933 drawings record the steeple as rebuilt after the 1908 fire; it is drawn from 1754 on the assumption that the rebuilding followed the earlier form (not sourced). Heights above the tower base line, a chain of printed dimensions.",
+    "material": "painted_wood_white",
+    "material_source": "https://commons.wikimedia.org/wiki/File:Christ_Church_October_2025_a.jpg",
+    "material_note": "The stages, belfry, and spire are white on the photograph of October 2025; the steeple is wooden (https://christchurchphila.org/steeple/)"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.14405090737735,
+       39.95074382919703
+      ],
+      [
+       -75.14404728689696,
+       39.950740072042876
+      ],
+      [
+       -75.14404128552565,
+       39.95073939172092
+      ],
+      [
+       -75.1440364187853,
+       39.95074218675455
+      ],
+      [
+       -75.14403553754644,
+       39.95074681985097
+      ],
+      [
+       -75.14403915802681,
+       39.950750577005124
+      ],
+      [
+       -75.14404515939815,
+       39.95075125732708
+      ],
+      [
+       -75.14405002613847,
+       39.95074846229345
+      ],
+      [
+       -75.14405090737735,
+       39.95074382919703
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "start_year": 1754.0,
+    "end_year": 9999.0,
+    "position_error_m": 2,
+    "status": "verified",
+    "part": "steeple: spire, upper",
+    "height_m": 52.94,
+    "confidence": 2,
+    "height_source": "HABS PA-1071 sheet 8: 173.7 ft above the tower base (cumulative printed dimensions)",
+    "footprint_method": "centred on the church's axis at its west end (LiDAR footprint bin 1459049); plan printed: octagon 4'-1 1/2\" across near the top (plan E)",
+    "sources": [
+     {
+      "title": "HABS PA-1071, Christ Church, measured drawings (1933), sheet 8",
+      "url": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa1100/pa1152/sheet/00008a.tif"
+     },
+     {
+      "title": "HABS PA-1071, index card: 'Steeple built 1751-54 ... Steeple rebuilt after fire 1908'",
+      "url": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa1100/pa1152/supp/pa1152supp.pdf"
+     },
+     {
+      "title": "Christ Church Philadelphia, 'America's Steeple'",
+      "url": "https://christchurchphila.org/steeple/"
+     }
+    ],
+    "notes": "The 1933 drawings record the steeple as rebuilt after the 1908 fire; it is drawn from 1754 on the assumption that the rebuilding followed the earlier form (not sourced). Heights above the tower base line, a chain of printed dimensions.",
+    "material": "painted_wood_white",
+    "material_source": "https://commons.wikimedia.org/wiki/File:Christ_Church_October_2025_a.jpg",
+    "material_note": "The stages, belfry, and spire are white on the photograph of October 2025; the steeple is wooden (https://christchurchphila.org/steeple/)"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.14404697120113,
+       39.95074459509621
+      ],
+      [
+       -75.14404520511314,
+       39.95074276233808
+      ],
+      [
+       -75.14404227761494,
+       39.95074243047372
+      ],
+      [
+       -75.14403990359527,
+       39.950743793904756
+      ],
+      [
+       -75.14403947372264,
+       39.95074605395179
+      ],
+      [
+       -75.14404123981063,
+       39.95074788670991
+      ],
+      [
+       -75.14404416730885,
+       39.95074821857428
+      ],
+      [
+       -75.14404654132852,
+       39.950746855143244
+      ],
+      [
+       -75.14404697120113,
+       39.95074459509621
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "start_year": 1754.0,
+    "end_year": 9999.0,
+    "position_error_m": 2,
+    "status": "verified",
+    "part": "steeple: cap",
+    "height_m": 55.38,
+    "confidence": 1,
+    "height_source": "HABS PA-1071 sheet 8: 181.7 ft above the tower base (cumulative printed dimensions)",
+    "footprint_method": "centred on the church's axis at its west end (LiDAR footprint bin 1459049); plan estimate: cap 8'-0\" tall (printed), width not printed (# heuristic); ball and vane to 197'-11\" not drawn",
+    "sources": [
+     {
+      "title": "HABS PA-1071, Christ Church, measured drawings (1933), sheet 8",
+      "url": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa1100/pa1152/sheet/00008a.tif"
+     },
+     {
+      "title": "HABS PA-1071, index card: 'Steeple built 1751-54 ... Steeple rebuilt after fire 1908'",
+      "url": "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa1100/pa1152/supp/pa1152supp.pdf"
+     },
+     {
+      "title": "Christ Church Philadelphia, 'America's Steeple'",
+      "url": "https://christchurchphila.org/steeple/"
+     }
+    ],
+    "notes": "The 1933 drawings record the steeple as rebuilt after the 1908 fire; it is drawn from 1754 on the assumption that the rebuilding followed the earlier form (not sourced). Heights above the tower base line, a chain of printed dimensions.",
+    "material": "painted_wood_white",
+    "material_source": "https://commons.wikimedia.org/wiki/File:Christ_Church_October_2025_a.jpg",
+    "material_note": "The stages, belfry, and spire are white on the photograph of October 2025; the steeple is wooden (https://christchurchphila.org/steeple/)"
+   }
+  }
+ ]
+}

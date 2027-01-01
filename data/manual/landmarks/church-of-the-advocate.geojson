@@ -1,0 +1,3825 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "nave",
+    "height_m": 28.3,
+    "start_year": 1897.0,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     "https://npgallery.nps.gov/NRHP/GetAsset/NRHP/80003620_text",
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     }
+    ],
+    "material": "stone_dark",
+    "material_source": "https://npgallery.nps.gov/NRHP/GetAsset/NRHP/80003620_text",
+    "material_note": "NHL nomination, 1996: walls of rock-faced Port Deposit granite",
+    "form": "gable",
+    "eave_m": 20.0,
+    "roof_material": "membrane_grey",
+    "roof_material_source": "https://npgallery.nps.gov/NRHP/GetAsset/NRHP/80003620_text",
+    "roof_material_note": "NHL nomination, 1996: a standing seam metal roof, terne-coated stainless steel; the tone is the 2025 aerial photo's",
+    "windows": {
+     "bay_m": 4.6,
+     "rows": 1,
+     "width_m": 1.6,
+     "height_m": 6.0,
+     "basis": "a rule for the building's age and height, not its own windows (# heuristic)"
+    },
+    "footprint_method": "rectangle or ring read from the 2025 LiDAR roof grid (tools/make_landmark_roofs.py)",
+    "height_source": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+    "notes": "Eave and ridge are read from the roof grid."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.16353219,
+       39.98582992
+      ],
+      [
+       -75.16307749,
+       39.98587078
+      ],
+      [
+       -75.16309678,
+       39.98599781
+      ],
+      [
+       -75.16355148,
+       39.98595695
+      ],
+      [
+       -75.16353219,
+       39.98582992
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "transept",
+    "height_m": 28.4,
+    "start_year": 1897.0,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     "https://npgallery.nps.gov/NRHP/GetAsset/NRHP/80003620_text",
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     }
+    ],
+    "material": "stone_dark",
+    "material_source": "https://npgallery.nps.gov/NRHP/GetAsset/NRHP/80003620_text",
+    "material_note": "NHL nomination, 1996: walls of rock-faced Port Deposit granite",
+    "form": "gable",
+    "eave_m": 20.0,
+    "roof_material": "membrane_grey",
+    "roof_material_source": "https://npgallery.nps.gov/NRHP/GetAsset/NRHP/80003620_text",
+    "roof_material_note": "NHL nomination, 1996: a standing seam metal roof, terne-coated stainless steel; the tone is the 2025 aerial photo's",
+    "windows": {
+     "bay_m": 4.6,
+     "rows": 1,
+     "width_m": 1.6,
+     "height_m": 6.0,
+     "basis": "a rule for the building's age and height, not its own windows (# heuristic)"
+    },
+    "footprint_method": "rectangle or ring read from the 2025 LiDAR roof grid (tools/make_landmark_roofs.py)",
+    "height_source": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+    "notes": "Eave and ridge are read from the roof grid."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.16331748,
+       39.9857667
+      ],
+      [
+       -75.1631477,
+       39.98578196
+      ],
+      [
+       -75.16319116,
+       39.98606821
+      ],
+      [
+       -75.16336095,
+       39.98605296
+      ],
+      [
+       -75.16331748,
+       39.9857667
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "apse",
+    "height_m": 28.3,
+    "start_year": 1897.0,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     "https://npgallery.nps.gov/NRHP/GetAsset/NRHP/80003620_text",
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     }
+    ],
+    "material": "stone_dark",
+    "material_source": "https://npgallery.nps.gov/NRHP/GetAsset/NRHP/80003620_text",
+    "material_note": "NHL nomination, 1996: walls of rock-faced Port Deposit granite",
+    "form": "loft",
+    "eave_m": 20.4,
+    "top": [
+     [
+      -75.16308714,
+      39.98593429,
+      28.3
+     ],
+     [
+      -75.16308714,
+      39.98593429,
+      28.3
+     ],
+     [
+      -75.16308714,
+      39.98593429,
+      28.3
+     ],
+     [
+      -75.16308714,
+      39.98593429,
+      28.3
+     ],
+     [
+      -75.16308714,
+      39.98593429,
+      28.3
+     ],
+     [
+      -75.16308714,
+      39.98593429,
+      28.3
+     ],
+     [
+      -75.16308714,
+      39.98593429,
+      28.3
+     ],
+     [
+      -75.16308714,
+      39.98593429,
+      28.3
+     ],
+     [
+      -75.16308714,
+      39.98593429,
+      28.3
+     ]
+    ],
+    "roof_material": "membrane_grey",
+    "roof_material_source": "https://npgallery.nps.gov/NRHP/GetAsset/NRHP/80003620_text",
+    "roof_material_note": "NHL nomination, 1996: a standing seam metal roof, terne-coated stainless steel; the tone is the 2025 aerial photo's",
+    "footprint_method": "rectangle or ring read from the 2025 LiDAR roof grid (tools/make_landmark_roofs.py)",
+    "height_source": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+    "notes": "The roof's edge and top are read from the roof grid."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.16307749,
+       39.98587078
+      ],
+      [
+       -75.16304885,
+       39.98587825
+      ],
+      [
+       -75.16302604,
+       39.98589426
+      ],
+      [
+       -75.16301253,
+       39.98591636
+      ],
+      [
+       -75.16301038,
+       39.98594119
+      ],
+      [
+       -75.16301992,
+       39.98596497
+      ],
+      [
+       -75.16303968,
+       39.98598408
+      ],
+      [
+       -75.16306667,
+       39.98599561
+      ],
+      [
+       -75.16309678,
+       39.98599781
+      ],
+      [
+       -75.16307749,
+       39.98587078
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "ambulatory",
+    "height_m": 10.6,
+    "start_year": 1897.0,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     "https://npgallery.nps.gov/NRHP/GetAsset/NRHP/80003620_text",
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     }
+    ],
+    "material": "stone_dark",
+    "material_source": "https://npgallery.nps.gov/NRHP/GetAsset/NRHP/80003620_text",
+    "material_note": "NHL nomination, 1996: walls of rock-faced Port Deposit granite",
+    "roof_material": "membrane_grey",
+    "roof_material_source": "https://npgallery.nps.gov/NRHP/GetAsset/NRHP/80003620_text",
+    "roof_material_note": "NHL nomination, 1996: a standing seam metal roof, terne-coated stainless steel; the tone is the 2025 aerial photo's",
+    "windows": {
+     "bay_m": 4.6,
+     "rows": 1,
+     "width_m": 1.4,
+     "height_m": 3.6,
+     "basis": "a rule for the building's age and height, not its own windows (# heuristic)"
+    },
+    "footprint_method": "rectangle or ring read from the 2025 LiDAR roof grid (tools/make_landmark_roofs.py)",
+    "height_source": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+    "notes": "The height is read from the roof grid."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.16315585,
+       39.98583563
+      ],
+      [
+       -75.16309072,
+       39.98584148
+      ],
+      [
+       -75.16305351,
+       39.98585187
+      ],
+      [
+       -75.16302406,
+       39.98587456
+      ],
+      [
+       -75.16300688,
+       39.98590611
+      ],
+      [
+       -75.16300457,
+       39.98594171
+      ],
+      [
+       -75.16301748,
+       39.98597595
+      ],
+      [
+       -75.16304366,
+       39.9860036
+      ],
+      [
+       -75.16307911,
+       39.98602046
+      ],
+      [
+       -75.16311843,
+       39.98602397
+      ],
+      [
+       -75.16318356,
+       39.98601812
+      ],
+      [
+       -75.16315585,
+       39.98583563
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "south aisle",
+    "height_m": 10.6,
+    "start_year": 1897.0,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     "https://npgallery.nps.gov/NRHP/GetAsset/NRHP/80003620_text",
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     }
+    ],
+    "material": "stone_dark",
+    "material_source": "https://npgallery.nps.gov/NRHP/GetAsset/NRHP/80003620_text",
+    "material_note": "NHL nomination, 1996: walls of rock-faced Port Deposit granite",
+    "roof_material": "membrane_grey",
+    "roof_material_source": "https://npgallery.nps.gov/NRHP/GetAsset/NRHP/80003620_text",
+    "roof_material_note": "NHL nomination, 1996: a standing seam metal roof, terne-coated stainless steel; the tone is the 2025 aerial photo's",
+    "windows": {
+     "bay_m": 4.6,
+     "rows": 1,
+     "width_m": 1.4,
+     "height_m": 3.6,
+     "basis": "a rule for the building's age and height, not its own windows (# heuristic)"
+    },
+    "footprint_method": "rectangle or ring read from the 2025 LiDAR roof grid (tools/make_landmark_roofs.py)",
+    "height_source": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+    "notes": "The height is read from the roof grid."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.16352472,
+       39.98578072
+      ],
+      [
+       -75.16332237,
+       39.98579891
+      ],
+      [
+       -75.16332984,
+       39.98584811
+      ],
+      [
+       -75.16353219,
+       39.98582992
+      ],
+      [
+       -75.16352472,
+       39.98578072
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "north aisle",
+    "height_m": 10.6,
+    "start_year": 1897.0,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     "https://npgallery.nps.gov/NRHP/GetAsset/NRHP/80003620_text",
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     }
+    ],
+    "material": "stone_dark",
+    "material_source": "https://npgallery.nps.gov/NRHP/GetAsset/NRHP/80003620_text",
+    "material_note": "NHL nomination, 1996: walls of rock-faced Port Deposit granite",
+    "roof_material": "membrane_grey",
+    "roof_material_source": "https://npgallery.nps.gov/NRHP/GetAsset/NRHP/80003620_text",
+    "roof_material_note": "NHL nomination, 1996: a standing seam metal roof, terne-coated stainless steel; the tone is the 2025 aerial photo's",
+    "windows": {
+     "bay_m": 4.6,
+     "rows": 1,
+     "width_m": 1.4,
+     "height_m": 3.6,
+     "basis": "a rule for the building's age and height, not its own windows (# heuristic)"
+    },
+    "footprint_method": "rectangle or ring read from the 2025 LiDAR roof grid (tools/make_landmark_roofs.py)",
+    "height_source": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+    "notes": "The height is read from the roof grid."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.16355148,
+       39.98595695
+      ],
+      [
+       -75.16334913,
+       39.98597513
+      ],
+      [
+       -75.16335687,
+       39.98602612
+      ],
+      [
+       -75.16355922,
+       39.98600794
+      ],
+      [
+       -75.16355148,
+       39.98595695
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "flying buttress south 1",
+    "height_m": 17.5,
+    "start_year": 1897.0,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     "https://npgallery.nps.gov/NRHP/GetAsset/NRHP/80003620_text",
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     }
+    ],
+    "material": "stone_dark",
+    "material_source": "https://npgallery.nps.gov/NRHP/GetAsset/NRHP/80003620_text",
+    "material_note": "NHL nomination, 1996: walls of rock-faced Port Deposit granite",
+    "form": "loft",
+    "eave_m": 14.5,
+    "top": [
+     [
+      -75.16345576,
+      39.98579236,
+      14.6
+     ],
+     [
+      -75.16346241,
+      39.98583619,
+      17.5
+     ],
+     [
+      -75.16347172,
+      39.98583536,
+      17.5
+     ],
+     [
+      -75.16346506,
+      39.98579152,
+      14.6
+     ]
+    ],
+    "top_faces": [
+     [
+      0,
+      1,
+      2
+     ],
+     [
+      0,
+      2,
+      3
+     ]
+    ],
+    "base_m": 10.6,
+    "base_source": "the aisle's roof, from the roof grid",
+    "footprint_method": "rectangle or ring read from the 2025 LiDAR roof grid (tools/make_landmark_roofs.py)",
+    "height_source": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+    "notes": "The slope's low end is read from the roof grid; its high end, and its thickness, are rules."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.16345576,
+       39.98579236
+      ],
+      [
+       -75.16346241,
+       39.98583619
+      ],
+      [
+       -75.16347172,
+       39.98583536
+      ],
+      [
+       -75.16346506,
+       39.98579152
+      ],
+      [
+       -75.16345576,
+       39.98579236
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "flying buttress north 1",
+    "height_m": 17.5,
+    "start_year": 1897.0,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     "https://npgallery.nps.gov/NRHP/GetAsset/NRHP/80003620_text",
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     }
+    ],
+    "material": "stone_dark",
+    "material_source": "https://npgallery.nps.gov/NRHP/GetAsset/NRHP/80003620_text",
+    "material_note": "NHL nomination, 1996: walls of rock-faced Port Deposit granite",
+    "form": "loft",
+    "eave_m": 14.5,
+    "top": [
+     [
+      -75.1634817,
+      39.98596322,
+      17.5
+     ],
+     [
+      -75.16348836,
+      39.98600705,
+      14.6
+     ],
+     [
+      -75.16349766,
+      39.98600622,
+      14.6
+     ],
+     [
+      -75.16349101,
+      39.98596238,
+      17.5
+     ]
+    ],
+    "top_faces": [
+     [
+      0,
+      1,
+      2
+     ],
+     [
+      0,
+      2,
+      3
+     ]
+    ],
+    "base_m": 10.6,
+    "base_source": "the aisle's roof, from the roof grid",
+    "footprint_method": "rectangle or ring read from the 2025 LiDAR roof grid (tools/make_landmark_roofs.py)",
+    "height_source": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+    "notes": "The slope's low end is read from the roof grid; its high end, and its thickness, are rules."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.1634817,
+       39.98596322
+      ],
+      [
+       -75.16348836,
+       39.98600705
+      ],
+      [
+       -75.16349766,
+       39.98600622
+      ],
+      [
+       -75.16349101,
+       39.98596238
+      ],
+      [
+       -75.1634817,
+       39.98596322
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "flying buttress south 2",
+    "height_m": 17.5,
+    "start_year": 1897.0,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     "https://npgallery.nps.gov/NRHP/GetAsset/NRHP/80003620_text",
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     }
+    ],
+    "material": "stone_dark",
+    "material_source": "https://npgallery.nps.gov/NRHP/GetAsset/NRHP/80003620_text",
+    "material_note": "NHL nomination, 1996: walls of rock-faced Port Deposit granite",
+    "form": "loft",
+    "eave_m": 14.5,
+    "top": [
+     [
+      -75.16340691,
+      39.98579675,
+      14.6
+     ],
+     [
+      -75.16341357,
+      39.98584058,
+      17.5
+     ],
+     [
+      -75.16342287,
+      39.98583975,
+      17.5
+     ],
+     [
+      -75.16341622,
+      39.98579591,
+      14.6
+     ]
+    ],
+    "top_faces": [
+     [
+      0,
+      1,
+      2
+     ],
+     [
+      0,
+      2,
+      3
+     ]
+    ],
+    "base_m": 10.6,
+    "base_source": "the aisle's roof, from the roof grid",
+    "footprint_method": "rectangle or ring read from the 2025 LiDAR roof grid (tools/make_landmark_roofs.py)",
+    "height_source": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+    "notes": "The slope's low end is read from the roof grid; its high end, and its thickness, are rules."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.16340691,
+       39.98579675
+      ],
+      [
+       -75.16341357,
+       39.98584058
+      ],
+      [
+       -75.16342287,
+       39.98583975
+      ],
+      [
+       -75.16341622,
+       39.98579591
+      ],
+      [
+       -75.16340691,
+       39.98579675
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "flying buttress north 2",
+    "height_m": 17.5,
+    "start_year": 1897.0,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     "https://npgallery.nps.gov/NRHP/GetAsset/NRHP/80003620_text",
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     }
+    ],
+    "material": "stone_dark",
+    "material_source": "https://npgallery.nps.gov/NRHP/GetAsset/NRHP/80003620_text",
+    "material_note": "NHL nomination, 1996: walls of rock-faced Port Deposit granite",
+    "form": "loft",
+    "eave_m": 14.5,
+    "top": [
+     [
+      -75.16343286,
+      39.98596761,
+      17.5
+     ],
+     [
+      -75.16343952,
+      39.98601144,
+      14.6
+     ],
+     [
+      -75.16344882,
+      39.9860106,
+      14.6
+     ],
+     [
+      -75.16344216,
+      39.98596677,
+      17.5
+     ]
+    ],
+    "top_faces": [
+     [
+      0,
+      1,
+      2
+     ],
+     [
+      0,
+      2,
+      3
+     ]
+    ],
+    "base_m": 10.6,
+    "base_source": "the aisle's roof, from the roof grid",
+    "footprint_method": "rectangle or ring read from the 2025 LiDAR roof grid (tools/make_landmark_roofs.py)",
+    "height_source": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+    "notes": "The slope's low end is read from the roof grid; its high end, and its thickness, are rules."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.16343286,
+       39.98596761
+      ],
+      [
+       -75.16343952,
+       39.98601144
+      ],
+      [
+       -75.16344882,
+       39.9860106
+      ],
+      [
+       -75.16344216,
+       39.98596677
+      ],
+      [
+       -75.16343286,
+       39.98596761
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "flying buttress south 3",
+    "height_m": 17.5,
+    "start_year": 1897.0,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     "https://npgallery.nps.gov/NRHP/GetAsset/NRHP/80003620_text",
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     }
+    ],
+    "material": "stone_dark",
+    "material_source": "https://npgallery.nps.gov/NRHP/GetAsset/NRHP/80003620_text",
+    "material_note": "NHL nomination, 1996: walls of rock-faced Port Deposit granite",
+    "form": "loft",
+    "eave_m": 14.5,
+    "top": [
+     [
+      -75.16335575,
+      39.98580135,
+      14.6
+     ],
+     [
+      -75.1633624,
+      39.98584518,
+      17.5
+     ],
+     [
+      -75.16337171,
+      39.98584434,
+      17.5
+     ],
+     [
+      -75.16336505,
+      39.98580051,
+      14.6
+     ]
+    ],
+    "top_faces": [
+     [
+      0,
+      1,
+      2
+     ],
+     [
+      0,
+      2,
+      3
+     ]
+    ],
+    "base_m": 10.6,
+    "base_source": "the aisle's roof, from the roof grid",
+    "footprint_method": "rectangle or ring read from the 2025 LiDAR roof grid (tools/make_landmark_roofs.py)",
+    "height_source": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+    "notes": "The slope's low end is read from the roof grid; its high end, and its thickness, are rules."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.16335575,
+       39.98580135
+      ],
+      [
+       -75.1633624,
+       39.98584518
+      ],
+      [
+       -75.16337171,
+       39.98584434
+      ],
+      [
+       -75.16336505,
+       39.98580051
+      ],
+      [
+       -75.16335575,
+       39.98580135
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "flying buttress north 3",
+    "height_m": 17.5,
+    "start_year": 1897.0,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     "https://npgallery.nps.gov/NRHP/GetAsset/NRHP/80003620_text",
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     }
+    ],
+    "material": "stone_dark",
+    "material_source": "https://npgallery.nps.gov/NRHP/GetAsset/NRHP/80003620_text",
+    "material_note": "NHL nomination, 1996: walls of rock-faced Port Deposit granite",
+    "form": "loft",
+    "eave_m": 14.5,
+    "top": [
+     [
+      -75.16338169,
+      39.98597221,
+      17.5
+     ],
+     [
+      -75.16338835,
+      39.98601604,
+      14.6
+     ],
+     [
+      -75.16339765,
+      39.9860152,
+      14.6
+     ],
+     [
+      -75.163391,
+      39.98597137,
+      17.5
+     ]
+    ],
+    "top_faces": [
+     [
+      0,
+      1,
+      2
+     ],
+     [
+      0,
+      2,
+      3
+     ]
+    ],
+    "base_m": 10.6,
+    "base_source": "the aisle's roof, from the roof grid",
+    "footprint_method": "rectangle or ring read from the 2025 LiDAR roof grid (tools/make_landmark_roofs.py)",
+    "height_source": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+    "notes": "The slope's low end is read from the roof grid; its high end, and its thickness, are rules."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.16338169,
+       39.98597221
+      ],
+      [
+       -75.16338835,
+       39.98601604
+      ],
+      [
+       -75.16339765,
+       39.9860152
+      ],
+      [
+       -75.163391,
+       39.98597137
+      ],
+      [
+       -75.16338169,
+       39.98597221
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "apse buttress 1",
+    "height_m": 16.5,
+    "start_year": 1897.0,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     "https://npgallery.nps.gov/NRHP/GetAsset/NRHP/80003620_text",
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     }
+    ],
+    "material": "stone_dark",
+    "material_source": "https://npgallery.nps.gov/NRHP/GetAsset/NRHP/80003620_text",
+    "material_note": "NHL nomination, 1996: walls of rock-faced Port Deposit granite",
+    "form": "loft",
+    "eave_m": 11.9,
+    "top": [
+     [
+      -75.16305469,
+      39.98587733,
+      16.5
+     ],
+     [
+      -75.16303806,
+      39.9858522,
+      12.0
+     ],
+     [
+      -75.16302978,
+      39.98585557,
+      12.0
+     ],
+     [
+      -75.16304641,
+      39.9858807,
+      16.5
+     ]
+    ],
+    "footprint_method": "rectangle or ring read from the 2025 LiDAR roof grid (tools/make_landmark_roofs.py)",
+    "height_source": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+    "notes": "Five round the apse; their number and slope are rules."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.16305469,
+       39.98587733
+      ],
+      [
+       -75.16303806,
+       39.9858522
+      ],
+      [
+       -75.16302978,
+       39.98585557
+      ],
+      [
+       -75.16304641,
+       39.9858807
+      ],
+      [
+       -75.16305469,
+       39.98587733
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "apse buttress 2",
+    "height_m": 16.5,
+    "start_year": 1897.0,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     "https://npgallery.nps.gov/NRHP/GetAsset/NRHP/80003620_text",
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     }
+    ],
+    "material": "stone_dark",
+    "material_source": "https://npgallery.nps.gov/NRHP/GetAsset/NRHP/80003620_text",
+    "material_note": "NHL nomination, 1996: walls of rock-faced Port Deposit granite",
+    "form": "loft",
+    "eave_m": 11.9,
+    "top": [
+     [
+      -75.16302065,
+      39.98590179,
+      16.5
+     ],
+     [
+      -75.16298944,
+      39.98588847,
+      12.0
+     ],
+     [
+      -75.16298509,
+      39.98589485,
+      12.0
+     ],
+     [
+      -75.1630163,
+      39.98590817,
+      16.5
+     ]
+    ],
+    "footprint_method": "rectangle or ring read from the 2025 LiDAR roof grid (tools/make_landmark_roofs.py)",
+    "height_source": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+    "notes": "Five round the apse; their number and slope are rules."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.16302065,
+       39.98590179
+      ],
+      [
+       -75.16298944,
+       39.98588847
+      ],
+      [
+       -75.16298509,
+       39.98589485
+      ],
+      [
+       -75.1630163,
+       39.98590817
+      ],
+      [
+       -75.16302065,
+       39.98590179
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "apse buttress 3",
+    "height_m": 16.5,
+    "start_year": 1897.0,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     "https://npgallery.nps.gov/NRHP/GetAsset/NRHP/80003620_text",
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     }
+    ],
+    "material": "stone_dark",
+    "material_source": "https://npgallery.nps.gov/NRHP/GetAsset/NRHP/80003620_text",
+    "material_note": "NHL nomination, 1996: walls of rock-faced Port Deposit granite",
+    "form": "loft",
+    "eave_m": 11.9,
+    "top": [
+     [
+      -75.16300984,
+      39.98593761,
+      16.5
+     ],
+     [
+      -75.16297495,
+      39.98594075,
+      12.0
+     ],
+     [
+      -75.16297604,
+      39.9859479,
+      12.0
+     ],
+     [
+      -75.16301093,
+      39.98594477,
+      16.5
+     ]
+    ],
+    "footprint_method": "rectangle or ring read from the 2025 LiDAR roof grid (tools/make_landmark_roofs.py)",
+    "height_source": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+    "notes": "Five round the apse; their number and slope are rules."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.16300984,
+       39.98593761
+      ],
+      [
+       -75.16297495,
+       39.98594075
+      ],
+      [
+       -75.16297604,
+       39.9859479
+      ],
+      [
+       -75.16301093,
+       39.98594477
+      ],
+      [
+       -75.16300984,
+       39.98593761
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "apse buttress 4",
+    "height_m": 16.5,
+    "start_year": 1897.0,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     "https://npgallery.nps.gov/NRHP/GetAsset/NRHP/80003620_text",
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     }
+    ],
+    "material": "stone_dark",
+    "material_source": "https://npgallery.nps.gov/NRHP/GetAsset/NRHP/80003620_text",
+    "material_note": "NHL nomination, 1996: walls of rock-faced Port Deposit granite",
+    "form": "loft",
+    "eave_m": 11.9,
+    "top": [
+     [
+      -75.16302603,
+      39.98597227,
+      16.5
+     ],
+     [
+      -75.16299965,
+      39.98599077,
+      12.0
+     ],
+     [
+      -75.1630058,
+      39.9859962,
+      12.0
+     ],
+     [
+      -75.16303218,
+      39.98597771,
+      16.5
+     ]
+    ],
+    "footprint_method": "rectangle or ring read from the 2025 LiDAR roof grid (tools/make_landmark_roofs.py)",
+    "height_source": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+    "notes": "Five round the apse; their number and slope are rules."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.16302603,
+       39.98597227
+      ],
+      [
+       -75.16299965,
+       39.98599077
+      ],
+      [
+       -75.1630058,
+       39.9859962
+      ],
+      [
+       -75.16303218,
+       39.98597771
+      ],
+      [
+       -75.16302603,
+       39.98597227
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "apse buttress 5",
+    "height_m": 16.5,
+    "start_year": 1897.0,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     "https://npgallery.nps.gov/NRHP/GetAsset/NRHP/80003620_text",
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     }
+    ],
+    "material": "stone_dark",
+    "material_source": "https://npgallery.nps.gov/NRHP/GetAsset/NRHP/80003620_text",
+    "material_note": "NHL nomination, 1996: walls of rock-faced Port Deposit granite",
+    "form": "loft",
+    "eave_m": 11.9,
+    "top": [
+     [
+      -75.16306356,
+      39.98599366,
+      16.5
+     ],
+     [
+      -75.16305491,
+      39.98602106,
+      12.0
+     ],
+     [
+      -75.16306398,
+      39.98602288,
+      12.0
+     ],
+     [
+      -75.16307263,
+      39.98599548,
+      16.5
+     ]
+    ],
+    "footprint_method": "rectangle or ring read from the 2025 LiDAR roof grid (tools/make_landmark_roofs.py)",
+    "height_source": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+    "notes": "Five round the apse; their number and slope are rules."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.16306356,
+       39.98599366
+      ],
+      [
+       -75.16305491,
+       39.98602106
+      ],
+      [
+       -75.16306398,
+       39.98602288
+      ],
+      [
+       -75.16307263,
+       39.98599548
+      ],
+      [
+       -75.16306356,
+       39.98599366
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "turret, west front, south",
+    "height_m": 29.0,
+    "start_year": 1897.0,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     "https://npgallery.nps.gov/NRHP/GetAsset/NRHP/80003620_text",
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     }
+    ],
+    "material": "stone_dark",
+    "material_source": "https://npgallery.nps.gov/NRHP/GetAsset/NRHP/80003620_text",
+    "material_note": "NHL nomination, 1996: walls of rock-faced Port Deposit granite",
+    "form": "loft",
+    "eave_m": 26.0,
+    "top": [
+     [
+      -75.16352925,
+      39.98583326,
+      29.0
+     ],
+     [
+      -75.16352995,
+      39.98583368,
+      29.0
+     ],
+     [
+      -75.16353084,
+      39.9858336,
+      29.0
+     ],
+     [
+      -75.1635314,
+      39.98583306,
+      29.0
+     ],
+     [
+      -75.16353129,
+      39.98583238,
+      29.0
+     ],
+     [
+      -75.16353059,
+      39.98583195,
+      29.0
+     ],
+     [
+      -75.1635297,
+      39.98583203,
+      29.0
+     ],
+     [
+      -75.16352914,
+      39.98583257,
+      29.0
+     ]
+    ],
+    "footprint_method": "rectangle or ring read from the 2025 LiDAR roof grid (tools/make_landmark_roofs.py)",
+    "height_source": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+    "notes": "Place and top are read from the roof grid; its width and the height its cap starts at are rules."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.163518,
+       39.98583808
+      ],
+      [
+       -75.16352643,
+       39.98584321
+      ],
+      [
+       -75.16353712,
+       39.98584225
+      ],
+      [
+       -75.16354379,
+       39.98583577
+      ],
+      [
+       -75.16354254,
+       39.98582755
+      ],
+      [
+       -75.1635341,
+       39.98582242
+      ],
+      [
+       -75.16352342,
+       39.98582338
+      ],
+      [
+       -75.16351675,
+       39.98582987
+      ],
+      [
+       -75.163518,
+       39.98583808
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "turret, west front, north",
+    "height_m": 30.0,
+    "start_year": 1897.0,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     "https://npgallery.nps.gov/NRHP/GetAsset/NRHP/80003620_text",
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     }
+    ],
+    "material": "stone_dark",
+    "material_source": "https://npgallery.nps.gov/NRHP/GetAsset/NRHP/80003620_text",
+    "material_note": "NHL nomination, 1996: walls of rock-faced Port Deposit granite",
+    "form": "loft",
+    "eave_m": 27.0,
+    "top": [
+     [
+      -75.16354772,
+      39.98595491,
+      30.0
+     ],
+     [
+      -75.16354842,
+      39.98595534,
+      30.0
+     ],
+     [
+      -75.16354931,
+      39.98595526,
+      30.0
+     ],
+     [
+      -75.16354987,
+      39.98595472,
+      30.0
+     ],
+     [
+      -75.16354977,
+      39.98595404,
+      30.0
+     ],
+     [
+      -75.16354906,
+      39.98595361,
+      30.0
+     ],
+     [
+      -75.16354817,
+      39.98595369,
+      30.0
+     ],
+     [
+      -75.16354762,
+      39.98595423,
+      30.0
+     ]
+    ],
+    "footprint_method": "rectangle or ring read from the 2025 LiDAR roof grid (tools/make_landmark_roofs.py)",
+    "height_source": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+    "notes": "Place and top are read from the roof grid; its width and the height its cap starts at are rules."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.16353647,
+       39.98595974
+      ],
+      [
+       -75.16354491,
+       39.98596487
+      ],
+      [
+       -75.16355559,
+       39.98596391
+      ],
+      [
+       -75.16356226,
+       39.98595742
+      ],
+      [
+       -75.16356101,
+       39.98594921
+      ],
+      [
+       -75.16355258,
+       39.98594408
+      ],
+      [
+       -75.1635419,
+       39.98594504
+      ],
+      [
+       -75.16353523,
+       39.98595153
+      ],
+      [
+       -75.16353647,
+       39.98595974
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "turret, south transept, west",
+    "height_m": 25.5,
+    "start_year": 1897.0,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     "https://npgallery.nps.gov/NRHP/GetAsset/NRHP/80003620_text",
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     }
+    ],
+    "material": "stone_dark",
+    "material_source": "https://npgallery.nps.gov/NRHP/GetAsset/NRHP/80003620_text",
+    "material_note": "NHL nomination, 1996: walls of rock-faced Port Deposit granite",
+    "form": "loft",
+    "eave_m": 22.5,
+    "top": [
+     [
+      -75.16331002,
+      39.98577135,
+      25.5
+     ],
+     [
+      -75.16331073,
+      39.98577177,
+      25.5
+     ],
+     [
+      -75.16331162,
+      39.98577169,
+      25.5
+     ],
+     [
+      -75.16331217,
+      39.98577115,
+      25.5
+     ],
+     [
+      -75.16331207,
+      39.98577047,
+      25.5
+     ],
+     [
+      -75.16331137,
+      39.98577004,
+      25.5
+     ],
+     [
+      -75.16331048,
+      39.98577012,
+      25.5
+     ],
+     [
+      -75.16330992,
+      39.98577066,
+      25.5
+     ]
+    ],
+    "footprint_method": "rectangle or ring read from the 2025 LiDAR roof grid (tools/make_landmark_roofs.py)",
+    "height_source": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+    "notes": "Place and top are read from the roof grid; its width and the height its cap starts at are rules."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.16329878,
+       39.98577617
+      ],
+      [
+       -75.16330721,
+       39.9857813
+      ],
+      [
+       -75.16331789,
+       39.98578034
+      ],
+      [
+       -75.16332456,
+       39.98577386
+      ],
+      [
+       -75.16332331,
+       39.98576564
+      ],
+      [
+       -75.16331488,
+       39.98576051
+      ],
+      [
+       -75.1633042,
+       39.98576147
+      ],
+      [
+       -75.16329753,
+       39.98576796
+      ],
+      [
+       -75.16329878,
+       39.98577617
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "turret, south transept, east",
+    "height_m": 30.0,
+    "start_year": 1897.0,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     "https://npgallery.nps.gov/NRHP/GetAsset/NRHP/80003620_text",
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     }
+    ],
+    "material": "stone_dark",
+    "material_source": "https://npgallery.nps.gov/NRHP/GetAsset/NRHP/80003620_text",
+    "material_note": "NHL nomination, 1996: walls of rock-faced Port Deposit granite",
+    "form": "loft",
+    "eave_m": 27.0,
+    "top": [
+     [
+      -75.16315939,
+      39.98578851,
+      30.0
+     ],
+     [
+      -75.16316009,
+      39.98578894,
+      30.0
+     ],
+     [
+      -75.16316098,
+      39.98578886,
+      30.0
+     ],
+     [
+      -75.16316154,
+      39.98578831,
+      30.0
+     ],
+     [
+      -75.16316143,
+      39.98578763,
+      30.0
+     ],
+     [
+      -75.16316073,
+      39.9857872,
+      30.0
+     ],
+     [
+      -75.16315984,
+      39.98578728,
+      30.0
+     ],
+     [
+      -75.16315929,
+      39.98578782,
+      30.0
+     ]
+    ],
+    "footprint_method": "rectangle or ring read from the 2025 LiDAR roof grid (tools/make_landmark_roofs.py)",
+    "height_source": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+    "notes": "Place and top are read from the roof grid; its width and the height its cap starts at are rules."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.16314814,
+       39.98579334
+      ],
+      [
+       -75.16315658,
+       39.98579847
+      ],
+      [
+       -75.16316726,
+       39.98579751
+      ],
+      [
+       -75.16317393,
+       39.98579102
+      ],
+      [
+       -75.16317268,
+       39.9857828
+      ],
+      [
+       -75.16316425,
+       39.98577767
+      ],
+      [
+       -75.16315357,
+       39.98577863
+      ],
+      [
+       -75.1631469,
+       39.98578512
+      ],
+      [
+       -75.16314814,
+       39.98579334
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "turret, north transept, west",
+    "height_m": 29.0,
+    "start_year": 1897.0,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     "https://npgallery.nps.gov/NRHP/GetAsset/NRHP/80003620_text",
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     }
+    ],
+    "material": "stone_dark",
+    "material_source": "https://npgallery.nps.gov/NRHP/GetAsset/NRHP/80003620_text",
+    "material_note": "NHL nomination, 1996: walls of rock-faced Port Deposit granite",
+    "form": "loft",
+    "eave_m": 26.0,
+    "top": [
+     [
+      -75.16334981,
+      39.98604886,
+      29.0
+     ],
+     [
+      -75.16335051,
+      39.98604929,
+      29.0
+     ],
+     [
+      -75.1633514,
+      39.98604921,
+      29.0
+     ],
+     [
+      -75.16335196,
+      39.98604867,
+      29.0
+     ],
+     [
+      -75.16335185,
+      39.98604799,
+      29.0
+     ],
+     [
+      -75.16335115,
+      39.98604756,
+      29.0
+     ],
+     [
+      -75.16335026,
+      39.98604764,
+      29.0
+     ],
+     [
+      -75.1633497,
+      39.98604818,
+      29.0
+     ]
+    ],
+    "footprint_method": "rectangle or ring read from the 2025 LiDAR roof grid (tools/make_landmark_roofs.py)",
+    "height_source": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+    "notes": "Place and top are read from the roof grid; its width and the height its cap starts at are rules."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.16333856,
+       39.98605369
+      ],
+      [
+       -75.163347,
+       39.98605882
+      ],
+      [
+       -75.16335768,
+       39.98605786
+      ],
+      [
+       -75.16336435,
+       39.98605138
+      ],
+      [
+       -75.1633631,
+       39.98604316
+      ],
+      [
+       -75.16335466,
+       39.98603803
+      ],
+      [
+       -75.16334398,
+       39.98603899
+      ],
+      [
+       -75.16333731,
+       39.98604548
+      ],
+      [
+       -75.16333856,
+       39.98605369
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "turret, north transept, east",
+    "height_m": 29.0,
+    "start_year": 1897.0,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     "https://npgallery.nps.gov/NRHP/GetAsset/NRHP/80003620_text",
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     }
+    ],
+    "material": "stone_dark",
+    "material_source": "https://npgallery.nps.gov/NRHP/GetAsset/NRHP/80003620_text",
+    "material_note": "NHL nomination, 1996: walls of rock-faced Port Deposit granite",
+    "form": "loft",
+    "eave_m": 26.0,
+    "top": [
+     [
+      -75.16320096,
+      39.98606224,
+      29.0
+     ],
+     [
+      -75.16320166,
+      39.98606267,
+      29.0
+     ],
+     [
+      -75.16320255,
+      39.98606259,
+      29.0
+     ],
+     [
+      -75.1632031,
+      39.98606205,
+      29.0
+     ],
+     [
+      -75.163203,
+      39.98606136,
+      29.0
+     ],
+     [
+      -75.1632023,
+      39.98606093,
+      29.0
+     ],
+     [
+      -75.16320141,
+      39.98606101,
+      29.0
+     ],
+     [
+      -75.16320085,
+      39.98606156,
+      29.0
+     ]
+    ],
+    "footprint_method": "rectangle or ring read from the 2025 LiDAR roof grid (tools/make_landmark_roofs.py)",
+    "height_source": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+    "notes": "Place and top are read from the roof grid; its width and the height its cap starts at are rules."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.16318971,
+       39.98606707
+      ],
+      [
+       -75.16319814,
+       39.9860722
+      ],
+      [
+       -75.16320882,
+       39.98607124
+      ],
+      [
+       -75.16321549,
+       39.98606475
+      ],
+      [
+       -75.16321425,
+       39.98605653
+      ],
+      [
+       -75.16320581,
+       39.9860514
+      ],
+      [
+       -75.16319513,
+       39.98605236
+      ],
+      [
+       -75.16318846,
+       39.98605885
+      ],
+      [
+       -75.16318971,
+       39.98606707
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "turret, north choir",
+    "height_m": 25.0,
+    "start_year": 1897.0,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     "https://npgallery.nps.gov/NRHP/GetAsset/NRHP/80003620_text",
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     }
+    ],
+    "material": "stone_dark",
+    "material_source": "https://npgallery.nps.gov/NRHP/GetAsset/NRHP/80003620_text",
+    "material_note": "NHL nomination, 1996: walls of rock-faced Port Deposit granite",
+    "form": "loft",
+    "eave_m": 22.0,
+    "top": [
+     [
+      -75.16314575,
+      39.98600917,
+      25.0
+     ],
+     [
+      -75.16314645,
+      39.9860096,
+      25.0
+     ],
+     [
+      -75.16314734,
+      39.98600952,
+      25.0
+     ],
+     [
+      -75.16314789,
+      39.98600898,
+      25.0
+     ],
+     [
+      -75.16314779,
+      39.98600829,
+      25.0
+     ],
+     [
+      -75.16314709,
+      39.98600786,
+      25.0
+     ],
+     [
+      -75.1631462,
+      39.98600794,
+      25.0
+     ],
+     [
+      -75.16314564,
+      39.98600848,
+      25.0
+     ]
+    ],
+    "footprint_method": "rectangle or ring read from the 2025 LiDAR roof grid (tools/make_landmark_roofs.py)",
+    "height_source": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+    "notes": "Place and top are read from the roof grid; its width and the height its cap starts at are rules."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.1631345,
+       39.986014
+      ],
+      [
+       -75.16314293,
+       39.98601913
+      ],
+      [
+       -75.16315361,
+       39.98601817
+      ],
+      [
+       -75.16316028,
+       39.98601168
+      ],
+      [
+       -75.16315904,
+       39.98600346
+      ],
+      [
+       -75.1631506,
+       39.98599833
+      ],
+      [
+       -75.16313992,
+       39.98599929
+      ],
+      [
+       -75.16313325,
+       39.98600578
+      ],
+      [
+       -75.1631345,
+       39.986014
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "narthex",
+    "height_m": 8.2,
+    "start_year": 1897.0,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     "https://npgallery.nps.gov/NRHP/GetAsset/NRHP/80003620_text",
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     }
+    ],
+    "material": "stone_dark",
+    "material_source": "https://npgallery.nps.gov/NRHP/GetAsset/NRHP/80003620_text",
+    "material_note": "NHL nomination, 1996: walls of rock-faced Port Deposit granite",
+    "roof_material": "membrane_grey",
+    "roof_material_source": "https://npgallery.nps.gov/NRHP/GetAsset/NRHP/80003620_text",
+    "roof_material_note": "NHL nomination, 1996: a standing seam metal roof, terne-coated stainless steel; the tone is the 2025 aerial photo's",
+    "footprint_method": "rectangle or ring read from the 2025 LiDAR roof grid (tools/make_landmark_roofs.py)",
+    "height_source": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+    "notes": "The height is read from the roof grid."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.16353178,
+       39.98582724
+      ],
+      [
+       -75.16355188,
+       39.98595963
+      ],
+      [
+       -75.16358541,
+       39.98594755
+      ],
+      [
+       -75.16359831,
+       39.98590831
+      ],
+      [
+       -75.16359234,
+       39.98586895
+      ],
+      [
+       -75.16356803,
+       39.98583305
+      ],
+      [
+       -75.16353178,
+       39.98582724
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "baptistery",
+    "height_m": 16.3,
+    "start_year": 1897.0,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     "https://npgallery.nps.gov/NRHP/GetAsset/NRHP/80003620_text",
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     }
+    ],
+    "material": "stone_dark",
+    "material_source": "https://npgallery.nps.gov/NRHP/GetAsset/NRHP/80003620_text",
+    "material_note": "NHL nomination, 1996: walls of rock-faced Port Deposit granite",
+    "form": "loft",
+    "eave_m": 10.6,
+    "top": [
+     [
+      -75.16354587,
+      39.98577192,
+      16.3
+     ],
+     [
+      -75.16354657,
+      39.98577234,
+      16.3
+     ],
+     [
+      -75.16354746,
+      39.98577226,
+      16.3
+     ],
+     [
+      -75.16354801,
+      39.98577172,
+      16.3
+     ],
+     [
+      -75.16354791,
+      39.98577104,
+      16.3
+     ],
+     [
+      -75.16354721,
+      39.98577061,
+      16.3
+     ],
+     [
+      -75.16354632,
+      39.98577069,
+      16.3
+     ],
+     [
+      -75.16354576,
+      39.98577123,
+      16.3
+     ]
+    ],
+    "roof_material": "membrane_grey",
+    "roof_material_source": "https://npgallery.nps.gov/NRHP/GetAsset/NRHP/80003620_text",
+    "roof_material_note": "NHL nomination, 1996: a standing seam metal roof, terne-coated stainless steel; the tone is the 2025 aerial photo's",
+    "footprint_method": "rectangle or ring read from the 2025 LiDAR roof grid (tools/make_landmark_roofs.py)",
+    "height_source": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+    "notes": "Eight sides, as the nomination describes; its eave and top are read from the roof grid."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.16349577,
+       39.98579342
+      ],
+      [
+       -75.16353091,
+       39.9858148
+      ],
+      [
+       -75.16357541,
+       39.9858108
+      ],
+      [
+       -75.16360321,
+       39.98578377
+      ],
+      [
+       -75.16359801,
+       39.98574953
+      ],
+      [
+       -75.16356286,
+       39.98572816
+      ],
+      [
+       -75.16351836,
+       39.98573215
+      ],
+      [
+       -75.16349057,
+       39.98575919
+      ],
+      [
+       -75.16349577,
+       39.98579342
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "parish house",
+    "height_m": 12.0,
+    "start_year": 1887.0,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     "https://npgallery.nps.gov/NRHP/GetAsset/NRHP/80003620_text",
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     }
+    ],
+    "material": "stone_dark",
+    "material_source": "https://npgallery.nps.gov/NRHP/GetAsset/NRHP/80003620_text",
+    "material_note": "NHL nomination, 1996: walls of rock-faced Port Deposit granite",
+    "roof_material": "membrane_grey",
+    "roof_material_source": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer",
+    "roof_material_note": "2025 aerial photo: a grey roof; its covering is not known",
+    "windows": {
+     "bay_m": 3.6,
+     "rows": 2,
+     "width_m": 1.4,
+     "height_m": 2.4,
+     "basis": "a rule for the building's age and height, not its own windows (# heuristic)"
+    },
+    "footprint_method": "rectangle or ring read from the 2025 LiDAR roof grid (tools/make_landmark_roofs.py)",
+    "height_source": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+    "notes": "The height is read from the roof grid."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.16337091,
+       39.98606256
+      ],
+      [
+       -75.16332722,
+       39.98626696
+      ],
+      [
+       -75.16351553,
+       39.98629078
+      ],
+      [
+       -75.16355923,
+       39.98608638
+      ],
+      [
+       -75.16337091,
+       39.98606256
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "parish house, west bay",
+    "height_m": 8.5,
+    "start_year": 1887.0,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     "https://npgallery.nps.gov/NRHP/GetAsset/NRHP/80003620_text",
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     }
+    ],
+    "material": "stone_dark",
+    "material_source": "https://npgallery.nps.gov/NRHP/GetAsset/NRHP/80003620_text",
+    "material_note": "NHL nomination, 1996: walls of rock-faced Port Deposit granite",
+    "roof_material": "membrane_grey",
+    "roof_material_source": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer",
+    "roof_material_note": "2025 aerial photo: a grey roof; its covering is not known",
+    "footprint_method": "rectangle or ring read from the 2025 LiDAR roof grid (tools/make_landmark_roofs.py)",
+    "height_source": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+    "notes": "The height is read from the roof grid."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.16346422,
+       39.98604789
+      ],
+      [
+       -75.16345871,
+       39.98607366
+      ],
+      [
+       -75.16356385,
+       39.98608696
+      ],
+      [
+       -75.16356936,
+       39.98606119
+      ],
+      [
+       -75.16346422,
+       39.98604789
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "parish house stair turret",
+    "height_m": 20.0,
+    "start_year": 1887.0,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     "https://npgallery.nps.gov/NRHP/GetAsset/NRHP/80003620_text",
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     }
+    ],
+    "material": "stone_dark",
+    "material_source": "https://npgallery.nps.gov/NRHP/GetAsset/NRHP/80003620_text",
+    "material_note": "NHL nomination, 1996: walls of rock-faced Port Deposit granite",
+    "form": "loft",
+    "eave_m": 16.0,
+    "top": [
+     [
+      -75.16344431,
+      39.98605991,
+      20.0
+     ],
+     [
+      -75.16344504,
+      39.9860595,
+      20.0
+     ],
+     [
+      -75.16344518,
+      39.98605882,
+      20.0
+     ],
+     [
+      -75.16344466,
+      39.98605826,
+      20.0
+     ],
+     [
+      -75.16344378,
+      39.98605815,
+      20.0
+     ],
+     [
+      -75.16344305,
+      39.98605855,
+      20.0
+     ],
+     [
+      -75.1634429,
+      39.98605923,
+      20.0
+     ],
+     [
+      -75.16344343,
+      39.98605979,
+      20.0
+     ]
+    ],
+    "footprint_method": "rectangle or ring read from the 2025 LiDAR roof grid (tools/make_landmark_roofs.py)",
+    "height_source": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+    "notes": "Read from the roof grid."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.16344858,
+       39.98607394
+      ],
+      [
+       -75.16346095,
+       39.98606711
+      ],
+      [
+       -75.16346342,
+       39.98605554
+      ],
+      [
+       -75.16345454,
+       39.98604602
+      ],
+      [
+       -75.16343951,
+       39.98604412
+      ],
+      [
+       -75.16342713,
+       39.98605095
+      ],
+      [
+       -75.16342466,
+       39.98606252
+      ],
+      [
+       -75.16343354,
+       39.98607204
+      ],
+      [
+       -75.16344858,
+       39.98607394
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "chapel",
+    "height_m": 16.2,
+    "start_year": 1888.0,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     "https://npgallery.nps.gov/NRHP/GetAsset/NRHP/80003620_text",
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     }
+    ],
+    "material": "stone_dark",
+    "material_source": "https://npgallery.nps.gov/NRHP/GetAsset/NRHP/80003620_text",
+    "material_note": "NHL nomination, 1996: walls of rock-faced Port Deposit granite",
+    "form": "gable",
+    "eave_m": 8.6,
+    "roof_material": "slate",
+    "roof_material_source": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer",
+    "roof_material_note": "2025 aerial photo: a dark grey pitched roof; its covering is not known",
+    "windows": {
+     "bay_m": 4.0,
+     "rows": 1,
+     "width_m": 1.4,
+     "height_m": 3.6,
+     "basis": "a rule for the building's age and height, not its own windows (# heuristic)"
+    },
+    "footprint_method": "rectangle or ring read from the 2025 LiDAR roof grid (tools/make_landmark_roofs.py)",
+    "height_source": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+    "notes": "Eave and ridge are read from the roof grid; the nomination says the first roof was lost and only the outer walls were left."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.16293479,
+       39.98607676
+      ],
+      [
+       -75.16290591,
+       39.98621184
+      ],
+      [
+       -75.16318781,
+       39.9862475
+      ],
+      [
+       -75.16321668,
+       39.98611242
+      ],
+      [
+       -75.16293479,
+       39.98607676
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "low parts 1",
+    "height_m": 6.5,
+    "start_year": 1897.0,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     "https://npgallery.nps.gov/NRHP/GetAsset/NRHP/80003620_text",
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     }
+    ],
+    "material": "stone_dark",
+    "material_source": "https://npgallery.nps.gov/NRHP/GetAsset/NRHP/80003620_text",
+    "material_note": "NHL nomination, 1996: walls of rock-faced Port Deposit granite",
+    "footprint_method": "City of Philadelphia building footprint less the parts beside it (tools/make_landmark_roofs.py)",
+    "roof_material": "membrane_grey",
+    "roof_material_source": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer",
+    "roof_material_note": "2025 aerial photo: a grey roof; its covering is not known",
+    "height_source": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+    "notes": "The rest of the City's outline, at the median of the roof grid's cells in it."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.16322487202726,
+       39.98607025049872
+      ],
+      [
+       -75.1632063817434,
+       39.98607874276621
+      ],
+      [
+       -75.1631922395676,
+       39.9860800872959
+      ],
+      [
+       -75.1631871294413,
+       39.9860746047689
+      ],
+      [
+       -75.1631138970911,
+       39.986081563385994
+      ],
+      [
+       -75.1629966537769,
+       39.9860645945809
+      ],
+      [
+       -75.1629979942321,
+       39.98605637239089
+      ],
+      [
+       -75.1629859247576,
+       39.98603838997119
+      ],
+      [
+       -75.1629906186097,
+       39.98601424222758
+      ],
+      [
+       -75.1630053721431,
+       39.986001399223206
+      ],
+      [
+       -75.1630362161711,
+       39.9860044812457
+      ],
+      [
+       -75.16303082274206,
+       39.985998024037976
+      ],
+      [
+       -75.16305756473787,
+       39.98601074252305
+      ],
+      [
+       -75.163054341125,
+       39.9860209537331
+      ],
+      [
+       -75.16305433041043,
+       39.98602099666466
+      ],
+      [
+       -75.16305432515793,
+       39.98602104019318
+      ],
+      [
+       -75.16305432541705,
+       39.98602108390829
+      ],
+      [
+       -75.16305433118531,
+       39.98602112739811
+      ],
+      [
+       -75.16305434240837,
+       39.98602117025276
+      ],
+      [
+       -75.16305435898046,
+       39.986021212068394
+      ],
+      [
+       -75.1630543807454,
+       39.98602125245092
+      ],
+      [
+       -75.16305440749808,
+       39.986021291019775
+      ],
+      [
+       -75.16305443898638,
+       39.98602132741147
+      ],
+      [
+       -75.16305447491355,
+       39.98602136128306
+      ],
+      [
+       -75.16305451494101,
+       39.98602139231532
+      ],
+      [
+       -75.16305455869153,
+       39.98602142021585
+      ],
+      [
+       -75.16305460575282,
+       39.98602144472165
+      ],
+      [
+       -75.16305465568135,
+       39.986021465601816
+      ],
+      [
+       -75.1630547080066,
+       39.98602148265955
+      ],
+      [
+       -75.16305476223545,
+       39.986021495734114
+      ],
+      [
+       -75.16306383223551,
+       39.98602331573413
+      ],
+      [
+       -75.16306388908146,
+       39.9860233248514
+      ],
+      [
+       -75.16306394682196,
+       39.98602332959166
+      ],
+      [
+       -75.16306400488892,
+       39.98602332990829
+      ],
+      [
+       -75.163064062711,
+       39.98602332579818
+      ],
+      [
+       -75.16306411971924,
+       39.98602331730173
+      ],
+      [
+       -75.16306417535277,
+       39.98602330450256
+      ],
+      [
+       -75.16306422906418,
+       39.98602328752663
+      ],
+      [
+       -75.16306428032496,
+       39.98602326654091
+      ],
+      [
+       -75.1630643286308,
+       39.98602324175193
+      ],
+      [
+       -75.16306437350634,
+       39.986023213403605
+      ],
+      [
+       -75.16306441451013,
+       39.98602318177482
+      ],
+      [
+       -75.16306445123863,
+       39.98602314717681
+      ],
+      [
+       -75.1630644833305,
+       39.98602310995
+      ],
+      [
+       -75.16306451046998,
+       39.98602307046062
+      ],
+      [
+       -75.16306453239004,
+       39.98602302909726
+      ],
+      [
+       -75.163064548875,
+       39.98602298626694
+      ],
+      [
+       -75.16306699782707,
+       39.9860152288948
+      ],
+      [
+       -75.16307880214482,
+       39.9860208430195
+      ],
+      [
+       -75.16307885843139,
+       39.98602086661533
+      ],
+      [
+       -75.16307891773437,
+       39.986020885335726
+      ],
+      [
+       -75.16307897934263,
+       39.98602089895621
+      ],
+      [
+       -75.16307904251752,
+       39.98602090731352
+      ],
+      [
+       -75.16311836251778,
+       39.98602441731356
+      ],
+      [
+       -75.16311843020749,
+       39.98602442031543
+      ],
+      [
+       -75.16311849789442,
+       39.986024417276646
+      ],
+      [
+       -75.16318304155924,
+       39.986018619941646
+      ],
+      [
+       -75.16318896471726,
+       39.986057632790136
+      ],
+      [
+       -75.16318800076692,
+       39.98605857072672
+      ],
+      [
+       -75.16318796739226,
+       39.986058606697235
+      ],
+      [
+       -75.16318793876181,
+       39.98605864501097
+      ],
+      [
+       -75.1631879151513,
+       39.98605868529892
+      ],
+      [
+       -75.16318789678813,
+       39.986058727173045
+      ],
+      [
+       -75.16318788384915,
+       39.98605877023015
+      ],
+      [
+       -75.16318787645898,
+       39.986058814055454
+      ],
+      [
+       -75.16318787468877,
+       39.98605885822694
+      ],
+      [
+       -75.1631878785556,
+       39.986058902319236
+      ],
+      [
+       -75.16318912855552,
+       39.98606712231923
+      ],
+      [
+       -75.16318913801666,
+       39.98606716588833
+      ],
+      [
+       -75.16318915298156,
+       39.98606720853476
+      ],
+      [
+       -75.1631891733062,
+       39.98606724984817
+      ],
+      [
+       -75.16318919879504,
+       39.98606728943106
+      ],
+      [
+       -75.16318922920276,
+       39.986067326902514
+      ],
+      [
+       -75.16318926423686,
+       39.986067361902016
+      ],
+      [
+       -75.16318930356017,
+       39.98606739409277
+      ],
+      [
+       -75.16318934679435,
+       39.98606742316503
+      ],
+      [
+       -75.16319030580361,
+       39.98606800676147
+      ],
+      [
+       -75.16319067920938,
+       39.98606846690985
+      ],
+      [
+       -75.16319071425984,
+       39.98606850192277
+      ],
+      [
+       -75.16319075360285,
+       39.98606853412445
+      ],
+      [
+       -75.16319079685952,
+       39.986068563204704
+      ],
+      [
+       -75.16319084361336,
+       39.98606858888354
+      ],
+      [
+       -75.16319089341401,
+       39.98606861091365
+      ],
+      [
+       -75.16319094578198,
+       39.98606862908287
+      ],
+      [
+       -75.16319161324878,
+       39.98606880239544
+      ],
+      [
+       -75.16319777679438,
+       39.98607255316506
+      ],
+      [
+       -75.16319782355782,
+       39.986072578856096
+      ],
+      [
+       -75.1631978733705,
+       39.98607260089651
+      ],
+      [
+       -75.1631979257524,
+       39.98607261907394
+      ],
+      [
+       -75.16319798019877,
+       39.986072633213176
+      ],
+      [
+       -75.16319803618498,
+       39.98607264317801
+      ],
+      [
+       -75.16319809317153,
+       39.98607264887241
+      ],
+      [
+       -75.16319815060932,
+       39.986072650241525
+      ],
+      [
+       -75.16319820794489,
+       39.98607264727214
+      ],
+      [
+       -75.16322487202726,
+       39.98607025049872
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "low parts 2",
+    "height_m": 6.5,
+    "start_year": 1897.0,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     "https://npgallery.nps.gov/NRHP/GetAsset/NRHP/80003620_text",
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     }
+    ],
+    "material": "stone_dark",
+    "material_source": "https://npgallery.nps.gov/NRHP/GetAsset/NRHP/80003620_text",
+    "material_note": "NHL nomination, 1996: walls of rock-faced Port Deposit granite",
+    "footprint_method": "City of Philadelphia building footprint less the parts beside it (tools/make_landmark_roofs.py)",
+    "roof_material": "membrane_grey",
+    "roof_material_source": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer",
+    "roof_material_note": "2025 aerial photo: a grey roof; its covering is not known",
+    "height_source": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+    "notes": "The rest of the City's outline, at the median of the roof grid's cells in it."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.16324844648405,
+       39.98611880453764
+      ],
+      [
+       -75.16322936305608,
+       39.9862080833225
+      ],
+      [
+       -75.1632284196036,
+       39.9862124942977
+      ],
+      [
+       -75.16333537706866,
+       39.986226022371255
+      ],
+      [
+       -75.16332682715543,
+       39.98626602232426
+      ],
+      [
+       -75.1632608356516,
+       39.986257675610304
+      ],
+      [
+       -75.1632521042863,
+       39.986298522794506
+      ],
+      [
+       -75.163126653313,
+       39.9862826557966
+      ],
+      [
+       -75.1631305928961,
+       39.9862642251122
+      ],
+      [
+       -75.1630659533663,
+       39.9862560492966
+      ],
+      [
+       -75.16307084661766,
+       39.98623316072974
+      ],
+      [
+       -75.16318771500696,
+       39.986247944347355
+      ],
+      [
+       -75.16318777208569,
+       39.986247949370025
+      ],
+      [
+       -75.16318782952958,
+       39.986247950064815
+      ],
+      [
+       -75.16318788678538,
+       39.986247946424974
+      ],
+      [
+       -75.16318794330164,
+       39.98624793848561
+      ],
+      [
+       -75.16318799853407,
+       39.98624792632317
+      ],
+      [
+       -75.16318805195074,
+       39.986247910054765
+      ],
+      [
+       -75.16318810303714,
+       39.98624788983712
+      ],
+      [
+       -75.16318815130131,
+       39.98624786586494
+      ],
+      [
+       -75.16318819627836,
+       39.98624783836908
+      ],
+      [
+       -75.16318823753515,
+       39.98624780761437
+      ],
+      [
+       -75.16318827467435,
+       39.98624777389699
+      ],
+      [
+       -75.16318830733823,
+       39.98624773754174
+      ],
+      [
+       -75.1631883352122,
+       39.98624769889869
+      ],
+      [
+       -75.16318835802784,
+       39.98624765834001
+      ],
+      [
+       -75.1631883755654,
+       39.98624761625638
+      ],
+      [
+       -75.16318838765596,
+       39.986247573053056
+      ],
+      [
+       -75.16321676503486,
+       39.98611479797991
+      ],
+      [
+       -75.16324844648405,
+       39.98611880453764
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "low parts 3",
+    "height_m": 6.5,
+    "start_year": 1897.0,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     "https://npgallery.nps.gov/NRHP/GetAsset/NRHP/80003620_text",
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     }
+    ],
+    "material": "stone_dark",
+    "material_source": "https://npgallery.nps.gov/NRHP/GetAsset/NRHP/80003620_text",
+    "material_note": "NHL nomination, 1996: walls of rock-faced Port Deposit granite",
+    "footprint_method": "City of Philadelphia building footprint less the parts beside it (tools/make_landmark_roofs.py)",
+    "roof_material": "membrane_grey",
+    "roof_material_source": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer",
+    "roof_material_note": "2025 aerial photo: a grey roof; its covering is not known",
+    "height_source": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+    "notes": "The rest of the City's outline, at the median of the roof grid's cells in it."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.16315232266517,
+       39.98581628938645
+      ],
+      [
+       -75.16315519909413,
+       39.98583523508983
+      ],
+      [
+       -75.16310624128556,
+       39.98583963250108
+      ],
+      [
+       -75.1631032417434,
+       39.9858209530669
+      ],
+      [
+       -75.16315232266517,
+       39.98581628938645
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "low parts 4",
+    "height_m": 6.5,
+    "start_year": 1897.0,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     "https://npgallery.nps.gov/NRHP/GetAsset/NRHP/80003620_text",
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     }
+    ],
+    "material": "stone_dark",
+    "material_source": "https://npgallery.nps.gov/NRHP/GetAsset/NRHP/80003620_text",
+    "material_note": "NHL nomination, 1996: walls of rock-faced Port Deposit granite",
+    "footprint_method": "City of Philadelphia building footprint less the parts beside it (tools/make_landmark_roofs.py)",
+    "roof_material": "membrane_grey",
+    "roof_material_source": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer",
+    "roof_material_note": "2025 aerial photo: a grey roof; its covering is not known",
+    "height_source": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+    "notes": "The rest of the City's outline, at the median of the roof grid's cells in it."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.16346367198587,
+       39.986047731635196
+      ],
+      [
+       -75.16346156722264,
+       39.9860527812476
+      ],
+      [
+       -75.16345501563825,
+       39.98604575747668
+      ],
+      [
+       -75.16345497989043,
+       39.98604572287318
+      ],
+      [
+       -75.16345493990484,
+       39.98604569113211
+      ],
+      [
+       -75.16345489606668,
+       39.986045662559285
+      ],
+      [
+       -75.16345484879827,
+       39.98604563742992
+      ],
+      [
+       -75.163454798555,
+       39.98604561598612
+      ],
+      [
+       -75.16345474582087,
+       39.98604559843447
+      ],
+      [
+       -75.16345469110392,
+       39.98604558494407
+      ],
+      [
+       -75.1634546349313,
+       39.98604557564488
+      ],
+      [
+       -75.16344156745797,
+       39.986043923735515
+      ],
+      [
+       -75.16344103160723,
+       39.98604055635322
+      ],
+      [
+       -75.16343765046693,
+       39.98601931575363
+      ],
+      [
+       -75.16350181083273,
+       39.98601355130194
+      ],
+      [
+       -75.16350817403918,
+       39.98605299374675
+      ],
+      [
+       -75.16346431499323,
+       39.9860474456527
+      ],
+      [
+       -75.1634642579171,
+       39.98604744063012
+      ],
+      [
+       -75.16346420047581,
+       39.986047439935035
+      ],
+      [
+       -75.16346414322253,
+       39.98604744357422
+      ],
+      [
+       -75.16346408670866,
+       39.98604745151261
+      ],
+      [
+       -75.1634640314784,
+       39.98604746367369
+      ],
+      [
+       -75.16346397806365,
+       39.98604747994042
+      ],
+      [
+       -75.1634639269788,
+       39.98604750015614
+      ],
+      [
+       -75.16346387871582,
+       39.986047524126164
+      ],
+      [
+       -75.16346383373951,
+       39.986047551619606
+      ],
+      [
+       -75.16346379248297,
+       39.98604758237175
+      ],
+      [
+       -75.16346375534351,
+       39.98604761608643
+      ],
+      [
+       -75.16346372267881,
+       39.986047652438984
+      ],
+      [
+       -75.16346369480345,
+       39.986047691079264
+      ],
+      [
+       -75.16346367198587,
+       39.986047731635196
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "low parts 5",
+    "height_m": 6.5,
+    "start_year": 1897.0,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     "https://npgallery.nps.gov/NRHP/GetAsset/NRHP/80003620_text",
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     }
+    ],
+    "material": "stone_dark",
+    "material_source": "https://npgallery.nps.gov/NRHP/GetAsset/NRHP/80003620_text",
+    "material_note": "NHL nomination, 1996: walls of rock-faced Port Deposit granite",
+    "footprint_method": "City of Philadelphia building footprint less the parts beside it (tools/make_landmark_roofs.py)",
+    "roof_material": "membrane_grey",
+    "roof_material_source": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer",
+    "roof_material_note": "2025 aerial photo: a grey roof; its covering is not known",
+    "height_source": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+    "notes": "The rest of the City's outline, at the median of the roof grid's cells in it."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.1635586925473,
+       39.985825213458
+      ],
+      [
+       -75.16355880414476,
+       39.98582591025197
+      ],
+      [
+       -75.16355966128249,
+       39.98583124871134
+      ],
+      [
+       -75.16354372887977,
+       39.98582869513201
+      ],
+      [
+       -75.1635430766411,
+       39.985827370062154
+      ],
+      [
+       -75.16354305112057,
+       39.985827330455116
+      ],
+      [
+       -75.16354302067467,
+       39.98582729296369
+      ],
+      [
+       -75.1635429855968,
+       39.985827257949175
+      ],
+      [
+       -75.163542946225,
+       39.985827225748956
+      ],
+      [
+       -75.16354290293866,
+       39.98582719667339
+      ],
+      [
+       -75.16353446293869,
+       39.98582206667343
+      ],
+      [
+       -75.16353441619171,
+       39.98582204102079
+      ],
+      [
+       -75.16353436640246,
+       39.98582201901457
+      ],
+      [
+       -75.16353431404991,
+       39.98582200086657
+      ],
+      [
+       -75.16353425963786,
+       39.98582198675133
+      ],
+      [
+       -75.16353420368979,
+       39.98582197680471
+      ],
+      [
+       -75.16353153291286,
+       39.98582171030243
+      ],
+      [
+       -75.16353055737498,
+       39.98581528507604
+      ],
+      [
+       -75.16357260791365,
+       39.98581150525296
+      ],
+      [
+       -75.1635586925473,
+       39.985825213458
+      ]
+     ]
+    ]
+   }
+  }
+ ]
+}

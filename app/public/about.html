@@ -1,0 +1,176 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>About Open Philly, a 3D map of Philadelphia</title>
+<!-- The overview page (docs/overview_page.md): the same words in both editions. tools/sync_overview.py fills the numbers, the links to views, and
+     the pictures' sizes; render/overview_pictures.mjs makes the pictures; the build puts in the site's address (vite.config.ts). -->
+<meta name="description" content="What Open Philly is: a free 3D map of Philadelphia as it stands today, what it shows, where to start, and how it was made from public records." />
+<link rel="canonical" href="%SITE_URL%/about" />
+<meta property="og:type" content="website" />
+<meta property="og:site_name" content="Open Philly" />
+<meta property="og:title" content="About Open Philly, a 3D map of Philadelphia" />
+<meta property="og:description" content="What Open Philly is: a free 3D map of Philadelphia as it stands today, what it shows, where to start, and how it was made from public records." />
+<meta property="og:url" content="%SITE_URL%/about" />
+<meta property="og:image" content="%SITE_URL%/overview/share.jpg" />
+<meta property="og:image:type" content="image/jpeg" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+<meta property="og:image:alt" content="A 3D model of Philadelphia, drawn from public records" />
+<meta name="twitter:card" content="summary_large_image" />
+<link rel="icon" type="image/svg+xml" href="favicon.svg" />
+<link rel="apple-touch-icon" href="touch_icon.png" />
+<style>
+  :root { --night: #14181c; --bone: #f4f1ea; --button: #ece8dc; --paper: #faf8f3; --ink: #222; --quiet: #5c5a54; --rule: #ddd6c6; --link: #2a4d69; --gold: #f6c46a;
+    --serif: Georgia, "Times New Roman", serif; --sans: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
+  body { margin: 0; background: var(--paper); color: var(--ink); font: 17px/1.55 var(--sans); }
+  h1, h2, h3, p, ul { margin: 0; }
+  h1, h2, h3 { font-family: var(--serif); font-weight: 400; text-wrap: balance; }
+  a { color: var(--link); text-underline-offset: 3px; }
+  img { display: block; width: 100%; height: auto; }
+  :focus-visible { outline: 3px solid var(--link); outline-offset: 3px; }
+  .skip { position: absolute; left: 12px; top: -60px; z-index: 2; padding: 10px 16px; background: var(--button); color: var(--night); }
+  .skip:focus { top: 12px; }
+  .wrap { max-width: 1160px; margin: 0 auto; padding: 0 24px; }
+
+  .hero { position: relative; display: flex; align-items: flex-end; min-height: min(86vh, 780px); background: var(--night); color: var(--bone); }
+  .hero picture, .hero picture img { position: absolute; inset: 0; width: 100%; height: 100%; }
+  .hero img { object-fit: cover; }
+  .hero::after { content: ''; position: absolute; inset: 0; background: linear-gradient(180deg, rgba(10,14,18,0) 35%, rgba(10,14,18,.55) 68%, rgba(10,14,18,.88) 100%); }
+  .hero .wrap { position: relative; z-index: 1; width: 100%; padding-top: 220px; padding-bottom: 44px; }
+  .hero h1 { font-size: clamp(52px, 9vw, 108px); line-height: 1; letter-spacing: -.01em; }
+  .hero p { margin-top: 14px; font-size: clamp(19px, 2.2vw, 25px); line-height: 1.35; max-width: 26em; }
+  .hero .note { margin-top: 16px; font-size: 15px; opacity: .85; }
+  .hero :focus-visible, footer :focus-visible { outline-color: var(--gold); }
+  .go { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 24px; }
+  .go a { padding: 13px 24px; border: 1px solid var(--button); border-radius: 5px; font-size: 17px; font-weight: 600; line-height: 1.2; text-decoration: none; }
+  .go a:first-child { background: var(--button); color: var(--night); } .go a:first-child:hover { background: #fff; }
+  .go a + a { background: rgba(10,14,18,.45); color: var(--bone); } .go a + a:hover { background: rgba(10,14,18,.8); }
+
+  section, section.wrap { padding-top: 76px; }
+  h2 { font-size: clamp(32px, 4vw, 44px); line-height: 1.12; }
+  .lead { margin-top: 10px; max-width: 38em; color: var(--quiet); }
+  .grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 40px 28px; margin: 30px 0 0; padding: 0; list-style: none; }
+  .grid img { border-radius: 4px; background: var(--rule); }
+  .holds h3 { margin-top: 14px; font-size: 20px; line-height: 1.25; }
+  .holds h3 b { display: block; font-size: 38px; font-weight: 400; line-height: 1.1; font-variant-numeric: lining-nums; }
+  .holds p { margin-top: 6px; font-size: 16px; }
+
+  .places { gap: 26px 28px; }
+  .places a { display: block; color: inherit; text-decoration: none; }
+  .places h3 { margin-top: 10px; font-size: 21px; line-height: 1.25; color: var(--link); text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 4px; }
+  .places p { font-size: 15.5px; color: var(--quiet); }
+  .places a:hover h3 { text-decoration-thickness: 2px; }
+
+  .made { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 28px; margin-top: 28px; }
+  .made h3 { padding-top: 12px; border-top: 2px solid var(--ink); font-size: 23px; }
+  .made p { margin-top: 6px; font-size: 16px; }
+  .made + .text { margin-top: 32px; } .text { max-width: 40em; } .text p { margin-top: 16px; }
+  .two { display: grid; grid-template-columns: 1fr 1fr; gap: 48px; }
+  .links { display: flex; flex-wrap: wrap; gap: 6px 24px; margin-top: 16px; padding: 0; list-style: none; }
+
+  footer { margin-top: 80px; padding: 30px 0 36px; background: var(--night); color: var(--bone); font-size: 15px; }
+  footer a { color: var(--gold); }
+
+  @media (max-width: 860px) { .grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } .made, .two { grid-template-columns: 1fr; } .two { gap: 0; } .made { gap: 24px; } }
+  @media (max-width: 560px) {
+    .wrap { padding: 0 18px; } section, section.wrap { padding-top: 56px; }
+    .hero { min-height: 88vh; min-height: 88svh; } .hero .wrap { padding-bottom: 28px; } .go a { flex: 1 1 100%; text-align: center; }
+    .holds { grid-template-columns: 1fr; gap: 34px; } .places { gap: 22px 14px; } .places h3 { font-size: 18px; } .places p { font-size: 14.5px; line-height: 1.4; }
+  }
+  @media print { .hero { min-height: 0; } }
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to the text</a>
+<header class="hero">
+  <picture>
+    <source media="(max-width: 700px) and (orientation: portrait)" srcset="overview/hero_tall.webp" width="900" height="1500" />
+    <img src="overview/hero.webp" width="1920" height="1080" fetchpriority="high" alt="Center City’s towers in the 3D map, with blocks of red-brick rowhouses in front and the Delaware River behind" />
+  </picture>
+  <div class="wrap">
+    <h1>Open Philly</h1>
+    <p>A 3D map of Philadelphia as it stands today, drawn from public records.</p>
+    <div class="go"><a href="./">Explore the map</a><a href="flyover.html">Watch the video</a></div>
+    <p class="note">Free, in your browser. Best viewed on a computer.</p>
+  </div>
+</header>
+
+<main id="main">
+<section class="wrap" aria-labelledby="holds">
+  <h2 id="holds">What’s in it</h2>
+  <ul class="grid holds">
+    <li><img src="overview/buildings.webp" width="720" height="450" loading="lazy" alt="Blocks of brick rowhouses near Bella Vista, seen from the air" />
+      <h3><b>About <!--AUTOGEN:buildings-->544,000<!--/AUTOGEN:buildings--></b> buildings</h3>
+      <p>Everything from towers to garages. The outlines and nearly every height are measured. Click a building to see how big it is and when it was built, or the City’s best estimate.</p></li>
+    <li><img src="overview/landmarks.webp" width="720" height="450" loading="lazy" alt="Eastern State Penitentiary, its cellblocks spread like spokes inside a square stone wall" />
+      <h3><b>About <!--AUTOGEN:landmarks-->40<!--/AUTOGEN:landmarks--></b> landmarks in more detail</h3>
+      <p>Up close, City Hall, the Art Museum, the stadiums, and others have models of their own. Their outlines and main heights are measured. Their windows and ornament follow photographs.</p></li>
+    <li><img src="overview/streets.webp" width="720" height="450" loading="lazy" alt="Spruce Street in West Philadelphia, with a painted bike lane and parked cars on each side" />
+      <h3><b>About <!--AUTOGEN:bike_miles-->340<!--/AUTOGEN:bike_miles--> miles</b> of bike lanes</h3>
+      <p>Most streets are as wide as the City measured them, and bike lanes come mostly from the City’s bike network. The miles count each direction separately.</p></li>
+    <li><img src="overview/trees.webp" width="720" height="450" loading="lazy" alt="The wooded Wissahickon valley, with the Walnut Lane Bridge crossing the creek" />
+      <h3><b>About <!--AUTOGEN:trees-->889,000<!--/AUTOGEN:trees--></b> trees</h3>
+      <p>Each is a treetop found by the City’s 2025 laser survey, with its measured height. You see them one by one when you zoom in.</p></li>
+    <li><img src="overview/bridges.webp" width="720" height="450" loading="lazy" alt="A stone-arched railroad bridge and the Girard Avenue Bridge over the Schuylkill" />
+      <h3><b><!--AUTOGEN:bridges-->29<!--/AUTOGEN:bridges--></b> bridges, drawn one by one</h3>
+      <p>The main parts of these follow surveys and engineering records. Plainer bridges, the rail lines, the El, and the trolley tracks are here too.</p></li>
+    <li><img src="overview/parks.webp" width="720" height="450" loading="lazy" alt="Trees and crossing paths among the buildings of Penn’s College Green" />
+      <h3><b>About <!--AUTOGEN:path_miles-->500<!--/AUTOGEN:path_miles--> miles</b> of paths</h3>
+      <p>They run through parks, college campuses, and cemeteries, and along the rivers, as volunteers mapped them in OpenStreetMap. Lawns, ball fields, and playgrounds are drawn around them.</p></li>
+  </ul>
+</section>
+
+<section class="wrap" aria-labelledby="places">
+  <h2 id="places">Places to start</h2>
+  <p class="lead">Each picture opens the map at that view. From there you can go anywhere, or search for your own address.</p>
+  <ul class="grid places">
+    <li><a data-view="city_hall" href="./?view=-75.1628,39.9523,17.2,57,110"><img src="overview/city_hall.webp" width="720" height="450" loading="lazy" alt="" /><h3>City Hall</h3><p>The tower, and the winter ice rink at its foot</p></a></li>
+    <li><a data-view="independence_hall" href="./?view=-75.15,39.9489,18.95,57,10"><img src="overview/independence_hall.webp" width="720" height="450" loading="lazy" alt="" /><h3>Independence Hall</h3><p>The steeple, with the Mall behind</p></a></li>
+    <li><a data-view="boathouse_row" href="./?view=-75.1878,39.9696,18.35,63,35"><img src="overview/boathouse_row.webp" width="720" height="450" loading="lazy" alt="" /><h3>Boathouse Row</h3><p>The rowing clubs on the Schuylkill</p></a></li>
+    <li><a data-view="stadiums" href="./?view=-75.1676,39.9025,16.9,72,-10"><img src="overview/stadiums.webp" width="720" height="450" loading="lazy" alt="" /><h3>The stadiums</h3><p>Football and baseball, with the skyline behind</p></a></li>
+    <li><a data-view="ben_franklin_bridge" href="./?view=-75.1373,39.9535,16.2,74,-85"><img src="overview/ben_franklin_bridge.webp" width="720" height="450" loading="lazy" alt="" /><h3>Ben Franklin Bridge</h3><p>Over the Delaware, with the skyline behind</p></a></li>
+    <li><a data-view="art_museum" href="./?view=-75.1802,39.965,17.8,64,-45"><img src="overview/art_museum.webp" width="720" height="450" loading="lazy" alt="" /><h3>The Art Museum</h3><p>The steps, from over Eakins Oval</p></a></li>
+  </ul>
+</section>
+
+<section class="wrap" aria-labelledby="made">
+  <h2 id="made">How it’s made</h2>
+  <p class="lead">Most of it comes from the City of Philadelphia: building outlines, property records, streets, and a laser survey flown in April 2025. The rest is from OpenStreetMap, OpenHistoricalMap, and federal surveys.</p>
+  <div class="made">
+    <div><h3>Recorded</h3><p>Building outlines, nearly every height, the shape of most roofs, streets, bike lanes, rail routes, and the trees you see up close come from surveys and records.</p></div>
+    <div><h3>Estimated</h3><p>Most of the City’s dates for buildings are estimates, and some buildings have no date at all. Parking lots were picked out of aerial photographs by a computer, which misses some.</p></div>
+    <div><h3>Typical</h3><p>Windows, most walls, parked cars, and moving traffic are drawn the way such things usually look. They are not a record of the real ones.</p></div>
+  </div>
+  <div class="text">
+    <p>Hills are drawn twice as tall as they are, so that they show from above. Buildings stand at their real heights. The records have gaps, so some buildings are missing, and some that are gone may still stand here.</p>
+    <p>I built this with Claude, an AI coding tool, which wrote the code. The building outlines, heights, and dates come from public records, not from the AI.</p>
+    <p>The <a href="methodology.html">methodology page</a> says what is measured and what is not, part by part.</p>
+  </div>
+</section>
+
+<div class="wrap two">
+<section aria-labelledby="fix">
+  <h2 id="fix">Help fix it</h2>
+  <div class="text">
+    <p><b>Know your block? Help make it right.</b> Click a building and tell me what’s wrong: when it was really built, what it’s made of, or that it’s gone. A link or a photo you took helps.</p>
+    <p>Press <b>Feedback</b> by the map’s name, <a href="https://github.com/openphilly/openphilly/issues/new">open an issue on GitHub</a>, or write to <!--email_off--><a href="mailto:hello@openphilly.org">hello@openphilly.org</a><!--/email_off--> and say where it is. GitHub issues are public, so please leave out personal information.</p>
+  </div>
+</section>
+
+<section aria-labelledby="who">
+  <h2 id="who">Who made it</h2>
+  <div class="text">
+    <p>Made by Russell Richie, who lives in Philadelphia. It is a personal project.</p>
+    <ul class="links"><li><a href="methodology.html">Methodology</a></li><li><a href="methodology.html#sources">Sources</a></li><li><a href="https://github.com/openphilly/openphilly">GitHub page</a></li></ul>
+  </div>
+</section>
+</div>
+</main>
+
+<footer><div class="wrap"><p>Map data includes © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a>. The pictures on this page are drawn from the map itself. <a href="./">Explore the map</a></p></div></footer>
+</body>
+</html>

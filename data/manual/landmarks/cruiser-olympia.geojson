@@ -1,0 +1,1748 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "hull",
+    "height_m": 6.3,
+    "start_year": 1976.0,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "Independence Seaport Museum, Cruiser Olympia (docked at Penn's Landing since 1976)",
+      "url": "https://www.phillyseaport.org/cruiser-olympia/"
+     },
+     {
+      "title": "Wikipedia, USS Olympia (C-6): 344 ft 1 in by 53 ft, launched 1892",
+      "url": "https://en.wikipedia.org/wiki/USS_Olympia_(C-6)"
+     },
+     {
+      "title": "Wikimedia Commons, Becuna and Olympia",
+      "url": "https://commons.wikimedia.org/wiki/File:Becuna_and_Olympia_PA1.jpg"
+     },
+     {
+      "title": "City of Philadelphia, 2025 orthophotography",
+      "url": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer"
+     },
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     }
+    ],
+    "footprint_method": "outline on the City's 2025 aerial photo (tools/make_landmark_ships.py)",
+    "height_source": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+    "material": "painted_wood_white",
+    "material_source": "https://commons.wikimedia.org/wiki/File:Becuna_and_Olympia_PA1.jpg",
+    "material_note": "The scene's nearest tone to the ship's paint on the photographs",
+    "roof_material": "membrane_grey",
+    "roof_material_source": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer",
+    "roof_material_note": "The deck is grey on the 2025 photo",
+    "notes": ""
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.14099808,
+       39.94399493
+      ],
+      [
+       -75.14097017,
+       39.94396601
+      ],
+      [
+       -75.14094826,
+       39.94391369
+      ],
+      [
+       -75.14093227,
+       39.94385059
+      ],
+      [
+       -75.14091873,
+       39.94376948
+      ],
+      [
+       -75.14090881,
+       39.94367037
+      ],
+      [
+       -75.14090607,
+       39.94354427
+      ],
+      [
+       -75.14090891,
+       39.94346322
+      ],
+      [
+       -75.14091754,
+       39.9433912
+      ],
+      [
+       -75.14092852,
+       39.94331919
+      ],
+      [
+       -75.14094896,
+       39.9432292
+      ],
+      [
+       -75.14097398,
+       39.94315724
+      ],
+      [
+       -75.14099069,
+       39.94310327
+      ],
+      [
+       -75.14100387,
+       39.94305378
+      ],
+      [
+       -75.14100621,
+       39.94305379
+      ],
+      [
+       -75.14102697,
+       39.9431034
+      ],
+      [
+       -75.14104769,
+       39.94315751
+      ],
+      [
+       -75.14106948,
+       39.94322964
+      ],
+      [
+       -75.14108531,
+       39.94331977
+      ],
+      [
+       -75.14109423,
+       39.94339185
+      ],
+      [
+       -75.14109846,
+       39.94346392
+      ],
+      [
+       -75.1411003,
+       39.94354498
+      ],
+      [
+       -75.14109602,
+       39.94367105
+      ],
+      [
+       -75.14108605,
+       39.94377009
+      ],
+      [
+       -75.14107268,
+       39.9438511
+      ],
+      [
+       -75.14105357,
+       39.94391407
+      ],
+      [
+       -75.1410275,
+       39.94396622
+      ],
+      [
+       -75.14100042,
+       39.94399494
+      ],
+      [
+       -75.14099808,
+       39.94399493
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "waterline",
+    "height_m": 1.1,
+    "start_year": 1976.0,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "Independence Seaport Museum, Cruiser Olympia (docked at Penn's Landing since 1976)",
+      "url": "https://www.phillyseaport.org/cruiser-olympia/"
+     },
+     {
+      "title": "Wikipedia, USS Olympia (C-6): 344 ft 1 in by 53 ft, launched 1892",
+      "url": "https://en.wikipedia.org/wiki/USS_Olympia_(C-6)"
+     },
+     {
+      "title": "Wikimedia Commons, Becuna and Olympia",
+      "url": "https://commons.wikimedia.org/wiki/File:Becuna_and_Olympia_PA1.jpg"
+     },
+     {
+      "title": "City of Philadelphia, 2025 orthophotography",
+      "url": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer"
+     },
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     }
+    ],
+    "footprint_method": "outline on the City's 2025 aerial photo (tools/make_landmark_ships.py)",
+    "height_source": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+    "material": "brick",
+    "material_source": "https://commons.wikimedia.org/wiki/File:Becuna_and_Olympia_PA1.jpg",
+    "material_note": "The scene's nearest tone to the ship's paint on the photographs",
+    "notes": "The band at the waterline; its height is read from a photograph (# heuristic)."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.14099666,
+       39.943996
+      ],
+      [
+       -75.14096877,
+       39.943966
+      ],
+      [
+       -75.14094686,
+       39.94391368
+      ],
+      [
+       -75.14093086,
+       39.94385058
+      ],
+      [
+       -75.14091732,
+       39.94376947
+      ],
+      [
+       -75.1409074,
+       39.94367037
+      ],
+      [
+       -75.14090467,
+       39.94354427
+      ],
+      [
+       -75.14090751,
+       39.94346322
+      ],
+      [
+       -75.14091614,
+       39.9433912
+      ],
+      [
+       -75.14092711,
+       39.94331919
+      ],
+      [
+       -75.14094756,
+       39.9432292
+      ],
+      [
+       -75.14097258,
+       39.94315724
+      ],
+      [
+       -75.14098929,
+       39.94310326
+      ],
+      [
+       -75.14100247,
+       39.94305269
+      ],
+      [
+       -75.14100762,
+       39.94305271
+      ],
+      [
+       -75.14102837,
+       39.9431034
+      ],
+      [
+       -75.1410491,
+       39.94315752
+      ],
+      [
+       -75.14107089,
+       39.94322965
+      ],
+      [
+       -75.14108671,
+       39.94331977
+      ],
+      [
+       -75.14109563,
+       39.94339185
+      ],
+      [
+       -75.14109987,
+       39.94346392
+      ],
+      [
+       -75.14110171,
+       39.94354499
+      ],
+      [
+       -75.14109742,
+       39.94367106
+      ],
+      [
+       -75.14108745,
+       39.94377009
+      ],
+      [
+       -75.14107408,
+       39.9438511
+      ],
+      [
+       -75.14105497,
+       39.94391408
+      ],
+      [
+       -75.14102891,
+       39.94396622
+      ],
+      [
+       -75.14100181,
+       39.94399602
+      ],
+      [
+       -75.14099666,
+       39.943996
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "deckhouse",
+    "height_m": 9.2,
+    "start_year": 1976.0,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "Independence Seaport Museum, Cruiser Olympia (docked at Penn's Landing since 1976)",
+      "url": "https://www.phillyseaport.org/cruiser-olympia/"
+     },
+     {
+      "title": "Wikipedia, USS Olympia (C-6): 344 ft 1 in by 53 ft, launched 1892",
+      "url": "https://en.wikipedia.org/wiki/USS_Olympia_(C-6)"
+     },
+     {
+      "title": "Wikimedia Commons, Becuna and Olympia",
+      "url": "https://commons.wikimedia.org/wiki/File:Becuna_and_Olympia_PA1.jpg"
+     },
+     {
+      "title": "City of Philadelphia, 2025 orthophotography",
+      "url": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer"
+     },
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     }
+    ],
+    "footprint_method": "outline on the City's 2025 aerial photo (tools/make_landmark_ships.py)",
+    "height_source": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+    "base_m": 6.3,
+    "base_source": "2025 LiDAR, over the river beside the ship",
+    "material": "stone_golden",
+    "material_source": "https://commons.wikimedia.org/wiki/File:Becuna_and_Olympia_PA1.jpg",
+    "material_note": "The scene's nearest tone to the ship's paint on the photographs",
+    "roof_material": "membrane_grey",
+    "roof_material_source": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer",
+    "roof_material_note": "The deck is grey on the 2025 photo",
+    "notes": ""
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.1410571,
+       39.94372045
+      ],
+      [
+       -75.1410594,
+       39.94334669
+      ],
+      [
+       -75.14094707,
+       39.94334628
+      ],
+      [
+       -75.14094477,
+       39.94372004
+      ],
+      [
+       -75.1410571,
+       39.94372045
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "bridge",
+    "height_m": 11.6,
+    "start_year": 1976.0,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "Independence Seaport Museum, Cruiser Olympia (docked at Penn's Landing since 1976)",
+      "url": "https://www.phillyseaport.org/cruiser-olympia/"
+     },
+     {
+      "title": "Wikipedia, USS Olympia (C-6): 344 ft 1 in by 53 ft, launched 1892",
+      "url": "https://en.wikipedia.org/wiki/USS_Olympia_(C-6)"
+     },
+     {
+      "title": "Wikimedia Commons, Becuna and Olympia",
+      "url": "https://commons.wikimedia.org/wiki/File:Becuna_and_Olympia_PA1.jpg"
+     },
+     {
+      "title": "City of Philadelphia, 2025 orthophotography",
+      "url": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer"
+     },
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     }
+    ],
+    "footprint_method": "outline on the City's 2025 aerial photo (tools/make_landmark_ships.py)",
+    "height_source": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+    "base_m": 9.2,
+    "base_source": "2025 LiDAR, over the river beside the ship",
+    "material": "stone_golden",
+    "material_source": "https://commons.wikimedia.org/wiki/File:Becuna_and_Olympia_PA1.jpg",
+    "material_note": "The scene's nearest tone to the ship's paint on the photographs",
+    "roof_material": "membrane_grey",
+    "roof_material_source": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer",
+    "roof_material_note": "The deck is grey on the 2025 photo",
+    "notes": ""
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.14106624,
+       39.94375651
+      ],
+      [
+       -75.14106665,
+       39.94368896
+      ],
+      [
+       -75.14093561,
+       39.94368848
+      ],
+      [
+       -75.14093519,
+       39.94375603
+      ],
+      [
+       -75.14106624,
+       39.94375651
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "forward turret",
+    "height_m": 8.9,
+    "start_year": 1976.0,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "Independence Seaport Museum, Cruiser Olympia (docked at Penn's Landing since 1976)",
+      "url": "https://www.phillyseaport.org/cruiser-olympia/"
+     },
+     {
+      "title": "Wikipedia, USS Olympia (C-6): 344 ft 1 in by 53 ft, launched 1892",
+      "url": "https://en.wikipedia.org/wiki/USS_Olympia_(C-6)"
+     },
+     {
+      "title": "Wikimedia Commons, Becuna and Olympia",
+      "url": "https://commons.wikimedia.org/wiki/File:Becuna_and_Olympia_PA1.jpg"
+     },
+     {
+      "title": "City of Philadelphia, 2025 orthophotography",
+      "url": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer"
+     },
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     }
+    ],
+    "footprint_method": "outline on the City's 2025 aerial photo (tools/make_landmark_ships.py)",
+    "height_source": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+    "base_m": 6.3,
+    "material": "stone_golden",
+    "material_source": "https://commons.wikimedia.org/wiki/File:Becuna_and_Olympia_PA1.jpg",
+    "material_note": "The scene's nearest tone to the ship's paint on the photographs",
+    "base_source": "2025 LiDAR, over the river beside the ship",
+    "notes": ""
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.140986,
+       39.9438022
+      ],
+      [
+       -75.14096882,
+       39.94381529
+      ],
+      [
+       -75.14096871,
+       39.94383391
+      ],
+      [
+       -75.14098573,
+       39.94384713
+      ],
+      [
+       -75.1410099,
+       39.94384722
+      ],
+      [
+       -75.14102708,
+       39.94383412
+      ],
+      [
+       -75.1410272,
+       39.94381551
+      ],
+      [
+       -75.14101018,
+       39.94380229
+      ],
+      [
+       -75.140986,
+       39.9438022
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "after turret",
+    "height_m": 8.9,
+    "start_year": 1976.0,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "Independence Seaport Museum, Cruiser Olympia (docked at Penn's Landing since 1976)",
+      "url": "https://www.phillyseaport.org/cruiser-olympia/"
+     },
+     {
+      "title": "Wikipedia, USS Olympia (C-6): 344 ft 1 in by 53 ft, launched 1892",
+      "url": "https://en.wikipedia.org/wiki/USS_Olympia_(C-6)"
+     },
+     {
+      "title": "Wikimedia Commons, Becuna and Olympia",
+      "url": "https://commons.wikimedia.org/wiki/File:Becuna_and_Olympia_PA1.jpg"
+     },
+     {
+      "title": "City of Philadelphia, 2025 orthophotography",
+      "url": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer"
+     },
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     }
+    ],
+    "footprint_method": "outline on the City's 2025 aerial photo (tools/make_landmark_ships.py)",
+    "height_source": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+    "base_m": 6.3,
+    "material": "stone_golden",
+    "material_source": "https://commons.wikimedia.org/wiki/File:Becuna_and_Olympia_PA1.jpg",
+    "material_note": "The scene's nearest tone to the ship's paint on the photographs",
+    "base_source": "2025 LiDAR, over the river beside the ship",
+    "notes": ""
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.14099218,
+       39.94325186
+      ],
+      [
+       -75.14097564,
+       39.94326447
+      ],
+      [
+       -75.14097552,
+       39.94328239
+      ],
+      [
+       -75.14099191,
+       39.94329513
+      ],
+      [
+       -75.14101519,
+       39.94329521
+      ],
+      [
+       -75.14103174,
+       39.9432826
+      ],
+      [
+       -75.14103185,
+       39.94326468
+      ],
+      [
+       -75.14101546,
+       39.94325194
+      ],
+      [
+       -75.14099218,
+       39.94325186
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "forward guns",
+    "height_m": 7.9,
+    "start_year": 1976.0,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "Independence Seaport Museum, Cruiser Olympia (docked at Penn's Landing since 1976)",
+      "url": "https://www.phillyseaport.org/cruiser-olympia/"
+     },
+     {
+      "title": "Wikipedia, USS Olympia (C-6): 344 ft 1 in by 53 ft, launched 1892",
+      "url": "https://en.wikipedia.org/wiki/USS_Olympia_(C-6)"
+     },
+     {
+      "title": "Wikimedia Commons, Becuna and Olympia",
+      "url": "https://commons.wikimedia.org/wiki/File:Becuna_and_Olympia_PA1.jpg"
+     },
+     {
+      "title": "City of Philadelphia, 2025 orthophotography",
+      "url": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer"
+     },
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     }
+    ],
+    "footprint_method": "outline on the City's 2025 aerial photo (tools/make_landmark_ships.py)",
+    "height_source": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+    "base_m": 7.4,
+    "base_source": "2025 LiDAR, over the river beside the ship",
+    "material": "metal_dark",
+    "material_source": "https://commons.wikimedia.org/wiki/File:Becuna_and_Olympia_PA1.jpg",
+    "material_note": "The scene's nearest tone to the ship's paint on the photographs",
+    "notes": "Two eight-inch guns, drawn as one bar."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.14101269,
+       39.94390132
+      ],
+      [
+       -75.14101304,
+       39.94384548
+      ],
+      [
+       -75.14098495,
+       39.94384537
+      ],
+      [
+       -75.14098461,
+       39.94390121
+      ],
+      [
+       -75.14101269,
+       39.94390132
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "after guns",
+    "height_m": 7.9,
+    "start_year": 1976.0,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "Independence Seaport Museum, Cruiser Olympia (docked at Penn's Landing since 1976)",
+      "url": "https://www.phillyseaport.org/cruiser-olympia/"
+     },
+     {
+      "title": "Wikipedia, USS Olympia (C-6): 344 ft 1 in by 53 ft, launched 1892",
+      "url": "https://en.wikipedia.org/wiki/USS_Olympia_(C-6)"
+     },
+     {
+      "title": "Wikimedia Commons, Becuna and Olympia",
+      "url": "https://commons.wikimedia.org/wiki/File:Becuna_and_Olympia_PA1.jpg"
+     },
+     {
+      "title": "City of Philadelphia, 2025 orthophotography",
+      "url": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer"
+     },
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     }
+    ],
+    "footprint_method": "outline on the City's 2025 aerial photo (tools/make_landmark_ships.py)",
+    "height_source": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+    "base_m": 7.4,
+    "base_source": "2025 LiDAR, over the river beside the ship",
+    "material": "metal_dark",
+    "material_source": "https://commons.wikimedia.org/wiki/File:Becuna_and_Olympia_PA1.jpg",
+    "material_note": "The scene's nearest tone to the ship's paint on the photographs",
+    "notes": "Two eight-inch guns, drawn as one bar."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.14101785,
+       39.94325287
+      ],
+      [
+       -75.14101821,
+       39.94319523
+      ],
+      [
+       -75.14099013,
+       39.94319513
+      ],
+      [
+       -75.14098977,
+       39.94325277
+      ],
+      [
+       -75.14101785,
+       39.94325287
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "forward funnel",
+    "height_m": 16.6,
+    "start_year": 1976.0,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "Independence Seaport Museum, Cruiser Olympia (docked at Penn's Landing since 1976)",
+      "url": "https://www.phillyseaport.org/cruiser-olympia/"
+     },
+     {
+      "title": "Wikipedia, USS Olympia (C-6): 344 ft 1 in by 53 ft, launched 1892",
+      "url": "https://en.wikipedia.org/wiki/USS_Olympia_(C-6)"
+     },
+     {
+      "title": "Wikimedia Commons, Becuna and Olympia",
+      "url": "https://commons.wikimedia.org/wiki/File:Becuna_and_Olympia_PA1.jpg"
+     },
+     {
+      "title": "City of Philadelphia, 2025 orthophotography",
+      "url": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer"
+     },
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     }
+    ],
+    "footprint_method": "outline on the City's 2025 aerial photo (tools/make_landmark_ships.py)",
+    "height_source": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+    "base_m": 9.2,
+    "material": "stone_golden",
+    "material_source": "https://commons.wikimedia.org/wiki/File:Becuna_and_Olympia_PA1.jpg",
+    "material_note": "The scene's nearest tone to the ship's paint on the photographs",
+    "base_source": "2025 LiDAR, over the river beside the ship",
+    "notes": ""
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.14099504,
+       39.94355061
+      ],
+      [
+       -75.14098518,
+       39.94355813
+      ],
+      [
+       -75.14098511,
+       39.94356882
+      ],
+      [
+       -75.14099488,
+       39.94357641
+      ],
+      [
+       -75.14100876,
+       39.94357646
+      ],
+      [
+       -75.14101862,
+       39.94356894
+      ],
+      [
+       -75.14101869,
+       39.94355825
+      ],
+      [
+       -75.14100892,
+       39.94355066
+      ],
+      [
+       -75.14099504,
+       39.94355061
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "forward funnel cap",
+    "height_m": 18.0,
+    "start_year": 1976.0,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "Independence Seaport Museum, Cruiser Olympia (docked at Penn's Landing since 1976)",
+      "url": "https://www.phillyseaport.org/cruiser-olympia/"
+     },
+     {
+      "title": "Wikipedia, USS Olympia (C-6): 344 ft 1 in by 53 ft, launched 1892",
+      "url": "https://en.wikipedia.org/wiki/USS_Olympia_(C-6)"
+     },
+     {
+      "title": "Wikimedia Commons, Becuna and Olympia",
+      "url": "https://commons.wikimedia.org/wiki/File:Becuna_and_Olympia_PA1.jpg"
+     },
+     {
+      "title": "City of Philadelphia, 2025 orthophotography",
+      "url": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer"
+     },
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     }
+    ],
+    "footprint_method": "outline on the City's 2025 aerial photo (tools/make_landmark_ships.py)",
+    "height_source": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+    "base_m": 16.6,
+    "material": "metal_dark",
+    "material_source": "https://commons.wikimedia.org/wiki/File:Becuna_and_Olympia_PA1.jpg",
+    "material_note": "The scene's nearest tone to the ship's paint on the photographs",
+    "base_source": "2025 LiDAR, over the river beside the ship",
+    "notes": ""
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.1409946,
+       39.94354978
+      ],
+      [
+       -75.1409841,
+       39.94355778
+      ],
+      [
+       -75.14098403,
+       39.94356916
+      ],
+      [
+       -75.14099443,
+       39.94357724
+      ],
+      [
+       -75.1410092,
+       39.94357729
+      ],
+      [
+       -75.1410197,
+       39.94356929
+      ],
+      [
+       -75.14101977,
+       39.94355791
+      ],
+      [
+       -75.14100937,
+       39.94354983
+      ],
+      [
+       -75.1409946,
+       39.94354978
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "after funnel",
+    "height_m": 16.6,
+    "start_year": 1976.0,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "Independence Seaport Museum, Cruiser Olympia (docked at Penn's Landing since 1976)",
+      "url": "https://www.phillyseaport.org/cruiser-olympia/"
+     },
+     {
+      "title": "Wikipedia, USS Olympia (C-6): 344 ft 1 in by 53 ft, launched 1892",
+      "url": "https://en.wikipedia.org/wiki/USS_Olympia_(C-6)"
+     },
+     {
+      "title": "Wikimedia Commons, Becuna and Olympia",
+      "url": "https://commons.wikimedia.org/wiki/File:Becuna_and_Olympia_PA1.jpg"
+     },
+     {
+      "title": "City of Philadelphia, 2025 orthophotography",
+      "url": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer"
+     },
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     }
+    ],
+    "footprint_method": "outline on the City's 2025 aerial photo (tools/make_landmark_ships.py)",
+    "height_source": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+    "base_m": 9.2,
+    "material": "stone_golden",
+    "material_source": "https://commons.wikimedia.org/wiki/File:Becuna_and_Olympia_PA1.jpg",
+    "material_note": "The scene's nearest tone to the ship's paint on the photographs",
+    "base_source": "2025 LiDAR, over the river beside the ship",
+    "notes": ""
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.14099601,
+       39.943393
+      ],
+      [
+       -75.14098615,
+       39.94340052
+      ],
+      [
+       -75.14098608,
+       39.94341121
+      ],
+      [
+       -75.14099585,
+       39.9434188
+      ],
+      [
+       -75.14100973,
+       39.94341885
+      ],
+      [
+       -75.14101959,
+       39.94341133
+      ],
+      [
+       -75.14101966,
+       39.94340065
+      ],
+      [
+       -75.14100989,
+       39.94339305
+      ],
+      [
+       -75.14099601,
+       39.943393
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "after funnel cap",
+    "height_m": 18.0,
+    "start_year": 1976.0,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "Independence Seaport Museum, Cruiser Olympia (docked at Penn's Landing since 1976)",
+      "url": "https://www.phillyseaport.org/cruiser-olympia/"
+     },
+     {
+      "title": "Wikipedia, USS Olympia (C-6): 344 ft 1 in by 53 ft, launched 1892",
+      "url": "https://en.wikipedia.org/wiki/USS_Olympia_(C-6)"
+     },
+     {
+      "title": "Wikimedia Commons, Becuna and Olympia",
+      "url": "https://commons.wikimedia.org/wiki/File:Becuna_and_Olympia_PA1.jpg"
+     },
+     {
+      "title": "City of Philadelphia, 2025 orthophotography",
+      "url": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer"
+     },
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     }
+    ],
+    "footprint_method": "outline on the City's 2025 aerial photo (tools/make_landmark_ships.py)",
+    "height_source": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+    "base_m": 16.6,
+    "material": "metal_dark",
+    "material_source": "https://commons.wikimedia.org/wiki/File:Becuna_and_Olympia_PA1.jpg",
+    "material_note": "The scene's nearest tone to the ship's paint on the photographs",
+    "base_source": "2025 LiDAR, over the river beside the ship",
+    "notes": ""
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.14099557,
+       39.94339217
+      ],
+      [
+       -75.14098507,
+       39.94340017
+      ],
+      [
+       -75.140985,
+       39.94341155
+      ],
+      [
+       -75.1409954,
+       39.94341963
+      ],
+      [
+       -75.14101017,
+       39.94341968
+      ],
+      [
+       -75.14102067,
+       39.94341168
+      ],
+      [
+       -75.14102074,
+       39.9434003
+      ],
+      [
+       -75.14101034,
+       39.94339222
+      ],
+      [
+       -75.14099557,
+       39.94339217
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "foremast",
+    "height_m": 43.0,
+    "start_year": 1976.0,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "Independence Seaport Museum, Cruiser Olympia (docked at Penn's Landing since 1976)",
+      "url": "https://www.phillyseaport.org/cruiser-olympia/"
+     },
+     {
+      "title": "Wikipedia, USS Olympia (C-6): 344 ft 1 in by 53 ft, launched 1892",
+      "url": "https://en.wikipedia.org/wiki/USS_Olympia_(C-6)"
+     },
+     {
+      "title": "Wikimedia Commons, Becuna and Olympia",
+      "url": "https://commons.wikimedia.org/wiki/File:Becuna_and_Olympia_PA1.jpg"
+     },
+     {
+      "title": "City of Philadelphia, 2025 orthophotography",
+      "url": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer"
+     },
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     }
+    ],
+    "footprint_method": "outline on the City's 2025 aerial photo (tools/make_landmark_ships.py)",
+    "height_source": "read from a photograph and scaled by the ship's length (# heuristic); the 2025 LiDAR finds the mast but thins out toward its top",
+    "base_m": 6.3,
+    "material": "stone_golden",
+    "material_source": "https://commons.wikimedia.org/wiki/File:Becuna_and_Olympia_PA1.jpg",
+    "material_note": "The scene's nearest tone to the ship's paint on the photographs",
+    "base_source": "2025 LiDAR, over the river beside the ship",
+    "notes": "read from a photograph and scaled by the ship's length (# heuristic); the 2025 LiDAR finds the mast but thins out toward its top"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.14099789,
+       39.94374412
+      ],
+      [
+       -75.14099787,
+       39.94374858
+      ],
+      [
+       -75.14100366,
+       39.9437486
+      ],
+      [
+       -75.14100369,
+       39.94374414
+      ],
+      [
+       -75.14099789,
+       39.94374412
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "foremast top 1",
+    "height_m": 18.5,
+    "start_year": 1976.0,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "Independence Seaport Museum, Cruiser Olympia (docked at Penn's Landing since 1976)",
+      "url": "https://www.phillyseaport.org/cruiser-olympia/"
+     },
+     {
+      "title": "Wikipedia, USS Olympia (C-6): 344 ft 1 in by 53 ft, launched 1892",
+      "url": "https://en.wikipedia.org/wiki/USS_Olympia_(C-6)"
+     },
+     {
+      "title": "Wikimedia Commons, Becuna and Olympia",
+      "url": "https://commons.wikimedia.org/wiki/File:Becuna_and_Olympia_PA1.jpg"
+     },
+     {
+      "title": "City of Philadelphia, 2025 orthophotography",
+      "url": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer"
+     },
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     }
+    ],
+    "footprint_method": "outline on the City's 2025 aerial photo (tools/make_landmark_ships.py)",
+    "height_source": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+    "base_m": 17.5,
+    "material": "stone_golden",
+    "material_source": "https://commons.wikimedia.org/wiki/File:Becuna_and_Olympia_PA1.jpg",
+    "material_note": "The scene's nearest tone to the ship's paint on the photographs",
+    "base_source": "2025 LiDAR, over the river beside the ship",
+    "notes": "A fighting top; its height is read from the photograph (# heuristic)."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.14099325,
+       39.94373219
+      ],
+      [
+       -75.14098243,
+       39.94374044
+      ],
+      [
+       -75.14098236,
+       39.94375215
+      ],
+      [
+       -75.14099308,
+       39.94376048
+      ],
+      [
+       -75.1410083,
+       39.94376053
+      ],
+      [
+       -75.14101912,
+       39.94375229
+      ],
+      [
+       -75.14101919,
+       39.94374057
+      ],
+      [
+       -75.14100847,
+       39.94373224
+      ],
+      [
+       -75.14099325,
+       39.94373219
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "foremast top 2",
+    "height_m": 28.5,
+    "start_year": 1976.0,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "Independence Seaport Museum, Cruiser Olympia (docked at Penn's Landing since 1976)",
+      "url": "https://www.phillyseaport.org/cruiser-olympia/"
+     },
+     {
+      "title": "Wikipedia, USS Olympia (C-6): 344 ft 1 in by 53 ft, launched 1892",
+      "url": "https://en.wikipedia.org/wiki/USS_Olympia_(C-6)"
+     },
+     {
+      "title": "Wikimedia Commons, Becuna and Olympia",
+      "url": "https://commons.wikimedia.org/wiki/File:Becuna_and_Olympia_PA1.jpg"
+     },
+     {
+      "title": "City of Philadelphia, 2025 orthophotography",
+      "url": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer"
+     },
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     }
+    ],
+    "footprint_method": "outline on the City's 2025 aerial photo (tools/make_landmark_ships.py)",
+    "height_source": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+    "base_m": 27.5,
+    "material": "stone_golden",
+    "material_source": "https://commons.wikimedia.org/wiki/File:Becuna_and_Olympia_PA1.jpg",
+    "material_note": "The scene's nearest tone to the ship's paint on the photographs",
+    "base_source": "2025 LiDAR, over the river beside the ship",
+    "notes": "A fighting top; its height is read from the photograph (# heuristic)."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.14099325,
+       39.94373219
+      ],
+      [
+       -75.14098243,
+       39.94374044
+      ],
+      [
+       -75.14098236,
+       39.94375215
+      ],
+      [
+       -75.14099308,
+       39.94376048
+      ],
+      [
+       -75.1410083,
+       39.94376053
+      ],
+      [
+       -75.14101912,
+       39.94375229
+      ],
+      [
+       -75.14101919,
+       39.94374057
+      ],
+      [
+       -75.14100847,
+       39.94373224
+      ],
+      [
+       -75.14099325,
+       39.94373219
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "mainmast",
+    "height_m": 36.0,
+    "start_year": 1976.0,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "Independence Seaport Museum, Cruiser Olympia (docked at Penn's Landing since 1976)",
+      "url": "https://www.phillyseaport.org/cruiser-olympia/"
+     },
+     {
+      "title": "Wikipedia, USS Olympia (C-6): 344 ft 1 in by 53 ft, launched 1892",
+      "url": "https://en.wikipedia.org/wiki/USS_Olympia_(C-6)"
+     },
+     {
+      "title": "Wikimedia Commons, Becuna and Olympia",
+      "url": "https://commons.wikimedia.org/wiki/File:Becuna_and_Olympia_PA1.jpg"
+     },
+     {
+      "title": "City of Philadelphia, 2025 orthophotography",
+      "url": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer"
+     },
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     }
+    ],
+    "footprint_method": "outline on the City's 2025 aerial photo (tools/make_landmark_ships.py)",
+    "height_source": "read from a photograph and scaled by the ship's length (# heuristic); the 2025 LiDAR finds the mast but thins out toward its top",
+    "base_m": 6.3,
+    "material": "stone_golden",
+    "material_source": "https://commons.wikimedia.org/wiki/File:Becuna_and_Olympia_PA1.jpg",
+    "material_note": "The scene's nearest tone to the ship's paint on the photographs",
+    "base_source": "2025 LiDAR, over the river beside the ship",
+    "notes": "read from a photograph and scaled by the ship's length (# heuristic); the 2025 LiDAR finds the mast but thins out toward its top"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.14100036,
+       39.94334425
+      ],
+      [
+       -75.14100033,
+       39.9433487
+      ],
+      [
+       -75.14100612,
+       39.94334872
+      ],
+      [
+       -75.14100615,
+       39.94334427
+      ],
+      [
+       -75.14100036,
+       39.94334425
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "mainmast top 1",
+    "height_m": 18.0,
+    "start_year": 1976.0,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "Independence Seaport Museum, Cruiser Olympia (docked at Penn's Landing since 1976)",
+      "url": "https://www.phillyseaport.org/cruiser-olympia/"
+     },
+     {
+      "title": "Wikipedia, USS Olympia (C-6): 344 ft 1 in by 53 ft, launched 1892",
+      "url": "https://en.wikipedia.org/wiki/USS_Olympia_(C-6)"
+     },
+     {
+      "title": "Wikimedia Commons, Becuna and Olympia",
+      "url": "https://commons.wikimedia.org/wiki/File:Becuna_and_Olympia_PA1.jpg"
+     },
+     {
+      "title": "City of Philadelphia, 2025 orthophotography",
+      "url": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer"
+     },
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     }
+    ],
+    "footprint_method": "outline on the City's 2025 aerial photo (tools/make_landmark_ships.py)",
+    "height_source": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+    "base_m": 17.0,
+    "material": "stone_golden",
+    "material_source": "https://commons.wikimedia.org/wiki/File:Becuna_and_Olympia_PA1.jpg",
+    "material_note": "The scene's nearest tone to the ship's paint on the photographs",
+    "base_source": "2025 LiDAR, over the river beside the ship",
+    "notes": "A fighting top; its height is read from the photograph (# heuristic)."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.14099571,
+       39.94333231
+      ],
+      [
+       -75.1409849,
+       39.94334056
+      ],
+      [
+       -75.14098482,
+       39.94335228
+      ],
+      [
+       -75.14099554,
+       39.9433606
+      ],
+      [
+       -75.14101076,
+       39.94336066
+      ],
+      [
+       -75.14102158,
+       39.94335241
+      ],
+      [
+       -75.14102165,
+       39.94334069
+      ],
+      [
+       -75.14101094,
+       39.94333237
+      ],
+      [
+       -75.14099571,
+       39.94333231
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "mainmast top 2",
+    "height_m": 25.5,
+    "start_year": 1976.0,
+    "end_year": 9999.0,
+    "position_error_m": 1.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "Independence Seaport Museum, Cruiser Olympia (docked at Penn's Landing since 1976)",
+      "url": "https://www.phillyseaport.org/cruiser-olympia/"
+     },
+     {
+      "title": "Wikipedia, USS Olympia (C-6): 344 ft 1 in by 53 ft, launched 1892",
+      "url": "https://en.wikipedia.org/wiki/USS_Olympia_(C-6)"
+     },
+     {
+      "title": "Wikimedia Commons, Becuna and Olympia",
+      "url": "https://commons.wikimedia.org/wiki/File:Becuna_and_Olympia_PA1.jpg"
+     },
+     {
+      "title": "City of Philadelphia, 2025 orthophotography",
+      "url": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer"
+     },
+     {
+      "title": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+      "url": "https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/"
+     }
+    ],
+    "footprint_method": "outline on the City's 2025 aerial photo (tools/make_landmark_ships.py)",
+    "height_source": "City of Philadelphia, 2025 LiDAR (PASDA), heights above the ground",
+    "base_m": 24.5,
+    "material": "stone_golden",
+    "material_source": "https://commons.wikimedia.org/wiki/File:Becuna_and_Olympia_PA1.jpg",
+    "material_note": "The scene's nearest tone to the ship's paint on the photographs",
+    "base_source": "2025 LiDAR, over the river beside the ship",
+    "notes": "A fighting top; its height is read from the photograph (# heuristic)."
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.14099571,
+       39.94333231
+      ],
+      [
+       -75.1409849,
+       39.94334056
+      ],
+      [
+       -75.14098482,
+       39.94335228
+      ],
+      [
+       -75.14099554,
+       39.9433606
+      ],
+      [
+       -75.14101076,
+       39.94336066
+      ],
+      [
+       -75.14102158,
+       39.94335241
+      ],
+      [
+       -75.14102165,
+       39.94334069
+      ],
+      [
+       -75.14101094,
+       39.94333237
+      ],
+      [
+       -75.14099571,
+       39.94333231
+      ]
+     ]
+    ]
+   }
+  }
+ ]
+}

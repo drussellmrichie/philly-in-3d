@@ -1,0 +1,415 @@
+# Elevated railways and viaducts that OpenHistoricalMap does not carry at the zoom the scene reads (DESIGN.md 7, Rail).
+# One entry per dated piece. tools/make_rail_elevated.py traces each piece's `geometry` into
+# data/manual/rail_elevated.geojson; pipeline/network.py joins these dates to those lines by `id` for the rail layer.
+#
+#   start, end   ISO dates (YYYY, YYYY-MM, or YYYY-MM-DD); no end: still standing. A piece ends when trains stopped
+#                using it (the structure may have stood longer: see `removed` and `note`).
+#   removed      optional ISO date the structure began to come down, where a source gives it; the scene draws the
+#                piece until `removed` instead of `end`. Not before `end`; only on kind 2 pieces, since trains run on a
+#                kind 1 piece until it leaves the scene. Its source goes in `sources` like any other date.
+#   kind         1 railroad (carries the scene's trains), 2 rapid transit (carries none yet)
+#   elev         0 at grade (the terrain step decides from OSM bridges and tunnels), 1 on an elevated structure,
+#                2 a ramp from a portal or the ground (the line's first vertex, `first_near`) up to the structure,
+#                3 a viaduct whose deck was surveyed: straight between the heights in `deck_z`
+#   deck_z       elev 3: [lon, lat, height] along the line, the height in metres (NAVD88); outside them, the ground
+#   deck / deck_m  the rail's height over the street on the structure: deck_m where a source gives it, else the class
+#                in config.RAIL_DECK_M (# heuristic)
+#   status       verified (a source with a URL that was opened gives each date), needs_url (a date rests on an
+#                enthusiast site or Wikipedia only), needs_check (no source: drawn at its dates with confidence 0)
+#
+# Sources used by several pieces (each was opened; quotes are in the pieces' notes):
+#   PRT 1908: Philadelphia's Rapid Transit: being an account of the construction and equipment of the Market Street
+#     Subway-Elevated (Arnold & Dyer, Philadelphia, 1908), HathiTrust uc2.ark:/13960/t3xs5m192. Public domain.
+#   EGP: Encyclopedia of Greater Philadelphia, "Subways and Elevated Lines".
+#   HAER PA-507: Historic American Engineering Record, Market Street Elevated Railway (N. J. Desai), data pages.
+
+lines:
+  # --- Market Street Subway-Elevated (Philadelphia Rapid Transit Co.), 1907 --------------------------------------
+  - id: mfl-69th-approach
+    name: Market Street line, 69th Street Terminal to the El at 63rd Street (cut and fill)
+    start: 1907-03-04
+    kind: 2
+    elev: 0
+    status: verified
+    sources:
+      - {title: "EGP, 'Subways and Elevated Lines'", url: "https://philadelphiaencyclopedia.org/?p=5886", note: "'Regular subway-elevated service began on March 4, 1907, between the Fifteenth Street and Sixty-Ninth Street stations'"}
+      - {title: "PRT 1908, p. [3]", url: "https://hdl.handle.net/2027/uc2.ark:/13960/t3xs5m192", note: "'The first section of the railway runs on private property in cut and fill, with retaining walls, to the Millbourne Mills'"}
+    geometry: {osm: {name: "Market.Frankford", bridge: false, bbox: [-75.265, 39.960, -75.247, 39.968]}}
+
+  - id: mfl-el-west
+    name: Market Street Elevated, 63rd Street to 45th Street (standing; rebuilt)
+    start: 1907-03-04
+    kind: 2
+    elev: 1
+    deck: el
+    status: verified
+    sources:
+      - {title: "EGP, 'Subways and Elevated Lines'", url: "https://philadelphiaencyclopedia.org/?p=5886", note: "'Regular subway-elevated service began on March 4, 1907'"}
+      - {title: "PRT 1908", url: "https://hdl.handle.net/2027/uc2.ark:/13960/t3xs5m192", note: "'two-track elevated structure in the centre of Market Street'"}
+      - {title: "HAER PA-507, p. 9", url: "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa3700/pa3702/data/pa3702data.pdf", note: "the line 'became elevated at 63rd and Market'"}
+    note: "Today's structure (OpenStreetMap) stands on the 1907 line in the middle of Market Street."
+    geometry: {osm: {name: "Market.Frankford", bridge: true, bbox: [-75.255, 39.955, -75.205, 39.966]}}
+
+  - id: market-el-east
+    name: Market Street Elevated, 45th Street to the west end of the Schuylkill bridge (replaced by subway)
+    start: 1907-03-04
+    end: 1955-11-06
+    kind: 2
+    elev: 1
+    deck: el
+    status: verified
+    sources:
+      - {title: "EGP, 'Subways and Elevated Lines'", url: "https://philadelphiaencyclopedia.org/?p=5886", note: "service began March 4, 1907"}
+      - {title: "PRT 1908", url: "https://hdl.handle.net/2027/uc2.ark:/13960/t3xs5m192", note: "'The Schuylkill River Bridge is located 100 feet north of the centre line of Market Street. It is reached by reverse curves on the Elevated Railway from the west'"}
+      - {title: "HAER PA-507, p. 12", url: "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa3700/pa3702/data/pa3702data.pdf", note: "the subway from 23rd to 44th Street 'opened to service on November 6, 1955'"}
+    note: "nycsubway.org: the el 'was phased out and removed by 6/20/1956'. The reverse curves onto the bridge are placed between 30th Street and the river's west bank (position error about 30 m); the bridge line is 30.5 m (100 ft) north of the Market Street centre line."
+    geometry:
+      street: MARKET ST
+      from: [-75.21178, 39.95856]
+      to: 30TH ST
+      after: [[-75.181951, 39.954958]]
+      basis: "the west end of the PRT's Schuylkill bridge, 100 ft (30.5 m) north of the Market Street centre line (PRT 1908)"
+
+  - id: market-el-incline
+    name: Market Street line, incline from the subway at 22nd Street across the Schuylkill bridge up to the El (replaced 1955)
+    start: 1907-03-04
+    end: 1955-11-06
+    kind: 2
+    elev: 2
+    deck: el
+    status: verified
+    sources:
+      - {title: "PRT 1908, section table", url: "https://hdl.handle.net/2027/uc2.ark:/13960/t3xs5m192", note: "'Open incline and subway, West house line Twenty-second Street to Schuylkill River Bridge'; the bridge 'connects by reverse curves and an incline with the Subway'"}
+      - {title: "PRT 1908, 'Schuylkill River Bridge and Elevated Railway'", url: "https://hdl.handle.net/2027/uc2.ark:/13960/t3xs5m192", note: "the bridge is 576 feet long; its two inner tracks 'carry the elevated railway trains, which ascend to the west on an inclined floor on a 4.32 per cent. grade to meet the elevated structure'; the clearance over the channel is 26 ft 4 in above mean high water; the elevated railway is 'connected with the west end of the Schuylkill River Bridge by reverse curves'"}
+      - {title: "HAER PA-507, p. 12", url: "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa3700/pa3702/data/pa3702data.pdf", note: "new subway opened November 6, 1955"}
+    note: "From the west house line of 22nd Street (first vertex) across the bridge to its west end (last vertex), where the trains met the elevated structure; the climb is drawn as one straight grade between those two ends (the book gives 4.32 per cent on the bridge, not the grade of the east approach). The straight grade is an approximation: with the El's heuristic 9 m deck at the top it puts the rail about 17 m over the river at mid-span, where the book's 26 ft 4 in (8.0 m) channel clearance plus the floor suggests about 9 to 10 m. The reverse curve is placed between 23rd Street and the bridge (position error about 30 m)."
+    geometry:
+      points: [[-75.17678, 39.954033], [-75.17783, 39.954168], [-75.178938, 39.954597], [-75.181951, 39.954958]]
+      basis: "City street centerline at 22nd and 23rd Streets, then the bridge line 100 ft north of Market Street to the bridge's west end (PRT 1908)"
+      first_near: [-75.17678, 39.954033]
+
+  - id: mfl-ramp-west
+    name: Market-Frankford line, ramp from the 44th Street portal up to the El (1955)
+    start: 1955-11-06
+    kind: 2
+    elev: 2
+    deck: el
+    status: verified
+    sources:
+      - {title: "HAER PA-507, p. 12", url: "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa3700/pa3702/data/pa3702data.pdf", note: "the subway 'emerged from below ground-level at 44th Street, just north of Market Street'; opened November 6, 1955"}
+    geometry: {osm: {name: "Market.Frankford", bridge: false, bbox: [-75.214, 39.955, -75.205, 39.960]}, first_near: [-75.2055, 39.9575]}
+
+  # --- Delaware Avenue Elevated (the Ferry Line), 1908 to 1939 ------------------------------------------------------
+  - id: front-water-incline
+    name: Incline between Front and Water Streets, from the subway portal near Market Street up to Arch Street
+    start: 1908-09-07
+    end: 1977-05-16
+    kind: 2
+    elev: 2
+    deck: el
+    status: verified
+    sources:
+      - {title: "PRT 1908", url: "https://hdl.handle.net/2027/uc2.ark:/13960/t3xs5m192", note: "the subway tracks 'emerge through two portals and ascend on an incline of 5 per cent'; the tract 'between Front and Water Streets from the south building line of Arch Street to the north line of the second property from Market Street', 637 ft 9 in; Delaware Avenue line 'opened to traffic as far as Market and Chestnut Streets on September 7, 1908'"}
+      - {title: "PhillyRoads, 'Delaware Expressway (I-95)'", url: "http://www.phillyroads.com/roads/delaware/", note: "I-95 'forced ... the closure of the historic transition portal at the corner of Front Street and Arch Street'; the new portal 'opened in 1977'"}
+      - {title: "Evening Bulletin photograph P545214B, 17 May 1977 (Temple University Libraries, McDowell Evening Bulletin Photographs)", url: "https://digital.library.temple.edu/digital/collection/p15037coll3/id/60033", note: "'A new Frankford El station at Spring Garden and Second Streets was dedicated yesterday. The $50.3-million project relocated 1.3 miles of track into the center-bed of I-95'"}
+    note: "Used by the Delaware Avenue line from 1908 and by the Frankford El from 1922 (HAER PA-507: the Frankford El 'connected physically with the Market Street line at Front and Arch Streets'). Placed 25 m east of the Front Street centre line (the tract's width is not given; position error about 20 m). Ends when the Frankford trains moved to the I-95 median: the new Spring Garden station was dedicated on 16 May 1977 (Evening Bulletin, 17 May 1977). When the incline itself was taken down was not found."
+    geometry:
+      points: [[-75.141801, 39.949874], [-75.141579, 39.95074], [-75.141386, 39.951623]]
+      basis: "City street centerline of Front Street, 27 m north of Market to 10 m south of Arch (the building lines), 25 m east (PRT 1908)"
+      first_near: [-75.141801, 39.949874]
+
+  - id: delaware-ave-el-north
+    name: Delaware Avenue Elevated, Arch Street to Chestnut Street
+    start: 1908-09-07
+    end: 1939-05
+    removed: 1940-04-17
+    kind: 2
+    elev: 1
+    deck: el
+    deck_m: 9.4
+    status: verified
+    sources:
+      - {title: "PRT 1908", url: "https://hdl.handle.net/2027/uc2.ark:/13960/t3xs5m192", note: "the elevated 'begins at the intersection of Arch and Water Streets and extends eastward to Delaware Avenue, and thence southward along Delaware Avenue to the South Street terminus'; a curve 'for a distance of 403 feet along Arch Street to a point on Delaware Avenue about 144 feet south of the south house line of Arch Street'; opened 'as far as Market and Chestnut Streets on September 7, 1908'"}
+      - {title: "EGP, 'Subways and Elevated Lines'", url: "https://philadelphiaencyclopedia.org/?p=5886", note: "'In 1939, the PRT abandoned the elevated structure on Delaware Avenue'"}
+      - {title: "nycsubway.org, 'SEPTA Market-Frankford Elevated'", url: "https://www.nycsubway.org/wiki/SEPTA_Market-Frankford_Elevated", note: "'On 5/3/1939 the line was \"temporarily closed\" and replaced by a shuttle bus' (Wikipedia gives May 6, 1939)"}
+      - {title: "EGP, H. Kyriakodis, 'Delaware River Waterfront' (2013)", url: "https://philadelphiaencyclopedia.org/?p=6101", note: "after 1938 'the Ferry Branch stopped running the following year'"}
+      - {title: "Evening Bulletin photograph P545059B, 17 April 1940 (Temple University Libraries)", url: "https://digital.library.temple.edu/digital/collection/p15037coll3/id/60056", note: "'Workmen begin dismantling elevated spur from Market to South Sts. on Delaware Ave.'"}
+      - {title: "Municipal Engineering vol. 35 no. 4 (October 1908), p. 220", url: "https://archive.org/details/sim_water-engineering-management_1908-10_35_4", note: "Delaware Avenue elevated: 'The roadbed is from 28 to 34 feet above street grade' (deck_m 9.4 is the middle, 31 ft)"}
+    note: "Trains stopped in May 1939 (the day differs between sources). The structure stood about another year and is drawn until `removed`: dismantling from Market to South Street began on 17 April 1940 (Evening Bulletin, 17 April 1940; the photograph's record is dated that day), and a Bulletin photo of October 1940 shows Dock Street 'shortly after the elevated subway was demolished' (P316023B). nycsubway.org's wartime service and 1953 end cannot be this structure. Whether the Arch Street curve came down in 1940 too was not found; it is taken to come down with the rest. Delaware Avenue today is Christopher Columbus Boulevard; the curve along Arch Street is traced by hand from the book's dimensions (position error about 20 m)."
+    geometry:
+      street: CHRISTOPHER COLUMBUS BLVD
+      from: [-75.14064, 39.95125]
+      to: CHESTNUT ST
+      before: [[-75.141386, 39.951623], [-75.140921, 39.951579], [-75.1407, 39.95143]]
+      basis: "curve from the top of the incline at Arch Street along Arch to Delaware Avenue 144 ft south of Arch (PRT 1908)"
+
+  - id: delaware-ave-el-south
+    name: Delaware Avenue Elevated, Chestnut Street to South Street
+    start: 1908-10-04
+    end: 1939-05
+    removed: 1940-04-17
+    kind: 2
+    elev: 1
+    deck: el
+    deck_m: 9.4
+    status: verified
+    sources:
+      - {title: "Philadelphia Rapid Transit Co., annual report for the fiscal year ending June 30, 1909, as summarized in the Commercial & Financial Chronicle vol. 89 no. 2308 (18 Sept 1909), p. 719", url: "https://archive.org/details/sim_commercial-and-financial-chronicle_1909-09-18_89_2308", note: "'The annual report issued this week says in substance': 'The construction of the subway around the City Hall and on East Market St. was completed and trains were placed in operation to the eastern terminus, South St., on October 4 1908, trains having been previously operated as far east as 2d St. station.'"}
+      - {title: "Commercial & Financial Chronicle vol. 87 no. 2259 (10 Oct 1908), 'Investment News', p. 936 (filed on the Internet Archive under an AFL-CIO identifier)", url: "https://archive.org/details/sim_afl-cio-the-afl-cio-american-federationist_1908-10-10_87_2259", note: "'Philadelphia Rapid Transit Ry.— Subway Completed.—The train service in the subway was extended on Tuesday to the South Street station, thus completing the route of the subway system'"}
+      - {title: "nycsubway.org, 'SEPTA Market-Frankford Elevated'", url: "https://www.nycsubway.org/wiki/SEPTA_Market-Frankford_Elevated", note: "'on 9/7/1908 the line was extended to Chestnut and Market. The Delaware Avenue El opened on 10/4/1908'; closed 5/3/1939"}
+      - {title: "'Philadelphia Trolley Beginnings', from Brill Magazine, November 1924, as transcribed by phillytrolley.org", url: "http://www.phillytrolley.org/Phila_trolley_history_1924/Phila_trolley_history_1924.html", note: "'The eastern end of the high-speed line under Market Street and over Delaware Avenue to South Street was opened on October 4, 1908'"}
+      - {title: "Arnold & Dyer, Philadelphia's Rapid Transit (1908), Delaware Avenue Elevated", url: "https://archive.org/details/philadelphiasrap00arnorich", note: "'This portion of the line was opened to traffic as far as Market and Chestnut Streets on September 7, 1908' (printed before the line reached South Street)"}
+      - {title: "PRT 1908", url: "https://hdl.handle.net/2027/uc2.ark:/13960/t3xs5m192", note: "the structure runs south 'to the South Street terminus', with a third track from Chestnut Street"}
+      - {title: "EGP, 'Subways and Elevated Lines'", url: "https://philadelphiaencyclopedia.org/?p=5886", note: "abandoned in 1939"}
+      - {title: "EGP, H. Kyriakodis, 'Delaware River Waterfront' (2013)", url: "https://philadelphiaencyclopedia.org/?p=6101", note: "after 1938 'the Ferry Branch stopped running the following year'"}
+      - {title: "Evening Bulletin photograph P545059B, 17 April 1940 (Temple University Libraries)", url: "https://digital.library.temple.edu/digital/collection/p15037coll3/id/60056", note: "'Workmen begin dismantling elevated spur from Market to South Sts. on Delaware Ave.'"}
+      - {title: "Municipal Engineering vol. 35 no. 4 (October 1908), p. 220", url: "https://archive.org/details/sim_water-engineering-management_1908-10_35_4", note: "Delaware Avenue elevated: 'The roadbed is from 28 to 34 feet above street grade' (deck_m 9.4 is the middle, 31 ft)"}
+    note: "The opening day south of Chestnut Street, 4 October 1908 (a Sunday), is the company's own, in its annual report for 1908-09; nycsubway.org and phillytrolley.org's transcription of Brill Magazine (November 1924) agree. The Chronicle's news item of Saturday 10 October 1908 says service reached South Street 'on Tuesday', which would be 6 October; the report's date is taken. The end (trains, May 1939) and `removed` (demolition begun 17 April 1940) are sourced as for delaware-ave-el-north."
+    geometry: {street: CHRISTOPHER COLUMBUS BLVD, from: CHESTNUT ST, to: SOUTH ST}
+
+  # --- Frankford Elevated, 1922 -------------------------------------------------------------------------------------
+  - id: frankford-el-front-st
+    name: Frankford Elevated over Front Street, Arch Street to Laurel Street (replaced 1977)
+    start: 1922-11-05
+    end: 1977-05-16
+    kind: 2
+    elev: 1
+    deck: el
+    status: verified
+    sources:
+      - {title: "HAER PA-507, p. 9", url: "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa3700/pa3702/data/pa3702data.pdf", note: "Frankford El 'opened for service on November 5, 1922. Connected physically with the Market Street line at Front and Arch Streets'"}
+      - {title: "HAER PA-430, Frankford Elevated", url: "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa3500/pa3536/data/pa3536data.pdf", note: "'continue north on Front Street to Kensington Avenue'"}
+      - {title: "PhillyRoads, 'Delaware Expressway (I-95)'", url: "http://www.phillyroads.com/roads/delaware/", note: "I-95 'forced the closure of the Fairmount elevated station'; the new Spring Garden station and portal 'opened in 1977 in the median'"}
+      - {title: "Evening Bulletin photograph P545214B, 17 May 1977 (Temple University Libraries, McDowell Evening Bulletin Photographs)", url: "https://digital.library.temple.edu/digital/collection/p15037coll3/id/60033", note: "'A new Frankford El station at Spring Garden and Second Streets was dedicated yesterday. The $50.3-million project relocated 1.3 miles of track into the center-bed of I-95'"}
+      - {title: "Evening Bulletin photograph P545090B, 9 July 1977 (Temple University Libraries)", url: "https://digital.library.temple.edu/digital/collection/p15037coll3/id/60080", note: "'The old Frankford El that ran along Front St. is shown at Callowhill and Front St. as it starts to be demolished'"}
+    note: "Ends when the trains moved to the I-95 median: the new Spring Garden station was dedicated on 16 May 1977 (Evening Bulletin, 17 May 1977). Demolition of the old structure had begun at Callowhill and Front Streets by 9 July 1977 (Evening Bulletin); when it was finished was not found. Engineering News-Record (2 Jan 1919, pp. 50-51) gives the base of rail 45 ft or more above the street on about a quarter mile of Front Street, over railroad crossings; no typical height was found, so the deck class stays. North of Laurel Street the line still stands over Front Street (frankford-el)."
+    geometry:
+      street: FRONT ST
+      from: ARCH ST
+      to: [-75.13832, 39.9641]
+      before: [[-75.141386, 39.951623]]
+      basis: "the top of the Front and Water Street incline at Arch Street (PRT 1908)"
+
+  - id: frankford-el
+    name: Frankford Elevated, Laurel Street to Bridge Street (standing; rebuilt 1987 to 2000)
+    start: 1922-11-05
+    kind: 2
+    elev: 1
+    deck: el
+    status: verified
+    sources:
+      - {title: "HAER PA-507, p. 9", url: "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa3700/pa3702/data/pa3702data.pdf", note: "'opened for service on November 5, 1922'"}
+      - {title: "SEPTA, 'SEPTA Celebrates A Century of Elevation'", url: "https://www.septa.org/news/septa-celebrates-a-century-of-elevation/"}
+      - {title: "HAER PA-430, Frankford Elevated", url: "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa3500/pa3536/data/pa3536data.pdf", note: "Front Street, Kensington Avenue, Frankford Avenue, to the Bridge Street yard"}
+    note: "Today's structure (OpenStreetMap), rebuilt on the same streets ('Between 1987 and 2000 SEPTA completely rebuilt the line', WHYY, 1 Nov 2022)."
+    geometry: {osm: {name: "Market.Frankford", bridge: true, bbox: [-75.140, 39.9645, -75.070, 40.030]}}
+
+  - id: mfl-i95
+    name: Market-Frankford line in the I-95 median, from the 1977 portal to Laurel Street
+    start: 1977-05-16
+    kind: 2
+    elev: 0
+    status: verified
+    sources:
+      - {title: "PhillyRoads, 'Delaware Expressway (I-95)'", url: "http://www.phillyroads.com/roads/delaware/", note: "'A new Spring Garden station, as well as a new transition portal ... opened in 1977 in the median'"}
+      - {title: "Evening Bulletin photograph P545214B, 17 May 1977 (Temple University Libraries, McDowell Evening Bulletin Photographs)", url: "https://digital.library.temple.edu/digital/collection/p15037coll3/id/60033", note: "'A new Frankford El station at Spring Garden and Second Streets was dedicated yesterday. The $50.3-million project relocated 1.3 miles of track into the center-bed of I-95'"}
+    note: "At grade in the median, with short bridges that OpenStreetMap tags (the terrain step reads them). The new Spring Garden station was dedicated on 16 May 1977 (Evening Bulletin, 17 May 1977); a photo of 13 June 1977 in the same collection (VZ202402000130B) says 'The trains run on the new track'."
+    geometry: {osm: {name: "Market.Frankford", bbox: [-75.145, 39.951, -75.136, 39.9645]}}
+
+  # --- Reading Railroad: the approach to Reading Terminal, 1893 to 1984 ---------------------------------------------
+  - id: reading-viaduct
+    name: Reading Railroad viaduct, Vine Street curving northeast to the 9th Street line (standing, unused)
+    start: 1893-02
+    end: 1984-11-06
+    kind: 1
+    elev: 1
+    deck: viaduct
+    status: verified
+    sources:
+      - {title: "E. Duffy, 'Abandoned Ghost Station on Spring Garden Awaits Resurrection', Hidden City Philadelphia, 21 Feb 2020", url: "https://hiddencityphila.org/2020/02/abandoned-ghost-station-on-spring-garden-awaits-resurrection/", note: "'Reading Terminal opened in February 1893'; 'a temporary connection about a half mile long from the new station at 12th and Market Streets' curving 'northeastward back to its at-grade line in 9th Street'; work 'north of Brown Street' completed by 1912"}
+      - {title: "H. Kyriakodis, Hidden City Philadelphia, 7 Nov 2014", url: "https://hiddencityphila.org/2014/11/single-most-transformative-investment-the-commuter-rail-tunnel-now-turning-30/", note: "'The last train departed Reading Terminal on November 6, 1984'"}
+    note: "The curve carried trains into the terminal from its opening; how high it stood before the 9th Street line was raised (finished north of Brown Street by 1912) was not found, so it is drawn on its structure from 1893. Today's viaduct (OpenStreetMap)."
+    geometry: {osm: {railway: abandoned, bridge: true, longest: true, bbox: [-75.158, 39.957, -75.151, 39.9635]}}
+
+  - id: reading-viaduct-south
+    name: Reading Railroad viaduct, Reading Terminal's train shed to Vine Street (torn down early 1990s)
+    start: 1893-02
+    end: 1984-11-06
+    kind: 1
+    elev: 1
+    deck: viaduct
+    status: verified
+    sources:
+      - {title: "E. Duffy, Hidden City Philadelphia, 21 Feb 2020", url: "https://hiddencityphila.org/2020/02/abandoned-ghost-station-on-spring-garden-awaits-resurrection/", note: "'Reading Terminal opened in February 1893'"}
+      - {title: "H. Kyriakodis, Hidden City Philadelphia, 7 Nov 2014", url: "https://hiddencityphila.org/2014/11/single-most-transformative-investment-the-commuter-rail-tunnel-now-turning-30/", note: "last train November 6, 1984; 'The southern part of this viaduct, from Vine Street to the Reading Terminal, was torn down in the early 1990s'"}
+    note: "Straight north from the train shed's north end (landmark reading-terminal) to the cut end of the standing viaduct at Vine Street, as the USGS 1949 Philadelphia 1:24,000 sheet shows the tracks (position error about 20 m)."
+    geometry:
+      points: [[-75.159247, 39.953863], [-75.157635, 39.957744]]
+      basis: "USGS 7.5' Philadelphia quadrangle, 1949 (public domain): the tracks run straight north from the train shed to Vine Street"
+
+  # --- SEPTA Airport Line, 1985: its own track off the old right-of-way, over I-95 into the airport ---------------
+  - id: septa-airport-line
+    name: SEPTA Airport Line, from the old right-of-way over I-95 to the airport terminals
+    start: 1985-04-28
+    kind: 1
+    elev: 0
+    status: verified
+    sources:
+      - {title: "SEPTA, 'Airport Line Turns 40' (2025-04-24)", url: "https://wwww.septa.org/news/airport-line-turns-40/", note: "'SEPTA's Airport Line was established on April 28, 1985'"}
+      - {title: "SEPTA, '41 Years and Counting' (2026-04-28)", url: "https://wwww.septa.org/news/41-years-and-counting/", note: "the Airport Line, 'which we constructed and opened on this day in 1985'"}
+    note: >-
+      Only the line's own track: east of the bridge the Airport Line runs on the old right-of-way, whose track the scene
+      already draws from OpenHistoricalMap (way 201844619, 1838), so that part is left out. At grade (elev 0): the
+      terrain step raises it on its own OSM bridge ways (46699643, 61694723) as it does any OHM line, with the climb at
+      each end; data/manual/raised_rail_dates.yaml dates the bridge (septa-airport-line-i95-bridge).
+    geometry:
+      points: [[-75.248262, 39.875634], [-75.249932, 39.875296], [-75.2521, 39.87488], [-75.252435, 39.874835], [-75.252729, 39.874814], [-75.253043, 39.874806], [-75.253338, 39.87482], [-75.25378, 39.874875], [-75.254265, 39.874986], [-75.254697, 39.875133], [-75.255035, 39.875288], [-75.255374, 39.875484], [-75.255711, 39.875734], [-75.255891, 39.875897], [-75.256201, 39.876255], [-75.256362, 39.876496], [-75.256533, 39.876852], [-75.25662, 39.877121], [-75.256681, 39.877441], [-75.256691, 39.877748], [-75.256656, 39.87807], [-75.256593, 39.878327], [-75.256484, 39.878614], [-75.256291, 39.878953], [-75.255999, 39.879345], [-75.253296, 39.882361]]
+      basis: "OpenStreetMap (c) OpenStreetMap contributors, ODbL: the centre line between the two tracks of ways 46699643 and 61694723 (the bridge, bridge=yes, layer 2) and the terminal tracks 61695169, 457488033, 769725002, 769725003, 1494117672, and 1494117673, all named 'Airport Line', from Geofabrik's Pennsylvania extract of 2026-09-30, less the stretch within 4 m of the scene's rail"
+
+  # --- Pennsylvania Railroad: the West Philadelphia Elevated ("High Line"), 1904 --------------------------------------
+  - id: west-philadelphia-elevated
+    name: West Philadelphia Elevated ("High Line"), the freight viaduct on the Schuylkill's west bank (CSX today)
+    start: 1904-04-15
+    kind: 1
+    elev: 3
+    # South Street, Walnut Street, and Spring Garden Street: the City's 2025 LiDAR, bridge-deck points on the line (the
+    # median of 34 to 83 cells of 2 m each, within 0.2 m); the first, the deck it comes off at the south (6 cells);
+    # the second and the last, the bare earth at the viaduct's two abutments
+    deck_z:
+      - [-75.192656, 39.943861, 15.7]
+      - [-75.191992, 39.946425, 16.8]
+      - [-75.189217, 39.948565, 18.7]
+      - [-75.185945, 39.952044, 21.1]
+      - [-75.185287, 39.963847, 25.1]
+      - [-75.187559, 39.966205, 22.5]
+    status: verified
+    sources:
+      - {title: "PRR Chronology, 1904", url: "http://web.archive.org/web/20060316170253/http://www.prrths.com/Hagley/PRR1904%20Mar%2005.pdf", note: "'Apr. 15, 1904 West Philadelphia Elevated (\"High Line\") opens as a separate route for freight trains'; quoted in data/manual/raised_rail_dates.yaml (prr-west-philadelphia-elevated)"}
+    note: "OpenHistoricalMap has only the older lines beside it, which run at grade."
+    geometry:
+      points: [[-75.192656, 39.943861], [-75.192864, 39.944072], [-75.19294, 39.94418], [-75.193038, 39.944353], [-75.193091, 39.944489], [-75.193126, 39.944608], [-75.193157, 39.944871], [-75.193128, 39.945133], [-75.193047, 39.945359], [-75.192899, 39.945608], [-75.192733, 39.945793], [-75.192538, 39.945968], [-75.191998, 39.946398], [-75.19, 39.947873], [-75.188863, 39.948877], [-75.187536, 39.950205], [-75.186538, 39.951166], [-75.186342, 39.951399], [-75.186156, 39.951659], [-75.186012, 39.951903], [-75.185883, 39.952175], [-75.185795, 39.952433], [-75.18539, 39.954321], [-75.185286, 39.954677], [-75.184255, 39.957458], [-75.1841, 39.958006], [-75.18399, 39.958605], [-75.183926, 39.959219], [-75.183915, 39.959715], [-75.183937, 39.960205], [-75.184002, 39.960731], [-75.184164, 39.961467], [-75.184282, 39.961856], [-75.184474, 39.962367], [-75.184806, 39.96307], [-75.185062, 39.963519], [-75.18531, 39.963881], [-75.185335, 39.963953], [-75.185895, 39.964572], [-75.18708, 39.965787], [-75.187294, 39.965993], [-75.187559, 39.966205], [-75.18803, 39.966509], [-75.188296, 39.966643], [-75.188805, 39.966856], [-75.189103, 39.966948], [-75.190724, 39.967384], [-75.192841, 39.967941]]
+      basis: "OpenStreetMap (c) OpenStreetMap contributors, ODbL, from Geofabrik's Pennsylvania extract on disk: ways 30952982, 134093246, and 134093254 (the south embankment), 30953527, 1467129900, and 134086166 (the viaduct, with the abandoned track 133569928 beside it: the line between the two), 134093257 and 134090879 (the north end, on the ground)"
+
+  # --- Pennsylvania Railroad: the suburban tracks through 30th Street Station's upper level to Suburban Station, 1930 --
+  # OpenHistoricalMap has none of them. Six tracks (three lines of two) through the station, four over the river. The
+  # deck's heights: the City's 2025 LiDAR, bridge-deck points within 3 m of the line, at the river's two banks (the
+  # median of 35 to 899 points each), level through the station from the west bank to the west abutment;
+  # the first and the last four of each viaduct, the bare earth on the embankments at its ends. The West Chester
+  # Line's goes on down its embankment to the foot (its first three heights, bare earth), under the High Line.
+  - id: suburban-north-viaduct
+    name: Regional Rail's north pair of tracks, from the west abutment over the Schuylkill to 20th Street
+    start: 1930-09-28
+    kind: 1
+    elev: 3
+    deck_z:
+      - [-75.184108, 39.957034, 15.8]
+      - [-75.180753, 39.956530, 16.4]
+      - [-75.180401, 39.956461, 16.4]
+      - [-75.177704, 39.955593, 13.9]
+      - [-75.177409, 39.955533, 13.3]
+      - [-75.176107, 39.955356, 10.7]
+      - [-75.174859, 39.955198, 8.4]
+    status: verified
+    sources:
+      - {title: "The Pennsylvania Railroad's Philadelphia Improvements, Part I (PhillyHistory blog, 15 October 2009)", url: "https://blog.phillyhistory.org/index.php/2009/10/the-pennsylvania-railroads-philadelphia-improvements-part-i/", note: "Suburban Station 'was opened on September 28, 1930', and its trains 'crossed the Schuylkill River on a newly constructed stone arch bridge'; the north wing of 30th Street Station, for the commuter trains, was built by then"}
+    geometry:
+      points: [[-75.174859, 39.955198], [-75.176556, 39.955412], [-75.177248, 39.955505], [-75.177480, 39.955545], [-75.177707, 39.955593], [-75.178097, 39.955696], [-75.178635, 39.955876], [-75.179912, 39.956325], [-75.180126, 39.956393], [-75.180345, 39.956449], [-75.180854, 39.956550], [-75.184108, 39.957034]]
+      basis: "OpenStreetMap (c) OpenStreetMap contributors, ODbL, from Geofabrik's Pennsylvania extract on disk: the centre line between the two tracks of the ways named 'Main Line' from the tunnel's mouth at 20th Street (310318257, 43350779) to 43350775 and 96343287 in the station and 769773531 west of it"
+
+  - id: suburban-north-suburban-approach
+    name: Regional Rail's north pair of tracks, from 20th Street to the tunnel to Suburban Station
+    start: 1930-09-28
+    kind: 1
+    status: verified
+    sources:
+      - {title: "The Pennsylvania Railroad's Philadelphia Improvements, Part I (PhillyHistory blog, 15 October 2009)", url: "https://blog.phillyhistory.org/index.php/2009/10/the-pennsylvania-railroads-philadelphia-improvements-part-i/", note: "Suburban Station 'was opened on September 28, 1930', and its trains 'crossed the Schuylkill River on a newly constructed stone arch bridge'; the north wing of 30th Street Station, for the commuter trains, was built by then"}
+    geometry:
+      points: [[-75.173092, 39.954974], [-75.174859, 39.955198]]
+      basis: "OpenStreetMap (c) OpenStreetMap contributors, ODbL, from Geofabrik's Pennsylvania extract on disk: the centre line between the two tracks of the ways named 'Main Line' from the tunnel's mouth at 20th Street (310318257, 43350779) to 43350775 and 96343287 in the station and 769773531 west of it"
+
+  - id: main-line-loop-east
+    name: The Main Line's east loop, from 30th Street's upper level through the Penn Coach Yard
+    start: 1930-09-28
+    kind: 1
+    status: verified
+    sources:
+      - {title: "The Pennsylvania Railroad's Philadelphia Improvements, Part I (PhillyHistory blog, 15 October 2009)", url: "https://blog.phillyhistory.org/index.php/2009/10/the-pennsylvania-railroads-philadelphia-improvements-part-i/", note: "Suburban Station 'was opened on September 28, 1930', and its trains 'crossed the Schuylkill River on a newly constructed stone arch bridge'; the north wing of 30th Street Station, for the commuter trains, was built by then"}
+    note: "The source dates the station and its bridge; the tracks west of the station are taken as opened with them, since the upper level is reached by no others."
+    geometry:
+      points: [[-75.184108, 39.957034], [-75.184365, 39.957073], [-75.184474, 39.957105], [-75.184584, 39.957146], [-75.184738, 39.957216], [-75.184883, 39.957292], [-75.185021, 39.957382], [-75.185148, 39.957481], [-75.185262, 39.957583], [-75.185365, 39.957695], [-75.185454, 39.957820], [-75.185519, 39.957946], [-75.185591, 39.958119], [-75.185629, 39.958253], [-75.186236, 39.961144], [-75.186279, 39.961458], [-75.186299, 39.961684], [-75.186359, 39.962899], [-75.186382, 39.963168], [-75.186403, 39.963347], [-75.186428, 39.963479], [-75.186515, 39.963787], [-75.186603, 39.964000], [-75.186685, 39.964168], [-75.186775, 39.964333], [-75.186854, 39.964453], [-75.187116, 39.964802], [-75.187392, 39.965147], [-75.187579, 39.965374], [-75.187935, 39.965785], [-75.188151, 39.965999], [-75.188268, 39.966100], [-75.188481, 39.966254], [-75.188851, 39.966475], [-75.189102, 39.966592], [-75.189309, 39.966676], [-75.189577, 39.966765], [-75.189851, 39.966845], [-75.190901, 39.967127], [-75.191119, 39.967193], [-75.195875, 39.968466]]
+      basis: "OpenStreetMap (c) OpenStreetMap contributors, ODbL, from Geofabrik's Pennsylvania extract on disk: the centre line between the two tracks of the ways named 'Main Line' from the tunnel's mouth at 20th Street (310318257, 43350779) to 43350775 and 96343287 in the station and 769773531 west of it"
+
+  - id: suburban-south-viaduct
+    name: Regional Rail's south pair of tracks, from the west abutment over the Schuylkill to 20th Street
+    start: 1930-09-28
+    kind: 1
+    elev: 3
+    deck_z:
+      - [-75.184006, 39.956647, 16.1]
+      - [-75.180757, 39.956248, 16.4]
+      - [-75.180411, 39.956206, 16.4]
+      - [-75.177702, 39.955498, 13.9]
+      - [-75.177408, 39.955438, 13.3]
+      - [-75.176104, 39.955269, 10.7]
+      - [-75.174856, 39.955113, 8.4]
+    status: verified
+    sources:
+      - {title: "The Pennsylvania Railroad's Philadelphia Improvements, Part I (PhillyHistory blog, 15 October 2009)", url: "https://blog.phillyhistory.org/index.php/2009/10/the-pennsylvania-railroads-philadelphia-improvements-part-i/", note: "Suburban Station 'was opened on September 28, 1930', and its trains 'crossed the Schuylkill River on a newly constructed stone arch bridge'; the north wing of 30th Street Station, for the commuter trains, was built by then"}
+    geometry:
+      points: [[-75.174856, 39.955113], [-75.177327, 39.955422], [-75.177668, 39.955489], [-75.178059, 39.955591], [-75.178653, 39.955784], [-75.179077, 39.955939], [-75.179094, 39.955921], [-75.179474, 39.956038], [-75.179697, 39.956098], [-75.180097, 39.956167], [-75.184006, 39.956647]]
+      basis: "OpenStreetMap (c) OpenStreetMap contributors, ODbL, from Geofabrik's Pennsylvania extract on disk: the centre line between the two tracks of the ways named 'Main Line' from the tunnel's mouth at 20th Street (769773496, 769773493) to 43352433 and 43356333 in the station and 97861597 west of it"
+
+  - id: suburban-south-suburban-approach
+    name: Regional Rail's south pair of tracks, from 20th Street to the tunnel to Suburban Station
+    start: 1930-09-28
+    kind: 1
+    status: verified
+    sources:
+      - {title: "The Pennsylvania Railroad's Philadelphia Improvements, Part I (PhillyHistory blog, 15 October 2009)", url: "https://blog.phillyhistory.org/index.php/2009/10/the-pennsylvania-railroads-philadelphia-improvements-part-i/", note: "Suburban Station 'was opened on September 28, 1930', and its trains 'crossed the Schuylkill River on a newly constructed stone arch bridge'; the north wing of 30th Street Station, for the commuter trains, was built by then"}
+    geometry:
+      points: [[-75.173111, 39.954894], [-75.174856, 39.955113]]
+      basis: "OpenStreetMap (c) OpenStreetMap contributors, ODbL, from Geofabrik's Pennsylvania extract on disk: the centre line between the two tracks of the ways named 'Main Line' from the tunnel's mouth at 20th Street (769773496, 769773493) to 43352433 and 43356333 in the station and 97861597 west of it"
+
+  - id: main-line-loop-west
+    name: The Main Line's west loop, from 30th Street's upper level along the yard's west edge
+    start: 1930-09-28
+    kind: 1
+    status: verified
+    sources:
+      - {title: "The Pennsylvania Railroad's Philadelphia Improvements, Part I (PhillyHistory blog, 15 October 2009)", url: "https://blog.phillyhistory.org/index.php/2009/10/the-pennsylvania-railroads-philadelphia-improvements-part-i/", note: "Suburban Station 'was opened on September 28, 1930', and its trains 'crossed the Schuylkill River on a newly constructed stone arch bridge'; the north wing of 30th Street Station, for the commuter trains, was built by then"}
+    note: "The source dates the station and its bridge; the tracks west of the station are taken as opened with them, since the upper level is reached by no others."
+    geometry:
+      points: [[-75.184006, 39.956647], [-75.184209, 39.956672], [-75.184617, 39.956701], [-75.185435, 39.956708], [-75.185667, 39.956721], [-75.185783, 39.956734], [-75.186063, 39.956790], [-75.186275, 39.956858], [-75.186427, 39.956920], [-75.186572, 39.956994], [-75.186711, 39.957076], [-75.186837, 39.957168], [-75.186987, 39.957301], [-75.187088, 39.957412], [-75.187201, 39.957565], [-75.187288, 39.957729], [-75.187334, 39.957858], [-75.187375, 39.958034], [-75.187394, 39.958210], [-75.187393, 39.958344], [-75.187350, 39.958657], [-75.186854, 39.961058], [-75.186788, 39.961462], [-75.186754, 39.962003], [-75.186757, 39.962318], [-75.186771, 39.962544], [-75.186833, 39.963039], [-75.186925, 39.963484], [-75.187001, 39.963749], [-75.187158, 39.964185], [-75.187252, 39.964399], [-75.187393, 39.964695], [-75.187541, 39.964943], [-75.187775, 39.965257], [-75.187939, 39.965446], [-75.188194, 39.965694], [-75.188351, 39.965829], [-75.188584, 39.966016], [-75.188764, 39.966138], [-75.189003, 39.966278], [-75.189294, 39.966436], [-75.189542, 39.966555], [-75.189801, 39.966661], [-75.190065, 39.966757], [-75.190282, 39.966825], [-75.190615, 39.966913], [-75.190954, 39.966982], [-75.191468, 39.967072], [-75.192261, 39.967230], [-75.192992, 39.967395], [-75.193703, 39.967603], [-75.194023, 39.967714], [-75.195344, 39.968199], [-75.195720, 39.968325], [-75.196481, 39.968560], [-75.197860, 39.968935]]
+      basis: "OpenStreetMap (c) OpenStreetMap contributors, ODbL, from Geofabrik's Pennsylvania extract on disk: the centre line between the two tracks of the ways named 'Main Line' from the tunnel's mouth at 20th Street (769773496, 769773493) to 43352433 and 43356333 in the station and 97861597 west of it"
+
+  - id: west-chester-line-viaduct
+    name: The West Chester Line's pair of tracks through 30th Street's upper level
+    start: 1930-09-28
+    kind: 1
+    elev: 3
+    deck_z:
+      - [-75.184748, 39.956938, 12.3]
+      - [-75.184573, 39.956936, 12.6]
+      - [-75.184282, 39.956912, 13.9]
+      - [-75.184000, 39.956876, 14.4]
+      - [-75.180711, 39.956397, 16.4]
+      - [-75.180402, 39.956347, 16.4]
+      - [-75.179077, 39.955939, 15.1]
+    status: verified
+    sources:
+      - {title: "The Pennsylvania Railroad's Philadelphia Improvements, Part I (PhillyHistory blog, 15 October 2009)", url: "https://blog.phillyhistory.org/index.php/2009/10/the-pennsylvania-railroads-philadelphia-improvements-part-i/", note: "Suburban Station 'was opened on September 28, 1930', and its trains 'crossed the Schuylkill River on a newly constructed stone arch bridge'; the north wing of 30th Street Station, for the commuter trains, was built by then"}
+    geometry:
+      points: [[-75.179077, 39.955939], [-75.179722, 39.956158], [-75.180155, 39.956289], [-75.180264, 39.956319], [-75.180430, 39.956352], [-75.182665, 39.956707], [-75.184000, 39.956876], [-75.184282, 39.956912], [-75.184573, 39.956936], [-75.184748, 39.956938]]
+      basis: "OpenStreetMap (c) OpenStreetMap contributors, ODbL, from Geofabrik's Pennsylvania extract on disk: the centre line between the two tracks of the ways named 'West Chester Line' from its junction over the river (96343265) to its tunnel's mouth (43344427, 43344423)"
+
+  - id: west-chester-line-approach
+    name: The West Chester Line's tracks from the viaduct down to its tunnel
+    start: 1930-09-28
+    kind: 1
+    status: verified
+    sources:
+      - {title: "The Pennsylvania Railroad's Philadelphia Improvements, Part I (PhillyHistory blog, 15 October 2009)", url: "https://blog.phillyhistory.org/index.php/2009/10/the-pennsylvania-railroads-philadelphia-improvements-part-i/", note: "Suburban Station 'was opened on September 28, 1930', and its trains 'crossed the Schuylkill River on a newly constructed stone arch bridge'; the north wing of 30th Street Station, for the commuter trains, was built by then"}
+    note: "The source dates the station and its bridge; the tracks west of the station are taken as opened with them, since the upper level is reached by no others."
+    geometry:
+      points: [[-75.184748, 39.956938], [-75.184812, 39.956904], [-75.185042, 39.956907], [-75.185214, 39.956899], [-75.185443, 39.956872], [-75.185611, 39.956841]]
+      basis: "OpenStreetMap (c) OpenStreetMap contributors, ODbL, from Geofabrik's Pennsylvania extract on disk: the centre line between the two tracks of the ways named 'West Chester Line' from its junction over the river (96343265) to its tunnel's mouth (43344427, 43344423)"

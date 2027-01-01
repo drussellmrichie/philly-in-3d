@@ -1,0 +1,2246 @@
+{
+ "type": "FeatureCollection",
+ "name": "art-museum",
+ "landmark": "Philadelphia Museum of Art",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "terrace, lower level",
+    "start_year": 1928.23,
+    "end_year": 9999.0,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "Wikipedia, 'Philadelphia Museum of Art'",
+      "url": "https://en.wikipedia.org/wiki/Philadelphia_Museum_of_Art"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "USGS 3D Elevation Program, Lidar Point Cloud PA_17County_D24 (flown 2024), public domain",
+      "url": "https://www.usgs.gov/3d-elevation-program"
+     }
+    ],
+    "notes": "Opened 26 March 1928.",
+    "form": "platform",
+    "height_m": 9.3,
+    "height_source": "USGS 3DEP LiDAR PA_17County_D24 (2024): median of the terrace's ground points at this level, above the ground at the foot of the east stair (the Parkway's end), the datum for every part of the Museum",
+    "footprint_method": "the ground standing within 3 m of the forecourt's level and joined to the building, in USGS 3DEP LiDAR PA_17County_D24 (2024) on a 0.6 m grid, outline simplified to 1 m; tools/make_art_museum.py",
+    "position_error_m": 1.0,
+    "confidence": 2
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.1803693,
+       39.9649142
+      ],
+      [
+       -75.1804324,
+       39.9648633
+      ],
+      [
+       -75.1804115,
+       39.9648331
+      ],
+      [
+       -75.1805526,
+       39.964735
+      ],
+      [
+       -75.180633,
+       39.9647641
+      ],
+      [
+       -75.1806824,
+       39.9647555
+      ],
+      [
+       -75.1807374,
+       39.964766
+      ],
+      [
+       -75.1807619,
+       39.964754
+      ],
+      [
+       -75.1810622,
+       39.9645038
+      ],
+      [
+       -75.1811012,
+       39.9644801
+      ],
+      [
+       -75.1811313,
+       39.9644872
+      ],
+      [
+       -75.1813855,
+       39.9646737
+      ],
+      [
+       -75.1813911,
+       39.9646928
+      ],
+      [
+       -75.1814618,
+       39.9647297
+      ],
+      [
+       -75.1814816,
+       39.9647293
+      ],
+      [
+       -75.1815927,
+       39.964624
+      ],
+      [
+       -75.1816801,
+       39.964718
+      ],
+      [
+       -75.1817695,
+       39.9647164
+      ],
+      [
+       -75.1817956,
+       39.964758
+      ],
+      [
+       -75.1818801,
+       39.9647602
+      ],
+      [
+       -75.1819155,
+       39.9647787
+      ],
+      [
+       -75.1817907,
+       39.9649186
+      ],
+      [
+       -75.1817722,
+       39.9649649
+      ],
+      [
+       -75.1822706,
+       39.9653304
+      ],
+      [
+       -75.1823582,
+       39.965432
+      ],
+      [
+       -75.1823962,
+       39.9655346
+      ],
+      [
+       -75.1823983,
+       39.9656033
+      ],
+      [
+       -75.1823578,
+       39.9657379
+      ],
+      [
+       -75.1820621,
+       39.9659766
+      ],
+      [
+       -75.1820681,
+       39.9660109
+      ],
+      [
+       -75.1819852,
+       39.9660621
+      ],
+      [
+       -75.1819668,
+       39.9661084
+      ],
+      [
+       -75.1819774,
+       39.9661311
+      ],
+      [
+       -75.1819437,
+       39.9661661
+      ],
+      [
+       -75.1819445,
+       39.9661891
+      ],
+      [
+       -75.1817697,
+       39.9663223
+      ],
+      [
+       -75.1816752,
+       39.9663202
+      ],
+      [
+       -75.1815567,
+       39.9663453
+      ],
+      [
+       -75.1815378,
+       39.9663763
+      ],
+      [
+       -75.1815737,
+       39.96641
+      ],
+      [
+       -75.1815494,
+       39.9664296
+      ],
+      [
+       -75.1815095,
+       39.9664227
+      ],
+      [
+       -75.181451,
+       39.966462
+      ],
+      [
+       -75.1812087,
+       39.9666576
+      ],
+      [
+       -75.1810953,
+       39.9666865
+      ],
+      [
+       -75.1809564,
+       39.9666967
+      ],
+      [
+       -75.1808317,
+       39.9666799
+      ],
+      [
+       -75.180721,
+       39.966636
+      ],
+      [
+       -75.1798771,
+       39.9660245
+      ],
+      [
+       -75.1798713,
+       39.9659978
+      ],
+      [
+       -75.1797347,
+       39.96592
+      ],
+      [
+       -75.1795209,
+       39.9657557
+      ],
+      [
+       -75.1795834,
+       39.9656896
+      ],
+      [
+       -75.1798503,
+       39.965482
+      ],
+      [
+       -75.179869,
+       39.9654434
+      ],
+      [
+       -75.1798405,
+       39.9653254
+      ],
+      [
+       -75.1798492,
+       39.965287
+      ],
+      [
+       -75.1799314,
+       39.9652129
+      ],
+      [
+       -75.1800009,
+       39.9652116
+      ],
+      [
+       -75.1800542,
+       39.9651685
+      ],
+      [
+       -75.180038,
+       39.9651268
+      ],
+      [
+       -75.1803192,
+       39.9648998
+      ],
+      [
+       -75.1803693,
+       39.9649142
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "terrace, upper level",
+    "start_year": 1928.23,
+    "end_year": 9999.0,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "Wikipedia, 'Philadelphia Museum of Art'",
+      "url": "https://en.wikipedia.org/wiki/Philadelphia_Museum_of_Art"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "USGS 3D Elevation Program, Lidar Point Cloud PA_17County_D24 (flown 2024), public domain",
+      "url": "https://www.usgs.gov/3d-elevation-program"
+     }
+    ],
+    "notes": "Opened 26 March 1928.",
+    "form": "platform",
+    "height_m": 10.8,
+    "height_source": "USGS 3DEP LiDAR PA_17County_D24 (2024): median of the terrace's ground points at this level, above the ground at the foot of the east stair (the Parkway's end), the datum for every part of the Museum",
+    "footprint_method": "the ground standing within 1 m of the forecourt's level and joined to the building, in USGS 3DEP LiDAR PA_17County_D24 (2024) on a 0.6 m grid, outline simplified to 1 m; tools/make_art_museum.py",
+    "position_error_m": 1.0,
+    "confidence": 2
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.1804362,
+       39.9649856
+      ],
+      [
+       -75.1805212,
+       39.9650032
+      ],
+      [
+       -75.1805551,
+       39.9649758
+      ],
+      [
+       -75.1805338,
+       39.9649303
+      ],
+      [
+       -75.1805479,
+       39.9649033
+      ],
+      [
+       -75.1806892,
+       39.9648127
+      ],
+      [
+       -75.1811012,
+       39.9644801
+      ],
+      [
+       -75.1811313,
+       39.9644872
+      ],
+      [
+       -75.1813855,
+       39.9646737
+      ],
+      [
+       -75.1813911,
+       39.9646928
+      ],
+      [
+       -75.1814262,
+       39.9647036
+      ],
+      [
+       -75.1820771,
+       39.965181
+      ],
+      [
+       -75.1822706,
+       39.9653304
+      ],
+      [
+       -75.1823635,
+       39.9654434
+      ],
+      [
+       -75.1823441,
+       39.965459
+      ],
+      [
+       -75.1822138,
+       39.9654232
+      ],
+      [
+       -75.1821711,
+       39.965489
+      ],
+      [
+       -75.182079,
+       39.9655633
+      ],
+      [
+       -75.1819571,
+       39.9656382
+      ],
+      [
+       -75.1818486,
+       39.9656632
+      ],
+      [
+       -75.1817999,
+       39.9656947
+      ],
+      [
+       -75.1817371,
+       39.9657532
+      ],
+      [
+       -75.1817383,
+       39.9657914
+      ],
+      [
+       -75.1817094,
+       39.9658225
+      ],
+      [
+       -75.1818521,
+       39.9659346
+      ],
+      [
+       -75.1818525,
+       39.9659499
+      ],
+      [
+       -75.1817653,
+       39.9660203
+      ],
+      [
+       -75.1816994,
+       39.9659795
+      ],
+      [
+       -75.1814958,
+       39.9661438
+      ],
+      [
+       -75.1815471,
+       39.9661964
+      ],
+      [
+       -75.1814647,
+       39.9662629
+      ],
+      [
+       -75.1814449,
+       39.9662633
+      ],
+      [
+       -75.1812923,
+       39.9661514
+      ],
+      [
+       -75.1812378,
+       39.9661562
+      ],
+      [
+       -75.1811646,
+       39.9661996
+      ],
+      [
+       -75.1811508,
+       39.9662343
+      ],
+      [
+       -75.1810247,
+       39.966336
+      ],
+      [
+       -75.1810109,
+       39.9663707
+      ],
+      [
+       -75.1808606,
+       39.966492
+      ],
+      [
+       -75.1808417,
+       39.9665229
+      ],
+      [
+       -75.1807911,
+       39.9664933
+      ],
+      [
+       -75.1807271,
+       39.9665136
+      ],
+      [
+       -75.1807182,
+       39.9665443
+      ],
+      [
+       -75.1807804,
+       39.9666273
+      ],
+      [
+       -75.1808363,
+       39.9666683
+      ],
+      [
+       -75.1808266,
+       39.9666761
+      ],
+      [
+       -75.1806755,
+       39.9666101
+      ],
+      [
+       -75.1798771,
+       39.9660245
+      ],
+      [
+       -75.1798713,
+       39.9659978
+      ],
+      [
+       -75.1797347,
+       39.96592
+      ],
+      [
+       -75.1795209,
+       39.9657557
+      ],
+      [
+       -75.1795834,
+       39.9656896
+      ],
+      [
+       -75.1800779,
+       39.9652905
+      ],
+      [
+       -75.180138,
+       39.9653047
+      ],
+      [
+       -75.1801818,
+       39.9652771
+      ],
+      [
+       -75.1801501,
+       39.9652165
+      ],
+      [
+       -75.1804362,
+       39.9649856
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "east stair 1",
+    "start_year": 1928.23,
+    "end_year": 9999.0,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "Wikipedia, 'Philadelphia Museum of Art'",
+      "url": "https://en.wikipedia.org/wiki/Philadelphia_Museum_of_Art"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "USGS 3D Elevation Program, Lidar Point Cloud PA_17County_D24 (flown 2024), public domain",
+      "url": "https://www.usgs.gov/3d-elevation-program"
+     }
+    ],
+    "notes": "Opened 26 March 1928.",
+    "form": "platform",
+    "height_m": 7.9,
+    "height_source": "USGS 3DEP LiDAR PA_17County_D24 (2024): median ground height down the stair's centre line over this slab, above the ground at the foot of the east stair (the Parkway's end), the datum for every part of the Museum",
+    "footprint_method": "the stair as slabs of about 1 m of rise, each from where the ground reaches its level back to the terrace, as wide as the ground stays level across the stair, in USGS 3DEP LiDAR PA_17County_D24 (2024); the slabs draw the measured slope and are not a count of the steps; tools/make_art_museum.py",
+    "position_error_m": 1.0,
+    "confidence": 2
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.1802751,
+       39.9648525
+      ],
+      [
+       -75.1803259,
+       39.9648898
+      ],
+      [
+       -75.1800254,
+       39.9651324
+      ],
+      [
+       -75.1799745,
+       39.9650951
+      ],
+      [
+       -75.1802751,
+       39.9648525
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "east stair 2",
+    "start_year": 1928.23,
+    "end_year": 9999.0,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "Wikipedia, 'Philadelphia Museum of Art'",
+      "url": "https://en.wikipedia.org/wiki/Philadelphia_Museum_of_Art"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "USGS 3D Elevation Program, Lidar Point Cloud PA_17County_D24 (flown 2024), public domain",
+      "url": "https://www.usgs.gov/3d-elevation-program"
+     }
+    ],
+    "notes": "Opened 26 March 1928.",
+    "form": "platform",
+    "height_m": 5.9,
+    "height_source": "USGS 3DEP LiDAR PA_17County_D24 (2024): median ground height down the stair's centre line over this slab, above the ground at the foot of the east stair (the Parkway's end), the datum for every part of the Museum",
+    "footprint_method": "the stair as slabs of about 1 m of rise, each from where the ground reaches its level back to the terrace, as wide as the ground stays level across the stair, in USGS 3DEP LiDAR PA_17County_D24 (2024); the slabs draw the measured slope and are not a count of the steps; tools/make_art_museum.py",
+    "position_error_m": 1.0,
+    "confidence": 2
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.1801836,
+       39.9647854
+      ],
+      [
+       -75.1803259,
+       39.9648898
+      ],
+      [
+       -75.1800254,
+       39.9651324
+      ],
+      [
+       -75.179883,
+       39.965028
+      ],
+      [
+       -75.1801836,
+       39.9647854
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "east stair 3",
+    "start_year": 1928.23,
+    "end_year": 9999.0,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "Wikipedia, 'Philadelphia Museum of Art'",
+      "url": "https://en.wikipedia.org/wiki/Philadelphia_Museum_of_Art"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "USGS 3D Elevation Program, Lidar Point Cloud PA_17County_D24 (flown 2024), public domain",
+      "url": "https://www.usgs.gov/3d-elevation-program"
+     }
+    ],
+    "notes": "Opened 26 March 1928.",
+    "form": "platform",
+    "height_m": 5.3,
+    "height_source": "USGS 3DEP LiDAR PA_17County_D24 (2024): median ground height down the stair's centre line over this slab, above the ground at the foot of the east stair (the Parkway's end), the datum for every part of the Museum",
+    "footprint_method": "the stair as slabs of about 1 m of rise, each from where the ground reaches its level back to the terrace, as wide as the ground stays level across the stair, in USGS 3DEP LiDAR PA_17County_D24 (2024); the slabs draw the measured slope and are not a count of the steps; tools/make_art_museum.py",
+    "position_error_m": 1.0,
+    "confidence": 2
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.180153,
+       39.964763
+      ],
+      [
+       -75.1803259,
+       39.9648898
+      ],
+      [
+       -75.1800254,
+       39.9651324
+      ],
+      [
+       -75.1798525,
+       39.9650056
+      ],
+      [
+       -75.180153,
+       39.964763
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "east stair 4",
+    "start_year": 1928.23,
+    "end_year": 9999.0,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "Wikipedia, 'Philadelphia Museum of Art'",
+      "url": "https://en.wikipedia.org/wiki/Philadelphia_Museum_of_Art"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "USGS 3D Elevation Program, Lidar Point Cloud PA_17County_D24 (flown 2024), public domain",
+      "url": "https://www.usgs.gov/3d-elevation-program"
+     }
+    ],
+    "notes": "Opened 26 March 1928.",
+    "form": "platform",
+    "height_m": 4.0,
+    "height_source": "USGS 3DEP LiDAR PA_17County_D24 (2024): median ground height down the stair's centre line over this slab, above the ground at the foot of the east stair (the Parkway's end), the datum for every part of the Museum",
+    "footprint_method": "the stair as slabs of about 1 m of rise, each from where the ground reaches its level back to the terrace, as wide as the ground stays level across the stair, in USGS 3DEP LiDAR PA_17County_D24 (2024); the slabs draw the measured slope and are not a count of the steps; tools/make_art_museum.py",
+    "position_error_m": 1.0,
+    "confidence": 2
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.1801022,
+       39.9647257
+      ],
+      [
+       -75.1803259,
+       39.9648898
+      ],
+      [
+       -75.1800254,
+       39.9651324
+      ],
+      [
+       -75.1798016,
+       39.9649683
+      ],
+      [
+       -75.1801022,
+       39.9647257
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "east stair 5",
+    "start_year": 1928.23,
+    "end_year": 9999.0,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "Wikipedia, 'Philadelphia Museum of Art'",
+      "url": "https://en.wikipedia.org/wiki/Philadelphia_Museum_of_Art"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "USGS 3D Elevation Program, Lidar Point Cloud PA_17County_D24 (flown 2024), public domain",
+      "url": "https://www.usgs.gov/3d-elevation-program"
+     }
+    ],
+    "notes": "Opened 26 March 1928.",
+    "form": "platform",
+    "height_m": 3.0,
+    "height_source": "USGS 3DEP LiDAR PA_17County_D24 (2024): median ground height down the stair's centre line over this slab, above the ground at the foot of the east stair (the Parkway's end), the datum for every part of the Museum",
+    "footprint_method": "the stair as slabs of about 1 m of rise, each from where the ground reaches its level back to the terrace, as wide as the ground stays level across the stair, in USGS 3DEP LiDAR PA_17County_D24 (2024); the slabs draw the measured slope and are not a count of the steps; tools/make_art_museum.py",
+    "position_error_m": 1.0,
+    "confidence": 2
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.1800717,
+       39.9647033
+      ],
+      [
+       -75.1803259,
+       39.9648898
+      ],
+      [
+       -75.1800254,
+       39.9651324
+      ],
+      [
+       -75.1797711,
+       39.9649459
+      ],
+      [
+       -75.1800717,
+       39.9647033
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "east stair 6",
+    "start_year": 1928.23,
+    "end_year": 9999.0,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "Wikipedia, 'Philadelphia Museum of Art'",
+      "url": "https://en.wikipedia.org/wiki/Philadelphia_Museum_of_Art"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "USGS 3D Elevation Program, Lidar Point Cloud PA_17County_D24 (flown 2024), public domain",
+      "url": "https://www.usgs.gov/3d-elevation-program"
+     }
+    ],
+    "notes": "Opened 26 March 1928.",
+    "form": "platform",
+    "height_m": 2.1,
+    "height_source": "USGS 3DEP LiDAR PA_17County_D24 (2024): median ground height down the stair's centre line over this slab, above the ground at the foot of the east stair (the Parkway's end), the datum for every part of the Museum",
+    "footprint_method": "the stair as slabs of about 1 m of rise, each from where the ground reaches its level back to the terrace, as wide as the ground stays level across the stair, in USGS 3DEP LiDAR PA_17County_D24 (2024); the slabs draw the measured slope and are not a count of the steps; tools/make_art_museum.py",
+    "position_error_m": 1.0,
+    "confidence": 2
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.1800208,
+       39.964666
+      ],
+      [
+       -75.1803259,
+       39.9648898
+      ],
+      [
+       -75.1800254,
+       39.9651324
+      ],
+      [
+       -75.1797203,
+       39.9649086
+      ],
+      [
+       -75.1800208,
+       39.964666
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "east stair 7",
+    "start_year": 1928.23,
+    "end_year": 9999.0,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "Wikipedia, 'Philadelphia Museum of Art'",
+      "url": "https://en.wikipedia.org/wiki/Philadelphia_Museum_of_Art"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "USGS 3D Elevation Program, Lidar Point Cloud PA_17County_D24 (flown 2024), public domain",
+      "url": "https://www.usgs.gov/3d-elevation-program"
+     }
+    ],
+    "notes": "Opened 26 March 1928.",
+    "form": "platform",
+    "height_m": 0.8,
+    "height_source": "USGS 3DEP LiDAR PA_17County_D24 (2024): median ground height down the stair's centre line over this slab, above the ground at the foot of the east stair (the Parkway's end), the datum for every part of the Museum",
+    "footprint_method": "the stair as slabs of about 1 m of rise, each from where the ground reaches its level back to the terrace, as wide as the ground stays level across the stair, in USGS 3DEP LiDAR PA_17County_D24 (2024); the slabs draw the measured slope and are not a count of the steps; tools/make_art_museum.py",
+    "position_error_m": 1.0,
+    "confidence": 2
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.1800005,
+       39.9646511
+      ],
+      [
+       -75.1803259,
+       39.9648898
+      ],
+      [
+       -75.1800254,
+       39.9651324
+      ],
+      [
+       -75.1796999,
+       39.9648937
+      ],
+      [
+       -75.1800005,
+       39.9646511
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "centre block",
+    "start_year": 1928.23,
+    "end_year": 9999.0,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "Wikipedia, 'Philadelphia Museum of Art'",
+      "url": "https://en.wikipedia.org/wiki/Philadelphia_Museum_of_Art"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "USGS 3D Elevation Program, Lidar Point Cloud PA_17County_D24 (flown 2024), public domain",
+      "url": "https://www.usgs.gov/3d-elevation-program"
+     }
+    ],
+    "notes": "Opened 26 March 1928.",
+    "form": "gable",
+    "gable_ends": "both",
+    "eave_m": 39.6,
+    "height_m": 45.6,
+    "height_source": "USGS 3DEP LiDAR PA_17County_D24 (2024): ridge and eave from two equal slopes fitted to the roof's cells clear of the other roofs (rms 0.12 m), above the ground at the foot of the east stair (the Parkway's end), the datum for every part of the Museum",
+    "footprint_method": "wall lines where the roof surface steps up in USGS 3DEP LiDAR PA_17County_D24 (2024) on a 0.6 m grid, the median along each free wall; which roofs there are and which way each ridge runs were read by eye from the same survey; tools/make_art_museum.py",
+    "material": "stone_golden",
+    "material_source": "https://sah-archipedia.org/node/18509",
+    "material_note": "'a golden yellow Mankato limestone, quarried in Minnesota' (George E. Thomas, SAH Archipedia); Kasota dolomitic limestone (https://vertical-access.com/projects/philadelphia-museum-of-art/)",
+    "roof_material": "tile_glazed_blue",
+    "roof_material_source": "https://vertical-access.com/projects/philadelphia-museum-of-art/",
+    "roof_material_note": "'polychrome terra cotta glazed blue roof tiles'",
+    "position_error_m": 1.0,
+    "confidence": 2
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.1811576,
+       39.9654989
+      ],
+      [
+       -75.1817543,
+       39.9659365
+      ],
+      [
+       -75.1814489,
+       39.966183
+      ],
+      [
+       -75.1808522,
+       39.9657454
+      ],
+      [
+       -75.1811576,
+       39.9654989
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "range",
+    "start_year": 1928.23,
+    "end_year": 9999.0,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "Wikipedia, 'Philadelphia Museum of Art'",
+      "url": "https://en.wikipedia.org/wiki/Philadelphia_Museum_of_Art"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "USGS 3D Elevation Program, Lidar Point Cloud PA_17County_D24 (flown 2024), public domain",
+      "url": "https://www.usgs.gov/3d-elevation-program"
+     }
+    ],
+    "notes": "Opened 26 March 1928.",
+    "form": "gable",
+    "gable_ends": "both",
+    "eave_m": 31.8,
+    "height_m": 36.3,
+    "height_source": "USGS 3DEP LiDAR PA_17County_D24 (2024): ridge and eave from two equal slopes fitted to the roof's cells clear of the other roofs (rms 0.06 m), above the ground at the foot of the east stair (the Parkway's end), the datum for every part of the Museum",
+    "footprint_method": "wall lines where the roof surface steps up in USGS 3DEP LiDAR PA_17County_D24 (2024) on a 0.6 m grid, the median along each free wall; which roofs there are and which way each ridge runs were read by eye from the same survey; tools/make_art_museum.py",
+    "material": "stone_golden",
+    "material_source": "https://sah-archipedia.org/node/18509",
+    "material_note": "'a golden yellow Mankato limestone, quarried in Minnesota' (George E. Thomas, SAH Archipedia); Kasota dolomitic limestone (https://vertical-access.com/projects/philadelphia-museum-of-art/)",
+    "roof_material": "tile_glazed_blue",
+    "roof_material_source": "https://vertical-access.com/projects/philadelphia-museum-of-art/",
+    "roof_material_note": "'polychrome terra cotta glazed blue roof tiles'",
+    "position_error_m": 1.0,
+    "confidence": 2
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.1818169,
+       39.9651547
+      ],
+      [
+       -75.1820568,
+       39.9653306
+      ],
+      [
+       -75.1806752,
+       39.9664458
+      ],
+      [
+       -75.1804354,
+       39.9662699
+      ],
+      [
+       -75.1818169,
+       39.9651547
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "south-west wing",
+    "start_year": 1928.23,
+    "end_year": 9999.0,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "Wikipedia, 'Philadelphia Museum of Art'",
+      "url": "https://en.wikipedia.org/wiki/Philadelphia_Museum_of_Art"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "USGS 3D Elevation Program, Lidar Point Cloud PA_17County_D24 (flown 2024), public domain",
+      "url": "https://www.usgs.gov/3d-elevation-program"
+     }
+    ],
+    "notes": "Opened 26 March 1928.",
+    "form": "gable",
+    "gable_ends": "none",
+    "eave_m": 31.8,
+    "height_m": 36.4,
+    "height_source": "USGS 3DEP LiDAR PA_17County_D24 (2024): ridge and eave from two equal slopes fitted to the roof's cells clear of the other roofs (rms 0.11 m), above the ground at the foot of the east stair (the Parkway's end), the datum for every part of the Museum",
+    "footprint_method": "wall lines where the roof surface steps up in USGS 3DEP LiDAR PA_17County_D24 (2024) on a 0.6 m grid, the median along each free wall; which roofs there are and which way each ridge runs were read by eye from the same survey; the wing is drawn from the ridge of its pavilion to the ridge of the range, whose roofs cover its ends; tools/make_art_museum.py",
+    "material": "stone_golden",
+    "material_source": "https://sah-archipedia.org/node/18509",
+    "material_note": "'a golden yellow Mankato limestone, quarried in Minnesota' (George E. Thomas, SAH Archipedia); Kasota dolomitic limestone (https://vertical-access.com/projects/philadelphia-museum-of-art/)",
+    "roof_material": "tile_glazed_blue",
+    "roof_material_source": "https://vertical-access.com/projects/philadelphia-museum-of-art/",
+    "roof_material_note": "'polychrome terra cotta glazed blue roof tiles'",
+    "position_error_m": 1.0,
+    "confidence": 2
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.1812517,
+       39.9648086
+      ],
+      [
+       -75.1818924,
+       39.9652785
+      ],
+      [
+       -75.1816654,
+       39.9654618
+      ],
+      [
+       -75.1810246,
+       39.9649918
+      ],
+      [
+       -75.1812517,
+       39.9648086
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "north-east wing",
+    "start_year": 1928.23,
+    "end_year": 9999.0,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "Wikipedia, 'Philadelphia Museum of Art'",
+      "url": "https://en.wikipedia.org/wiki/Philadelphia_Museum_of_Art"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "USGS 3D Elevation Program, Lidar Point Cloud PA_17County_D24 (flown 2024), public domain",
+      "url": "https://www.usgs.gov/3d-elevation-program"
+     }
+    ],
+    "notes": "Opened 26 March 1928.",
+    "form": "gable",
+    "gable_ends": "none",
+    "eave_m": 31.7,
+    "height_m": 36.3,
+    "height_source": "USGS 3DEP LiDAR PA_17County_D24 (2024): ridge and eave from two equal slopes fitted to the roof's cells clear of the other roofs (rms 0.06 m), above the ground at the foot of the east stair (the Parkway's end), the datum for every part of the Museum",
+    "footprint_method": "wall lines where the roof surface steps up in USGS 3DEP LiDAR PA_17County_D24 (2024) on a 0.6 m grid, the median along each free wall; which roofs there are and which way each ridge runs were read by eye from the same survey; the wing is drawn from the ridge of its pavilion to the ridge of the range, whose roofs cover its ends; tools/make_art_museum.py",
+    "material": "stone_golden",
+    "material_source": "https://sah-archipedia.org/node/18509",
+    "material_note": "'a golden yellow Mankato limestone, quarried in Minnesota' (George E. Thomas, SAH Archipedia); Kasota dolomitic limestone (https://vertical-access.com/projects/philadelphia-museum-of-art/)",
+    "roof_material": "tile_glazed_blue",
+    "roof_material_source": "https://vertical-access.com/projects/philadelphia-museum-of-art/",
+    "roof_material_note": "'polychrome terra cotta glazed blue roof tiles'",
+    "position_error_m": 1.0,
+    "confidence": 2
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.1801822,
+       39.9656647
+      ],
+      [
+       -75.1808276,
+       39.9661381
+      ],
+      [
+       -75.1805981,
+       39.9663233
+      ],
+      [
+       -75.1799527,
+       39.9658499
+      ],
+      [
+       -75.1801822,
+       39.9656647
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "south-west pavilion",
+    "start_year": 1928.23,
+    "end_year": 9999.0,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "Wikipedia, 'Philadelphia Museum of Art'",
+      "url": "https://en.wikipedia.org/wiki/Philadelphia_Museum_of_Art"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "USGS 3D Elevation Program, Lidar Point Cloud PA_17County_D24 (flown 2024), public domain",
+      "url": "https://www.usgs.gov/3d-elevation-program"
+     }
+    ],
+    "notes": "Opened 26 March 1928.",
+    "form": "gable",
+    "gable_ends": "both",
+    "eave_m": 31.8,
+    "height_m": 36.2,
+    "height_source": "USGS 3DEP LiDAR PA_17County_D24 (2024): ridge and eave from two equal slopes fitted to the roof's cells clear of the other roofs (rms 0.07 m), above the ground at the foot of the east stair (the Parkway's end), the datum for every part of the Museum",
+    "footprint_method": "wall lines where the roof surface steps up in USGS 3DEP LiDAR PA_17County_D24 (2024) on a 0.6 m grid, the median along each free wall; which roofs there are and which way each ridge runs were read by eye from the same survey; tools/make_art_museum.py",
+    "material": "stone_golden",
+    "material_source": "https://sah-archipedia.org/node/18509",
+    "material_note": "'a golden yellow Mankato limestone, quarried in Minnesota' (George E. Thomas, SAH Archipedia); Kasota dolomitic limestone (https://vertical-access.com/projects/philadelphia-museum-of-art/)",
+    "roof_material": "tile_glazed_blue",
+    "roof_material_source": "https://vertical-access.com/projects/philadelphia-museum-of-art/",
+    "roof_material_note": "'polychrome terra cotta glazed blue roof tiles'",
+    "position_error_m": 1.0,
+    "confidence": 2
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.1811762,
+       39.964686
+      ],
+      [
+       -75.1814144,
+       39.9648607
+      ],
+      [
+       -75.1811041,
+       39.9651111
+      ],
+      [
+       -75.180866,
+       39.9649364
+      ],
+      [
+       -75.1811762,
+       39.964686
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "part": "north-east pavilion",
+    "start_year": 1928.23,
+    "end_year": 9999.0,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "Wikipedia, 'Philadelphia Museum of Art'",
+      "url": "https://en.wikipedia.org/wiki/Philadelphia_Museum_of_Art"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "USGS 3D Elevation Program, Lidar Point Cloud PA_17County_D24 (flown 2024), public domain",
+      "url": "https://www.usgs.gov/3d-elevation-program"
+     }
+    ],
+    "notes": "Opened 26 March 1928.",
+    "form": "gable",
+    "gable_ends": "both",
+    "eave_m": 31.8,
+    "height_m": 36.2,
+    "height_source": "USGS 3DEP LiDAR PA_17County_D24 (2024): ridge and eave from two equal slopes fitted to the roof's cells clear of the other roofs (rms 0.07 m), above the ground at the foot of the east stair (the Parkway's end), the datum for every part of the Museum",
+    "footprint_method": "wall lines where the roof surface steps up in USGS 3DEP LiDAR PA_17County_D24 (2024) on a 0.6 m grid, the median along each free wall; which roofs there are and which way each ridge runs were read by eye from the same survey; tools/make_art_museum.py",
+    "material": "stone_golden",
+    "material_source": "https://sah-archipedia.org/node/18509",
+    "material_note": "'a golden yellow Mankato limestone, quarried in Minnesota' (George E. Thomas, SAH Archipedia); Kasota dolomitic limestone (https://vertical-access.com/projects/philadelphia-museum-of-art/)",
+    "roof_material": "tile_glazed_blue",
+    "roof_material_source": "https://vertical-access.com/projects/philadelphia-museum-of-art/",
+    "roof_material_note": "'polychrome terra cotta glazed blue roof tiles'",
+    "position_error_m": 1.0,
+    "confidence": 2
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.1801071,
+       39.9655424
+      ],
+      [
+       -75.1803444,
+       39.9657165
+      ],
+      [
+       -75.1800326,
+       39.9659682
+      ],
+      [
+       -75.1797953,
+       39.9657941
+      ],
+      [
+       -75.1801071,
+       39.9655424
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.18050769,
+       39.96548247
+      ],
+      [
+       -75.18040138,
+       39.96539173
+      ],
+      [
+       -75.1804062,
+       39.96526419
+      ],
+      [
+       -75.18052459,
+       39.96517062
+      ],
+      [
+       -75.18069288,
+       39.96517439
+      ],
+      [
+       -75.18080668,
+       39.96526923
+      ],
+      [
+       -75.18080171,
+       39.96540069
+      ],
+      [
+       -75.18067343,
+       39.96548618
+      ],
+      [
+       -75.18050769,
+       39.96548247
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "part": "court, fountain ring",
+    "height_m": 11.1,
+    "height_source": "the terrace's height and a small step (# heuristic)",
+    "position_error_m": 2,
+    "footprint_method": "ring traced on the City's 2025 aerial photo (tools/make_landmark_details.py)",
+    "start_year": 1928.23,
+    "end_year": 9999.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "Wikipedia, 'Philadelphia Museum of Art'",
+      "url": "https://en.wikipedia.org/wiki/Philadelphia_Museum_of_Art"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "USGS 3D Elevation Program, Lidar Point Cloud PA_17County_D24 (flown 2024), public domain",
+      "url": "https://www.usgs.gov/3d-elevation-program"
+     }
+    ],
+    "material": "stone_light",
+    "material_source": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer",
+    "material_note": "2025 aerial photo: a pale stone ring round the fountain"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.18050016,
+       39.96530583
+      ],
+      [
+       -75.18051161,
+       39.96528619
+      ],
+      [
+       -75.18052927,
+       39.9652695
+      ],
+      [
+       -75.18055195,
+       39.96525691
+      ],
+      [
+       -75.18057809,
+       39.96524925
+      ],
+      [
+       -75.18060591,
+       39.96524706
+      ],
+      [
+       -75.18063352,
+       39.96525049
+      ],
+      [
+       -75.18065904,
+       39.9652593
+      ],
+      [
+       -75.18068073,
+       39.9652729
+      ],
+      [
+       -75.1806971,
+       39.96529034
+      ],
+      [
+       -75.18070705,
+       39.96531046
+      ],
+      [
+       -75.18070989,
+       39.96533187
+      ],
+      [
+       -75.18070543,
+       39.96535311
+      ],
+      [
+       -75.18069398,
+       39.96537275
+      ],
+      [
+       -75.18067632,
+       39.96538944
+      ],
+      [
+       -75.18065364,
+       39.96540203
+      ],
+      [
+       -75.1806275,
+       39.96540969
+      ],
+      [
+       -75.18059968,
+       39.96541188
+      ],
+      [
+       -75.18057207,
+       39.96540845
+      ],
+      [
+       -75.18054655,
+       39.96539964
+      ],
+      [
+       -75.18052486,
+       39.96538604
+      ],
+      [
+       -75.18050849,
+       39.9653686
+      ],
+      [
+       -75.18049854,
+       39.96534848
+      ],
+      [
+       -75.1804957,
+       39.96532707
+      ],
+      [
+       -75.18050016,
+       39.96530583
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "part": "court, fountain",
+    "height_m": 11.5,
+    "height_source": "the terrace's height and a small step (# heuristic)",
+    "position_error_m": 2,
+    "footprint_method": "ring traced on the City's 2025 aerial photo (tools/make_landmark_details.py)",
+    "start_year": 1928.23,
+    "end_year": 9999.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "Wikipedia, 'Philadelphia Museum of Art'",
+      "url": "https://en.wikipedia.org/wiki/Philadelphia_Museum_of_Art"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "USGS 3D Elevation Program, Lidar Point Cloud PA_17County_D24 (flown 2024), public domain",
+      "url": "https://www.usgs.gov/3d-elevation-program"
+     }
+    ],
+    "material": "stone_light",
+    "material_source": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer",
+    "material_note": "2025 aerial photo: a pale stone ring round the fountain",
+    "roof_material": "pool_water",
+    "roof_material_source": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer",
+    "roof_material_note": "2025 aerial photo: a round basin of water"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.18069674,
+       39.96601691
+      ],
+      [
+       -75.18034428446666,
+       39.96572944491657
+      ],
+      [
+       -75.18035068127968,
+       39.965724281100535
+      ],
+      [
+       -75.18035140025638,
+       39.9657236411771
+      ],
+      [
+       -75.18035205438066,
+       39.9657229350957
+      ],
+      [
+       -75.18035263759249,
+       39.965722169397665
+      ],
+      [
+       -75.18035314448883,
+       39.96572135117666
+      ],
+      [
+       -75.18035357037364,
+       39.96572048801293
+      ],
+      [
+       -75.18035391130141,
+       39.96571958790306
+      ],
+      [
+       -75.18035416411368,
+       39.965718659185946
+      ],
+      [
+       -75.18035432646832,
+       39.965717710465505
+      ],
+      [
+       -75.18035439686122,
+       39.965716750530945
+      ],
+      [
+       -75.18035437464025,
+       39.965715788275396
+      ],
+      [
+       -75.18035426001126,
+       39.96571483261348
+      ],
+      [
+       -75.18035405403623,
+       39.96571389239872
+      ],
+      [
+       -75.18035375862335,
+       39.96571297634154
+      ],
+      [
+       -75.18035337650943,
+       39.96571209292858
+      ],
+      [
+       -75.18035291123446,
+       39.96571125034403
+      ],
+      [
+       -75.18035236710892,
+       39.965710456393836
+      ],
+      [
+       -75.18035174917372,
+       39.9657097184334
+      ],
+      [
+       -75.18035106315361,
+       39.9657090432994
+      ],
+      [
+       -75.18035031540408,
+       39.96570843724647
+      ],
+      [
+       -75.18011301540409,
+       39.96553433724647
+      ],
+      [
+       -75.1801121728919,
+       39.96553378224114
+      ],
+      [
+       -75.18011127874489,
+       39.965533314952324
+      ],
+      [
+       -75.1801103420642,
+       39.96553294013638
+      ],
+      [
+       -75.18010937238391,
+       39.96553266160837
+      ],
+      [
+       -75.18010837957398,
+       39.96553248220334
+      ],
+      [
+       -75.18010737373982,
+       39.965532403747375
+      ],
+      [
+       -75.18010636511937,
+       39.96553242703903
+      ],
+      [
+       -75.18010536397895,
+       39.965532551841235
+      ],
+      [
+       -75.18010438050877,
+       39.96553277688369
+      ],
+      [
+       -75.18010342471914,
+       39.96553309987577
+      ],
+      [
+       -75.18010250633863,
+       39.96553351752989
+      ],
+      [
+       -75.18010163471506,
+       39.96553402559491
+      ],
+      [
+       -75.18010081872032,
+       39.96553461889946
+      ],
+      [
+       -75.1801006690816,
+       39.96553473969505
+      ],
+      [
+       -75.18009748,
+       39.9655322
+      ],
+      [
+       -75.18013922,
+       39.96544084
+      ],
+      [
+       -75.18037477,
+       39.96562285
+      ],
+      [
+       -75.18048752,
+       39.96567839
+      ],
+      [
+       -75.18051488,
+       39.96583217
+      ],
+      [
+       -75.18058276,
+       39.96585922
+      ],
+      [
+       -75.18068512,
+       39.9658517
+      ],
+      [
+       -75.18071307,
+       39.96578752
+      ],
+      [
+       -75.1806993,
+       39.96567921
+      ],
+      [
+       -75.18077617,
+       39.96567111
+      ],
+      [
+       -75.18084842809353,
+       39.965735593488525
+      ],
+      [
+       -75.18084591923885,
+       39.965737618480915
+      ],
+      [
+       -75.18084520012025,
+       39.96573825845371
+      ],
+      [
+       -75.1808445458693,
+       39.965738964606984
+      ],
+      [
+       -75.18084396254895,
+       39.96573973039683
+      ],
+      [
+       -75.18084345556478,
+       39.96574054872671
+      ],
+      [
+       -75.180843029615,
+       39.96574141201317
+      ],
+      [
+       -75.18084268864689,
+       39.96574231225618
+      ],
+      [
+       -75.18084243582017,
+       39.965743241113216
+      ],
+      [
+       -75.1808422734778,
+       39.96574418997658
+      ],
+      [
+       -75.18084220312416,
+       39.965745150053195
+      ],
+      [
+       -75.18084222541125,
+       39.965746112446055
+      ],
+      [
+       -75.18084234013254,
+       39.9657470682367
+      ],
+      [
+       -75.1808425462249,
+       39.96574800856786
+      ],
+      [
+       -75.18084284177847,
+       39.965748924725496
+      ],
+      [
+       -75.18084322405439,
+       39.96574980821962
+      ],
+      [
+       -75.18084368951008,
+       39.965750650862915
+      ],
+      [
+       -75.18084423383222,
+       39.96575144484663
+      ],
+      [
+       -75.18084485197657,
+       39.965752182812956
+      ],
+      [
+       -75.18084553821481,
+       39.96575285792318
+      ],
+      [
+       -75.1808462861876,
+       39.96575346392107
+      ],
+      [
+       -75.18087213180297,
+       39.965772418238615
+      ],
+      [
+       -75.18090771,
+       39.96583704
+      ],
+      [
+       -75.18069674,
+       39.96601691
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "part": "court, north-east planting",
+    "height_m": 11.1,
+    "height_source": "the terrace's height and a small step (# heuristic)",
+    "position_error_m": 2,
+    "footprint_method": "ring traced on the City's 2025 aerial photo (tools/make_landmark_details.py)",
+    "start_year": 1928.23,
+    "end_year": 9999.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "Wikipedia, 'Philadelphia Museum of Art'",
+      "url": "https://en.wikipedia.org/wiki/Philadelphia_Museum_of_Art"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "USGS 3D Elevation Program, Lidar Point Cloud PA_17County_D24 (flown 2024), public domain",
+      "url": "https://www.usgs.gov/3d-elevation-program"
+     }
+    ],
+    "material": "stone_light",
+    "material_source": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer",
+    "material_note": "2025 aerial photo: a pale stone ring round the fountain",
+    "roof_material": "planting",
+    "roof_material_source": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer",
+    "roof_material_note": "2025 aerial photo: lawn and shrubs"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.1810714,
+       39.96542244
+      ],
+      [
+       -75.18123841,
+       39.96539279
+      ],
+      [
+       -75.18126673,
+       39.96531881
+      ],
+      [
+       -75.18120483,
+       39.96526833
+      ],
+      [
+       -75.18105746,
+       39.96525128
+      ],
+      [
+       -75.18104058,
+       39.96522538
+      ],
+      [
+       -75.18070525,
+       39.96498222
+      ],
+      [
+       -75.18074498,
+       39.96494384
+      ],
+      [
+       -75.18085787,
+       39.96499546
+      ],
+      [
+       -75.18100396527186,
+       39.965050031649334
+      ],
+      [
+       -75.18109818430834,
+       39.96511916254254
+      ],
+      [
+       -75.18109902670908,
+       39.96511971752397
+      ],
+      [
+       -75.18109992073784,
+       39.96512018480973
+      ],
+      [
+       -75.18110085729657,
+       39.965120559644525
+      ],
+      [
+       -75.18110182685447,
+       39.96512083821387
+      ],
+      [
+       -75.18110281954488,
+       39.96512101768293
+      ],
+      [
+       -75.18110382526575,
+       39.965121096225346
+      ],
+      [
+       -75.18110483378244,
+       39.96512107304183
+      ],
+      [
+       -75.18110583483185,
+       39.965120948368316
+      ],
+      [
+       -75.18110681822685,
+       39.96512072347353
+      ],
+      [
+       -75.18110777396,
+       39.96512040064611
+      ],
+      [
+       -75.18110869230533,
+       39.96511998317126
+      ],
+      [
+       -75.18110956391737,
+       39.96511947529742
+      ],
+      [
+       -75.18111037992622,
+       39.96511888219292
+      ],
+      [
+       -75.18113021294327,
+       39.96510287772154
+      ],
+      [
+       -75.181379673004,
+       39.96526463265347
+      ],
+      [
+       -75.18152353179126,
+       39.96537014705736
+      ],
+      [
+       -75.18124522,
+       39.96555004
+      ],
+      [
+       -75.1810714,
+       39.96542244
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "part": "court, south-west planting",
+    "height_m": 11.1,
+    "height_source": "the terrace's height and a small step (# heuristic)",
+    "position_error_m": 2,
+    "footprint_method": "ring traced on the City's 2025 aerial photo (tools/make_landmark_details.py)",
+    "start_year": 1928.23,
+    "end_year": 9999.0,
+    "confidence": 2,
+    "status": "verified",
+    "sources": [
+     {
+      "title": "Wikipedia, 'Philadelphia Museum of Art'",
+      "url": "https://en.wikipedia.org/wiki/Philadelphia_Museum_of_Art"
+     },
+     {
+      "title": "City of Philadelphia, LI_BUILDING_FOOTPRINTS (OpenDataPhilly)",
+      "url": "https://opendataphilly.org/datasets/building-footprints/"
+     },
+     {
+      "title": "USGS 3D Elevation Program, Lidar Point Cloud PA_17County_D24 (flown 2024), public domain",
+      "url": "https://www.usgs.gov/3d-elevation-program"
+     }
+    ],
+    "material": "stone_light",
+    "material_source": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer",
+    "material_note": "2025 aerial photo: a pale stone ring round the fountain",
+    "roof_material": "planting",
+    "roof_material_source": "https://imagery.pasda.psu.edu/arcgis/rest/services/pasda/PhiladelphiaImagery2025/MapServer",
+    "roof_material_note": "2025 aerial photo: lawn and shrubs"
+   }
+  }
+ ],
+ "lidar_footprint": {
+  "type": "Polygon",
+  "coordinates": [
+   [
+    [
+     -75.180037,
+     39.9659794
+    ],
+    [
+     -75.1797994,
+     39.9658052
+    ],
+    [
+     -75.1801103,
+     39.9655542
+    ],
+    [
+     -75.1803503,
+     39.9657303
+    ],
+    [
+     -75.1803145,
+     39.9657592
+    ],
+    [
+     -75.1803066,
+     39.9657656
+    ],
+    [
+     -75.1806813,
+     39.9660405
+    ],
+    [
+     -75.1807233,
+     39.9660713
+    ],
+    [
+     -75.1809988,
+     39.965849
+    ],
+    [
+     -75.1808801,
+     39.965762
+    ],
+    [
+     -75.1808874,
+     39.9657561
+    ],
+    [
+     -75.1809543,
+     39.9657022
+    ],
+    [
+     -75.1810284,
+     39.9656423
+    ],
+    [
+     -75.1811767,
+     39.9655226
+    ],
+    [
+     -75.1811846,
+     39.9655163
+    ],
+    [
+     -75.1812489,
+     39.9655634
+    ],
+    [
+     -75.1812642,
+     39.9655747
+    ],
+    [
+     -75.1813046,
+     39.9656043
+    ],
+    [
+     -75.1815671,
+     39.9653924
+    ],
+    [
+     -75.1815846,
+     39.9653783
+    ],
+    [
+     -75.1811654,
+     39.9650708
+    ],
+    [
+     -75.1811252,
+     39.9651032
+    ],
+    [
+     -75.1808924,
+     39.9649324
+    ],
+    [
+     -75.1811932,
+     39.9646896
+    ],
+    [
+     -75.181198,
+     39.9646857
+    ],
+    [
+     -75.1812521,
+     39.9647253
+    ],
+    [
+     -75.1813705,
+     39.9648121
+    ],
+    [
+     -75.1814316,
+     39.964857
+    ],
+    [
+     -75.1813875,
+     39.9648926
+    ],
+    [
+     -75.181403,
+     39.9649039
+    ],
+    [
+     -75.1817755,
+     39.9651771
+    ],
+    [
+     -75.1817878,
+     39.9651862
+    ],
+    [
+     -75.1818067,
+     39.9652001
+    ],
+    [
+     -75.1818466,
+     39.9651679
+    ],
+    [
+     -75.1820824,
+     39.9653409
+    ],
+    [
+     -75.1820803,
+     39.9653426
+    ],
+    [
+     -75.1815897,
+     39.9657386
+    ],
+    [
+     -75.1815409,
+     39.965778
+    ],
+    [
+     -75.181784,
+     39.9659564
+    ],
+    [
+     -75.1817047,
+     39.9660203
+    ],
+    [
+     -75.1814868,
+     39.9661963
+    ],
+    [
+     -75.1812426,
+     39.9660172
+    ],
+    [
+     -75.1811731,
+     39.9660733
+    ],
+    [
+     -75.1806912,
+     39.9664623
+    ],
+    [
+     -75.180453,
+     39.9662876
+    ],
+    [
+     -75.1804977,
+     39.9662515
+    ],
+    [
+     -75.1800797,
+     39.9659449
+    ],
+    [
+     -75.180037,
+     39.9659794
+    ]
+   ]
+  ]
+ }
+}
