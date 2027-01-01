@@ -214,3 +214,59 @@ def test_a_run_whose_line_lies_on_open_ground_is_no_tunnel():
     before = r["tunnel"].copy()
     split_open_stretches([r], [0])
     assert (r["tunnel"] == before).all()
+
+
+def _street(i, xs, h, z, tunnel, chain=0):
+    """A city street along x as the profiles hold it: in a street's tunnel (chain 0) at every sample `tunnel` marks."""
+    t = np.array(tunnel, bool)
+    return {"which": 0, "i": i, "xs": np.array(xs, float), "ys": np.zeros(len(xs)), "ss": np.abs(np.array(xs, float) - xs[0]),
+            "h": np.array(h, float), "z": np.array(z, float), "zc": np.array(z, float), "tunnel": t,
+            "c": np.where(t, 2, 0), "ch": np.where(t, chain, -1)}
+
+
+CHAINS = [{"kind": "street", "st": 2}]
+bank = lambda x, y: np.interp(x, [0, 23, 29, 71, 77, 200], [5, 5, 10, 10, 5, 5]) + 0.0 * np.asarray(y)   # noqa: E731
+
+
+def test_a_streets_mouth_is_where_its_bank_rises():
+    from pipeline.portals import street_mouths
+    xs = np.arange(0, 101, 10.0)
+    r = _street(0, xs, bank(xs, 0), np.full(11, 5.0), (xs >= 30) & (xs <= 70))
+    assert street_mouths([r], CHAINS, [4], lambda i: 5.0, bank) == [0]
+    hid = np.flatnonzero(r["tunnel"])
+    near, far = r["xs"][hid[0] - 1], r["xs"][hid[-1] + 1]          # the open samples at its two mouths
+    assert 23 <= near <= 24.5 and 75.5 <= far <= 77
+    assert np.allclose(r["h"][[hid[0] - 1, hid[-1] + 1]], bank(np.array([near, far]), 0))
+    assert len({len(v) for v in r.values() if isinstance(v, np.ndarray)}) == 1      # every array took the new samples
+
+
+def test_a_bank_met_at_an_angle_moves_the_mouth_out():
+    from pipeline.portals import street_mouths
+    skew = lambda x, y: bank(np.asarray(x) + np.asarray(y), y)     # noqa: E731   the bank's foot runs at 45 degrees
+    xs = np.arange(0, 101, 10.0)
+    r = _street(0, xs, skew(xs, 0 * xs), np.full(11, 5.0), (xs >= 30) & (xs <= 70))
+    street_mouths([r], CHAINS, [4], lambda i: 5.0, skew)
+    hid = np.flatnonzero(r["tunnel"])
+    assert r["xs"][hid[0] - 1] <= 19.0 and r["xs"][hid[-1] + 1] >= 81.0
+
+
+def test_a_tunnel_goes_on_into_the_next_line_and_a_street_over_it_does_not():
+    from pipeline.portals import carry_street_tunnels
+    # the first line ends inside the bank at x = 72; the next starts there and comes down to the floor
+    a = _street(0, [10, 20, 30, 50, 72], bank(np.array([10, 20, 30, 50, 72]), 0), [5] * 5, [0, 0, 1, 1, 1])
+    b = _street(1, [72, 74, 84, 94], bank(np.array([72, 74, 84, 94]), 0), bank(np.array([72, 74, 84, 94]), 0), [0] * 4)
+    assert carry_street_tunnels([a, b], CHAINS, [4, 4], bank) == 0
+    assert b["tunnel"].tolist() == [True, True, False, False] and b["z"][0] == 5.0
+    # a street on top of the bank, matched to the tunnel under it from end to end, with streets on the top at both ends
+    top = _street(0, [40, 50, 60], [10] * 3, [5] * 3, [1] * 3)
+    w, e = _street(1, [40, 30], [10] * 2, [10] * 2, [0] * 2), _street(2, [60, 69], [10] * 2, [10] * 2, [0] * 2)
+    flat = lambda x, y: np.full(np.shape(x), 10.0)                 # noqa: E731
+    assert carry_street_tunnels([top, w, e], CHAINS, [4, 4, 4], flat) == 1
+    assert not top["tunnel"].any() and np.allclose(top["z"], 10.0)
+
+
+def test_a_streets_class_is_its_own_pass():
+    from pipeline.portals import _cls_of
+    assert _cls_of({"which": 0, "i": 0, "grp": 3}, [4], None, CHAINS) is None     # the other classes' pass leaves streets alone
+    c = config.PORTAL["class"]["street"]
+    assert 4.0 <= c["clear_m"] <= 5.0

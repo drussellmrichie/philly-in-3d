@@ -52,6 +52,7 @@ CHECKS = {
     "crossing": "Crossing without a junction, the two less than a clearance apart",
     "deck_edge": "Deck coming down within the strip of a road it crosses (its end or abutment in the carriageway)",
     "tunnel": "Road drawn under the ground where the data has no tunnel",
+    "mouth": "Road going under the ground with no opening drawn where it goes in",
     "column_road": "Column standing on a drawn road or track",
     "column_deck": "Column passing through another deck",
     "overlap": "Two roads' surfaces lying on each other away from a junction",
@@ -61,7 +62,7 @@ CHECKS = {
     **deck_checks.CHECKS,
     **wall_checks.CHECKS,
 }
-PLACED_CHECKS = ("crossing", "deck_edge", "jump")    # held to the baseline by place, not only by count
+PLACED_CHECKS = ("crossing", "deck_edge", "jump", "mouth", "head_road")    # held to the baseline by place, not only by count
 STRUCTURE_CHECKS = ("deck", "column_road", "column_deck", "bare_deck", "no_deck")    # they need the app's structures (node)
 
 
@@ -117,11 +118,13 @@ class World:
     buildings: tuple[np.ndarray, np.ndarray, np.ndarray] | None = None         # polygons, drawn base, height
     outlines: np.ndarray | None = None   # whole buildings' outlines, which `buildings` may hold in parts; None: each its own
     tunnels: np.ndarray = field(default_factory=lambda: np.empty(0, object))   # the data's tunnel ways
+    openings: np.ndarray | None = None   # the portals' dark openings in plan (pipeline/portals.py); None: no such file
     names: "Names | None" = None
     speeds: np.ndarray | None = None     # per road line: OSM maxspeed, mph, nan where no way matches; None: not read
     source: Lines | None = None          # the City's own centerline, unshifted, to tell our kinks from its turns
     rail_kind: np.ndarray | None = None  # per rail line: the rail layer's kind (1 railroad, 2 transit); None: all railroad
     walls: "list[wall_checks.Wall] | None" = None             # the trenches' retaining walls
+    heads: "list[wall_checks.Head] | None" = None             # the tunnel portals' headwalls and openings
     ground: "Callable[[float, float], float] | None" = None   # today's ground at a point, true metres
     yards: "tuple[dict, dict] | None" = None                 # the rail_yards layer and the profiles, for its bridges
 
@@ -323,6 +326,16 @@ def data_tunnels() -> np.ndarray:
     return np.array(out, object)
 
 
+def load_openings(scene: Path) -> np.ndarray | None:
+    """The plan of every opening the tunnel portals draw (tunnel_portals.json, its `opening` boxes)."""
+    p = scene / "tunnel_portals.json"
+    if not p.exists():
+        return None
+    d = json.loads(p.read_text(encoding="utf-8"))
+    xy, k = np.array(d["xy"], float).reshape(-1, 2), d["materials"].index("opening")
+    return np.array([shapely.Polygon(xy[d["si"][b]:d["si"][b + 1]]) for b in range(d["count"]) if d["mat"][b] == k], object)
+
+
 def load_buildings(scene: Path, terrain: Terrain) -> tuple[np.ndarray, np.ndarray, np.ndarray]:
     _, a = read_layer(scene, "buildings")
     si, pos = a["startIndices"].astype(np.int64), a["positions"].reshape(-1, 2).astype(float)
@@ -431,7 +444,8 @@ def load_world(scene: Path = SCENE, log=print) -> tuple[World, str]:
     log(f"  lines read: {r.n_lines:,} road, {rl.n_lines:,} rail ({time.time() - t0:.0f} s)")
     boxes, why = build_boxes(scene)
     log(f"  structures: {len(boxes):,} boxes ({time.time() - t0:.0f} s)" if boxes is not None else f"  structures: {why}")
-    w = World(r, rl, water_polys(scene), boxes, load_buildings(scene, terrain), tunnels=data_tunnels(), names=Names.load())
+    w = World(r, rl, water_polys(scene), boxes, load_buildings(scene, terrain), tunnels=data_tunnels(), names=Names.load(),
+              openings=load_openings(scene))
     if (scene / "buildings_joined.parquet").exists():
         import geopandas as gpd
         from .geom import to_scene_xy
@@ -441,6 +455,7 @@ def load_world(scene: Path = SCENE, log=print) -> tuple[World, str]:
     if prof is not None and (scene / "rail_yards.json").exists():
         w.yards = (read_layer(scene, "rail_yards")[1], prof)
     w.walls = wall_checks.load(scene, EXAG)
+    w.heads = wall_checks.load_heads(scene, EXAG)
     w.ground = lambda x, y: float(terrain.now(np.array([x]), np.array([y]))[0])
     ways = speed_ways(scene)
     w.speeds = match_speeds(r, ways) if ways is not None else None
@@ -778,6 +793,42 @@ def check_tunnel(w: World) -> tuple[list[dict], dict]:
         out.append(place(w, R.x[m], R.y[m], L, i, f"{L:.0f} m under the ground (up to {depth:.0f} m down), "
                          f"{near.mean():.0%} of it near a tunnel the data has", R.cls[i], name_of(w, R, i)))
     return per_line(out), {"length drawn under the ground, m": np.array(lengths)}
+
+
+def check_mouth(w: World) -> tuple[list[dict], dict]:
+    """Each place where a road goes from the open to under the ground, with no portal's opening on its line there: the road is drawn
+    running into the landscape. A road whose line ends under the ground counts where another goes on from there in the
+    open, running its way. Ground that stands less than ROAD_CHECK_MOUTH_COVER_M over the hidden stretch hides nothing."""
+    R = w.roads
+    if w.openings is None:
+        return [], {}
+    tree = shapely.STRtree(w.openings) if len(w.openings) else None
+    first, last = R.start[:-1].astype(int), R.start[1:].astype(int) - 1
+    ends = np.r_[first, last]
+    at = cKDTree(np.c_[R.x[ends], R.y[ends]]) if len(ends) else None
+    cosmin = np.cos(np.radians(config.ROAD_CHECK_PARALLEL_DEG))
+    out, gaps = [], []
+    for a, b in runs(R.tunnel, R.line):
+        if (R.g[a:b + 1] - R.z[a:b + 1]).max() < config.ROAD_CHECK_MOUTH_COVER_M:
+            continue
+        i = int(R.line[a])
+        for e, edge in ((a, first[i]), (b, last[i])):
+            if e == edge:
+                on = [int(ends[j]) for j in at.query_ball_point((R.x[e], R.y[e]), config.ROAD_CHECK_JOINT_M)]
+                if not any(R.line[q] != i and not R.tunnel[q] and abs(R.ux[q] * R.ux[e] + R.uy[q] * R.uy[e]) >= cosmin for q in on):
+                    continue
+            # an opening the road itself runs through: a railroad's beside it is not its own
+            p = shapely.Point(R.x[e], R.y[e])
+            k = slice(max(e - int(config.ROAD_CHECK_MOUTH_M / STEP_M), first[i]), min(e + int(config.ROAD_CHECK_MOUTH_M / STEP_M), last[i]) + 1)
+            way = shapely.LineString(np.c_[R.x[k], R.y[k]])
+            near = w.openings[tree.query(way, predicate="intersects")] if tree is not None else []
+            d = float(shapely.distance(p, near).min()) if len(near) else np.inf
+            gaps.append(min(d, 1000.0))
+            if d > config.ROAD_CHECK_MOUTH_M:
+                up = float((R.g[a:b + 1] - R.z[a:b + 1]).max())
+                out.append(place(w, R.x[e], R.y[e], up, (i, int(e)), f"goes {up:.0f} m under the ground for {R.s[b] - R.s[a] + STEP_M:.0f} m; "
+                                 "no opening within " + f"{config.ROAD_CHECK_MOUTH_M:g} m", R.cls[i], name_of(w, R, i)))
+    return per_line(out), {"from where a road goes under the ground to the nearest opening, m": np.array(gaps)}
 
 
 def in_poly(xy: np.ndarray, px: np.ndarray, py: np.ndarray) -> np.ndarray:
@@ -1237,7 +1288,7 @@ def check_turn(w: World) -> tuple[list[dict], dict]:
 
 
 FUNCS = {"turn": check_turn, "water": check_water, "grade": check_grade, "jump": check_jump, "deck": check_deck, "crossing": check_crossing, "deck_edge": check_deck_edge,
-         "tunnel": check_tunnel, "column_road": check_column_road, "column_deck": check_column_deck,
+         "tunnel": check_tunnel, "mouth": check_mouth, "column_road": check_column_road, "column_deck": check_column_deck,
          "overlap": check_overlap, "building_water": check_building_water, "building_road": check_building_road, **deck_checks.FUNCS, **wall_checks.FUNCS}
 
 

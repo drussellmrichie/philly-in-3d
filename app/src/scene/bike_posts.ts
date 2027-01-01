@@ -19,14 +19,17 @@ const STEP_M = 40;
 const FT = 0.3048;
 /** Post spacing by the buffer's style: 4 beside traffic, 23 beside parked cars (Handbook 4.5.6). */
 export const SPACING_M: Record<number, number> = { 4: 16 * FT, 23: 32 * FT };
+/** A marking vertex under the ground is stored this far down (pipeline/terrain.py TUNNEL_CODE_OFFSET; terrain.ts). */
+const HIDDEN = -10000;
 const WHITE: [RGB, RGB] = [[232, 232, 226], [232, 232, 226]];
 
 export interface MarkingArrays { count: number; arrays: Record<string, ArrayLike<number>> }
 export type Post = [x: number, y: number, heading: number];
 
-/** The posts of every buffer drawn in `year`, along its middle: the row centred on the buffer, so its ends match. */
+/** The posts of every buffer drawn in `year`, along its middle: the row centred on the buffer, so its ends match. Where
+ *  the street runs in a tunnel its paint is hidden, and no post stands on the ground over it. */
 export function postsOf(m: MarkingArrays, year: number): Post[] {
-  const { style, start, end, startIndices: si, positions: p } = m.arrays, out: Post[] = [];
+  const { style, start, end, startIndices: si, positions: p, tgz } = m.arrays, out: Post[] = [];
   for (let i = 0; i < m.count; i++) {
     const every = SPACING_M[style[i]];
     if (!every || start[i] >= year || end[i] <= year) continue;
@@ -36,7 +39,8 @@ export function postsOf(m: MarkingArrays, year: number): Post[] {
     let next = (length - n * every) / 2, at = 0;
     for (let v = si[i] + 1; v < si[i + 1]; v++) {
       const x = p[2 * v - 2], y = p[2 * v - 1], dx = p[2 * v] - x, dy = p[2 * v + 1] - y, d = Math.hypot(dx, dy);
-      for (; d > 0 && next <= at + d; next += every) out.push([x + dx * (next - at) / d, y + dy * (next - at) / d, Math.atan2(dy, dx)]);
+      const open = !tgz || (tgz[v - 1] > HIDDEN && tgz[v] > HIDDEN);
+      for (; d > 0 && next <= at + d; next += every) if (open) out.push([x + dx * (next - at) / d, y + dy * (next - at) / d, Math.atan2(dy, dx)]);
       at += d;
     }
   }

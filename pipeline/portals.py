@@ -1,4 +1,4 @@
-"""Tunnel portals: where a rail line or an expressway goes under the ground or comes back up (docs/terrain.md section 5,
+"""Tunnel portals: where a rail line, an expressway, or a city street goes under the ground or comes back up (docs/terrain.md section 5,
 "Portals"; DESIGN.md 7.1 rule 5).
 
 Called by the profile step (`pipeline/terrain.py profiles`, which `uv run pipeline terrain` runs) with every profiled
@@ -19,6 +19,9 @@ line followed every 10 m. It
    through the raised lines' layer types): the portal's mass over the tunnel with a dark opening (level 0, always
    drawn: it says where the line goes under), and, as illustrative detail (level 1, DESIGN.md 2 rule 8), the facing
    in the era's material, the arch of an old railroad tunnel, the parapet, and the approach's retaining walls.
+
+A city street's tunnel is a second pass of the same steps (`build`), after its lines are set right
+(`carry_street_tunnels`, `street_mouths`); it cuts no ground.
 
 Every size is in config.PORTAL, marked heuristic. Heights are given as a carrier `c` (relief, absolute metres: it
 scales with the ground's exaggeration) and an offset `o` over it (built: it stays true), as the bridges' boxes are.
@@ -192,6 +195,21 @@ class Traffic:
                     out.append((d - h, d + h, z))
         return out
 
+    def across(self, ring, nx, ny, cx, cy) -> list[tuple[float, float, float, int, bool]]:
+        """(from, to, height, layer, whether it runs square to (nx, ny)) of every open road and track on a plan, measured
+        along (nx, ny) from (cx, cy)."""
+        g, out = self.shapely.Polygon(ring), []
+        for j in self.tree.query(g.buffer(max((h for *_, h in self.runs), default=0.0))):
+            q = self.shapely.intersection(self.bands[j], g)
+            if q.area > 0:
+                d = (self.shapely.get_coordinates(q) - (cx, cy)) @ np.array([nx, ny])
+                if min(np.ptp(d), q.area / max(np.ptp(d), 1e-9)) < P["head_least_m"]:
+                    continue                               # a sliver at its edge
+                z, tx, ty = self._at(j, q.centroid.x, q.centroid.y)
+                out.append((float(d.min()), float(d.max()), z, self.runs[j][0]["which"],
+                            abs(tx * ny - ty * nx) >= math.cos(math.radians(P["wall_along_deg"]))))
+        return out
+
     def over(self, ring, tx, ty) -> list[float]:
         """The heights of the roads and tracks that cross a piece of wall running along (tx, ty)."""
         g, out = self.shapely.Polygon(ring), []
@@ -202,6 +220,25 @@ class Traffic:
                 if abs(ux * tx + uy * ty) < math.cos(math.radians(P["wall_along_deg"])):
                     out.append(z)
         return out
+
+
+def head_span(span: tuple[float, float], own: list[tuple[float, float]], others: list[tuple[float, float]]) -> tuple[float, float]:
+    """A headwall's two ends across its face, stopped at the open roads and tracks beside it. `own` are the carriageways or
+    tracks that go in, `others` the strips (from, to) the others take of the headwall. It never ends inside its own
+    way, and a road that runs on across that way (the street over the tunnel, a street that meets this one at its mouth)
+    moves neither end: a shorter headwall would stand in it all the same."""
+    lo, hi = span
+    a, b = min(q[0] for q in own) - P["head_jamb_m"], max(q[1] for q in own) + P["head_jamb_m"]
+    a, b = max(a, lo), min(b, hi)
+    for c, d in others:
+        left = (c + d) / 2 < (a + b) / 2
+        if (d - a if left else b - c) > P["head_reach_m"]:
+            continue
+        if left:
+            lo = max(lo, min(d + P["wall_clear_m"], a))
+        else:
+            hi = min(hi, max(c - P["wall_clear_m"], b))
+    return lo, hi
 
 
 def wall_room(beside: list[tuple[float, float, float]], floor: float, grade: float, edge: float) -> tuple[float, float]:
@@ -309,6 +346,126 @@ def crossing_test(res: list[dict], lines):
     return crossed
 
 
+def insert_sample(r: dict, v: int, s: float) -> int:
+    """A sample put into a line at `s` metres along it, between its samples v and v + 1, every value between theirs (its
+    structure and flags: those of v). Changes `r` in place; returns its index."""
+    f = (s - r["ss"][v]) / max(r["ss"][v + 1] - r["ss"][v], 1e-9)
+    n = len(r["xs"])
+    for k, q in r.items():
+        if isinstance(q, np.ndarray) and len(q) == n and k != "mouth":
+            new = q[v] + (q[v + 1] - q[v]) * f if q.dtype.kind == "f" else q[v]
+            r[k] = np.insert(q, v + 1, new)
+    return v + 1
+
+
+def carry_street_tunnels(res: list[dict], chains: list[dict], road_cls, ground) -> int:
+    """A street tunnel that reaches the end of its line. Where the next line runs on from there and comes down to the
+    tunnel's floor within TERRAIN_STREET_TUNNEL_TOE's reach, the line's end lies inside the bank, and the tunnel goes on
+    into the next one (Aramingo Avenue, whose carriageways part there). A line hidden from end to end with no such way
+    out at either end is a street over the tunnel, matched to it because it runs its way (North 5th Street's surface
+    street, over its own tunnel): it is laid on the ground. Changes `res` in place; returns the lines laid on the ground."""
+    from scipy.spatial import cKDTree
+    st = [k for k, r in enumerate(res) if r["which"] == 0 and 2 <= int(road_cls[r["i"]]) <= 5 and "hand" not in r]
+    ref = [(k, e) for k in st for e in (0, len(res[k]["xs"]) - 1)]
+    if not ref:
+        return 0
+    tree = cKDTree([(res[k]["xs"][e], res[k]["ys"][e]) for k, e in ref])
+    reach, over = config.TERRAIN_STREET_TUNNEL_TOE[0], []
+    for k in st:
+        r = res[k]
+        n = len(r["xs"])
+        ends = [e for e in (0, n - 1) if r["tunnel"][e] and r["c"][e] == 2
+                and r["ch"][e] >= 0 and chains[r["ch"][e]]["kind"] == "street"]
+        outs = 0
+        for e in ends:
+            i = 1 if e == 0 else n - 2
+            tx, ty = _unit(r["xs"][e] - r["xs"][i], r["ys"][e] - r["ys"][i])
+            for j in tree.query_ball_point((r["xs"][e], r["ys"][e]), 2.0):
+                k2, e2 = ref[j]
+                r2 = res[k2]
+                if k2 == k or len(r2["xs"]) < 2:
+                    continue
+                if r2["tunnel"][e2]:
+                    outs += 1
+                    continue
+                d = 1 if e2 == 0 else -1
+                ux, uy = _unit(r2["xs"][e2 + d] - r2["xs"][e2], r2["ys"][e2 + d] - r2["ys"][e2])
+                if ux * tx + uy * ty < math.cos(math.radians(P["street_fork_deg"])):
+                    continue
+                q = np.arange(0.0, min(reach, r2["ss"][-1]) + 0.1, 0.5)
+                at = r2["ss"][e2] + d * q
+                g = ground(np.interp(at, r2["ss"], r2["xs"]), np.interp(at, r2["ss"], r2["ys"]))
+                foot, f0 = int(np.argmin(g)), float(r["z"][e])
+                if g[foot] > f0 + 1.0:
+                    continue
+                outs += 1
+                away = np.abs(r2["ss"] - r2["ss"][e2])
+                on = away <= q[foot] + 1e-6
+                r2["z"][on] = np.minimum(r2["h"][on], f0 + (g[foot] - f0) * away[on] / max(q[foot], 1e-9))
+                r2["zc"][on] = np.minimum(r2["zc"][on], r2["z"][on])
+                hid = on & (r2["h"] - r2["z"] > P["mouth_floor_m"])
+                r2["tunnel"][hid], r2["c"][hid], r2["ch"][hid] = True, 2, r["ch"][e]
+        if len(ends) == 2 and r["tunnel"].all() and not outs:
+            over.append(k)
+    for k in over:
+        r = res[k]
+        r["tunnel"][:], r["c"][:], r["ch"][:] = False, 0, -1
+        r["z"][:], r["zc"][:] = r["h"], r["h"]
+    return len(over)
+
+
+def street_mouths(res: list[dict], chains: list[dict], road_cls, half, ground) -> list[int]:
+    """Each end of a city street's tunnel set where its bank rises. The profile samples a street every 10 m and hides it
+    from the first sample PORTAL's cover under the ground, which leaves it lying on, or in, the bank's slope up to there.
+    The mouth is the point nearest the tunnel where the ground is within `mouth_floor_m` of the street's floor, moved out
+    (up to `street_skew_m`) to where it is so across the whole street: a bank that meets the street at an angle covers
+    one side first. The line gets a sample there; what lies further in is tunnel. `half(i)`: half the street's width
+    with its sidewalks; `ground(x, y)`: today's. Changes `res` in place; returns the lines with a tunnel (indices in `res`)."""
+    out = []
+    print(f"portals: {carry_street_tunnels(res, chains, road_cls, ground)} streets taken off a tunnel they run over")
+    for k, r in enumerate(res):
+        if r["which"] != 0 or not 2 <= int(road_cls[r["i"]]) <= 5 or "hand" in r:
+            continue
+        on = np.array([c == 2 and ch >= 0 and chains[ch]["kind"] == "street" for c, ch in zip(r["c"], r["ch"])], bool)
+        runs = [(a, b) for a, b in _runs(r["tunnel"]) if on[a:b + 1].any()]
+        if not runs:
+            continue
+        out.append(k)
+        w = half(r["i"])
+        for a, b in reversed(runs):
+            for t, d in ((b, 1), (a, -1)):                    # the far end first: the near one's samples keep their places
+                v = t + d
+                if not 0 <= v < len(r["xs"]):
+                    continue                                  # the tunnel goes on in another line (carry_street_tunnels)
+                ss = r["ss"]
+                far = v
+                while 0 <= far + d < len(ss) and not r["tunnel"][far + d] and abs(ss[far] - ss[v]) < P["street_skew_m"]:
+                    far += d
+                q = np.arange(0.0, abs(ss[far] - ss[t]) + 1e-6, 0.5)
+                at = ss[t] + d * q
+                x, y, floor = (np.interp(at, ss, r[c]) for c in ("xs", "ys", "z"))
+                ux, uy = _unit(r["xs"][v] - r["xs"][t], r["ys"][v] - r["ys"][t])
+                over = np.stack([ground(x - uy * o, y + ux * o) - floor for o in (0.0, -w, -w / 2, w / 2, w)])
+                low = np.flatnonzero(over[0] <= P["mouth_floor_m"])
+                if not len(low):
+                    continue
+                clear = low[(over[:, low].max(axis=0) <= P["mouth_floor_m"]) & (q[low] <= q[low[0]] + P["street_skew_m"])]
+                m = int(clear[0] if len(clear) else low[0])
+                s = float(at[m])
+                j = int(np.argmin(np.abs(ss - s)))
+                if abs(ss[j] - s) > 0.5:
+                    j = insert_sample(r, int(np.searchsorted(ss, s)) - 1, s)
+                    r["h"][j] = float(ground(r["xs"][[j]], r["ys"][[j]])[0])
+                    t = t + 1 if j <= t else t
+                if j == t:                                    # the tunnel's own end sample is clear of the bank
+                    r["tunnel"][j] = False
+                    continue
+                inner = np.arange(min(j, t), max(j, t) + 1)
+                r["tunnel"][inner] = inner != j
+                r["zc"][inner] = np.minimum(r["zc"][inner], r["z"][inner])
+    return out
+
+
 def split_open_stretches(res: list[dict], live: list[int], across=None, crossed=None, sunk=None, level=None) -> tuple[int, set]:
     """A tunnel run open for a stretch is two tunnels with a trench between (I-676 at 19th Street): where the bare earth
     lies within PORTAL["open_m"] of the line's floor, across a strip as wide as the class's trench (`open_across`), for
@@ -385,8 +542,25 @@ def split_open_stretches(res: list[dict], live: list[int], across=None, crossed=
 
 
 def build(res: list[dict], chains: list[dict], ctx: dict) -> dict:
-    """Find, sort, and lay out the portals; lower the approaches in `res` (each line's z and carrier zc) in place.
-    Returns {"portals": [...], "boxes": {...}, "cuts": (idx, floor, year)}."""
+    """The portals of the railroads, expressways, and ramps, then those of the city streets, which are laid out apart so
+    that neither moves the other's lines. Changes `res` in place. Returns {"portals": [...], "boxes": {...},
+    "cuts": (idx, floor, year)}."""
+    out = _build(res, chains, ctx)
+    more = _build(res, chains, ctx, street=True, first_id=len(out["portals"]))
+    a, b = out["boxes"], more["boxes"]
+    a["si"] += [a["si"][-1] + q for q in b["si"][1:]]
+    for k in b:
+        if k not in ("si", "count"):
+            a[k] += b[k]
+    a["count"] += b["count"]
+    return {"portals": out["portals"] + more["portals"], "boxes": a,
+            "cuts": tuple(np.concatenate([p, q]) for p, q in zip(out["cuts"], more["cuts"]))}
+
+
+def _build(res: list[dict], chains: list[dict], ctx: dict, street: bool = False, first_id: int = 0) -> dict:
+    """Find, sort, and lay out the portals; lower the approaches in `res` (each line's z and carrier zc) in place. With
+    `street`, the city streets' (street_mouths): a street's floor and its trench are the bare earth's, so nothing is
+    lowered and no ground is opened. Returns what `build` does, the portals numbered from `first_id`."""
     import shapely
     from shapely import STRtree
     from scipy.spatial import cKDTree
@@ -404,7 +578,20 @@ def build(res: list[dict], chains: list[dict], ctx: dict) -> dict:
         ch = r["ch"][v]
         return chains[ch].get("rway") if ch >= 0 and r["c"][v] == 2 else None
 
-    live = [k for k, r in enumerate(res) if r["which"] in (0, 1) and _cls_of(r, road_cls, rail_kind, chains) is not None]
+    def cls_of(r, kind=None):
+        return "street" if street else _cls_of(r, road_cls, rail_kind, chains, kind)
+
+    if street:
+        walk_w = ctx.get("road_walk")
+        street_w = lambda i: float(road_w[i]) + 2 * min(float(walk_w[i]) if walk_w is not None else 0.0, P["street_walk_m"])   # noqa: E731
+        bored = set(street_mouths(res, chains, road_cls, lambda i: street_w(i) / 2, G.now))
+        live = [k for k, r in enumerate(res) if r["which"] == 0 and 2 <= int(road_cls[r["i"]]) <= 5]
+        if not bored:
+            return {"portals": [], "boxes": {k: [0] if k == "si" else [] for k in
+                                             ("si", "xy", "bot", "top", "start", "end", "mat", "lvl", "portal")} | {"count": 0},
+                    "cuts": (np.zeros(0, np.int64), np.zeros(0), np.zeros(0))}
+    else:
+        live = [k for k, r in enumerate(res) if r["which"] in (0, 1) and cls_of(r) is not None]
 
     # ring ends, per layer, joined where they meet within 2 m (a line split into several rings)
     ends = {}   # (which) -> (tree, [(k, end)])
@@ -443,7 +630,7 @@ def build(res: list[dict], chains: list[dict], ctx: dict) -> dict:
         class's trench width (open_across)."""
         r = res[k]
         xs, ys = np.asarray(r["xs"], float), np.asarray(r["ys"], float)
-        width = P["class"][_cls_of(r, road_cls, rail_kind, chains)]["width_m"]
+        width = P["class"][cls_of(r)]["width_m"]
         tx, ty = np.gradient(xs), np.gradient(ys)
         L = np.maximum(np.hypot(tx, ty), 1e-9)
         n = math.ceil(max(width, width / 2 + more if more else 0) / P["open_step_m"])
@@ -481,12 +668,14 @@ def build(res: list[dict], chains: list[dict], ctx: dict) -> dict:
         side = [np.median(np.nanmax(H[a:b + 1][:, s], axis=1) - floor) for s in (off < -width / 2, off > width / 2)]
         return max(side) >= P["beside_up_m"]
 
-    n_open, open_mouth = split_open_stretches(res, [k for k in live if "hand" not in res[k]], across, crossed, sunk, level)
-    print(f"portals: {n_open} open stretches split tunnel runs")
+    open_mouth: set = set()
+    if not street:
+        n_open, open_mouth = split_open_stretches(res, [k for k in live if "hand" not in res[k]], across, crossed, sunk, level)
+        print(f"portals: {n_open} open stretches split tunnel runs")
 
     # --- 1. candidates: (k, v, dir, source, chain, tunnel run (k, a, b) or None, type) ---
     cands = []
-    for k in live:
+    for k in (sorted(bored) if street else live):
         r = res[k]
         n = len(r["xs"])
         tun = r["tunnel"]
@@ -499,6 +688,8 @@ def build(res: list[dict], chains: list[dict], ctx: dict) -> dict:
                 if 0 <= v < n:
                     cands.append(dict(k=k, v=v, dir=outward, src=src, ch=ch, run=(k, a, b), type="tunnel"))
                     continue
+                if street:
+                    continue    # its mouth is in the line that carries on, where it has a run of its own (carry_street_tunnels)
                 # the run reaches the ring's end: the portal is on the ring that carries on, where it is open there
                 for k2, e2 in neighbours(k, end):
                     r2 = res[k2]
@@ -524,16 +715,19 @@ def build(res: list[dict], chains: list[dict], ctx: dict) -> dict:
         r = res[cd["k"]]
         cc = chains[cd["ch"]] if cd["ch"] >= 0 else None
         cd["rway"] = cc.get("rway") if cc else None
-        cd["cls"] = _cls_of(r, road_cls, rail_kind, chains, cd["rway"])
+        cd["cls"] = cls_of(r, cd["rway"])
         v, d = cd["v"], cd["dir"]
         w = min(max(v + d * 2, 0), len(r["xs"]) - 1)
-        cd["u"] = _unit(r["xs"][w] - r["xs"][v], r["ys"][w] - r["ys"][v])   # outward: from the tunnel into the approach
+        o = v - d if street and w == v else v     # a street's mouth at its line's own end faces the way the line comes out of the tunnel
+        cd["u"] = _unit(r["xs"][w] - r["xs"][o], r["ys"][w] - r["ys"][o])   # outward: from the tunnel into the approach
         cd["x"], cd["y"] = float(r["xs"][v]), float(r["ys"][v])
         L = float(cc["geom"].length) if cc else (float(r["ss"][cd["run"][2]] - r["ss"][cd["run"][1]]) if cd["run"] else 0.0)
         cd["tun_len"] = L
         cd["names"] = sorted(cc.get("own_names") or cc.get("names") or []) if cc else []
         why = None
-        if cd["src"] == "rule":
+        if street:
+            pass                # under the ground in its own tunnel: each end is a mouth, however short (street_tunnel_floor)
+        elif cd["src"] == "rule":
             why = "underpass (the dip rule: a street or a deck over the line)" if L < P["rule_cover_m"] else \
                 "cover or cap (the dip rule: the bare earth runs over the line)"
         elif cd["type"] == "tunnel":
@@ -559,7 +753,7 @@ def build(res: list[dict], chains: list[dict], ctx: dict) -> dict:
             h = g[0]
             if res[h["k"]]["which"] != fam:
                 continue
-            if np.hypot(cd["x"] - h["x"], cd["y"] - h["y"]) <= P["group_m"] and cd["u"][0] * h["u"][0] + cd["u"][1] * h["u"][1] > 0.8:
+            if np.hypot(cd["x"] - h["x"], cd["y"] - h["y"]) <= P["group_m"] and cd["u"][0] * h["u"][0] + cd["u"][1] * h["u"][1] > (math.cos(math.radians(P["street_fork_deg"])) if street else 0.8):
                 g.append(cd)
                 break
         else:
@@ -638,7 +832,7 @@ def build(res: list[dict], chains: list[dict], ctx: dict) -> dict:
         fam = res[head["k"]]["which"]
         lo, la = scene_to_lonlat(np.array([head["x"]]), np.array([head["y"]]))
         names = sorted({n for c in g for n in c["names"]})
-        rec = {"id": gi, "lon": round(float(lo[0]), 5), "lat": round(float(la[0]), 5), "cls": head["cls"],
+        rec = {"id": first_id + gi, "lon": round(float(lo[0]), 5), "lat": round(float(la[0]), 5), "cls": head["cls"],
                "rway": head["rway"], "names": names, "members": len(g), "type": head["type"], "src": head["src"],
                "tun_len": round(max(c["tun_len"] for c in g)), "false": None if real else head["false"],
                "lines": sorted({(("roads", "rail")[res[c["k"]]["which"]], int(res[c["k"]]["i"])) for c in g})}
@@ -664,14 +858,18 @@ def build(res: list[dict], chains: list[dict], ctx: dict) -> dict:
             r = res[c["k"]]
             W = pc["width_m"]
             if fam == 0 and road_w is not None:
-                W = max(W, float(road_w[r["i"]]) + 2.0)
+                W = max(W, street_w(r["i"]) + 3.0 if street else float(road_w[r["i"]]) + 2.0)   # a street: its sidewalks too
             path = walk(c["k"], c["v"], c["dir"], P["max_approach_m"])
             if c["type"] == "ramp":
                 path = [q for q in path if q[0] == c["k"]]   # a ramp's approach is the ramp, up to its top, not the El beyond
-            if len(path) < 2:
+            if len(path) < 2 and not street:
                 continue
             xs = np.array([res[k]["xs"][v] for k, v, _ in path]); ys = np.array([res[k]["ys"][v] for k, v, _ in path])
             ss = np.array([s for _, _, s in path]); z0 = np.array([res[k]["z"][v] for k, v, _ in path])
+            if len(path) < 2:            # the street that carries on has no profile: it lies on the ground
+                path = path * 2
+                xs, ys = np.r_[xs, xs + c["u"][0] * P["station_m"]], np.r_[ys, ys + c["u"][1] * P["station_m"]]
+                ss, z0 = np.r_[ss, ss + P["station_m"]], np.r_[z0, G.now(xs[1:], ys[1:])]
             tx, ty = np.gradient(xs), np.gradient(ys); tl = np.hypot(tx, ty) + 1e-9
             px_, py_ = -ty / tl, tx / tl
             off = W / 2 + P["grade_off_m"]
@@ -688,6 +886,9 @@ def build(res: list[dict], chains: list[dict], ctx: dict) -> dict:
                 foot = min(z0[0], grade[0] - pc["depth_m"])
                 floor = foot + (z0[-1] - foot) * f
                 mode = "rule"
+            elif street:
+                # in a trench the bare earth holds, or straight into a bank
+                floor, mode = z0.copy(), "dem" if depth0 >= P["cut_min_m"] else "grade"
             elif depth0 < P["cut_min_m"] and over - z0[0] >= pc["clear_m"] + 0.8:
                 # the line goes in at its own grade under ground that rises over it (a hill, a fill): the portal is a
                 # face in that ground, with no cut before it
@@ -752,10 +953,13 @@ def build(res: list[dict], chains: list[dict], ctx: dict) -> dict:
                             yrs.append(float(start_of[0][r2["i"]]) + 1e-3)
             yrs = [max(yrs + ([float(np.median(cells))] if cells else []))] if (yrs or cells) else []
         start = max(line_start, float(np.median(yrs))) if (yrs and mode in ("dem", "grade", "deck")) else line_start
-        rec["date_from"] = "line" if start <= line_start + 1e-6 else ("cover" if mode in ("grade", "deck") else "cut")
+        if street:
+            # the tunnel is there today (OpenStreetMap's extract), and no source here says since when
+            start = max(line_start, float(config.OSM_FEATURES_FROM))
+        rec["date_from"] = "extract" if street else "line" if start <= line_start + 1e-6 else ("cover" if mode in ("grade", "deck") else "cut")
         # a cut laid out by rule, or a cover the bare earth leaves out, takes the tunnel's own sourced date
         # (data/manual/tunnel_dates.yaml); with none, a portal still dated by its line is unverified
-        if mode in ("rule", "grade", "deck"):
+        if mode in ("rule", "grade", "deck") and not street:
             td = tunnel_date(rec["lon"], rec["lat"], dates)
             if td is not None:
                 start = max(start, float(td["year"]))
@@ -769,11 +973,11 @@ def build(res: list[dict], chains: list[dict], ctx: dict) -> dict:
             continue
         end = FAR
         rec.update(start=round(start, 2), end=end)
-        era = "stone" if start < P["masonry_before"] else "concrete"
+        era = "stone" if (line_start if street else start) < P["masonry_before"] else "concrete"
         arch = cls == "railroad" and start < P["arch_before"]
         rec.update(era=era, arch=arch)
         # lower the approaches (the walked samples and the other tracks beside them) and the tunnel behind the portal
-        for a in app:
+        for a in ([] if street else app):
             ln = shapely.LineString(np.c_[a["xs"], a["ys"]]) if len(a["xs"]) > 1 else None
             for (k, v, s), fl in zip(a["path"], a["floor"]):
                 r = res[k]
@@ -817,7 +1021,7 @@ def build(res: list[dict], chains: list[dict], ctx: dict) -> dict:
             fl = np.where(behind, a["floor"][0], np.interp(s_on, a["ss"] - a["ss"][0], a["floor"]))
             cut_idx.append(idx[sel]); cut_floor.append(fl); cut_year.append(np.full(sel.sum(), start))
         # --- the walls along each approach: smooth lines through the measured edges, clear of roads and tracks ---
-        pid = gi
+        pid = first_id + gi
         wall_mat = era
         for a in app:
             S = a["ss"] - a["ss"][0]
@@ -849,6 +1053,8 @@ def build(res: list[dict], chains: list[dict], ctx: dict) -> dict:
                         if not len(hit):
                             continue
                         e = float(dd[hit[0]])
+                        if street and e > a["W"] / 2 + P["street_wall_m"]:
+                            continue                       # a bank or a building beyond the street, not its trench
                     # another approach of this portal between the line and the edge, or within its own width past the
                     # edge (two carriageways in one trench): the cut goes on to its far side, and no wall stands in
                     # the median
@@ -858,7 +1064,7 @@ def build(res: list[dict], chains: list[dict], ctx: dict) -> dict:
                         shut[q] = True
                         continue
                     gr = grade_at(q, e)
-                    if gr - F[q] < 0.5:
+                    if gr - F[q] < 0.5 or street and gr - F[q] > P["street_wall_top_m"]:
                         continue
                     lo[q], hi[q] = wall_room(traffic.beside(X[q], Y[q], side * NX[q], side * NY[q], P["edge_search_m"] + widest), F[q], gr, e)
                     if hi[q] - lo[q] < P["wall_least_m"]:
@@ -866,6 +1072,8 @@ def build(res: list[dict], chains: list[dict], ctx: dict) -> dict:
                         continue
                     edge[q] = e
                 for sl, e, w in wall_lines(edge, lo, hi, shut):
+                    if street and sl[0] > 1:
+                        continue                           # a street's wall starts at its mouth
                     free = np.full(len(sl), FAR)
                     top = even(np.array([grade_at(q, d) for q, d in zip(sl, e)]), -free, free, P["station_m"], P["wall_even_m"])
                     for n in range(len(sl) - 1):
@@ -901,7 +1109,56 @@ def build(res: list[dict], chains: list[dict], ctx: dict) -> dict:
         span1 = max(a["off"] + a["W"] / 2 for a in app) + P["wall_m"]
         # the opening's top: its clearance, or under the grade where the portal is shallow
         otop = (f0, clear) if G0 - f0 >= clear + 0.8 else (G0, -0.8)
+        head_top = (G0, 0.0)
+        if street:
+            # the headwall stands over its opening, not to the top of the hill: the ground goes on up behind it
+            otop, head_top = (f0, clear), (f0, clear + P["street_roof_m"])
         rec.update(opening_m=round(otop[0] - f0 + otop[1], 1))
+        # the mass runs back from the face until the ground over the tunnel is up to the grade: the 5 m ground draws the
+        # cover's edge as a slope, which would lie bare behind a shorter one
+        back = P["block_m"]
+        from .road_checks import EXAG
+        if street:
+            # ... until the bank, as drawn (twice as high: road_checks.EXAG), is over the headwall across its whole width
+            d, o = np.meshgrid(np.arange(0.0, P["street_back_m"] + 0.5), np.linspace(span0, span1, 7))
+            low = (G.now((cx + nx * o - ux * d).ravel(), (cy + ny * o - uy * d).ravel()).reshape(d.shape) - f0) * EXAG < head_top[1]
+            back = min(max(3.0, float(d[low].max()) + 1.0 if low.any() else 0.0), P["street_back_m"])
+            # ... and stops short of a street that runs over the tunnel, which would have the mass on its roadway
+            half = (span1 - span0) / 2
+            for j in samp_tree.query_ball_point((cx - ux * back / 2, cy - uy * back / 2), back / 2 + half + 15.0):
+                r2, v2 = res[int(allk[j])], int(allv[j])
+                if r2["which"] != 0 or r2["tunnel"][v2] or r2["z"][v2] - f0 < 2.0:
+                    continue
+                w2 = street_w(r2["i"]) / 2
+                dx, dy = r2["xs"][v2] - cx, r2["ys"][v2] - cy
+                if abs(dx * nx + dy * ny - (span0 + span1) / 2) < half + w2 and -(dx * ux + dy * uy) > 0:
+                    back = min(back, max(P["recess_m"] + 0.4, -(dx * ux + dy * uy) - w2))
+        for a in app:
+            if a["mode"] != "dem" or street:
+                continue
+            d = np.arange(0.0, P["block_max_m"], 1.0)
+            up = np.flatnonzero(G.now(cx + nx * a["off"] - ux * d, cy + ny * a["off"] - uy * d) >= G0 - P["mouth_floor_m"])
+            back = max(back, float(d[up[0]]) + 1.0) if len(up) else back
+        B, Fc = -back, P["face_m"]
+        # the headwall stops at the edge of an open road or track beside the one that goes in, and its opening with it
+        own = [(a["off"] - h, a["off"] + h) for a in app
+               for h in [float(road_w[res[a["c"]["k"]]["i"]]) / 2 if fam == 0 and road_w is not None else P["track_half_m"]]]
+        beside = []
+        for b0, b1, z, w, along in traffic.across(plan(cx, cy, ux, uy, B, Fc, span0, span1), nx, ny, cx, cy):
+            if w == fam and along and z < f0 + P["cut_end_m"]:
+                own.append((b0, b1))                       # on the opening's floor: another track, or a fork, that goes in
+                continue
+            o = np.array([(b0 + b1) / 2, b0, b1])          # a street on the ground goes down with it at the trench's edge
+            g = G.now(cx + nx * o, cy + ny * o)
+            if abs(g[0] - z) < P["on_ground_m"]:
+                z = min(z, float(g.min()))
+            if z * EXAG < head_top[0] * EXAG + head_top[1] + P["parapet_m"]:
+                beside.append((b0, b1))
+        was = (span0, span1)
+        span0, span1 = head_span(was, own, beside)
+        rec["head_cut"] = round(was[1] - was[0] - (span1 - span0), 1)
+        jamb = P["head_jamb_m"]
+        op = [(max(b0, span0 + jamb) if span0 > was[0] else b0, min(b1, span1 - jamb) if span1 < was[1] else b1) for b0, b1 in op]
         solid, across = [], span0
         for b0, b1 in op:
             if b0 > across:
@@ -909,22 +1166,12 @@ def build(res: list[dict], chains: list[dict], ctx: dict) -> dict:
             across = b1
         if span1 > across:
             solid.append((across, span1))
-        # the mass runs back from the face until the ground over the tunnel is up to the grade: the 5 m ground draws the
-        # cover's edge as a slope, which would lie bare behind a shorter one
-        back = P["block_m"]
-        for a in app:
-            if a["mode"] != "dem":
-                continue
-            d = np.arange(0.0, P["block_max_m"], 1.0)
-            up = np.flatnonzero(G.now(cx + nx * a["off"] - ux * d, cy + ny * a["off"] - uy * d) >= G0 - P["mouth_floor_m"])
-            back = max(back, float(d[up[0]]) + 1.0) if len(up) else back
-        B, Fc = -back, P["face_m"]
         for b0, b1 in solid:
-            box(plan(cx, cy, ux, uy, B, 0.0, b0, b1), [(f0 - 0.5, 0)] * 4, [(G0, 0)] * 4, start, end, "plain", 0, pid)
-            box(plan(cx, cy, ux, uy, 0.0, Fc, b0, b1), [(f0 - 0.5, 0)] * 4, [(G0, 0)] * 4, start, end, era, 1, pid)
+            box(plan(cx, cy, ux, uy, B, 0.0, b0, b1), [(f0 - 0.5, 0)] * 4, [head_top] * 4, start, end, "plain", 0, pid)
+            box(plan(cx, cy, ux, uy, 0.0, Fc, b0, b1), [(f0 - 0.5, 0)] * 4, [head_top] * 4, start, end, era, 1, pid)
         for b0, b1 in op:
-            box(plan(cx, cy, ux, uy, B, 0.0, b0, b1), [otop] * 4, [(G0, 0)] * 4, start, end, "plain", 0, pid)
-            box(plan(cx, cy, ux, uy, 0.0, Fc, b0, b1), [otop] * 4, [(G0, 0)] * 4, start, end, era, 1, pid)
+            box(plan(cx, cy, ux, uy, B, 0.0, b0, b1), [otop] * 4, [head_top] * 4, start, end, "plain", 0, pid)
+            box(plan(cx, cy, ux, uy, 0.0, Fc, b0, b1), [otop] * 4, [head_top] * 4, start, end, era, 1, pid)
             box(plan(cx, cy, ux, uy, B, -P["recess_m"], b0, b1), [(f0 - 0.5, 0)] * 4, [otop] * 4, start, end, "opening", 0, pid)
             if arch:
                 # an arch: the opening's top corners filled down to a segmental curve, in steps
@@ -942,7 +1189,7 @@ def build(res: list[dict], chains: list[dict], ctx: dict) -> dict:
                     bot = (otop[0], otop[1] - drop)
                     box(plan(cx, cy, ux, uy, B, Fc, x0, x1), [bot] * 4, [otop] * 4, start, end, era, 1, pid)
         # the parapet along the face
-        box(plan(cx, cy, ux, uy, Fc - 0.5, Fc, span0, span1), [(G0, 0)] * 4, [(G0, P["parapet_m"])] * 4, start, end, era, 1, pid)
+        box(plan(cx, cy, ux, uy, Fc - 0.5, Fc, span0, span1), [head_top] * 4, [(head_top[0], head_top[1] + P["parapet_m"])] * 4, start, end, era, 1, pid)
 
     cuts = (np.concatenate(cut_idx) if cut_idx else np.zeros(0, np.int64),
             np.concatenate(cut_floor) if cut_floor else np.zeros(0),
@@ -1020,6 +1267,9 @@ def report(portals: list[dict], cut_stats: dict) -> str:
              "holds it. `(from)` says which: `line`, `cut`, `cover`, or `source`. A portal of the last three kinds with",
              "no entry and dated by its line is `needs_check` (confidence 0): scripted stills leave its structure out, and",
              "the interactive scene draws it in the unverified tone. They are listed under \"Unverified\".", "",
+             "A city street (class `street`) is opened where its own OpenStreetMap tunnel goes into a bank. No ground is cut",
+             "for it. Its year is the street's start, or the OpenStreetMap extract's year where that is later (`extract`):",
+             "the extract shows the tunnel then, and no source here says when it was built.", "",
              f"{len(real)} portals drawn, {len(false)} not drawn. Ground cells opened: {cut_stats.get('cells', 0):,}, "
              f"{cut_stats.get('redated', 0):,} of them redated from an earlier rule's date to the portal's.", "",
              "## Drawn", "",

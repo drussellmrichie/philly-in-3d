@@ -121,6 +121,21 @@ def test_tunnel_where_the_data_has_none():
     assert n(rc.check_tunnel(world([buried], tunnels=way))) == 0
 
 
+def test_a_road_into_the_ground_needs_an_opening_of_its_own():
+    road = line([(0, 0), (50, 0), (60, 0), (140, 0), (150, 0), (200, 0)], z=0, g=[0, 0, 6, 6, 0, 0],
+                tunnel=np.array([0, 0, 1, 1, 0, 0], bool))
+    at = lambda *x: np.array([shapely.box(q - 4, -5, q + 4, 5) for q in x] or [], object)     # noqa: E731
+    assert n(rc.check_mouth(world([road], openings=at()))) == 2
+    assert n(rc.check_mouth(world([road], openings=at(55)))) == 1
+    assert n(rc.check_mouth(world([road], openings=at(55, 145)))) == 0
+    beside = np.array([shapely.box(51, 6, 59, 16), shapely.box(141, 6, 149, 16)], object)     # a railroad's, next to it
+    assert n(rc.check_mouth(world([road], openings=beside))) == 2
+    thin = line([(0, 0), (50, 0), (60, 0), (140, 0), (150, 0)], z=0, g=1, tunnel=np.array([0, 0, 1, 1, 0], bool))
+    assert n(rc.check_mouth(world([thin], openings=at()))) == 0                                # nothing over it to go under
+    joined = [line([(0, 0), (50, 0)], z=0), line([(50, 0), (100, 0)], z=0, g=6, tunnel=True)]  # from one piece into the next
+    assert n(rc.check_mouth(world(joined, openings=at()))) == 1
+
+
 def test_an_underpass_the_photo_shows_is_not_a_false_tunnel(monkeypatch):
     buried = line([(0, 0), (100, 0)], z=-6, cls=6, tunnel=True)
     lon, lat = scene_to_lonlat(np.array([50.0]), np.array([0.0]))

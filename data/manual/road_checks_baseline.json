@@ -5,21 +5,19 @@
    "count": 1
   },
   "grade": {
-   "count": 110,
+   "count": 103,
    "reason": "Raised by hand from 138 (28 December 2026): stretches of I-95 and the Vine Street Expressway that were hidden as tunnels are drawn open, on the bare earth, and are now measured."
   },
   "jump": {
-   "count": 43,
+   "count": 39,
    "reason": "Raised by hand from 59 (28 December 2026): three steps on I-95, at the ends of stretches that were hidden as tunnels and are drawn open (Port Richmond, and both ends of the park at Spruce Street).",
    "places": [
     [-75.28022, 39.97504],
     [-75.22944, 40.02944],
-    [-75.2121, 39.88273],
     [-75.20839, 39.98666],
     [-75.20461, 40.01615],
     [-75.20443, 39.88743],
     [-75.19784, 39.94442],
-    [-75.19278, 39.97652],
     [-75.19076, 39.9223],
     [-75.1906, 39.92154],
     [-75.18779, 39.95239],
@@ -41,8 +39,6 @@
     [-75.14263, 39.94536],
     [-75.141, 39.94999],
     [-75.12996, 40.01422],
-    [-75.11715, 39.98452],
-    [-75.11603, 39.98299],
     [-75.11199, 40.04143],
     [-75.10696, 39.9796],
     [-75.08645, 39.9907],
@@ -114,6 +110,33 @@
    "count": 4,
    "reason": "Lowered 2026-12-14 by the check's own false alarms only: 56 to 51, five underpasses the City's 2025 photo shows (config.ROAD_CHECK_TUNNELS_SEEN)."
   },
+  "mouth": {
+   "count": 21,
+   "reason": "Expressways and ramps hidden by the dip rule (no OpenStreetMap tunnel); no city street is among them. Against the City's 2025 photos, 11 are roads under a deck or a cover (I-76 at Chestnut Street, Vine Street Expressway ramps D, 8059A, and 8059C, I-95 ramp XN, and a Schuylkill Expressway ramp at 39.9215). Ten are faults: I-76 near 39.944 runs in the open under one railroad bridge and is hidden for about 60 m; northbound I-95 near 39.9777 is a viaduct and is hidden for about 50 m; Roosevelt Boulevard goes into a bank at Cottman Avenue, where the street crosses on a bridge. Lower when those are drawn open.",
+   "places": [
+    [-75.19251, 39.94362],
+    [-75.19238, 39.94362],
+    [-75.19208, 39.94404],
+    [-75.19203, 39.94397],
+    [-75.1905, 39.92149],
+    [-75.182, 39.95296],
+    [-75.18187, 39.95296],
+    [-75.18051, 39.9561],
+    [-75.18034, 39.95648],
+    [-75.16597, 39.95814],
+    [-75.16557, 39.958],
+    [-75.1644, 39.95836],
+    [-75.16417, 39.95826],
+    [-75.1426, 39.94347],
+    [-75.14235, 39.9446],
+    [-75.11179, 39.97773],
+    [-75.11134, 39.97798],
+    [-75.04453, 40.05904],
+    [-75.04447, 40.05912],
+    [-75.04438, 40.05892],
+    [-75.04429, 40.05906]
+   ]
+  },
   "column_road": {
    "count": 17,
    "reason": "Raised by hand 2026-12-14: decks now clear the lines they cross (crossing 81 to 44, deck_edge new at 0: ramps lifted over the expressways they crossed at grade, as Schuylkill Expressway Ramp C over WB I-76 at Walnut Street), and the app's piers under those decks are placed without regard to the carriageway beneath (app/render/road_structures.ts, app/src/scene/elevated.ts). Measured on master's own scene the check counts 252. Lower when piers keep out of carriageways. Lowered 2026-12-14 by the check's own false alarms only: 304 to 279, columns of rail lines gone by 2026, which the page does not draw. Raised by hand from 64 to 65 on 2026-12-17: the Betsy Ross Bridge's westbound lanes (road 21070), hidden until now, pass under a support of ramp 26654, which is drawn about 3.6 m over the fill where the 2025 photo shows it at grade. Lower when that ramp's descent is fixed. Lowered from 65 to 63 on 2026-12-18: ramp 26654 (Ramp I) now follows its measured heights down onto the fill (data/manual/hand_roads.yaml), so the support over road 21070 is gone; the other one is the master count's slack (64). Lowered 29 December 2026 by the check's own false alarms only: a sloping stair's railings are no columns (config.ROAD_CHECK_COLUMN_THIN_M)."
@@ -164,6 +187,25 @@
   },
   "wall_road": {
    "count": 0
+  },
+  "head_road": {
+   "count": 13,
+   "reason": "Portals whose headwall stands in a road or track that crosses the mouth itself, or shares it, where a shorter headwall would stand in it all the same. Streets that meet the tunnel's street at its mouth: East Seltzer Street at East Thompson and Belgrade Streets, East Tusculum Street at Kensington Avenue, and South 26th Street at a Schuylkill Expressway ramp. Streets that pass over or along the mouth where the 5 m ground sags toward the trench: West Lehigh, Belmont, and West Hunting Park Avenues, and North 20th Street. A ramp of I-95 over the Market-Frankford Line's portal. Tracks or ramps that share a mouth at different heights or angles: the Cynwyd Line, the Northeast Corridor at Chestnut Street, a Schuylkill Expressway ramp, and the track beside Fort Mifflin Road. Lower when the face of such a portal is moved back to clear them.",
+   "places": [
+    [-75.22915, 39.97889],
+    [-75.21212, 39.97285],
+    [-75.2117, 39.88115],
+    [-75.19099, 39.92221],
+    [-75.19066, 39.92192],
+    [-75.1866, 40.00048],
+    [-75.18284, 39.95308],
+    [-75.17293, 39.95499],
+    [-75.15504, 39.99401],
+    [-75.1413, 39.95288],
+    [-75.12462, 39.99047],
+    [-75.11406, 39.9811],
+    [-75.11269, 39.97956]
+   ]
   }
  }
 }

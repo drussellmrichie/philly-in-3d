@@ -1138,6 +1138,15 @@ def pit_cells(pit: np.ndarray, water: np.ndarray, year: np.ndarray, und: np.ndar
     return ndimage.binary_dilation(pit, iterations=2) & ~water & ((year == 0) | und | (np.abs(pre - h) < 0.25))
 
 
+def bank_foot(h: np.ndarray, step_m: float, grade: float) -> float:
+    """The height of the foot of a bank: from the first of `h` (the ground every `step_m`, outward from a tunnel's end)
+    down while it falls more steeply than `grade`."""
+    k = 0
+    while k + 1 < len(h) and h[k] - h[k + 1] > grade * step_m:
+        k += 1
+    return float(h[k])
+
+
 def street_tunnel_runs(tunnel: np.ndarray, chain: np.ndarray) -> np.ndarray:
     """A city street in its own OSM tunnel stays in it from the first sample drawn under the ground to the last
     (`chain`: each sample's street tunnel chain, -1 for none). The cover over the floor can thin along the way, where
@@ -2897,12 +2906,19 @@ def profiles() -> None:
 
     def street_tunnel_floor(cc: dict, t: float, hv: float, built: float) -> tuple[float, bool]:
         """A city street in its own OSM tunnel: its floor runs straight between the ground at the tunnel's two ends
-        (its mouths), never over the ground, scaled by `built` as a cut is; it is drawn under the ground (the tunnel
+        (its mouths: the foot of the bank there, bank_foot), never over the ground, scaled by `built` as a cut is; it is drawn under the ground (the tunnel
         flag) where the ground stands TERRAIN_STREET_TUNNEL_COVER_M or more over the floor, and so is seen in the
         open stretch at each mouth (street_tunnel_runs keeps it under between the first covered sample and the last)."""
         g = cc["geom"]; L = g.length
-        e = np.array([g.coords[0], g.coords[-1]])
-        he = ground_bilinear(today, m, e[:, 0], e[:, 1])
+        if "feet" not in cc:
+            reach, grade = config.TERRAIN_STREET_TUNNEL_TOE
+            out = np.arange(0.0, reach + 0.1, 2.5)
+            q = np.array(g.coords)
+            cc["feet"] = []
+            for a, b in ((q[0], q[1]), (q[-1], q[-2])):
+                u = (a - b) / max(float(np.hypot(*(a - b))), 1e-9)
+                cc["feet"].append(bank_foot(ground_bilinear(today, m, a[0] + u[0] * out, a[1] + u[1] * out), 2.5, grade))
+        he = cc["feet"]
         floor = min(float(he[0] + (he[1] - he[0]) * min(max(t, 0.0), L) / max(L, 1e-9)), hv)
         z = hv + (floor - hv) * built
         return z, bool(built > 0 and hv - floor >= config.TERRAIN_STREET_TUNNEL_COVER_M)
@@ -3434,7 +3450,7 @@ def profiles() -> None:
         "today": dd["today"], "pre": dd["pre"], "year": dd["year"], "m": m, "step": step,
         "lines": [(w_, i_, shapely.LineString(q)) for w_, d in enumerate((ra_, rl_)) if d
                   for i_, q in enumerate(_rings(d)) if len(q) >= 2],
-        "road_cls": ra_.get("cls"), "road_width": ra_.get("width"), "road_start": ra_.get("start"), "road_end": ra_.get("end"),
+        "road_cls": ra_.get("cls"), "road_width": ra_.get("width"), "road_start": ra_.get("start"), "road_end": ra_.get("end"), "road_walk": ra_.get("walk"),
         "rail_kind": rl_.get("kind"), "rail_elev": rl_.get("elev"), "rail_start": rl_.get("start"), "rail_end": rl_.get("end")})
     hand_roads.hold(res)                 # the portals lower the roads they open onto; these keep their heights
     idx, fl, yr = pout["cuts"]

@@ -959,7 +959,8 @@ async function main() {
   // after the frame that adds every other layer (painted), so a layer that came late makes its programs while loading
   redrawLate = () => { nearFill = ''; if (painted && !(wholeNow && state.playing)) apply(state.t); };
   // The trees and the parked cars add a few tiles a frame (TREE_NEW_PER_FRAME, PARKED_NEW_PER_FRAME). When they arrive
-  // under a still camera nothing else asks for frames, so frames go on until one adds nothing. null: nothing to fill in.
+  // under a still camera, or the camera stops (or jumps) before they are all in, nothing else asks for frames, so frames
+  // go on until one adds nothing. Every frame drawn for another reason starts that again (tick). null: nothing to fill in.
   let nearFill: string | null = null;
   const nearFilling = () => {
     if (nearFill === null) return false;
@@ -1456,7 +1457,7 @@ async function main() {
   let illusBefore: boolean | null = null;
   const setIllus = (on: boolean) => {
     light = LIGHT_STEP && !on;
-    state.illustrative = on;
+    state.illustrative = on; nearFill = '';
     if (!on) stopTraffic();
     const box = document.getElementById('chk-illus') as HTMLInputElement | null;
     if (box) box.checked = on || light;
@@ -1495,7 +1496,8 @@ async function main() {
       const dt = (now - last) / 1000;
       apply(Math.min(endT, state.t + dt * state.speed));
       if (state.t >= endT) { state.playing = false; hud.setPlaying(false); }
-    } else if ((viewMoved || tilesWarming() || streetLabelsPending() || cameraFloor.moving || namesWaiting || faded || takeFarPaintChange() || nearFilling()) && wholeNow && !RENDER_MODE) apply(state.t);
+    } else if ((viewMoved || tilesWarming() || streetLabelsPending() || cameraFloor.moving || namesWaiting || faded || takeFarPaintChange()) && wholeNow && !RENDER_MODE) { nearFill = ''; apply(state.t); }
+    else if (wholeNow && !RENDER_MODE && nearFilling()) apply(state.t);
     else if (rampHeld && ramping) apply(state.t);   // the layers the ramp held back, in the next frame
     viewMoved = false;
     last = now;

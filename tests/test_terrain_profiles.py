@@ -358,3 +358,9 @@ def test_a_road_layer_that_is_not_the_one_the_forks_moved_is_refused(tmp_path, m
     np.savez_compressed(tmp_path / network.BEFORE_FORKS, positions=np.zeros(4, "float32"), startIndices=np.array([0, 2], "uint32"))
     with pytest.raises(SystemExit):
         terrain.before_forks({"startIndices": np.array([0, 3], "uint32"), "positions": np.zeros((3, 2))})
+
+
+def test_a_street_tunnels_floor_starts_at_the_foot_of_its_bank():
+    from pipeline.terrain import bank_foot
+    assert bank_foot(np.array([8.1, 6.0, 4.0, 2.1, 2.0, 1.9]), 2.5, 0.1) == 2.1     # down the bank, not down the street past it
+    assert bank_foot(np.array([5.0, 4.9, 4.8]), 2.5, 0.1) == 5.0                    # no bank

@@ -505,6 +505,9 @@ TERRAIN_RAIL_END_GRADE = 0.022                   # a rail line comes up to a hig
                                                  # (ease_ends): the 2.2% the US Congress set for subsidised railroads, the
                                                  # ruling grade of many main lines (https://en.wikipedia.org/wiki/Ruling_gradient)
 TERRAIN_RAIL_END_JUMP_M = 0.5                    # heuristic: ... where its height jumps more than this over that grade
+TERRAIN_STREET_TUNNEL_TOE = (20.0, 0.1)          # heuristic: OSM ends a tunnel part way up its bank: its floor starts from
+                                                 # the bank's foot, out along the street while the ground falls more
+                                                 # steeply than the second number, up to the first in metres
 TERRAIN_STREET_TUNNEL_COVER_M = 2.0              # heuristic: a city street in its own OSM tunnel (osm_street_tunnels.json)
                                                  # runs on a floor straight between its mouths, drawn under the ground where
                                                  # the ground stands this far over the floor, in the open elsewhere
@@ -1166,6 +1169,8 @@ PORTAL = {
         "trolley": {"depth_m": 5.5, "grade": 0.06, "width_m": 12.0, "clear_m": 4.2},    # heuristic
         "expressway": {"depth_m": 7.0, "grade": 0.04, "width_m": 15.0, "clear_m": 5.0},  # heuristic
         "ramp": {"depth_m": 7.0, "grade": 0.05, "width_m": 9.0, "clear_m": 5.0},        # heuristic
+        # a city street in its own tunnel: only its least width and its clearance count, as no cut is laid out for one
+        "street": {"depth_m": 5.8, "grade": 0.06, "width_m": 8.0, "clear_m": 4.3},      # heuristic (14 ft)
     },
     "cut_min_m": 2.0,          # heuristic: the bare earth shows the cut when the line lies this far under the grade at
                                #   the portal; then the floor follows the line's own profile and the walls the cut's edges
@@ -1204,9 +1209,19 @@ PORTAL = {
     "beside_up_m": 3.0,        # heuristic: ... ground this far over its floor on one side at least
     "level_m": 3.0,            # heuristic: a street this near the height a hidden line would open at crosses it on one level ...
     "under_street_m": 100.0,   # heuristic: ... and a stretch this short under one is its underpass, and stays hidden
+    "street_skew_m": 10.0,     # heuristic: a street's mouth moves out this far to clear a bank that meets it at an angle
+    "street_roof_m": 1.5,      # heuristic: a street's headwall stands this far over its opening, under the rest of the bank
+    "street_back_m": 20.0,     # heuristic: ... and its mass runs back at most this far to where the bank covers it
+    "street_walk_m": 3.0,      # heuristic: the sidewalk through a street's opening is no wider than this each side
+    "street_wall_m": 2.0,      # heuristic: a street's wall stands where its trench's edge is this close to the sidewalk
+    "street_wall_top_m": 9.0,  # heuristic: ... and is no higher than this: a higher side is a hillside or rock, with no wall
+    "street_fork_deg": 60.0,   # heuristic: a tunnel goes on into each line that leaves its end within this of its own way
     "recess_m": 0.6,           # heuristic: how far the dark opening stands back from the face
     "face_m": 0.4,             # heuristic: the facing course's thickness (the era's material over the plain mass)
     "head_side_m": 2.0,        # heuristic: headwall past the outer openings, each side
+    "head_jamb_m": 0.6,        # heuristic: ... and at least this much past its own carriageway or track, where an open road beside it takes the rest
+    "head_least_m": 0.5,       # heuristic: ... a road the headwall takes less of than this is beside it
+    "head_reach_m": 2.0,       # heuristic: ... and one that reaches further than this over the way that goes in crosses it
     "arch_before": 1920.0,     # heuristic: a railroad portal (rail kind 1) older than this has an arched opening
     "masonry_before": 1920.0,  # heuristic: a portal older than this is faced in stone, a newer one in concrete
     "arch_slices": 9,          # the steps an arch's curve is drawn in
@@ -1230,6 +1245,8 @@ WALL_CHECKS = {
     "under_m": 3.0,            # a wall that starts higher than this over the road stands clear of it
     "least_m": 10.0,           # shorter stretches (two samples of a line) are the corner of a crossing
     "reach_m": 20.0,           # how far from a line's middle its own width is looked at
+    "own_floor_m": 3.0,        # a road this little over the bottom of a dark opening (drawn metres) goes into it
+    "head_least_m": 0.5,       # a headwall this little across a carriageway's edge is beside it
 }
 
 # ---------------------------------------------------------------------------
@@ -2313,6 +2330,8 @@ ROAD_CHECK_CLEARANCE_M = 4.0         # heuristic: a crossing without a junction 
 ROAD_CHECK_EDGE_REACH_M = 40.0       # heuristic: a deck is checked over a crossed road's strip at most this far along it
 ROAD_CHECK_TUNNEL_NEAR_M = 20.0      # heuristic: a tunnel way this near a buried sample accounts for it
 ROAD_CHECK_TUNNEL_SHARE = 0.5        # heuristic: ... for at least this share of the buried run
+ROAD_CHECK_MOUTH_M = 15.0            # heuristic: a road going under the ground has its portal's opening this near
+ROAD_CHECK_MOUTH_COVER_M = 2.0       # heuristic: ... where the ground over it stands this high somewhere along the stretch
 ROAD_CHECK_TUNNELS_SEEN = [          # underpasses OSM has no tunnel tag for, seen on the City's 2025 aerial photo
     # (PASDA PhiladelphiaImagery2025, read with tools/junction_photos.py): lat, lon, radius m, what the photo shows
     (39.95807, -75.16575, 25.0, "Vine Street Expressway ramp 8059A under Vine Street and 15th Street"),

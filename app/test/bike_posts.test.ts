@@ -13,6 +13,13 @@ describe('bike lane posts (bike_posts.ts)', () => {
     expect(posts[0][0]).toBeCloseTo(50 - posts[10][0]);          // the row is centred
     expect(postsOf(m([1, 23]), 2026)).toHaveLength(6);
   });
+  it('do not stand over a street in a tunnel, and keep their places outside it', () => {
+    const q = m([4, 1]), all = postsOf(q, 2026);
+    q.arrays.tgz = [-9999, 5 - 20000, 4 - 20000, -9999, -9999];      // open at its start only, so its first piece dips under
+    expect(postsOf(q, 2026)).toHaveLength(0);
+    q.arrays.tgz = [-9999, 3, 4 - 20000, -9999, -9999];              // open for the first 30 m
+    expect(postsOf(q, 2026)).toEqual(all.filter(([x]) => x <= 30));
+  });
   it('stand only in the buffer\'s years', () => {
     expect(postsOf(m([4, 23], [2030, 2030]), 2026)).toHaveLength(0);
   });

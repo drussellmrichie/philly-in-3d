@@ -4,7 +4,9 @@
 - wall_bend: a wall that wanders. A wall that follows its road turns with it; one that follows the cells of the 5 m ground
   turns back and forth. The measure is the turning that comes to nothing, in degrees per 100 m of wall: the sum of the turns'
   sizes less the size of their sum;
-- wall_road: a wall standing in a carriageway or on a track that is drawn through it, in the trench or at its top."""
+- wall_road: a wall standing in a carriageway or on a track that is drawn through it, in the trench or at its top;
+- head_road: a portal's headwall, its mass, or its dark opening standing across an open carriageway or track: the street
+  beside the one that goes into the tunnel ends at a wall. The measure is how much of the road's width it shuts."""
 from __future__ import annotations
 
 import json
@@ -47,6 +49,37 @@ def walls_of(meta: dict, exag: float) -> list[Wall]:
             runs.append(last)
         last[1].append(r[1]); last[2].append(r[2]); last[3].append(bot[s].min()); last[4].append(top[s].max())
     return [Wall(p, *(np.array(v) for v in rest)) for p, *rest in runs]
+
+
+@dataclass
+class Head:
+    """One box of a portal's head (its mass, facing, parapet, or opening): its plan, and its drawn bottom and top."""
+    portal: int
+    xy: np.ndarray
+    bottom: float
+    top: float
+    opening: bool = False
+
+
+def heads_of(meta: dict, exag: float) -> list[Head]:
+    """Every box of tunnel_portals.json that is not a piece of retaining wall: a wall's rise is its parapet's or its
+    clearance, over the ground at its top, and its floor is its own trench's."""
+    xy = np.array(meta["xy"], float).reshape(-1, 2)
+    bot, top = (np.array(meta[k], float).reshape(-1, 2) @ [exag, 1.0] for k in ("bot", "top"))
+    walls = {tuple(np.round(r, 2)) for w in walls_of(meta, exag) for r in np.r_[w.inner[:-1], w.inner[1:]]}
+    out = []
+    for i in range(meta["count"]):
+        s = slice(meta["si"][i], meta["si"][i + 1])
+        if meta["lvl"][i] == 1 and tuple(np.round(xy[s][0], 2)) in walls and tuple(np.round(xy[s][1], 2)) in walls:
+            continue
+        out.append(Head(meta["portal"][i], xy[s], float(bot[s].min()), float(top[s].max()),
+                        meta["mat"][i] == meta["materials"].index("opening")))
+    return out
+
+
+def load_heads(scene: Path, exag: float) -> list[Head] | None:
+    p = scene / "tunnel_portals.json"
+    return heads_of(json.loads(p.read_text(encoding="utf-8")), exag) if p.exists() else None
 
 
 def load(scene: Path, exag: float) -> list[Wall] | None:
@@ -108,6 +141,61 @@ def check_wall_road(w) -> tuple[list[dict], dict]:
     return sorted(out.values(), key=lambda f: -f["value"]), {"length of a road or track with a wall in it, m": np.array(lengths)}
 
 
+def breadth(parts: list[tuple[float, float]]) -> float:
+    """The length that intervals cover together."""
+    total, end = 0.0, -np.inf
+    for a, b in sorted(parts):
+        total += max(b - max(a, end), 0.0)
+        end = max(end, b)
+    return total
+
+
+def shut_by(R, half: np.ndarray, boxes: list[Head], ground, exag: float) -> dict[tuple[int, int], tuple[float, int]]:
+    """{(portal, line): (how much of the line's width the boxes stand across, a sample there)}, at the worst piece of the
+    line between two samples. Only its open pieces count, and a dark opening it goes into on the opening's floor does not.
+    A line on the ground goes down with it where a trench starts under its edge (`ground`, true metres)."""
+    k = np.flatnonzero((R.line[1:] == R.line[:-1]) & ~R.tunnel[1:] & ~R.tunnel[:-1])
+    if not len(k) or not boxes:
+        return {}
+    a, b = np.c_[R.x[k], R.y[k]], np.c_[R.x[k + 1], R.y[k + 1]]
+    seg, h = shapely.linestrings(np.stack([a, b], axis=1)), half[R.line[k]]
+    plans = np.array([shapely.Polygon(q.xy) for q in boxes], dtype=object)
+    parts: dict[tuple[int, int], list[tuple[float, float]]] = {}
+    for i, j in zip(*shapely.STRtree(plans).query(seg, predicate="dwithin", distance=h)):
+        q, z = boxes[j], R.h[k[i]:k[i] + 2]
+        if q.top <= z.min() + C["over_m"] and ground is not None and abs(R.z[k[i]] - R.g[k[i]]) < config.PORTAL["on_ground_m"]:
+            c = shapely.get_coordinates(shapely.intersection(shapely.buffer(seg[i], h[i], cap_style="flat"), plans[j]))
+            z = np.array([min([z.min()] + [ground(x, y) * exag for x, y in c])] * 2)
+        if q.top <= z.max() + C["over_m"] or q.bottom >= z.min() + C["under_m"]:
+            continue
+        if q.opening and z.min() < q.bottom + C["own_floor_m"]:
+            continue
+        g = shapely.intersection(shapely.buffer(seg[i], h[i], cap_style="flat"), plans[j])
+        if g.area > 0:
+            u = (b[i] - a[i]) / max(np.hypot(*(b[i] - a[i])), 1e-9)
+            d = (shapely.get_coordinates(g) - a[i]) @ np.array([-u[1], u[0]])
+            parts.setdefault((q.portal, int(k[i])), []).append((float(d.min()), float(d.max())))
+    out: dict[tuple[int, int], tuple[float, int]] = {}
+    for (portal, m), p in parts.items():
+        key, v = (portal, int(R.line[m])), breadth(p)
+        if v > out.get(key, (0.0, 0))[0]:
+            out[key] = (v, m)
+    return out
+
+
+def check_head_road(w) -> tuple[list[dict], dict]:
+    from .road_checks import EXAG, place
+    out, got = {}, []
+    for name, R, half in (("carriageway", w.roads, None), ("track", w.rail, C["track_half_m"])):
+        h = np.maximum(R.width / 2 - C["margin_m"], 0.1) if half is None else np.full(R.n_lines, half)
+        for (portal, line), (v, m) in shut_by(R, h, w.heads or [], w.ground, EXAG).items():
+            got.append(v)
+            if v >= C["head_least_m"] and v > out.get(portal, {"value": 0.0})["value"]:
+                out[portal] = place(w, R.x[m], R.y[m], v, portal, f"headwall across {v:.1f} m of an open {name} (portal {portal})", R.cls[line])
+    return sorted(out.values(), key=lambda f: -f["value"]), {"width of an open road or track a headwall stands across, m": np.array(got)}
+
+
 CHECKS = {"wall_bend": "Retaining wall that wanders beside its trench",
-          "wall_road": "Retaining wall standing in a carriageway or on a track"}
-FUNCS = {"wall_bend": check_wall_bend, "wall_road": check_wall_road}
+          "wall_road": "Retaining wall standing in a carriageway or on a track",
+          "head_road": "Tunnel portal's headwall standing across an open carriageway or track beside it"}
+FUNCS = {"wall_bend": check_wall_bend, "wall_road": check_wall_road, "head_road": check_head_road}

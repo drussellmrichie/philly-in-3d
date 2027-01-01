@@ -76,3 +76,36 @@ def test_a_wall_in_a_carriageway_is_found_and_one_beside_or_under_it_is_not():
     under = wall(np.full(N, 2.0)); under.top[:] = -0.5
     w.walls = [under]
     assert n(wc.check_wall_road(w)) == 0
+
+
+def test_a_headwall_stops_at_the_road_beside_it_and_not_for_one_that_crosses():
+    own, clear, jamb = [(-3.0, 3.0)], P["wall_clear_m"], P["head_jamb_m"]
+    assert portals.head_span((-10, 10), own, []) == (-10, 10)
+    assert portals.head_span((-10, 10), own, [(6, 10)]) == (-10, 6 - clear)
+    assert portals.head_span((-10, 10), own, [(-10, -5), (3.2, 9)]) == (-5 + clear, 3 + jamb)      # never inside its own way
+    assert portals.head_span((-10, 10), own, [(-10, 10)]) == (-10, 10)
+    assert portals.head_span((-10, 10), own, [(0, 10)]) == (-10, 10)
+    assert portals.head_span((-10, 10), own + [(4, 8)], [(9, 10)]) == (-10, 8 + jamb)              # two tracks in one opening
+
+
+def head(x, y0, y1, bottom, top, opening=False):
+    return wc.Head(7, np.array([[x - 8, y0], [x, y0], [x, y1], [x - 8, y1]], float), bottom, top, opening)
+
+
+def test_a_headwall_across_an_open_road_is_found_and_one_over_its_own_is_not():
+    w = world([line([(0, 0), (195, 0)], z=0, g=0, width=10)])
+    w.heads = [head(100, 2, 12, -1, 6)]
+    found, _ = wc.check_head_road(w)
+    assert len(found) == 1 and abs(found[0]["value"] - (5 - wc.C["margin_m"] - 2)) < 0.01
+    w.heads = [head(100, 5, 12, -1, 6)]                                            # beside it
+    assert n(wc.check_head_road(w)) == 0
+    w.heads = [head(100, -6, 6, 4.3, 6), head(100, -6, 6, -1, 4.3, opening=True)]  # a lintel over it, and the opening it goes into
+    assert n(wc.check_head_road(w)) == 0
+    w.heads = [head(100, -6, 6, -9, -1)]                                           # a tunnel's under it
+    assert n(wc.check_head_road(w)) == 0
+
+
+def test_a_road_whose_edge_sags_into_the_trench_meets_the_headwall_there():
+    w = world([line([(0, 0), (195, 0)], z=0, g=0, width=10)], ground=lambda x, y: -2.0 if y > 3 else 0.0)
+    w.heads = [head(100, 2, 12, -12, -1)]
+    assert n(wc.check_head_road(w)) == 1
