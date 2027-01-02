@@ -32,9 +32,17 @@ Then, in `app`, `npm run dev` shows the map you built. The build replaces the fi
   downloaded on 30 December 2026 there were 13, or 14 once `npm install` has been run in `app`, which turns on the checks of
   decks and columns. All but one were along I-95, where OpenStreetMap had redrawn the ramps and bridges. The other, a
   `road joins` error, was on North 6th Street, where the City had added new houses.
-  `reports/road_checks.md` lists the places. An error of another kind is worth looking into.
+  `uv run pipeline road-checks` writes `reports/road_checks.md`, which lists the worst places of each kind. An error of
+  another kind is worth looking into.
 
 Your map won't match the finished one exactly. The City's records and OpenStreetMap change daily, and `fetch` gets today's.
+Two differences to expect:
+
+- **Stretches of I-95 can look wrong.** OpenStreetMap has redrawn the highway's ramps and bridges since the finished map was
+  made, and the steps here don't yet handle all of the changes. At Bridge Street one side of the highway drops to the ground, and at
+  Richmond Street its height jumps. The finished map files don't have this fault.
+- **Some lane lines can differ.** The finished map also used PennDOT's record of state roads, which its terms don't let us pass on.
+  This build works without it.
 
 ## What is measured once, and downloaded ready
 
