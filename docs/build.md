@@ -38,8 +38,8 @@ Then, in `app`, `npm run dev` shows the map you built. The build replaces the fi
 Your map won't match the finished one exactly. The City's records and OpenStreetMap change daily, and `fetch` gets today's.
 Two differences to expect:
 
-- **Stretches of I-95 can look wrong.** OpenStreetMap has redrawn the highway's ramps and bridges since the finished map was
-  made, and the steps here don't yet handle all of the changes. At Bridge Street one side of the highway drops to the ground, and at
+- **Stretches of I-95 can look wrong.** OpenStreetMap has redrawn the highway's ramps and bridges since 7 December
+  2026, the date of the copy behind the finished map, and the steps here don't yet handle all of the changes. At Bridge Street one side of the highway drops to the ground, and at
   Richmond Street its height jumps. The finished map files don't have this fault.
 - **Some lane lines can differ.** The finished map also used PennDOT's record of state roads, which its terms don't let us pass on.
   This build works without it.
