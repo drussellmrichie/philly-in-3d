@@ -29,7 +29,9 @@ Then, in `app`, `npm run dev` shows the map you built. The build replaces the fi
 - **`building-cards`** writes what the page shows when you click a building.
 - **`validate`** checks the result and lists what looks wrong. It can end in `FAIL` with a few `road check` errors on newer
   data, because it compares the count of odd spots on roads with the count in the finished map. In a build from data
-  downloaded on 30 December 2026 there were 14, most of them where OpenStreetMap had redrawn I-95's ramps and bridges.
+  downloaded on 30 December 2026 there were 13, or 14 once `npm install` has been run in `app`, which turns on the checks of
+  decks and columns. All but one were along I-95, where OpenStreetMap had redrawn the ramps and bridges. The other, a
+  `road joins` error, was on North 6th Street, where the City had added new houses.
   `reports/road_checks.md` lists the places. An error of another kind is worth looking into.
 
 Your map won't match the finished one exactly. The City's records and OpenStreetMap change daily, and `fetch` gets today's.
