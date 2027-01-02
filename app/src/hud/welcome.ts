@@ -25,7 +25,7 @@ export function welcomeHtml(): string {
         <li class="tc-mouse"><b>By keyboard</b>, <b>W A S D</b> move, <b>Q</b> and <b>E</b> lower and raise the camera, the <b>arrow keys</b> turn and tilt, and <b>+</b> and <b>-</b> zoom. With <b>Shift</b>, <b>W A S D</b> move faster and the up and down arrows zoom.</li>`;
   const search = `
         <li><b>Search</b> an address at the top<span class="wl-desk"> right</span> to go there.</li>`;
-  const rule = `Some detail (facades, trees, traffic) is drawn by rule rather than from records: the methodology link <span
+  const rule = `Some detail (facades, trees, parked cars) is drawn by rule rather than from records: the methodology link <span
         class="wl-desk">at the bottom right</span><span class="wl-phone">under "more"</span> says what is measured and what is not.`;
   const about = '<a style="color:inherit" href="about.html" target="_blank" rel="noopener">About this project</a>';
   return `

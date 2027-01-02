@@ -694,6 +694,8 @@ export class AddressBox {
   private ix: AddressIndex | null = null;
   private hits: AddressHit[] = [];
   private on = 0;
+  /** The text the matches in the list are for. */
+  private asked = '';
 
   constructor(parent: HTMLElement, markParent: HTMLElement, private load: () => Promise<AddressIndex>,
     private onPick: (h: AddressHit, ix: AddressIndex) => void) {
@@ -721,7 +723,9 @@ export class AddressBox {
         if (this.hits.length) { this.on = (this.on + (e.key === 'ArrowDown' ? 1 : this.hits.length - 1)) % this.hits.length; this.draw(); }
       } else if (e.key === 'Enter') {
         e.preventDefault();
-        void this.update().then(() => this.pick(this.on));
+        // the row picked out with the arrow keys, unless the text has changed since (searching again goes back to the first)
+        if (this.hits.length && this.asked === this.input.value) this.pick(this.on);
+        else void this.update().then(() => this.pick(this.on));
       } else if (e.key === 'Escape') {
         this.clear(); this.input.blur();
       }
@@ -742,7 +746,8 @@ export class AddressBox {
   private async update() {
     const ix = await this.ready();
     if (!ix) return;
-    this.hits = search(ix, this.input.value);
+    this.asked = this.input.value;
+    this.hits = search(ix, this.asked);
     this.on = 0;
     this.draw();
   }
