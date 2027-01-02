@@ -46,6 +46,9 @@ npm run dev
 `npm run map-files` downloads the finished map, about 100 MB. `npm run dev` prints an address to open in your browser.
 Change a file in `app/src` and the page updates by itself. If Windows PowerShell refuses to run `npm`, type `npm.cmd` instead.
 
+`npm install` may warn about vulnerabilities. When we checked on 1 January 2027, they were all in the developer tools, not in the
+code the page uses. The flyover video isn't included, so that page has no video in your copy.
+
 - `app/src` is the page: `main.ts` starts it, `scene/` draws the city, and `hud/` is the text, buttons, and cards on top.
 - `app/public` is the other pages and pictures.
 - `npm test` runs the checks, and `npm run build` makes a copy to put on a web server, in `app/dist`.
